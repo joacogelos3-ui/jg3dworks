@@ -71,12 +71,21 @@
     { id: "shop", match: p => p.t === "TALLER · HOGAR" || p.t === "HERRAMIENTAS" }
   ];
 
+  const CATEGORY_KEYWORDS = {
+    "SOPORTES": { en: "Mounts", es: "Soportes", pt: "Suportes" },
+    "PANELES · CONSOLAS": { en: "Panels", es: "Paneles", pt: "Painéis" },
+    "CONECTORES": { en: "Connectors", es: "Conectores", pt: "Conectores" }
+  };
+
   const NEW_LIMIT = 4;
   const newestSlugs = new Set(CATALOG.slice().sort((a, b) => b.d.localeCompare(a.d)).slice(0, NEW_LIMIT).map(p => p.s));
   const state = { lang: "en", chip: "all", query: "", sort: "recent" };
   const $ = s => document.querySelector(s);
 
   const normalize = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const categoryByKeyword = new Map(Object.entries(CATEGORY_KEYWORDS).flatMap(([category, keywords]) =>
+    Object.values(keywords).map(keyword => [normalize(keyword), category])
+  ));
   const t = () => STRINGS[state.lang] || STRINGS.en;
 
   function chipLabel(chip) {
@@ -91,10 +100,10 @@
     const q = normalize(state.query.trim());
     let items = CATALOG.filter(chip.match);
     if (q) {
-      const words = q.split(/\s+/);
+      const terms = q.split(/\s+/).map(word => ({ word, category: categoryByKeyword.get(word) }));
       items = items.filter(p => {
         const hay = normalize(`${p.n} ${p.s} ${p.b} ${p.v} ${p.t}`);
-        return words.every(w => hay.includes(w));
+        return terms.every(({ word, category }) => category ? p.t === category : hay.includes(word));
       });
     }
     const sorters = {
@@ -174,19 +183,29 @@
     }
   }
 
+  function setSearchQuery(input, query) {
+    const category = categoryByKeyword.get(normalize(query.trim()));
+    input.value = CATEGORY_KEYWORDS[category]?.[state.lang] ?? query;
+    state.query = input.value;
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     try { state.lang = ["en", "es", "pt"].includes(localStorage.getItem("jg3d-language")) ? localStorage.getItem("jg3d-language") : "en"; } catch { /* file:// */ }
+    const search = $("#cat-search");
+    const query = new URLSearchParams(window.location.search).get("q") || "";
+    setSearchQuery(search, query);
     // i18n.js ya maneja nav/menú; acá solo reaccionamos para re-renderizar los textos del catálogo
     document.querySelectorAll("[data-language]").forEach(b => b.addEventListener("click", () => {
       state.lang = b.dataset.language;
+      setSearchQuery(search, state.query);
       render();
     }));
-    $("#cat-search").addEventListener("input", e => { state.query = e.target.value; render(); });
+    search.addEventListener("input", () => { state.query = search.value; render(); });
     $("#cat-sort").addEventListener("change", e => { state.sort = e.target.value; render(); });
     $("#cat-empty-clear").addEventListener("click", e => {
       e.preventDefault();
-      state.query = ""; state.chip = "all";
-      $("#cat-search").value = "";
+      state.chip = "all";
+      setSearchQuery(search, "");
       render();
     });
     render();
