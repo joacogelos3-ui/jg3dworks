@@ -77,6 +77,12 @@
     "CONECTORES": { en: "Connectors", es: "Conectores", pt: "Conectores" }
   };
 
+  // Search-only vocabulary; keep titles and generated product data unchanged.
+  const SEARCH_ALIASES = {
+    "fueltech-wideband-nano-pro-nano-v2-air-vent-pod-civic-eg-1992-1995": "difusor saída de ar",
+    "fueltech-ft450-ft550-center-console-mount-vw-gol-g3": "console central consola central"
+  };
+
   const NEW_LIMIT = 4;
   const newestSlugs = new Set(CATALOG.slice().sort((a, b) => b.d.localeCompare(a.d)).slice(0, NEW_LIMIT).map(p => p.s));
   const state = { lang: "en", chip: "all", query: "", sort: "recent" };
@@ -102,8 +108,8 @@
     if (q) {
       const terms = q.split(/\s+/).map(word => ({ word, category: categoryByKeyword.get(word) }));
       items = items.filter(p => {
-        const hay = normalize(`${p.n} ${p.s} ${p.b} ${p.v} ${p.t}`);
-        return terms.every(({ word, category }) => category ? p.t === category : hay.includes(word));
+        const hay = normalize(`${p.n} ${p.s} ${p.b} ${p.v} ${p.t} ${SEARCH_ALIASES[p.s] || ""}`);
+        return terms.every(({ word, category }) => category ? p.t === category : hay.includes(word) || (word === "suporte" && p.t === "SOPORTES"));
       });
     }
     const sorters = {
