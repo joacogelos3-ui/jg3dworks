@@ -423,6 +423,9 @@
     ["sem parafusos sin tornillos screwless without screws", ["ultra-resistant-screwless-box-storage"]],
     // pressureWasherAccessories
     ["acessórios accesorios accessories", ["montaje-de-accesorios-para-hidrolavadoras-karcher-k2-k3"]],
+    // Terms confirmed on the W4 and pool-parts listings.
+    ["octtane", ["wideband-compact-w4-o2-support-ashtray-mount-gol-g1-satellite-panel"]],
+    ["horquilha piscina limpa-fundo horqueta pileta limpiafondo pool vacuum fork", ["repuesto-de-mango-horqueta-para-piletas-vulcano"]],
   ];
   const searchTermsBySlug = new Map();
   for (const [terms, slugs] of SEARCH_TERMS) {
