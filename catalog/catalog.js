@@ -80,7 +80,10 @@
   // Search-only vocabulary; keep titles and generated product data unchanged.
   const SEARCH_ALIASES = {
     "fueltech-wideband-nano-pro-nano-v2-air-vent-pod-civic-eg-1992-1995": "difusor saída de ar",
-    "fueltech-ft450-ft550-center-console-mount-vw-gol-g3": "console central consola central"
+    "fueltech-ft450-ft550-center-console-mount-vw-gol-g3": "console central consola central",
+    "vent-pod-audi-a3-s3-8l-1999-2003-fueltech-wideband-nano-pro-nano-v2": "difusor saída de ar",
+    "fueltech-wideband-nano-pro-nano-v2-vent-pod-audi-a3-8v-2013-2016": "difusor saída de ar",
+    "gauge-air-vent-pod-52mm-audi-a3-s3-rs3-8v-2013-2020": "difusor saída de ar manômetro"
   };
 
   const NEW_LIMIT = 4;
