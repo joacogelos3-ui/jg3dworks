@@ -426,6 +426,8 @@
     // Terms confirmed on the W4 and pool-parts listings.
     ["octtane", ["wideband-compact-w4-o2-support-ashtray-mount-gol-g1-satellite-panel"]],
     ["horquilha piscina limpa-fundo horqueta pileta limpiafondo pool vacuum fork", ["repuesto-de-mango-horqueta-para-piletas-vulcano"]],
+    // Exact kit with separate wideband bracket for both Nano generations.
+    ["nano pro nano v2 wb-o2 wb-02 wb o2 wbo2 nano antigo nano viejo old nano visor solar parasol sun visor", ["universal-adjustable-fueltech-ecu-wideband-mount-ft300-ft350-ft400-ft450-ft500-f"]],
   ];
   const searchTermsBySlug = new Map();
   for (const [terms, slugs] of SEARCH_TERMS) {
