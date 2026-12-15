@@ -19,9 +19,21 @@
   const pad = number => String(number).padStart(2, '0');
   let active = 0;
 
+  // If the full-size file cannot load, keep the matching preview visible.
+  function fallback(image) {
+    const preview = thumbs[active].querySelector('img').src;
+    if (image.src !== preview) image.src = preview;
+  }
+  for (const image of pictures) {
+    image.addEventListener('error', () => fallback(image));
+    if (image.hasAttribute('src') && image.complete && !image.naturalWidth) fallback(image);
+  }
+
   function show(index) {
     active = (index + thumbs.length) % thumbs.length;
-    const { src, alt } = thumbs[active].querySelector('img');
+    const preview = thumbs[active].querySelector('img');
+    const { alt } = preview;
+    const src = preview.dataset.full || preview.src;
     thumbs.forEach((button, i) => button.setAttribute('aria-pressed', String(i === active)));
     const strip = thumbs[active].parentElement;
     if (strip.scrollWidth > strip.clientWidth) {
@@ -30,7 +42,7 @@
       strip.scrollLeft += current.left - bounds.left - (bounds.width - current.width) / 2;
     }
     for (const image of pictures) {
-      image.src = src;
+      if (image.getAttribute('src') !== src) image.src = src;
       image.alt = alt;
     }
     $('.p-number').textContent = pad(active + 1) + ' / ' + pad(thumbs.length);

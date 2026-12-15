@@ -71,7 +71,7 @@ html:has(.p-view[open]){overflow:hidden}
 .p-view::backdrop{background:#111}
 .p-view[open]{display:grid;place-items:center}
 .p-view figure{margin:0;text-align:center}
-.p-view .p-current{width:min(84dvh,84vw,880px);height:min(84dvh,84vw,880px);margin:auto}
+.p-view .p-current{width:min(84dvh,84vw,1080px);height:min(84dvh,84vw,1080px);margin:auto}
 .p-view figcaption{margin:12px auto 0;font-size:15px;line-height:1.4;max-width:80vw}
 @media(max-height:700px) and (min-width:801px){.p-gallery{position:static}}
 @media(max-width:980px){.navlinks{gap:15px}.p-other{gap:12px;padding-right:12px}.p-other img{width:92px;height:92px}.p-other strong{font-size:16px}.p-other div{padding:8px 0}}

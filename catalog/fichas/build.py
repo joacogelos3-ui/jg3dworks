@@ -1,7 +1,7 @@
 """Build the 3-language product pages from models.json and the existing catalog.
 Run python3 catalog/fichas/build.py after updating the source or catalog navigation.
 """
-import json, hashlib
+import json, hashlib, struct
 from html import escape
 from pathlib import Path
 import re
@@ -64,6 +64,20 @@ def path(m, lang):
 def img_path(model, key):
     return "catalog/fichas/img/" + key + ".webp"
 
+def photo_path(model, key):
+    # Thumbnails stay lightweight. Use the exact upload for the stage and viewer.
+    if "originalSha256" in model["source"]:
+        return "catalog/fichas/originals/" + key + ".png"
+    return img_path(model, key)
+
+def dimensions(model, key):
+    if "originalSha256" not in model["source"]:
+        return 516, 516
+    with (ROOT / photo_path(model, key)).open("rb") as png:
+        header = png.read(24)
+    assert header.startswith(b"\x89PNG\r\n\x1a\n") and header[12:16] == b"IHDR"
+    return struct.unpack(">II", header[16:24])
+
 def recommendations(model):
     if "related" in model:
         assert len(set(model["related"])) == 2 and model["slug"] not in model["related"]
@@ -81,7 +95,7 @@ def render(m,lang):
     def value(k):
         return tr(m[k])
     def image(key):
-        return prefix + img_path(m, key)
+        return prefix + photo_path(m, key)
     def price(p):
         return 'US$ ' + str(p['price'])
     prefix = '../' * FOLDERS[lang].count('/')
@@ -123,11 +137,12 @@ def render(m,lang):
     alts = '\n  '.join(f'<link rel="alternate" hreflang="{LANG[l]}" href="{SITE}{path(m,l)}">' for l in FOLDERS)
     gallery = list(m['images'])
     first = gallery[0]
+    width, height = dimensions(m, first)
     thumbs = []
     for i,k in enumerate(gallery):
         assert (ROOT / img_path(m,k).split('?')[0]).exists()
         desc = tr(m['images'][k])
-        thumbs.append(f'<button type="button" aria-pressed="{str(i==0).lower()}" aria-label="{i+1} · {desc}"><img src="{image(k)}" alt="{desc}" width="90" height="90"></button>')
+        thumbs.append(f'<button type="button" aria-pressed="{str(i==0).lower()}" aria-label="{i+1} · {desc}"><img src="{prefix}{img_path(m,k)}" data-full="{image(k)}" alt="{desc}" width="90" height="90"></button>')
     arrows = ''.join(f'<button class="p-icon {k}" aria-label="{t(k)}" data-shift="{step}">{icon(k)}</button>' for k,step in [('prev',-1),('next',1)])
     many = len(gallery) > 1
     if not many:
@@ -144,7 +159,7 @@ def render(m,lang):
     product = {
         "@context":"https://schema.org", "@type":"Product", "name":loc(m["title"],lang),
         "url":canonical, "description":loc(m["description"],lang),
-        "image":[SITE + img_path(m,key) for key in gallery],
+        "image":[SITE + photo_path(m,key) for key in gallery],
         "brand":{"@type":"Brand","name":"JG3D Works"},
         "offers":{"@type":"Offer","price":str(m["price"]),"priceCurrency":"USD","url":item["u"]}
     }
@@ -162,14 +177,14 @@ def render(m,lang):
   <link rel="alternate" hreflang="x-default" href="{SITE}{path(m,'en')}">
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{value('description')}">
-  <meta property="og:image" content="{SITE}{img_path(m,first)}">
+  <meta property="og:image" content="{SITE}{photo_path(m,first)}">
   <meta property="og:url" content="{canonical}">
   <script type="application/ld+json">{schema}</script>
   <link rel="icon" href="{prefix}favicon.png">
   <link rel="stylesheet" href="{prefix}styles.css">
-  <link rel="stylesheet" href="{prefix}catalog/fichas/detail.css?v=3">
+  <link rel="stylesheet" href="{prefix}catalog/fichas/detail.css?v=4">
   <script defer src="{prefix}script.js"></script>
-  <script defer src="{prefix}catalog/fichas/detail.js?v=4"></script>
+  <script defer src="{prefix}catalog/fichas/detail.js?v=5"></script>
 </head>
 <body>
   {nav}
@@ -182,7 +197,7 @@ def render(m,lang):
       <section class="p-gallery{' single' if not many else ''}" aria-label="{t('gallery')}">
         <div class="p-stage">
           <button class="p-open" aria-label="{t('zoom')}">
-            <img class="p-current" src="{image(first)}" alt="{tr(m['images'][first])}" width="516" height="516" fetchpriority="high">
+            <img class="p-current" src="{image(first)}" alt="{tr(m['images'][first])}" width="{width}" height="{height}" fetchpriority="high">
             <span class="p-icon">{icon('zoom')}</span>
           </button>
           {arrows}
@@ -233,6 +248,13 @@ def build():
         assert len(m["images"]) == item["g"] == len(m["source"]["gallerySha256"])
         for image_key, expected in zip(m["images"],m["source"]["gallerySha256"]):
             assert hashlib.sha256((ROOT / img_path(m,image_key)).read_bytes()).hexdigest() == expected
+        if "originalSha256" in m["source"]:
+            originals = m["source"]["originalSha256"]
+            assert len(originals) == len(m["images"])
+            for key, expected in zip(m["images"], originals):
+                data = (ROOT / photo_path(m, key)).read_bytes()
+                assert hashlib.sha256(data).hexdigest() == expected
+                assert min(dimensions(m, key)) > 0
         assert m["files"] > 0
         assert len(recommendations(m)) == 2
         for language in FOLDERS:
@@ -267,7 +289,7 @@ def build():
             entries.append('  <url>')
             entries.append(f'    <loc>{SITE}{path(model,language)}</loc>')
             for key in model["images"]:
-                entries.append(f'    <image:image><image:loc>{SITE}{img_path(model,key)}</image:loc></image:image>')
+                entries.append(f'    <image:image><image:loc>{SITE}{photo_path(model,key)}</image:loc></image:image>')
             entries.append('  </url>')
     entries.append('  <!-- /JG3D product pages -->')
     sitemap.write_text(content.replace('</urlset>', '\n'.join(entries) + '\n</urlset>'))
