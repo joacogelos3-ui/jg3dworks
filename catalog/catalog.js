@@ -69,9 +69,14 @@
     pt: ["DESTAQUES", "Projetos em destaque", "Ver detalhes", "Confira as fotos e a compatibilidade antes de comprar os arquivos STL no Cults3D."]
   };
   const assetPrefix = "";
+  // A shared batch link can show one group of finished galleries.
+  const batch = Number(new URLSearchParams(window.location.search).get("tanda"));
+  const hasBatch = batch > 0 && Object.values(featured).some(p => p.batch === batch);
+  const batchLabel = () => ({es:"Selección", pt:"Seleção", en:"Selection"})[state.lang] + " " + batch;
   const CHIPS = [
     { id: "all", match: () => true },
     ...(Object.keys(featured).length ? [{ id: "featured", match: p => !!featured[p.s] }] : []),
+    ...(hasBatch ? [{id: "batch", match: p => featured[p.s]?.batch === batch}] : []),
     { id: "FUELTECH", match: p => p.b === "FUELTECH" },
     { id: "INJEPRO", match: p => p.b === "INJEPRO" },
     { id: "OCTTANE", match: p => p.b === "OCTTANE" },
@@ -466,11 +471,12 @@
     .replace(/\b(\d+)[\s-]+mm\b/g, "$1mm");
   const SEARCH_LINK_WORDS = new Set(["de", "do", "da", "del", "para", "for", "the"]);
   const searchIndex = new Map(CATALOG.map(p => [
-    p.s, normalizeSearch([p.n, p.s, p.b, p.v, p.t, ...["en","es","pt"].map(lang => featured[p.s]?.[lang]?.title ?? ""), featured[p.s]?.tag ?? "", searchTermsBySlug.get(p.s) || ""].join(" "))
+    p.s, normalizeSearch([p.n, p.s, p.b, p.v, p.t, ...["en","es","pt"].map(lang => featured[p.s]?.[lang]?.title ?? ""), featured[p.s]?.tag ?? "", featured[p.s]?.keywords ?? "", searchTermsBySlug.get(p.s) || ""].join(" "))
   ]));
   const t = () => STRINGS[state.lang] || STRINGS.en;
 
   function chipLabel(chip) {
+    if (chip.id === "batch") return batchLabel().toUpperCase();
     if (chip.id === "featured") return headings[state.lang][0];
     if (chip.id === "all") return t().chipAll;
     if (chip.id === "spares") return t().chipSpares;
@@ -560,12 +566,14 @@
       return `<button type="button" class="cat-chip${state.chip === chip.id ? " on" : ""}" data-chip="${chip.id}" aria-pressed="${state.chip === chip.id}">${chipLabel(chip)} <b>${n}</b></button>`;
     }).join("");
     document.querySelectorAll(".cat-chip").forEach(b => b.addEventListener("click", () => {
-      const wasFeatured = state.chip === "featured";
+      const wasFeatured = ["batch", "featured"].includes(state.chip);
       state.chip = b.dataset.chip;
-      if (wasFeatured || state.chip === "featured") {
+      if (wasFeatured || ["batch", "featured"].includes(state.chip)) {
         const url = new URL(location.href);
         if (state.chip === "featured") url.searchParams.set("destacados", "1");
         else url.searchParams.delete("destacados");
+        if (state.chip === "batch") url.searchParams.set("tanda", String(batch));
+        else url.searchParams.delete("tanda");
         history.replaceState(null, "", url);
       }
       render();
@@ -578,10 +586,10 @@
     $("#cat-eyebrow-text").textContent = s.eyebrow;
     $("#cat-title").innerHTML = `${CATALOG.length} ${s.heading[0]}<br>${s.heading[1]}`;
     $("#cat-intro").textContent = s.intro;
-    const selected = state.chip === "featured";
+    const selected = ["batch", "featured"].includes(state.chip);
     $(".cat-section").classList.toggle("is-featured", selected);
     if (selected) {
-      $("#cat-title").textContent = headings[state.lang][1];
+      $("#cat-title").textContent = state.chip === "batch" ? batchLabel() : headings[state.lang][1];
       $("#cat-intro").textContent = headings[state.lang][3];
     }
     $("#cat-search").placeholder = s.searchPlaceholder;
@@ -621,6 +629,7 @@
   document.addEventListener("DOMContentLoaded", () => {
     const params = new URLSearchParams(window.location.search);
     if (Object.keys(featured).length && params.get("destacados") === "1") state.chip = "featured";
+    if (hasBatch) state.chip = "batch";
     try { state.lang = ["en", "es", "pt"].includes(localStorage.getItem("jg3d-language")) ? localStorage.getItem("jg3d-language") : "en"; } catch { /* file:// */ }
     const search = $("#cat-search");
     const query = new URLSearchParams(window.location.search).get("q") || "";
@@ -636,7 +645,7 @@
     $("#cat-sort").addEventListener("change", e => { state.sort = e.target.value; render(); });
     $("#cat-empty-clear").addEventListener("click", e => {
       e.preventDefault();
-      if (state.chip !== "featured") state.chip = "all";
+      if (!["batch", "featured"].includes(state.chip)) state.chip = "all";
       setSearchQuery(search, "");
       render();
     });

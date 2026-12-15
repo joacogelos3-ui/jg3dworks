@@ -30,6 +30,7 @@ LABELS = {
     "message": ["Hola JG3D, me interesa una variante de ", "Olá JG3D, gostaria de uma versão personalizada de ", "Hi JG3D, I’d like to ask about a custom version of "],
     "contents": ["Qué incluye la descarga", "O que vem no download", "What’s included"],
     "assembly": ["Montaje y fijación", "Montagem e fixação", "Assembly and hardware"],
+    "options": ["Opciones de impresión", "Opções de impressão", "Print options"],
     "print": ["Parámetros de impresión", "Parâmetros de impressão", "Print settings"],
     "related": ["Diseños relacionados", "Projetos relacionados", "Related designs"],
     "prev": ["Foto anterior", "Foto anterior", "Previous photo"],
@@ -150,7 +151,7 @@ def render(m,lang):
     file_label = (f'{m["files"]} {t("file" if m["files"] == 1 else "files")}' if m.get("files") else t("format"))
     specs = '\n        '.join(f'<div><dt>{tr(a)}</dt><dd>{tr(b)}</dd></div>' for a,b in m['specs'])
     printing = value("printing")
-    facts = '\n        '.join(f'<details><summary>{t(k)}</summary><p>{v}</p></details>' for k,v in [('contents',value('contents')), ('fit' if m.get('fitting') else 'assembly',value('assembly')), ('print',printing)])
+    facts = '\n        '.join(f'<details><summary>{t(k)}</summary><p>{v}</p></details>' for k,v in [('contents',value('contents')), ('fit' if m.get('fitting') else 'assembly',value('assembly')), ('options' if m.get('printOptions') else 'print',printing)])
     related = ''.join(f"""<a class="p-other" href="{Path(path(p,lang)).name}">
           <img src="{prefix}{img_path(p, next(iter(p['images'])))}" alt="" width="120" height="120" loading="lazy">
           <div><strong>{tr(p['short'])}</strong><span>{tr(p['tag'])}</span><b>{price(p)}</b></div>{icon('out')}</a>""" for p in recommendations(m))
@@ -271,6 +272,8 @@ def build():
             'img':img_path(m, next(iter(m['images']))),
             'batch':m.get('batch',0), 'price':m['price'], 'count':len(m['images']), 'tag':m['tag']
         }
+        if m.get('keywords'):
+            cards[m['catalog']]['keywords'] = m['keywords']
         for lang in FOLDERS:
             file = ROOT / path(m,lang)
             file.parent.mkdir(exist_ok=True,parents=True)

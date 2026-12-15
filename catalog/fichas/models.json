@@ -1412,5 +1412,1423 @@
       ]
     },
     "fitting": false
+  },
+  {
+    "slug": "chevette-52",
+    "paths": [
+      "soporte-manometro-52-mm-chevette-marajo-chevy-500",
+      "suporte-manometro-52-mm-difusor-chevette-marajo-chevy-500",
+      "chevette-marajo-chevy-500-52mm-center-vent-gauge-pod"
+    ],
+    "catalog": "suporte-manometro-52mm-difusor-de-ar-central-chevette-marajo-chevy-1983-1995",
+    "price": 8,
+    "files": 2,
+    "images": {
+      "11-01-chevette-saida-ar-retangular-manometro-turbo-jg3d-works": [
+        "Manómetro de 52 mm para Chevette y Marajó · Frente con logo Chevrolet",
+        "Suporte 52 mm para Chevette e Marajó · Frente com logo Chevrolet",
+        "Chevette and Marajó 52 mm gauge pod · Raised Chevrolet logo"
+      ],
+      "11-02-suporte-manometro-52mm-chevette-marajo-chevy-jg3d-works": [
+        "Manómetro de 52 mm para Chevette y Marajó · Los dos modelos sin instrumento",
+        "Suporte 52 mm para Chevette e Marajó · As duas versões sem instrumento",
+        "Chevette and Marajó 52 mm gauge pod · Both versions without a gauge"
+      ],
+      "11-03-suporte-manometro-chevette-logo-alto-relevo-jg3d-works": [
+        "Manómetro de 52 mm para Chevette y Marajó · Frente liso con manómetro",
+        "Suporte 52 mm para Chevette e Marajó · Frente lisa com manômetro",
+        "Chevette and Marajó 52 mm gauge pod · Smooth face with gauge"
+      ],
+      "11-04-suporte-manometro-chevette-turbo-saida-retangular-jg3d-works": [
+        "Manómetro de 52 mm para Chevette y Marajó · Vista en ángulo",
+        "Suporte 52 mm para Chevette e Marajó · Vista em ângulo",
+        "Chevette and Marajó 52 mm gauge pod · Angled view"
+      ]
+    },
+    "category": [
+      "Rejilla central",
+      "Difusor central",
+      "Center air vent"
+    ],
+    "title": [
+      "Soporte de manómetro de 52 mm para Chevette",
+      "Suporte de manômetro de 52 mm para Chevette",
+      "Chevette 52 mm center vent gauge pod"
+    ],
+    "short": [
+      "Soporte de 52 mm para Chevette y Marajó",
+      "Suporte 52 mm para Chevette e Marajó",
+      "Chevette and Marajó 52 mm gauge pod"
+    ],
+    "tag": "Chevette / Marajó / Chevy 500 · 1983–1995",
+    "seo": [
+      "Soporte de manómetro 52 mm para Chevette, Marajó y Chevy 500 · STL",
+      "Suporte de manômetro 52 mm no difusor do Chevette e Marajó · STL",
+      "Chevette, Marajó & Chevy 500 52 mm Center Vent Gauge Pod · STL"
+    ],
+    "description": [
+      "Montá un manómetro de 52 mm en la salida de aire central del Chevrolet Chevette, Marajó o Chevy 500. Podés elegir el frente liso o con el logo de Chevrolet en relieve.",
+      "Instale um manômetro de 52 mm no difusor central do Chevrolet Chevette, Marajó ou Chevy 500. Escolha a frente lisa ou com o logo Chevrolet em alto-relevo.",
+      "Fit a 52 mm gauge in the center vent of a Chevrolet Chevette, Marajó or Chevy 500. Choose a smooth face or a raised Chevrolet logo."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículos",
+          "Veículos",
+          "Vehicles"
+        ],
+        "Chevette / Marajó / Chevy 500"
+      ],
+      [
+        [
+          "Años",
+          "Anos",
+          "Years"
+        ],
+        "1983–1995"
+      ],
+      [
+        [
+          "Instrumento",
+          "Instrumento",
+          "Gauge"
+        ],
+        "Ø 52 mm (2-1/16″)"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Salida central rectangular",
+          "Difusor central retangular",
+          "Rectangular center vent"
+        ]
+      ]
+    ],
+    "contents": [
+      "Dos STL para la misma rejilla. Uno tiene el frente liso y el otro, el logo Chevrolet en relieve. Imprimí el que prefieras.",
+      "Dois STL para o mesmo difusor. Um tem a frente lisa e o outro traz o logo Chevrolet em alto-relevo. Imprima a opção que preferir.",
+      "Two STL files fit the same vent. Print either the smooth version or the one with the raised Chevrolet logo."
+    ],
+    "assembly": [
+      "Esta versión es para la rejilla rectangular. Compará su forma con las fotos antes de comprar. Otros diámetros o configuraciones dobles se hacen por pedido.",
+      "Esta versão serve no difusor retangular. Compare o formato com as fotos antes de comprar. Outros diâmetros e versões duplas são feitos sob encomenda.",
+      "This version fits the rectangular vent. Compare your vent with the photos before ordering. Dual pods and other diameters are custom options."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Imprimí con soportes y un 40–60 % de relleno. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA. Imprima com suportes e 40–60% de preenchimento. Evite PLA porque o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA. Print with supports and 40–60% infill. PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "chevette-octtane",
+      "audi-8v"
+    ],
+    "batch": 2,
+    "fitting": true,
+    "source": {
+      "design": "5333473",
+      "gallerySha256": [
+        "6a64b61ca4665d39a8aa4731b39128a6baac62aa7c820d3748681508e3ebaf31",
+        "4946c5a6031f8660a952bb3781c2d0f81f3b8860dfb4f4c50f2cf1d2f72850e7",
+        "2f97b83c465a79b015435a970a27f68cec47e4ad7be2adce3ca950524598895f",
+        "0bc6ddba929f1abd1db68a0fc1a6d3cc2d6e1fd83459b21f23556f34983e0db8"
+      ],
+      "originalSha256": [
+        "f996c246a305017afbcfaad86197c4e4268f24b5eb796970588dd0a1c64c5bbc",
+        "3eaa31589f04273ecd92a14ac93f37b64b2f1746718ba99f9ceedb60f65a62c6",
+        "4417b0611f25ad826dd90b9157a479caf9e0c83fcd2d59cef2fa69ff42e3e8a3",
+        "275f591698982902c45f3559086dd60120eedd5ba240d0805d0a1659a0d8f8a9"
+      ]
+    },
+    "keywords": "manómetro manometro gauge pod 52mm rejilla chev 500 1983 1995"
+  },
+  {
+    "slug": "audi-8v-nano",
+    "paths": [
+      "soporte-rejilla-audi-a3-8v-fueltech-nano-pro-v2",
+      "suporte-difusor-audi-a3-8v-fueltech-nano-pro-v2",
+      "audi-a3-8v-fueltech-nano-pro-v2-vent-pod"
+    ],
+    "catalog": "fueltech-wideband-nano-pro-nano-v2-vent-pod-audi-a3-8v-2013-2016",
+    "price": 8,
+    "files": 1,
+    "images": {
+      "12-01-fueltech-nano-pro-nano-v2-audi-a3-8v-vent-pod-jg3d-works": [
+        "Nano Pro y Nano V2 en Audi A3 8V · Montaje en el tablero",
+        "Nano Pro e Nano V2 no Audi A3 8V · Instalação no painel",
+        "Audi A3 8V Nano Pro and Nano V2 vent pod · Installed in the dashboard"
+      ],
+      "12-02-audi-a3-8v-wideband-air-vent-mount-jg3d-works": [
+        "Nano Pro y Nano V2 en Audi A3 8V · Vista desde el volante",
+        "Nano Pro e Nano V2 no Audi A3 8V · Vista do volante",
+        "Audi A3 8V Nano Pro and Nano V2 vent pod · Driver’s view"
+      ],
+      "12-03-a3-mk3-fueltech-nano-pro-vent-pod-jg3d-works": [
+        "Nano Pro y Nano V2 en Audi A3 8V · Detalle del encastre",
+        "Nano Pro e Nano V2 no Audi A3 8V · Detalhe do encaixe",
+        "Audi A3 8V Nano Pro and Nano V2 vent pod · Vent fitment detail"
+      ],
+      "12-04-audi-a3-2013-2016-nano-v2-air-vent-jg3d-works": [
+        "Nano Pro y Nano V2 en Audi A3 8V · Pantalla con lectura roja",
+        "Nano Pro e Nano V2 no Audi A3 8V · Visor com leitura vermelha",
+        "Audi A3 8V Nano Pro and Nano V2 vent pod · Display with red readout"
+      ],
+      "12-05-audi-a3-pre-facelift-wideband-mount-jg3d-works": [
+        "Nano Pro y Nano V2 en Audi A3 8V · Pantalla con lectura verde",
+        "Nano Pro e Nano V2 no Audi A3 8V · Visor com leitura verde",
+        "Audi A3 8V Nano Pro and Nano V2 vent pod · Display with green readout"
+      ]
+    },
+    "category": [
+      "Rejilla de ventilación",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "title": [
+      "Soporte FuelTech Nano para Audi A3 8V",
+      "Suporte FuelTech Nano para Audi A3 8V",
+      "Audi A3 8V FuelTech Nano vent pod"
+    ],
+    "short": [
+      "Nano Pro y Nano V2 en Audi A3 8V",
+      "Nano Pro e Nano V2 no Audi A3 8V",
+      "Audi A3 8V Nano Pro and Nano V2 vent pod"
+    ],
+    "tag": "2013–2016 · Nano Pro / Nano V2",
+    "seo": [
+      "Soporte de rejilla Audi A3 8V para FuelTech Nano Pro y V2 · STL",
+      "Suporte FuelTech Nano Pro e V2 no difusor do Audi A3 8V · STL",
+      "Audi A3 8V 2013–2016 FuelTech Nano Pro & Nano V2 Vent Pod · STL"
+    ],
+    "description": [
+      "La wideband FuelTech queda integrada en la salida de aire del tablero del Audi A3 8V de 2013 a 2016. El mismo soporte admite Nano Pro y WB-O2 Nano V2.",
+      "O suporte integra a wideband à saída de ar do painel do Audi A3 8V de 2013 a 2016. A mesma peça recebe a FuelTech Nano Pro ou a WB-O2 Nano V2.",
+      "Mount a FuelTech Nano Pro or WB-O2 Nano V2 in the dash vent of a 2013–2016 Audi A3 8V. The display sits in the original vent position."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Audi A3 8V"
+      ],
+      [
+        [
+          "Años",
+          "Anos",
+          "Years"
+        ],
+        "2013–2016"
+      ],
+      [
+        "Wideband",
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla de ventilación",
+          "Difusor de ar",
+          "Air vent"
+        ]
+      ]
+    ],
+    "contents": [
+      "Un STL del soporte de rejilla, compatible con las dos versiones de Nano indicadas.",
+      "Um STL do suporte para o difusor, compatível com as duas versões da Nano indicadas.",
+      "One STL file for the vent pod, compatible with both Nano models listed."
+    ],
+    "assembly": [
+      "Corresponde al A3 de tercera generación. Compará la forma de tu salida de aire con las fotos de instalación antes de comprar.",
+      "Para o A3 de terceira geração. Antes de comprar, compare o formato da saída de ar do seu carro com as fotos da peça instalada.",
+      "For the third-generation A3. Check the shape of your original vent against the installation photos before ordering."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Imprimí con soportes y un 40–60 % de relleno. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA. Imprima com suportes e 40–60% de preenchimento. Evite PLA porque o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA. Print with supports and 40–60% infill. PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "audi-8v",
+      "audi-8l"
+    ],
+    "batch": 2,
+    "fitting": true,
+    "source": {
+      "design": "5273396",
+      "gallerySha256": [
+        "f85a04bec6c2d91c7e5251c63d4587d818af9633c9023fd7611ab084457df563",
+        "92e92d8a719f571598f57e10a2c9216812bf5a028dfca0e9b3f7a5c4a979b9ef",
+        "15d8143cf7f48d8d14d5886494c9201aabdb9b8e209c43ee0cd846903a19ed20",
+        "5d6d9663a319e66ed2f34cf1d1a23075cf56c161edb6c53e062132f9e1ce7330",
+        "e537304b4ffb50cc2e60ea1e8a33400197d9c35540f2a8129c30ffe8a14ea2b0"
+      ],
+      "originalSha256": [
+        "903cf53db1fbffdac7786be93309ac1ec4ac74344d849a42eaddc1a8e93fe829",
+        "3bf3c8f4bd5736c1a3d1ee414ca0a0fa188d369d579b2fa379eb1036ab7e3818",
+        "7218d6fbaac631fdc35a8b0a3cb57b9356fc5cd065dada3ec3072ec0a27937bf",
+        "bf74500554ee70b7a34a387cedd0ac9c24e936738c2bf9befa8c9f04e4249d30",
+        "2b0652ad78315de7cc33851260d51c8a6fde00584363be57b5b727842f34b202"
+      ]
+    },
+    "keywords": "difusor rejilla salida de aire wideband 8V Nano V2 2013 2016"
+  },
+  {
+    "slug": "chevette-octtane",
+    "paths": [
+      "panel-chevette-1991-1994-octtane-t1-t2-t3-w4",
+      "painel-chevette-1991-1994-octtane-t1-t2-t3-w4",
+      "chevette-1991-1994-octtane-t1-t2-t3-w4-dash-panel"
+    ],
+    "catalog": "painel-octtane-t1-t2-t3-wideband-w4-chevette-1991-1994",
+    "price": 40,
+    "files": 5,
+    "images": {
+      "13-01-painel-octtane-t1-t2-t3-wideband-w4-chevette-jg3d-works": [
+        "Panel Octtane para Chevette · Panel impreso",
+        "Painel Octtane para Chevette · Painel impresso",
+        "Chevette Octtane dash panel · Printed panel"
+      ],
+      "13-02-octtane-t1-g3-t1s-g3-chevette-dashboard-jg3d-works": [
+        "Panel Octtane para Chevette · Conjunto sobre el banco",
+        "Painel Octtane para Chevette · Conjunto na bancada",
+        "Chevette Octtane dash panel · Assembly on the bench"
+      ],
+      "13-03-chevette-1991-1994-octtane-w4-painel-jg3d-works": [
+        "Panel Octtane para Chevette · Instalado en el tablero",
+        "Painel Octtane para Chevette · Instalado no painel",
+        "Chevette Octtane dash panel · Installed in the dashboard"
+      ],
+      "13-04-painel-chevette-octtane-t3-t3s-t3sr-jg3d-works": [
+        "Panel Octtane para Chevette · Detalle de la W4",
+        "Painel Octtane para Chevette · Detalhe da W4",
+        "Chevette Octtane dash panel · W4 detail"
+      ],
+      "13-05-octtane-t2-g2-t2s-g2-chevette-painel-jg3d-works": [
+        "Panel Octtane para Chevette · Posiciones de la ECU y la W4",
+        "Painel Octtane para Chevette · Posições da ECU e da W4",
+        "Chevette Octtane dash panel · ECU and W4 locations"
+      ],
+      "13-06-chevette-turbo-octtane-wideband-w4-jg3d-works": [
+        "Panel Octtane para Chevette · Vista en ángulo",
+        "Painel Octtane para Chevette · Vista em ângulo",
+        "Chevette Octtane dash panel · Angled view"
+      ],
+      "13-07-chevette-octtane-injecao-programavel-w4-jg3d-works": [
+        "Panel Octtane para Chevette · Vista trasera",
+        "Painel Octtane para Chevette · Vista traseira",
+        "Chevette Octtane dash panel · Rear view"
+      ],
+      "13-08-chevette-motorsport-octtane-t3-wideband-jg3d-works": [
+        "Panel Octtane para Chevette · Vista frontal",
+        "Painel Octtane para Chevette · Vista frontal",
+        "Chevette Octtane dash panel · Front view"
+      ]
+    },
+    "category": [
+      "Panel de instrumentos",
+      "Painel de instrumentos",
+      "Instrument panel"
+    ],
+    "title": [
+      "Panel Octtane y W4 para Chevette",
+      "Painel Octtane e W4 para Chevette",
+      "Chevette Octtane ECU and W4 dash panel"
+    ],
+    "short": [
+      "Panel Octtane para Chevette",
+      "Painel Octtane para Chevette",
+      "Chevette Octtane dash panel"
+    ],
+    "tag": "1991–1994 · T1 / T2 / T3 + W4",
+    "seo": [
+      "Panel Chevette 1991–1994 para Octtane T1, T2, T3 y W4 · STL",
+      "Painel Chevette 1991–1994 para Octtane T1, T2, T3 e W4 · STL",
+      "1991–1994 Chevette Octtane T1, T2, T3 & W4 Dash Panel · STL"
+    ],
+    "description": [
+      "Integrá la ECU Octtane y la wideband W4 en el instrumental del Chevrolet Chevette 1991–1994. El panel se puede imprimir entero o en dos mitades de 163 mm.",
+      "Integre a ECU Octtane e a wideband W4 ao painel do Chevrolet Chevette 1991–1994. Imprima a peça inteira ou em duas metades de 163 mm.",
+      "Fit an Octtane ECU and W4 wideband in a 1991–1994 Chevrolet Chevette instrument panel. Print the full panel or two 163 mm halves."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Chevrolet Chevette 1991–1994"
+      ],
+      [
+        "Octtane",
+        "T1 G3 / T1S G3 / T2 G2 / T2S G2 / T3 / T3S / T3SR"
+      ],
+      [
+        "Wideband",
+        "Octtane W4"
+      ],
+      [
+        [
+          "Ancho del panel",
+          "Largura do painel",
+          "Panel width"
+        ],
+        "326 mm"
+      ]
+    ],
+    "contents": [
+      "Cinco STL. El panel completo, las dos mitades para camas más chicas y dos soportes traseros independientes, uno para la ECU y otro para la W4.",
+      "Cinco STL. Painel completo, duas metades para mesas menores e dois suportes traseiros separados, um para a ECU e outro para a W4.",
+      "Five STL files include the complete panel, two halves for smaller print beds and separate rear brackets for the ECU and W4."
+    ],
+    "assembly": [
+      "Si imprimís el panel dividido, alineá y pegá las mitades con cianoacrilato. En ambas versiones, pegá los dos soportes por detrás del panel con el mismo adhesivo.",
+      "Se imprimir em duas partes, alinhe e cole as metades com cianoacrilato. Nas duas versões, cole os dois suportes na traseira do painel com o mesmo adesivo.",
+      "For the split version, align and join the halves with cyanoacrylate. On either version, use the same adhesive to attach both brackets to the back of the panel."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Imprimí con soportes y un 40–60 % de relleno. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA. Imprima com suportes e 40–60% de preenchimento. Evite PLA porque o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA. Print with supports and 40–60% infill. PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "chevette-52",
+      "gol-g3-octtane"
+    ],
+    "batch": 2,
+    "fitting": false,
+    "source": {
+      "design": "5272830",
+      "gallerySha256": [
+        "9c2473f363dacd0dde8a7b78cd9dbba3b28dfd105fc2618472509535f9a211b6",
+        "aa10c03a2c9cf55f7ff0b4a619f55cb395741b11bbeddd43799928cbb1e4e67a",
+        "991c4436d16ba5dd3c198db24a98752e9ef149998d23e323d3b1ce64ebdcc506",
+        "f99f9b22bb10f803f093ad706a416b7b51413883a26fa0320d53d76c445b7933",
+        "735799b55ceab57b47fb0ae598b633256bc1d6ca280a02f43b1edc76ec2fb0bd",
+        "352ef83088282144b0285df9221f90acb8c11572fe80432965bcda0615085b1c",
+        "6d2cade4f2f03471b5938443ee64c5617c8ee38cb6208fc987c7b3559a3cc92a",
+        "f3e32dbe8e4f8282018e0633303344b49088c6455a495135acbe5dde9b66e0cf"
+      ],
+      "originalSha256": [
+        "0b953748f0a076e85b0f46eed1e5bf9ea19c52c7b6bf3d58f769a07d7fd287d6",
+        "2f35a01c1d979f23620c10c85ef33781636fa6c9d7c13b03cca7f587a7d691cb",
+        "205cbbd31ef6dc55a29570aaa57b69f2288c56fcb70c311208848e313b88ffcf",
+        "e7ebabac73d66ec9ed2ab424e0749557076dce73958819409c4e8483a12fc570",
+        "3961a692c9322375351064c7b6354d8adb2483c0decccc61180a737575ed60e2",
+        "f37f5e4b9c9a3a6c39821556c7211a9c0a1f873170830659c7fa646bbff0da00",
+        "277c44c2b6cc193b3f7ef59653724c5aa7739b0989f44002cad06d0f31ec8173",
+        "f8680f8ed5ae6ba0a939ae02993ed1e4077dfc65e52d73ce46bae4423d447e7a"
+      ]
+    },
+    "keywords": "T1S T2S T3S T3SR octtane w4 painel instrumentos wideband 1991 1994"
+  },
+  {
+    "slug": "gol-g3-octtane",
+    "paths": [
+      "consola-central-vw-gol-g3-octtane-t1-t2-t3",
+      "moldura-console-central-gol-g3-octtane-t1-t2-t3",
+      "vw-gol-g3-octtane-t1-t2-t3-center-console-mount"
+    ],
+    "catalog": "octtane-t1-t2-t3-center-console-mount-vw-gol-g3",
+    "price": 15,
+    "files": 3,
+    "images": {
+      "14-01-octtane-t3-t3s-t3sr-vw-gol-g3-console-jg3d-works": [
+        "Consola Gol G3 para Octtane · Vista en ángulo",
+        "Console Gol G3 para Octtane · Vista em ângulo",
+        "VW Gol G3 Octtane console mount · Angled view"
+      ],
+      "14-02-vw-gol-g3-octtane-ecu-center-console-support-jg3d-works": [
+        "Consola Gol G3 para Octtane · Vista lateral con pantalla",
+        "Console Gol G3 para Octtane · Vista lateral com tela",
+        "VW Gol G3 Octtane console mount · Side view with display"
+      ],
+      "14-03-octtane-t1-t2-t3-racing-console-3d-print-jg3d-works": [
+        "Consola Gol G3 para Octtane · Piezas A y B",
+        "Console Gol G3 para Octtane · Partes A e B",
+        "VW Gol G3 Octtane console mount · Parts A and B"
+      ],
+      "14-04-gol-g3-octtane-t3-ap-turbo-dashboard-jg3d-works": [
+        "Consola Gol G3 para Octtane · Sin equipos",
+        "Console Gol G3 para Octtane · Sem equipamentos",
+        "VW Gol G3 Octtane console mount · Without electronics"
+      ],
+      "14-05-octtane-t1-t2-t3-center-console-mount-gol-g3-jg3d-works": [
+        "Consola Gol G3 para Octtane · Vista frontal",
+        "Console Gol G3 para Octtane · Vista frontal",
+        "VW Gol G3 Octtane console mount · Front view"
+      ]
+    },
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "title": [
+      "Consola Octtane para VW Gol G3",
+      "Moldura Octtane para o console do Gol G3",
+      "VW Gol G3 Octtane center console mount"
+    ],
+    "short": [
+      "Consola Gol G3 para Octtane",
+      "Console Gol G3 para Octtane",
+      "VW Gol G3 Octtane console mount"
+    ],
+    "tag": "Octtane T1 / T2 / T3",
+    "seo": [
+      "Consola central VW Gol G3 para Octtane T1, T2 y T3 · STL",
+      "Moldura do console central Gol G3 para Octtane T1, T2 e T3 · STL",
+      "VW Gol G3 Octtane T1, T2 & T3 Center Console Mount · STL"
+    ],
+    "description": [
+      "Esta moldura ubica la ECU Octtane en la consola central del VW Gol G3. La versión dividida permite orientar cada parte para mejorar el acabado de las caras visibles.",
+      "A moldura acomoda a ECU Octtane no console central do VW Gol G3. A versão dividida permite orientar cada parte para melhorar o acabamento das faces visíveis.",
+      "Mount the Octtane ECU in the VW Gol G3 center console. The split version lets you orient each piece separately for a cleaner finish on exposed surfaces."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Volkswagen Gol G3"
+      ],
+      [
+        "Octtane",
+        "T1 G3 / T1S G3 / T2 G2 / T2S G2 / T3 / T3S / T3SR"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Consola central",
+          "Console central",
+          "Center console"
+        ]
+      ]
+    ],
+    "contents": [
+      "Tres STL. Elegí la consola completa o las partes A y B. Se recomienda la versión dividida para mejorar la terminación y reducir el material de soporte.",
+      "Três STL. Escolha o console inteiro ou as partes A e B. A versão dividida é recomendada para melhorar o acabamento e reduzir o material de suporte.",
+      "Three STL files provide the whole console and parts A and B. The split version is recommended for a cleaner finish and less support material."
+    ],
+    "assembly": [
+      "Alineá las dos mitades y unilas con adhesivo instantáneo de cianoacrilato.",
+      "Alinhe as duas metades e cole com adesivo instantâneo de cianoacrilato.",
+      "Align the two halves and bond them with cyanoacrylate instant adhesive."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Imprimí con soportes y un 50–60 % de relleno. Usá de 2 a 4 perímetros. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA. Imprima com suportes e 50–60% de preenchimento. Use de 2 a 4 perímetros. Evite PLA porque o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA. Print with supports and 50–60% infill. Use 2 to 4 wall perimeters. PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "gol-g3-ft470",
+      "chevette-octtane"
+    ],
+    "batch": 2,
+    "fitting": false,
+    "source": {
+      "design": "5193162",
+      "gallerySha256": [
+        "d6bc8a543f167b680e04dd9f2495c8aa72130e20836d87281b839d355a8676ca",
+        "2303c6f100820a82f9df401f375af814451555742905a1a79e3a9bd191daa03f",
+        "d7331a092d4ff24e873d2c20b77ddc8bb4ad7e02e62e4d12fc84e5964f95cdde",
+        "733b4498dfef62b912f78744c0d7258a9db519afb6f81e805ef89808c0d17650",
+        "2f36c002831bec0265f86cc7c0ac08b69be70d7ba8d5c9650363468b0b1d5fe4"
+      ],
+      "originalSha256": [
+        "f5ec3376f93701da6596be128845268d2a90bbeb0e68c0c1dff29ab64af72176",
+        "195e6bf33f0e01fa5d2591425900abc660bf03c93fb49992833aa0accd90c554",
+        "c020dd8fd032774bc8c92a1e2583d8609524f8fd3f3590f48f0f5ac24b01e140",
+        "6c25aaf6b6abfe3e4a76f3427ad2bbe3fc36a086eb8946800deee83498bfd00a",
+        "ac2999ca115d1217bb5bef4407b10fc5b4fee9f3484be725c5d35c87c90c5749"
+      ]
+    },
+    "keywords": "T1S T2S T3S T3SR moldura console central"
+  },
+  {
+    "slug": "gol-g2-ft450",
+    "paths": [
+      "panel-gol-g2-parati-saveiro-fueltech-ft450-ft550-nano",
+      "painel-gol-bola-g2-parati-saveiro-ft450-ft550-nano-pro",
+      "vw-gol-g2-parati-saveiro-fueltech-ft450-ft550-nano-dash-panel"
+    ],
+    "catalog": "fueltech-ft450-ft550-nano-pro-dashboard-panel-vw-gol-g2-parati-saveiro",
+    "price": 30,
+    "files": 5,
+    "images": {
+      "15-01-fueltech-ft450-ft550-nano-pro-gol-g2-dashboard-panel-jg3d-works": [
+        "Panel Gol G2 para FT450 y FT550 · Instalado en el tablero",
+        "Painel Gol Bola para FT450 e FT550 · Instalado no painel",
+        "VW Gol G2 FT450 and FT550 dash panel · Installed in the dashboard"
+      ],
+      "15-02-vw-gol-bola-ft450-ft550-dashboard-support-jg3d-works": [
+        "Panel Gol G2 para FT450 y FT550 · Parte interior del panel",
+        "Painel Gol Bola para FT450 e FT550 · Parte interna do painel",
+        "VW Gol G2 FT450 and FT550 dash panel · Inside of the panel"
+      ],
+      "15-03-fueltech-ft450-ft550-gol-bola-split-panel-jg3d-works": [
+        "Panel Gol G2 para FT450 y FT550 · Vista frontal",
+        "Painel Gol Bola para FT450 e FT550 · Vista frontal",
+        "VW Gol G2 FT450 and FT550 dash panel · Front view"
+      ],
+      "15-04-gol-g2-nano-pro-instrument-panel-fueltech-jg3d-works": [
+        "Panel Gol G2 para FT450 y FT550 · Vista en ángulo",
+        "Painel Gol Bola para FT450 e FT550 · Vista em ângulo",
+        "VW Gol G2 FT450 and FT550 dash panel · Angled view"
+      ],
+      "15-05-377919033ex-dashboard-fueltech-gol-bola-jg3d-works": [
+        "Panel Gol G2 para FT450 y FT550 · Soportes traseros de los equipos",
+        "Painel Gol Bola para FT450 e FT550 · Suportes traseiros dos equipamentos",
+        "VW Gol G2 FT450 and FT550 dash panel · Rear device brackets"
+      ],
+      "15-06-vw-gol-g2-nano-v2-dashboard-mount-jg3d-works": [
+        "Panel Gol G2 para FT450 y FT550 · Sin equipos",
+        "Painel Gol Bola para FT450 e FT550 · Sem equipamentos",
+        "VW Gol G2 FT450 and FT550 dash panel · Without electronics"
+      ],
+      "15-07-parati-saveiro-fueltech-dashboard-panel-jg3d-works": [
+        "Panel Gol G2 para FT450 y FT550 · Vista trasera",
+        "Painel Gol Bola para FT450 e FT550 · Vista traseira",
+        "VW Gol G2 FT450 and FT550 dash panel · Rear view"
+      ]
+    },
+    "category": [
+      "Panel de instrumentos",
+      "Painel de instrumentos",
+      "Instrument panel"
+    ],
+    "title": [
+      "Panel FuelTech y Nano para Gol G2, Parati y Saveiro",
+      "Painel FuelTech e Nano para Gol G2, Parati e Saveiro",
+      "VW Gol G2, Parati and Saveiro FuelTech dash panel"
+    ],
+    "short": [
+      "Panel Gol G2 para FT450 y FT550",
+      "Painel Gol Bola para FT450 e FT550",
+      "VW Gol G2 FT450 and FT550 dash panel"
+    ],
+    "tag": "FT450 / FT550 · Nano Pro / Nano V2",
+    "seo": [
+      "Panel Gol G2, Parati y Saveiro para FT450, FT550 y Nano Pro · STL",
+      "Painel Gol Bola G2, Parati e Saveiro FT450, FT550 e Nano Pro · STL",
+      "VW Gol G2, Parati & Saveiro FT450 / FT550 Nano Pro Dash Panel · STL"
+    ],
+    "description": [
+      "El panel reúne la FuelTech FT450 o FT550 y la wideband Nano en el lugar del instrumental original del Gol G2, Parati o Saveiro. Incluye dos soportes independientes.",
+      "O painel reúne a FuelTech FT450 ou FT550 e a wideband Nano no lugar do quadro de instrumentos do Gol Bola, Parati ou Saveiro. Inclui dois suportes separados.",
+      "Fit a FuelTech FT450 or FT550 and a Nano wideband in the original cluster location of a VW Gol G2, Parati or Saveiro. Separate brackets hold each unit."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículos",
+          "Veículos",
+          "Vehicles"
+        ],
+        "VW Gol G2 (Gol Bola) / Parati / Saveiro"
+      ],
+      [
+        "ECU",
+        "FuelTech FT450 / FT550"
+      ],
+      [
+        "Wideband",
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ]
+    ],
+    "contents": [
+      "Cinco STL. Panel texturado entero, partes A y B del panel dividido, soporte para FT450 o FT550 y soporte para Nano Pro o Nano V2.",
+      "Cinco STL. Painel texturizado inteiro, partes A e B do painel dividido, suporte para FT450 ou FT550 e suporte para Nano Pro ou Nano V2.",
+      "Five STL files include the full textured panel, parts A and B for a split print, an FT450 or FT550 bracket and a Nano Pro or Nano V2 bracket."
+    ],
+    "assembly": [
+      "Si elegís la versión dividida, alineá las piezas A y B y unilas con cianoacrilato. Usá el soporte correspondiente a cada equipo.",
+      "Na versão dividida, alinhe as partes A e B e una com cianoacrilato. Use o suporte correspondente a cada equipamento.",
+      "For the split panel, align parts A and B and bond them with cyanoacrylate. Use the matching bracket for each display."
+    ],
+    "printing": [
+      "El panel completo mide aproximadamente 352,9 × 102,9 × 140,5 mm. Para una cama más chica, elegí las partes A y B, de 170 y 182,9 mm de ancho.",
+      "O painel completo mede cerca de 352,9 × 102,9 × 140,5 mm. Para uma mesa menor, escolha as partes A e B, com 170 e 182,9 mm de largura.",
+      "The full panel measures approximately 352.9 × 102.9 × 140.5 mm. For a smaller print bed, choose parts A and B, measuring 170 and 182.9 mm wide."
+    ],
+    "related": [
+      "gol-g2-injepro",
+      "jeep"
+    ],
+    "batch": 2,
+    "fitting": false,
+    "source": {
+      "design": "5109323",
+      "gallerySha256": [
+        "fc78865f05b0f598bc83da32d931b9a7a7654021f7edb17ec1a5d1aaa27930ba",
+        "73ff6989d7578354154e2481caa773a7d5ef081ce014abd872f59257907f6247",
+        "45f22fa34d14c30f546df53d286374689fcccabc6fa371987327eaff497a7564",
+        "4f4084bb0081dcd3b74d6cee400a1030a4a1bf90eb9009d93f55bbfa2ab8233a",
+        "6d1809bdca30fcaa9d8991b99ce360cb1f7e9e2a07e79b220bdc56da51122858",
+        "49c7086cd2a613e19c130220e96ee0c58f80f220dc55ed4fa6536eb733e11151",
+        "5f0fec3ace87853f7c72dbf9787b41787239a77b8a3df8e47bcaf994cdad5eb7"
+      ],
+      "originalSha256": [
+        "6080ec81eda11d47b684c508781ce5523e2871d4b7c138665b144b9dc4aef600",
+        "e09f42c3fe8af737eab0b4fcbdc75ee96218da3c352452bbd205705551d1e8f9",
+        "72157ab311489da99b69e85530fdb447bdbae4e4612ccec0d3adf4e9d3714bb9",
+        "a3c3f6769d02bdcba04b5f373d40e0e0765ff7ca69f8702c4f953dc3883c40a2",
+        "a4fd1d51466a27b21a73c726d1e5a91255f7b64e66c577891745a7dcaf06c0d4",
+        "d66ba576062c8bd8f6d283d7897c92b24e24e0b184aa8cca64db50274009651d",
+        "d97e77fb51bff5d68dfa907afbab6bb062edee8bed49d8a1e44e0058914e6713"
+      ]
+    },
+    "printOptions": true,
+    "keywords": "Gol Bola G2 FT450 FT550 Nano Pro V2 WB-O2 Parati Saveiro"
+  },
+  {
+    "slug": "subaru-gc8",
+    "paths": [
+      "rejilla-central-aire-subaru-impreza-gc8-gf8-66062fc530oe",
+      "difusor-ar-central-subaru-impreza-gc8-gf8-66062fc530oe",
+      "subaru-impreza-gc8-gf8-center-air-vent-grille-66062fc530oe"
+    ],
+    "catalog": "subaru-impreza-gc8-gf8-center-a-c-air-vent-grille-66062fc530oe",
+    "price": 15,
+    "files": 1,
+    "images": {
+      "16-01-subaru-impreza-gc8-center-air-vent-66062fc530oe-jg3d-works": [
+        "Rejilla central Subaru Impreza · Vista en ángulo",
+        "Difusor central Subaru Impreza · Vista em ângulo",
+        "Subaru Impreza center vent grille · Angled view"
+      ],
+      "16-02-subaru-gc8-dashboard-ac-vent-grille-jg3d-works": [
+        "Rejilla central Subaru Impreza · Vista trasera",
+        "Difusor central Subaru Impreza · Vista traseira",
+        "Subaru Impreza center vent grille · Rear view"
+      ],
+      "16-03-gc8-gf8-center-vent-grille-66062fc530oe-jg3d-works": [
+        "Rejilla central Subaru Impreza · Ubicación en la consola",
+        "Difusor central Subaru Impreza · Posição no painel",
+        "Subaru Impreza center vent grille · Location in the dashboard"
+      ],
+      "16-04-impreza-wrx-gc8-center-vent-replacement-jg3d-works": [
+        "Rejilla central Subaru Impreza · Vista frontal",
+        "Difusor central Subaru Impreza · Vista frontal",
+        "Subaru Impreza center vent grille · Front view"
+      ],
+      "16-05-subaru-impreza-66062-fc530-oe-air-vent-jg3d-works": [
+        "Rejilla central Subaru Impreza · Perfil lateral",
+        "Difusor central Subaru Impreza · Perfil lateral",
+        "Subaru Impreza center vent grille · Side view"
+      ]
+    },
+    "category": [
+      "Repuesto de tablero",
+      "Reposição para painel",
+      "Dashboard replacement"
+    ],
+    "title": [
+      "Rejilla central para Subaru Impreza GC8 y GF8",
+      "Difusor central para Subaru Impreza GC8 e GF8",
+      "Subaru Impreza GC8 and GF8 center vent grille"
+    ],
+    "short": [
+      "Rejilla central Subaru Impreza",
+      "Difusor central Subaru Impreza",
+      "Subaru Impreza center vent grille"
+    ],
+    "tag": "GC8 / GF8 · 66062FC530OE",
+    "seo": [
+      "Rejilla de aire central Subaru Impreza GC8 GF8 66062FC530OE · STL",
+      "Difusor de ar central Subaru Impreza GC8 GF8 66062FC530OE · STL",
+      "Subaru Impreza GC8 GF8 Center Air Vent Grille 66062FC530OE · STL"
+    ],
+    "description": [
+      "Repuesto para la rejilla del aire acondicionado en el centro del tablero del Subaru Impreza GC8 o GF8. Buscá la referencia 66062FC530OE o 66062-FC530-OE.",
+      "Peça de reposição para a grade central do ar-condicionado do Subaru Impreza GC8 ou GF8. A referência 66062FC530OE também aparece como 66062-FC530-OE.",
+      "Replacement center A/C vent grille for the Subaru Impreza GC8 or GF8 dashboard. The reference is also written as 66062-FC530-OE."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Subaru Impreza GC8 / GF8"
+      ],
+      [
+        [
+          "Versiones GC8",
+          "Versões GC8",
+          "GC8 models"
+        ],
+        "WRX / STI"
+      ],
+      [
+        [
+          "Referencia",
+          "Referência",
+          "Reference"
+        ],
+        "66062FC530OE"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla central",
+          "Difusor central",
+          "Center air vent"
+        ]
+      ]
+    ],
+    "contents": [
+      "Un STL de la rejilla central de ventilación. El modelo mide aproximadamente 56,3 × 104,6 × 30,9 mm.",
+      "Um STL da grade central de ventilação. O modelo mede aproximadamente 56,3 × 104,6 × 30,9 mm.",
+      "One STL file for the center vent grille, measuring approximately 56.3 × 104.6 × 30.9 mm."
+    ],
+    "assembly": [
+      "Compará el marco y las lamas de tu rejilla con las fotos antes de comprar. El diseño conserva la disposición original del tablero.",
+      "Compare a moldura e as aletas da sua grade com as fotos antes da compra. O projeto preserva a disposição original do painel.",
+      "Compare the frame and slats of your grille against the photos before buying. The design preserves the original dashboard layout."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Imprimí con soportes y un 50–70 % de relleno. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA. Imprima com suportes e 50–70% de preenchimento. Evite PLA porque o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA. Print with supports and 50–70% infill. PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "audi-8v-nano",
+      "civic-eg"
+    ],
+    "batch": 2,
+    "fitting": true,
+    "source": {
+      "design": "5096638",
+      "gallerySha256": [
+        "f68d8d5fe28403f9830929030264b210aac8b6b76e1fab9aeabd6046ff92c4ae",
+        "dbff94e733215b4ea988c12828dcc50d0bb83f60cb8d63c9c87268b2a1dce230",
+        "ef68c29b9671bc5f0487d289ef13382976a25dd77d03d9a7f62b9ac36827059e",
+        "aa29a0e6b358738e84c79c82f61f7830ddeae8ddf089854d8df61093e9bd9656",
+        "9fadebc1957883bd42e1133b78a70c5c4d3621b22cd08571ab45fdbaad67bb5a"
+      ],
+      "originalSha256": [
+        "f4f1a891e4c18b4e458808a7eb5a9314a7a7434ee9b2403e927d291786541ce3",
+        "3eb967cb4c0b57280f2ab14f494a21d33d6ca6b8be631d536f8402424d2054d0",
+        "7cb90421cccb4e92fbb86fea0b1868d9c5b60315b1dfc4d27924e0d41c6cac6c",
+        "b375e1b3680933e8d4aca0696a7140f75fe8b8b31545497ace86565410f544d4",
+        "0e9d2e1c0b7e08c1daf8b525636c0df246f8273a60ad7b8821977c1c00fd9d12"
+      ]
+    },
+    "keywords": "WRX STI 66062-FC530-OE grade difusor HVAC AC"
+  },
+  {
+    "slug": "gol-g3-ft470",
+    "paths": [
+      "consola-central-vw-gol-g3-fueltech-ft470-texturada",
+      "suporte-fueltech-ft470-console-central-gol-g3-textura",
+      "vw-gol-g3-fueltech-ft470-textured-center-console-mount"
+    ],
+    "catalog": "suporte-fueltech-ft470-console-central-vw-gol-g3-com-textura",
+    "price": 15,
+    "files": 3,
+    "images": {
+      "17-01-suporte-fueltech-ft470-vw-gol-g3-jg3d-works": [
+        "Consola FT470 para Gol G3 · Vista en ángulo",
+        "Console FT470 para Gol G3 · Vista em ângulo",
+        "VW Gol G3 FT470 console mount · Angled view"
+      ],
+      "17-02-fueltech-ft470-console-central-gol-g3-jg3d-works": [
+        "Consola FT470 para Gol G3 · Detalle de la posición de la FT470",
+        "Console FT470 para Gol G3 · Detalhe da posição da FT470",
+        "VW Gol G3 FT470 console mount · FT470 position"
+      ],
+      "17-03-fueltech-ft470-gol-g3-ap-turbo-jg3d-works": [
+        "Consola FT470 para Gol G3 · Piezas A y B",
+        "Console FT470 para Gol G3 · Partes A e B",
+        "VW Gol G3 FT470 console mount · Parts A and B"
+      ],
+      "17-04-fueltech-ft470-painel-texturizado-gol-g3-jg3d-works": [
+        "Consola FT470 para Gol G3 · Puntos de fijación",
+        "Console FT470 para Gol G3 · Pontos de fixação",
+        "VW Gol G3 FT470 console mount · Mounting points"
+      ],
+      "17-05-suporte-ft470-console-gol-g3-escaneamento-3d-jg3d-works": [
+        "Consola FT470 para Gol G3 · Consola con la FT470",
+        "Console FT470 para Gol G3 · Console com a FT470",
+        "VW Gol G3 FT470 console mount · Console with the FT470"
+      ],
+      "17-06-gol-g3-ft470-console-texturizada-jg3d-works": [
+        "Consola FT470 para Gol G3 · Vista frontal",
+        "Console FT470 para Gol G3 · Vista frontal",
+        "VW Gol G3 FT470 console mount · Front view"
+      ]
+    },
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "title": [
+      "Consola texturada para Gol G3 y FuelTech FT470",
+      "Console texturizado para Gol G3 e FuelTech FT470",
+      "VW Gol G3 textured FuelTech FT470 console mount"
+    ],
+    "short": [
+      "Consola FT470 para Gol G3",
+      "Console FT470 para Gol G3",
+      "VW Gol G3 FT470 console mount"
+    ],
+    "tag": "VW Gol G3 · FuelTech FT470",
+    "seo": [
+      "Consola central texturada VW Gol G3 para FuelTech FT470 · STL",
+      "Suporte FuelTech FT470 no console central Gol G3 com textura · STL",
+      "VW Gol G3 FuelTech FT470 Textured Center Console Mount · STL"
+    ],
+    "description": [
+      "El soporte ubica la FT470 en la consola central del VW Gol G3. La geometría se desarrolló a partir de un escaneo 3D de la consola original y el frente lleva textura.",
+      "O suporte posiciona a FT470 no console central do Gol G3. A geometria foi desenvolvida a partir do escaneamento 3D do console original e a frente tem acabamento texturizado.",
+      "This textured mount positions the FT470 in the center console of a VW Gol G3. Its shape is based on a 3D scan of the original console."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Volkswagen Gol G3"
+      ],
+      [
+        "ECU",
+        "FuelTech FT470"
+      ],
+      [
+        [
+          "Acabado",
+          "Acabamento",
+          "Finish"
+        ],
+        [
+          "Texturado",
+          "Texturizado",
+          "Textured"
+        ]
+      ]
+    ],
+    "contents": [
+      "Tres STL para dos opciones de impresión. Elegí la pieza entera o imprimí las partes A y B por separado.",
+      "Três STL para duas opções de impressão. Escolha a peça inteira ou imprima as partes A e B separadamente.",
+      "Three STL files give you two print options. Print the console as a single piece or print parts A and B separately."
+    ],
+    "assembly": [
+      "Alineá las dos mitades y unilas con adhesivo instantáneo de cianoacrilato.",
+      "Alinhe as duas metades e cole com adesivo instantâneo de cianoacrilato.",
+      "Align the two halves and bond them with cyanoacrylate instant adhesive."
+    ],
+    "printing": [
+      "PETG / ABS / ASA / PA6-CF. Imprimí con soportes y un 40–60 % de relleno. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA / PA6-CF. Imprima com suportes e 40–60% de preenchimento. Evite PLA porque o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA / PA6-CF. Print with supports and 40–60% infill. PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "ft470-44",
+      "ft470-17"
+    ],
+    "batch": 2,
+    "fitting": false,
+    "source": {
+      "design": "5081997",
+      "gallerySha256": [
+        "3e35faffed1a56b1b85138aa147b019af47158354f7a5b526fc0ca07d56d0670",
+        "fdedd93d6ca5b35a835424da112ac4fe79a94d520cbac54ce85208664a84ff4a",
+        "3349c53c0f1702597f93b9e86faaa14ac8f2de58a9253484f029eb982a90645f",
+        "969983a1053b866711251ed10bd5c13f8d7ae1fe81d393f6c28df7a668d16fbb",
+        "d1d9f767b7451d285b3ed0b7944b8f0d9bfea34ad02afdbc93ffc33cc9a579eb",
+        "b68b8caca01a83cb711c2824db9ae2ef6b93c83816e47929b764c6042e7561c7"
+      ],
+      "originalSha256": [
+        "155a607165b2b14c13983583841b58b86489548b5fc943e668e067b02aaedbc0",
+        "9e0ee75d5373eb1fb4f24133f99033d171edf3526c1120077c12a0e5482926ff",
+        "e42657ecdfe0212f0a60758f4897941fa9c620dcc1fcc94d6ec081a99758490a",
+        "004f238c843cf09f205baf929214792deabbdaad1eaff7ce3f87a2d0e3679ebb",
+        "e9908559e6a88f80d9dc462111102f66f4864d6f8fca8b64e7e409be94c0b105",
+        "3915abe5cfb964c145d3e8400c123262ef04c51605bdf54681bb250a8f2b0cf8"
+      ]
+    },
+    "keywords": "moldura console central textura texturada texturizado"
+  },
+  {
+    "slug": "ft470-44",
+    "paths": [
+      "cubreconector-fueltech-ft470-superseal-44-pines-1376886-1",
+      "capa-conector-fueltech-ft470-superseal-44-vias-1376886-1",
+      "fueltech-ft470-44-pin-superseal-split-backshell-1376886-1"
+    ],
+    "catalog": "fueltech-ft470-split-connector-backshell-amp-superseal-1-0-44-pin-1376886-1",
+    "price": 10,
+    "files": 4,
+    "images": {
+      "18-01-1376886-1-44-position-connector-backshell-jg3d-works": [
+        "Cubreconector FT470 de 44 pines · Cubierta ensamblada",
+        "Capa do conector FT470 de 44 vias · Capa montada",
+        "FT470 44-pin connector backshell · Assembled cover"
+      ],
+      "18-02-ft470-split-backshell-no-depinning-jg3d-works": [
+        "Cubreconector FT470 de 44 pines · Detalle del encastre",
+        "Capa do conector FT470 de 44 vias · Detalhe do encaixe",
+        "FT470 44-pin connector backshell · Fit detail"
+      ],
+      "18-03-amp-superseal-1-0-44-pin-connector-cover-jg3d-works": [
+        "Cubreconector FT470 de 44 pines · Mitad impresa",
+        "Capa do conector FT470 de 44 vias · Metade impressa",
+        "FT470 44-pin connector backshell · Printed half"
+      ],
+      "18-04-fueltech-ft470-16mm-cable-exit-backshell-jg3d-works": [
+        "Cubreconector FT470 de 44 pines · Las dos mitades impresas",
+        "Capa do conector FT470 de 44 vias · As duas metades impressas",
+        "FT470 44-pin connector backshell · Both printed halves"
+      ],
+      "18-05-fueltech-ft470-split-connector-cover-jg3d-works": [
+        "Cubreconector FT470 de 44 pines · Vista en ángulo",
+        "Capa do conector FT470 de 44 vias · Vista em ângulo",
+        "FT470 44-pin connector backshell · Angled view"
+      ],
+      "18-06-fueltech-ft470-connector-backshell-1376886-1-jg3d-works": [
+        "Cubreconector FT470 de 44 pines · Salida de cables",
+        "Capa do conector FT470 de 44 vias · Saída do chicote",
+        "FT470 44-pin connector backshell · Cable outlet"
+      ],
+      "18-07-ft470-superseal-1-0-44-pin-backshell-jg3d-works": [
+        "Cubreconector FT470 de 44 pines · Cara del conector",
+        "Capa do conector FT470 de 44 vias · Face do conector",
+        "FT470 44-pin connector backshell · Connector face"
+      ]
+    },
+    "category": [
+      "Ramales y conectores",
+      "Chicotes e conectores",
+      "Wiring and connectors"
+    ],
+    "title": [
+      "Cubreconector bipartido para FuelTech FT470",
+      "Capa bipartida do conector FuelTech FT470",
+      "FuelTech FT470 split connector backshell"
+    ],
+    "short": [
+      "Cubreconector FT470 de 44 pines",
+      "Capa do conector FT470 de 44 vias",
+      "FT470 44-pin connector backshell"
+    ],
+    "tag": "AMP Superseal 1.0 · 1376886-1",
+    "seo": [
+      "Cubreconector FT470 Superseal 44 pines 1376886-1 · STL",
+      "Capa para conector FT470 Superseal 44 vias 1376886-1 · STL",
+      "FuelTech FT470 44-Pin Superseal Backshell 1376886-1 · STL"
+    ],
+    "description": [
+      "La cubierta se cierra en dos mitades alrededor del conector de la FuelTech FT470. Podés colocarla con el ramal armado, sin retirar terminales ni cortar cables.",
+      "A capa fecha em duas metades ao redor do conector da FuelTech FT470. A instalação pode ser feita com o chicote pronto, sem retirar terminais nem cortar fios.",
+      "The two halves fit around the rear of the FuelTech FT470 connector. Install the backshell on a completed harness without removing terminals or cutting wires."
+    ],
+    "specs": [
+      [
+        [
+          "Conector",
+          "Conector",
+          "Connector"
+        ],
+        "AMP Superseal 1.0 · 1376886-1"
+      ],
+      [
+        [
+          "Posiciones",
+          "Vias",
+          "Positions"
+        ],
+        "44"
+      ],
+      [
+        [
+          "Salida del ramal",
+          "Saída do chicote",
+          "Cable outlet"
+        ],
+        "Ø 16 mm / V2 Ø 21 mm"
+      ],
+      [
+        [
+          "Fijación",
+          "Fixação",
+          "Mounting"
+        ],
+        [
+          "2 × M3×7 mm o M3×8 mm",
+          "2 × M3×7 mm ou M3×8 mm",
+          "2 × M3×7 mm or M3×8 mm"
+        ]
+      ]
+    ],
+    "contents": [
+      "Cuatro STL. Las partes A y B forman la salida estándar de 16 mm. Las partes A y B de la V2 tienen una salida de 21 mm para los ramales que comercializa FuelTech.",
+      "Quatro STL. As partes A e B formam a saída padrão de 16 mm. As partes A e B da V2 têm saída de 21 mm para os chicotes vendidos pela FuelTech.",
+      "Four STL files. Parts A and B form the standard 16 mm outlet. The V2 pair has a 21 mm outlet for harness assemblies sold by FuelTech."
+    ],
+    "assembly": [
+      "Juntá las dos mitades de la misma versión detrás del conector y sujetalas con dos tornillos M3×7 o M3×8 mm. Podés desmontar la cubierta para acceder al ramal.",
+      "Posicione as duas metades da mesma versão atrás do conector e una com dois parafusos M3×7 ou M3×8 mm. A capa pode ser removida para acessar o chicote.",
+      "Place both halves of the same version around the back of the connector. Fasten them with two M3×7 or M3×8 mm screws. The cover can be removed to service the harness."
+    ],
+    "printing": [
+      "PETG / ABS / ASA / PA6-CF. Imprimí las piezas invertidas, con soportes tipo árbol y 40–60 % de relleno. Evitá el PLA en el vano motor o en zonas calientes.",
+      "PETG / ABS / ASA / PA6-CF. Imprima as peças de cabeça para baixo com suportes em árvore e 40–60% de preenchimento. Evite PLA no cofre do motor ou em áreas quentes.",
+      "PETG / ABS / ASA / PA6-CF. Print upside down with tree supports and 40–60% infill. Avoid PLA in the engine bay or other high-temperature locations."
+    ],
+    "related": [
+      "ft470-17",
+      "gol-g3-ft470"
+    ],
+    "batch": 2,
+    "fitting": false,
+    "source": {
+      "design": "5059386",
+      "gallerySha256": [
+        "c62396ce1f81fe859836668119d70515418c76d65ac3ae551ad7bf6ca49df71c",
+        "9646125783403ea088dbbc9aea0c8b1c4841d1cb0ea2847c6913122b7155a4d7",
+        "dfff7264e79c937b67ca2fcab6704ad54300828c8a04b496891f92c2b08940ad",
+        "f5986b49d3c062d9cfa7d7afd5f6f0091183185cf8863491ca9577dae2f48f07",
+        "d4c9f8d68d9794ee1a1c013eb6d73967762d072580e2ec05e8ca6657047d51c9",
+        "9e11bcf32e906709e81233ec2f285d81340ff17976b338237d1882c18be362b3",
+        "1864c6f3a0825cc9bd9feacacd70b658541993035333bd12474d3c8fe62cf4ad"
+      ],
+      "originalSha256": [
+        "8560f7737c40feaee2fad929f79660ca32b215a56a6c14cd587a343d0a70e158",
+        "c32ecf72e0a4ee0266fb614a5cdaf25aa60123b1541de27a59727b5a7966f59d",
+        "057c0b8be31effd467975248d2661db9b0e30f54f65aed58754ab661bda8e9e4",
+        "e67bdc1ff6b4279ee4fdbbdba3d02eb499828a0ad23569387aa3fc78bfe27764",
+        "5d2c9d0aca21f03bc0b50ffe110830424f13310d7e9f59c6dabd6549e5b79c39",
+        "9c1c9d310d21fd0bbe4f610b28d787f71189142ebea511e4371df9bf09960a47",
+        "30ee212048bacdbc4a70e6c49ce143672ec124c9299952efc81aa2d0c006356a"
+      ]
+    },
+    "keywords": "cubre conector capa bipartida split 16mm 21mm 13768861"
+  },
+  {
+    "slug": "ft470-17",
+    "paths": [
+      "soporte-universal-fueltech-ft470-17-grados-4-puntos",
+      "suporte-universal-fueltech-ft470-17-graus-4-pontos",
+      "fueltech-ft470-17-degree-4-point-universal-mount"
+    ],
+    "catalog": "fueltech-ft470-universal-mount-17-angled-ecu-support-with-4-point-installatio",
+    "price": 12,
+    "files": 1,
+    "images": {
+      "19-01-fueltech-ft470-ecu-support-racing-jg3d-works": [
+        "Soporte FT470 a 17° · Vista en ángulo",
+        "Suporte FT470 a 17° · Vista em ângulo",
+        "FT470 17° angled mount · Angled view"
+      ],
+      "19-02-fueltech-ft470-universal-17-degree-mount-jg3d-works": [
+        "Soporte FT470 a 17° · FT470 montada en la base",
+        "Suporte FT470 a 17° · FT470 montada na base",
+        "FT470 17° angled mount · FT470 on the base"
+      ],
+      "19-03-ft470-universal-dashboard-mount-jg3d-works": [
+        "Soporte FT470 a 17° · Perfil lateral",
+        "Suporte FT470 a 17° · Perfil lateral",
+        "FT470 17° angled mount · Side view"
+      ],
+      "19-04-fueltech-ft470-four-point-mount-jg3d-works": [
+        "Soporte FT470 a 17° · Cara inferior",
+        "Suporte FT470 a 17° · Face inferior",
+        "FT470 17° angled mount · Underside"
+      ],
+      "19-05-fueltech-ft470-angled-ecu-bracket-jg3d-works": [
+        "Soporte FT470 a 17° · Base sin ECU",
+        "Suporte FT470 a 17° · Base sem ECU",
+        "FT470 17° angled mount · Base without ECU"
+      ],
+      "19-06-ft470-17-degree-driver-angle-mount-jg3d-works": [
+        "Soporte FT470 a 17° · Vista frontal",
+        "Suporte FT470 a 17° · Vista frontal",
+        "FT470 17° angled mount · Front view"
+      ]
+    },
+    "category": [
+      "Soporte universal",
+      "Suporte universal",
+      "Universal mount"
+    ],
+    "title": [
+      "Soporte universal de 17° para FuelTech FT470",
+      "Suporte universal de 17° para FuelTech FT470",
+      "FuelTech FT470 universal 17° angled mount"
+    ],
+    "short": [
+      "Soporte FT470 a 17°",
+      "Suporte FT470 a 17°",
+      "FT470 17° angled mount"
+    ],
+    "tag": "FuelTech FT470 · 4 × Ø 8 mm",
+    "seo": [
+      "Soporte universal FuelTech FT470 a 17° con 4 fijaciones · STL",
+      "Suporte universal FuelTech FT470 17° com fixação em 4 pontos · STL",
+      "FuelTech FT470 17° Angled ECU Mount with 4-Point Base · STL"
+    ],
+    "description": [
+      "La base mantiene la FuelTech FT470 a 17° y permite fijarla a la superficie elegida mediante cuatro puntos laterales. Cada orificio tiene 8 mm de diámetro.",
+      "A base mantém a FuelTech FT470 a 17° e permite fixá-la à superfície escolhida por quatro pontos laterais. Cada furo tem 8 mm de diâmetro.",
+      "The base holds the FuelTech FT470 at a 17° angle. Four side mounting points with 8 mm holes let you bolt the mount to your chosen surface."
+    ],
+    "specs": [
+      [
+        "ECU",
+        "FuelTech FT470"
+      ],
+      [
+        [
+          "Inclinación",
+          "Inclinação",
+          "Angle"
+        ],
+        "17°"
+      ],
+      [
+        [
+          "Orificios",
+          "Furos",
+          "Mounting holes"
+        ],
+        "4 × Ø 8 mm"
+      ]
+    ],
+    "contents": [
+      "Un STL del soporte inclinado para FT470 con cuatro puntos de fijación laterales.",
+      "Um STL do suporte inclinado para a FT470 com quatro pontos de fixação laterais.",
+      "One STL file for the angled FT470 mount with four side mounting points."
+    ],
+    "assembly": [
+      "Elegí tornillos, arandelas y tuercas según la superficie. La longitud de los tornillos depende del espesor de la base donde lo instales.",
+      "Escolha parafusos, arruelas e porcas de acordo com a superfície. O comprimento dos parafusos depende da espessura da base de instalação.",
+      "Select bolts, washers and nuts to suit the mounting surface. Choose the bolt length according to the thickness of the mounting area."
+    ],
+    "printing": [
+      "PETG / ABS / ASA / PA6-CF. Orientá la cara donde apoya la FT470 hacia la cama. Usá 50–70 % de relleno y soportes, preferentemente tipo árbol. Para filamentos con fibra de carbono se recomienda una boquilla resistente al desgaste. Evitá el PLA por el calor.",
+      "PETG / ABS / ASA / PA6-CF. Coloque a face de apoio da FT470 voltada para a mesa. Use 50–70% de preenchimento e suportes, de preferência em árvore. Para filamentos com fibra de carbono, recomenda-se bico resistente à abrasão. Evite PLA devido ao calor.",
+      "PETG / ABS / ASA / PA6-CF. Place the FT470 mounting face against the print bed. Use 50–70% infill and supports, preferably tree supports. A wear-resistant nozzle is recommended for carbon fiber filaments. Avoid PLA in hot interiors."
+    ],
+    "related": [
+      "ft470-44",
+      "gol-g3-ft470"
+    ],
+    "batch": 2,
+    "fitting": false,
+    "source": {
+      "design": "5051626",
+      "gallerySha256": [
+        "7b7f0543e32063af43e1df2efae449549f2f3e189fc734d769dba8d143885377",
+        "fc8b71cd2b00622dd9585c479e10d5f37aca88f052c2bac1ba7b51759bf97ab5",
+        "86f92f4a68420bf536ddb6ce168e3fbe7f4b992ffdb1957e44a935722c10ec04",
+        "af44f38b599b6b57b77d5e604d3792f91701bec0cbd04d8f4737ec68e2e63875",
+        "9a30269200822f1a304df377d4f986070b41ec69382e952ce7b906ca29e5888f",
+        "f4ce0c57c0d8440719291cfa1e663d58f86ebb3b76ace76740efcb69df8d8f55"
+      ],
+      "originalSha256": [
+        "726e64e68669177b03ef0fa540b340fc59d73cdc635762ba7c0a830812056ba6",
+        "d05f9b8dc6dbb97c7ab46e1240f2434bd66a40de9b709ce683991aa150a0ea7e",
+        "1f837803f9d7f13a9cf0f05d39fb4e8f752d584459637d1dad02f061ecf95bdb",
+        "f0ffa9b7553228fee83b19fda26663c2fb8b7798336ff0a7eb90fc11fe60a918",
+        "2f954617f6c6fde1d140fde3a7416c6f534861c73c6a0e8dafad437222f7f374",
+        "a467a87ce1d6b3d0199dd68780fde2b57064a6291bd46469cf426ce1522bb5bc"
+      ]
+    },
+    "keywords": "17 grados 17 graus 17 degrees 4 puntos pontos 4 point 8mm"
+  },
+  {
+    "slug": "gol-g1-20",
+    "paths": [
+      "soporte-rejilla-central-vw-gol-g1-fueltech-ft300-ft450-ft550",
+      "suporte-difusor-central-gol-quadrado-g1-fueltech-ft300-ft450-ft550",
+      "vw-gol-g1-fueltech-ft300-ft450-ft550-center-vent-mount"
+    ],
+    "catalog": "fueltech-ft300-ft350-ft400-ft450-ft500-ft500-lite-ft550-air-vent-mount-vw-gol-g1",
+    "price": 10,
+    "files": 3,
+    "images": {
+      "20-01-fueltech-racetec-universal-jg3d-works": [
+        "Soporte FuelTech de rejilla para Gol G1 · Instalado en el tablero",
+        "Suporte FuelTech no difusor do Gol Quadrado · Instalado no painel",
+        "VW Gol G1 FuelTech vent mount · Installed in the dashboard"
+      ],
+      "20-02-fueltech-ft300-ft450-ft500-ft550-air-vent-mount-gol-g1-jg3d-works": [
+        "Soporte FuelTech de rejilla para Gol G1 · Abertura de la rejilla central",
+        "Suporte FuelTech no difusor do Gol Quadrado · Abertura do difusor central",
+        "VW Gol G1 FuelTech vent mount · Center vent opening"
+      ],
+      "20-03-suporte-universal-fueltech-gol-g1-jg3d-works": [
+        "Soporte FuelTech de rejilla para Gol G1 · Posición de la pantalla",
+        "Suporte FuelTech no difusor do Gol Quadrado · Posição da tela",
+        "VW Gol G1 FuelTech vent mount · Display position"
+      ],
+      "20-04-fueltech-ft450-ft550-gol-quadrado-center-vent-mount-jg3d-works": [
+        "Soporte FuelTech de rejilla para Gol G1 · Vista desde el conductor",
+        "Suporte FuelTech no difusor do Gol Quadrado · Vista do motorista",
+        "VW Gol G1 FuelTech vent mount · Driver’s view"
+      ],
+      "20-05-fueltech-ft300-ft350-ft400-ft500-gol-g1-dashboard-jg3d-works": [
+        "Soporte FuelTech de rejilla para Gol G1 · Adaptador FT450 y FT550",
+        "Suporte FuelTech no difusor do Gol Quadrado · Adaptador FT450 e FT550",
+        "VW Gol G1 FuelTech vent mount · FT450 and FT550 adapter"
+      ],
+      "20-06-fueltech-ft450-ft550-gol-g1-20-degree-vent-mount-jg3d-works": [
+        "Soporte FuelTech de rejilla para Gol G1 · Soporte principal",
+        "Suporte FuelTech no difusor do Gol Quadrado · Suporte principal",
+        "VW Gol G1 FuelTech vent mount · Main mount"
+      ],
+      "20-07-gol-quadrado-fueltech-ft300-ft500-smart-clip-mount-jg3d-works": [
+        "Soporte FuelTech de rejilla para Gol G1 · Vista en ángulo",
+        "Suporte FuelTech no difusor do Gol Quadrado · Vista em ângulo",
+        "VW Gol G1 FuelTech vent mount · Angled view"
+      ],
+      "20-08-vw-gol-g1-fueltech-ecu-air-vent-support-jg3d-works": [
+        "Soporte FuelTech de rejilla para Gol G1 · Pantalla montada",
+        "Suporte FuelTech no difusor do Gol Quadrado · Tela montada",
+        "VW Gol G1 FuelTech vent mount · Fitted display"
+      ],
+      "20-09-gol-quadrado-fueltech-center-air-vent-3d-print-jg3d-works": [
+        "Soporte FuelTech de rejilla para Gol G1 · Detalle de la fijación",
+        "Suporte FuelTech no difusor do Gol Quadrado · Detalhe da fixação",
+        "VW Gol G1 FuelTech vent mount · Mounting detail"
+      ],
+      "20-10-vw-gol-g1-ap-turbo-fueltech-air-vent-mount-jg3d-works": [
+        "Soporte FuelTech de rejilla para Gol G1 · Vista trasera",
+        "Suporte FuelTech no difusor do Gol Quadrado · Vista traseira",
+        "VW Gol G1 FuelTech vent mount · Rear view"
+      ]
+    },
+    "category": [
+      "Rejilla central",
+      "Difusor central",
+      "Center air vent"
+    ],
+    "title": [
+      "Soporte FuelTech para la rejilla central del Gol G1",
+      "Suporte FuelTech no difusor central do Gol Quadrado",
+      "VW Gol G1 FuelTech center vent mount"
+    ],
+    "short": [
+      "Soporte FuelTech de rejilla para Gol G1",
+      "Suporte FuelTech no difusor do Gol Quadrado",
+      "VW Gol G1 FuelTech vent mount"
+    ],
+    "tag": "FT300 / FT350 / FT400 / FT450 / FT500 / FT500 Lite / FT550",
+    "seo": [
+      "Soporte de rejilla Gol G1 para FuelTech FT300, FT450 y FT550 · STL",
+      "Suporte FuelTech no difusor Gol Quadrado G1 FT300 FT450 FT550 · STL",
+      "VW Gol G1 FuelTech FT300 FT450 FT550 Center Air Vent Mount · STL"
+    ],
+    "description": [
+      "La base ocupa la salida central de aire del VW Gol G1 y orienta la pantalla unos 20° hacia el conductor. El soporte se adapta a siete modelos FuelTech mediante dos tipos de fijación.",
+      "A base ocupa o difusor central do Gol Quadrado e inclina a tela cerca de 20° em direção ao motorista. Dois tipos de fixação permitem usar sete modelos FuelTech.",
+      "The base fits the VW Gol G1 center air vent and angles the screen about 20° toward the driver. Two mounting options cover seven FuelTech models."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G1 / Gol Quadrado"
+      ],
+      [
+        [
+          "Adaptador",
+          "Adaptador",
+          "Adapter"
+        ],
+        "FT450 / FT550"
+      ],
+      [
+        "Smart Clip",
+        "FT300 / FT350 / FT400 / FT500 / FT500 Lite"
+      ],
+      [
+        [
+          "Inclinación",
+          "Inclinação",
+          "Angle"
+        ],
+        "≈ 20°"
+      ]
+    ],
+    "contents": [
+      "Tres STL. Base para la rejilla central, adaptador específico para FT450 o FT550 y Smart Clip imprimible para los otros cinco modelos.",
+      "Três STL. Base do difusor central, adaptador da FT450 ou FT550 e Smart Clip imprimível para os outros cinco modelos.",
+      "Three STL files include the center vent base, an FT450 or FT550 adapter and a printable Smart Clip for the other five units."
+    ],
+    "assembly": [
+      "Para la FT450 o FT550, montá el adaptador en la base principal. Para la FT300, FT350, FT400, FT500 o FT500 Lite, usá el Smart Clip original de FuelTech o imprimí el incluido.",
+      "Para FT450 ou FT550, instale o adaptador na base principal. Para FT300, FT350, FT400, FT500 ou FT500 Lite, use o Smart Clip original da FuelTech ou imprima o modelo incluído.",
+      "Fit the dedicated adapter to the main base for an FT450 or FT550. For an FT300, FT350, FT400, FT500 or FT500 Lite, use your factory FuelTech Smart Clip or print the one supplied."
+    ],
+    "printing": [
+      "PETG / ABS / ASA / PA6-CF. Imprimí con soportes y un 50–70 % de relleno. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA / PA6-CF. Imprima com suportes e 50–70% de preenchimento. Evite PLA porque o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA / PA6-CF. Print with supports and 50–70% infill. PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "gol-g3-ft300",
+      "gol-g2-ft450"
+    ],
+    "batch": 2,
+    "fitting": false,
+    "source": {
+      "design": "5035966",
+      "gallerySha256": [
+        "4ecbb2ce1b013222361bbf7837de176125960f83c92bcd11e1f8865ca5f5c443",
+        "df3d695c53b599e360e74186be9221129f9707949e8fe91dfab58d0c6a297563",
+        "888d1162195c05b847482592e3c230d1cc05b13b9649cf7cd21bc1ceddfc98d1",
+        "dc8f1182c295e1eaa5f6f286767d812bf09b263966895e3211786fd3f7363d11",
+        "add6dd37d62387751bebc1f069cb5b147ee67f5d7bde14ce1c1417cb8ba33781",
+        "34f2542d7af5593872eb6a0724df8df1ee59882c9969d4dbb46298a017d491ea",
+        "5d93eb1d36aff4ee21f44127e20816392ad930866105dcb0e6d412cab8272e99",
+        "5108c4c5a4b83563bef11b0fa435db0cf2e56f180bcf8bd497c9c6bf6af1815f",
+        "fee8b60a001c5a05aad570af141ee0c8e3be887199352e25ca848588349298ab",
+        "56dabf29ad24a2fb8eb3dbfc15c5d9eee64a32fd43d2e6667ca25babde469498"
+      ],
+      "originalSha256": [
+        "9bffc4bc39233ca860661990ced2001961d68345f8c641a455f755fbd7e47627",
+        "f3b8c39655f445146e97999558c444943899ddbb786cccbccc3c71a73d1d0936",
+        "b6dc453e71e73945b217730515fb2fee955a9c129fcdf0e5ce266f113b9323e4",
+        "c6805972b1b7b6da8c178ade8efe5e0c30a475690a1080213e54a61ae0636b72",
+        "07b07ee78d3db57a85747c4dfa0a380bee3658af9c106dd1c0f1d6abfd7a937f",
+        "1db1bdebc6a7cad451ac8937401dade52f6377003e6bdabece1b0237bd007f7b",
+        "426d42abc6ef16f8da0c7600562e923b2698b5206bc6b5749e7b224ac68ebf75",
+        "dbf33df43b791529ec66dcce0569ad99431cdd47ae273981556ba361a10d5ec6",
+        "e99c7ee27bf455419c8a09951ff2425dfae6cd357b966503b6e2d2975ae894f2",
+        "4e59a7323d512c280b80f91ae154b23f5e3124186ff976c1283d126413951a16"
+      ]
+    },
+    "keywords": "Gol G1 Quadrado 20 grados graus Smart Clip saída central rejilla difusor"
   }
 ]

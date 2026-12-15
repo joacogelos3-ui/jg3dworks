@@ -189,5 +189,205 @@ const FEATURED = {
       "title": "Injepro mount with optional sun visor",
       "path": "products/injepro-t4k-wide-t5k-wide-t20k-adjustable-mount-sun-visor.html"
     }
+  },
+  "suporte-manometro-52mm-difusor-de-ar-central-chevette-marajo-chevy-1983-1995": {
+    "img": "catalog/fichas/img/11-01-chevette-saida-ar-retangular-manometro-turbo-jg3d-works.webp",
+    "batch": 2,
+    "price": 8,
+    "count": 4,
+    "tag": "Chevette / Marajó / Chevy 500 · 1983–1995",
+    "keywords": "manómetro manometro gauge pod 52mm rejilla chev 500 1983 1995",
+    "es": {
+      "title": "Soporte de 52 mm para Chevette y Marajó",
+      "path": "es/productos/soporte-manometro-52-mm-chevette-marajo-chevy-500.html"
+    },
+    "pt": {
+      "title": "Suporte 52 mm para Chevette e Marajó",
+      "path": "pt/produtos/suporte-manometro-52-mm-difusor-chevette-marajo-chevy-500.html"
+    },
+    "en": {
+      "title": "Chevette and Marajó 52 mm gauge pod",
+      "path": "products/chevette-marajo-chevy-500-52mm-center-vent-gauge-pod.html"
+    }
+  },
+  "fueltech-wideband-nano-pro-nano-v2-vent-pod-audi-a3-8v-2013-2016": {
+    "img": "catalog/fichas/img/12-01-fueltech-nano-pro-nano-v2-audi-a3-8v-vent-pod-jg3d-works.webp",
+    "batch": 2,
+    "price": 8,
+    "count": 5,
+    "tag": "2013–2016 · Nano Pro / Nano V2",
+    "keywords": "difusor rejilla salida de aire wideband 8V Nano V2 2013 2016",
+    "es": {
+      "title": "Nano Pro y Nano V2 en Audi A3 8V",
+      "path": "es/productos/soporte-rejilla-audi-a3-8v-fueltech-nano-pro-v2.html"
+    },
+    "pt": {
+      "title": "Nano Pro e Nano V2 no Audi A3 8V",
+      "path": "pt/produtos/suporte-difusor-audi-a3-8v-fueltech-nano-pro-v2.html"
+    },
+    "en": {
+      "title": "Audi A3 8V Nano Pro and Nano V2 vent pod",
+      "path": "products/audi-a3-8v-fueltech-nano-pro-v2-vent-pod.html"
+    }
+  },
+  "painel-octtane-t1-t2-t3-wideband-w4-chevette-1991-1994": {
+    "img": "catalog/fichas/img/13-01-painel-octtane-t1-t2-t3-wideband-w4-chevette-jg3d-works.webp",
+    "batch": 2,
+    "price": 40,
+    "count": 8,
+    "tag": "1991–1994 · T1 / T2 / T3 + W4",
+    "keywords": "T1S T2S T3S T3SR octtane w4 painel instrumentos wideband 1991 1994",
+    "es": {
+      "title": "Panel Octtane para Chevette",
+      "path": "es/productos/panel-chevette-1991-1994-octtane-t1-t2-t3-w4.html"
+    },
+    "pt": {
+      "title": "Painel Octtane para Chevette",
+      "path": "pt/produtos/painel-chevette-1991-1994-octtane-t1-t2-t3-w4.html"
+    },
+    "en": {
+      "title": "Chevette Octtane dash panel",
+      "path": "products/chevette-1991-1994-octtane-t1-t2-t3-w4-dash-panel.html"
+    }
+  },
+  "octtane-t1-t2-t3-center-console-mount-vw-gol-g3": {
+    "img": "catalog/fichas/img/14-01-octtane-t3-t3s-t3sr-vw-gol-g3-console-jg3d-works.webp",
+    "batch": 2,
+    "price": 15,
+    "count": 5,
+    "tag": "Octtane T1 / T2 / T3",
+    "keywords": "T1S T2S T3S T3SR moldura console central",
+    "es": {
+      "title": "Consola Gol G3 para Octtane",
+      "path": "es/productos/consola-central-vw-gol-g3-octtane-t1-t2-t3.html"
+    },
+    "pt": {
+      "title": "Console Gol G3 para Octtane",
+      "path": "pt/produtos/moldura-console-central-gol-g3-octtane-t1-t2-t3.html"
+    },
+    "en": {
+      "title": "VW Gol G3 Octtane console mount",
+      "path": "products/vw-gol-g3-octtane-t1-t2-t3-center-console-mount.html"
+    }
+  },
+  "fueltech-ft450-ft550-nano-pro-dashboard-panel-vw-gol-g2-parati-saveiro": {
+    "img": "catalog/fichas/img/15-01-fueltech-ft450-ft550-nano-pro-gol-g2-dashboard-panel-jg3d-works.webp",
+    "batch": 2,
+    "price": 30,
+    "count": 7,
+    "tag": "FT450 / FT550 · Nano Pro / Nano V2",
+    "keywords": "Gol Bola G2 FT450 FT550 Nano Pro V2 WB-O2 Parati Saveiro",
+    "es": {
+      "title": "Panel Gol G2 para FT450 y FT550",
+      "path": "es/productos/panel-gol-g2-parati-saveiro-fueltech-ft450-ft550-nano.html"
+    },
+    "pt": {
+      "title": "Painel Gol Bola para FT450 e FT550",
+      "path": "pt/produtos/painel-gol-bola-g2-parati-saveiro-ft450-ft550-nano-pro.html"
+    },
+    "en": {
+      "title": "VW Gol G2 FT450 and FT550 dash panel",
+      "path": "products/vw-gol-g2-parati-saveiro-fueltech-ft450-ft550-nano-dash-panel.html"
+    }
+  },
+  "subaru-impreza-gc8-gf8-center-a-c-air-vent-grille-66062fc530oe": {
+    "img": "catalog/fichas/img/16-01-subaru-impreza-gc8-center-air-vent-66062fc530oe-jg3d-works.webp",
+    "batch": 2,
+    "price": 15,
+    "count": 5,
+    "tag": "GC8 / GF8 · 66062FC530OE",
+    "keywords": "WRX STI 66062-FC530-OE grade difusor HVAC AC",
+    "es": {
+      "title": "Rejilla central Subaru Impreza",
+      "path": "es/productos/rejilla-central-aire-subaru-impreza-gc8-gf8-66062fc530oe.html"
+    },
+    "pt": {
+      "title": "Difusor central Subaru Impreza",
+      "path": "pt/produtos/difusor-ar-central-subaru-impreza-gc8-gf8-66062fc530oe.html"
+    },
+    "en": {
+      "title": "Subaru Impreza center vent grille",
+      "path": "products/subaru-impreza-gc8-gf8-center-air-vent-grille-66062fc530oe.html"
+    }
+  },
+  "suporte-fueltech-ft470-console-central-vw-gol-g3-com-textura": {
+    "img": "catalog/fichas/img/17-01-suporte-fueltech-ft470-vw-gol-g3-jg3d-works.webp",
+    "batch": 2,
+    "price": 15,
+    "count": 6,
+    "tag": "VW Gol G3 · FuelTech FT470",
+    "keywords": "moldura console central textura texturada texturizado",
+    "es": {
+      "title": "Consola FT470 para Gol G3",
+      "path": "es/productos/consola-central-vw-gol-g3-fueltech-ft470-texturada.html"
+    },
+    "pt": {
+      "title": "Console FT470 para Gol G3",
+      "path": "pt/produtos/suporte-fueltech-ft470-console-central-gol-g3-textura.html"
+    },
+    "en": {
+      "title": "VW Gol G3 FT470 console mount",
+      "path": "products/vw-gol-g3-fueltech-ft470-textured-center-console-mount.html"
+    }
+  },
+  "fueltech-ft470-split-connector-backshell-amp-superseal-1-0-44-pin-1376886-1": {
+    "img": "catalog/fichas/img/18-01-1376886-1-44-position-connector-backshell-jg3d-works.webp",
+    "batch": 2,
+    "price": 10,
+    "count": 7,
+    "tag": "AMP Superseal 1.0 · 1376886-1",
+    "keywords": "cubre conector capa bipartida split 16mm 21mm 13768861",
+    "es": {
+      "title": "Cubreconector FT470 de 44 pines",
+      "path": "es/productos/cubreconector-fueltech-ft470-superseal-44-pines-1376886-1.html"
+    },
+    "pt": {
+      "title": "Capa do conector FT470 de 44 vias",
+      "path": "pt/produtos/capa-conector-fueltech-ft470-superseal-44-vias-1376886-1.html"
+    },
+    "en": {
+      "title": "FT470 44-pin connector backshell",
+      "path": "products/fueltech-ft470-44-pin-superseal-split-backshell-1376886-1.html"
+    }
+  },
+  "fueltech-ft470-universal-mount-17-angled-ecu-support-with-4-point-installatio": {
+    "img": "catalog/fichas/img/19-01-fueltech-ft470-ecu-support-racing-jg3d-works.webp",
+    "batch": 2,
+    "price": 12,
+    "count": 6,
+    "tag": "FuelTech FT470 · 4 × Ø 8 mm",
+    "keywords": "17 grados 17 graus 17 degrees 4 puntos pontos 4 point 8mm",
+    "es": {
+      "title": "Soporte FT470 a 17°",
+      "path": "es/productos/soporte-universal-fueltech-ft470-17-grados-4-puntos.html"
+    },
+    "pt": {
+      "title": "Suporte FT470 a 17°",
+      "path": "pt/produtos/suporte-universal-fueltech-ft470-17-graus-4-pontos.html"
+    },
+    "en": {
+      "title": "FT470 17° angled mount",
+      "path": "products/fueltech-ft470-17-degree-4-point-universal-mount.html"
+    }
+  },
+  "fueltech-ft300-ft350-ft400-ft450-ft500-ft500-lite-ft550-air-vent-mount-vw-gol-g1": {
+    "img": "catalog/fichas/img/20-01-fueltech-racetec-universal-jg3d-works.webp",
+    "batch": 2,
+    "price": 10,
+    "count": 10,
+    "tag": "FT300 / FT350 / FT400 / FT450 / FT500 / FT500 Lite / FT550",
+    "keywords": "Gol G1 Quadrado 20 grados graus Smart Clip saída central rejilla difusor",
+    "es": {
+      "title": "Soporte FuelTech de rejilla para Gol G1",
+      "path": "es/productos/soporte-rejilla-central-vw-gol-g1-fueltech-ft300-ft450-ft550.html"
+    },
+    "pt": {
+      "title": "Suporte FuelTech no difusor do Gol Quadrado",
+      "path": "pt/produtos/suporte-difusor-central-gol-quadrado-g1-fueltech-ft300-ft450-ft550.html"
+    },
+    "en": {
+      "title": "VW Gol G1 FuelTech vent mount",
+      "path": "products/vw-gol-g1-fueltech-ft300-ft450-ft550-center-vent-mount.html"
+    }
   }
 };
