@@ -281,8 +281,8 @@
       "wideband-mini-injepro-mount-compact-racing-bracket-for-custom-installs-joacogelos",
       "adjustable-mount-for-injepro-t3000-t4000-t5000-wideband-mini-race-car-ecu-ho",
     ]],
-    // noWideband
-    ["sem wideband sin wideband without wideband", [
+    // ECU-only Chevette: do not index the unsupported module as a positive match.
+    ["so ecu solo ecu ecu only", [
       "painel-chevette-injepro-t3k-t4k-t5k-t3000-t4000-t5000-chevette-1991-1994",
     ]],
     // withWideband
@@ -471,7 +471,7 @@
     .replace(/\b(\d+)[\s-]+mm\b/g, "$1mm");
   const SEARCH_LINK_WORDS = new Set(["de", "do", "da", "del", "para", "for", "the"]);
   const searchIndex = new Map(CATALOG.map(p => [
-    p.s, normalizeSearch([p.n, p.s, p.b, p.v, p.t, ...["en","es","pt"].map(lang => featured[p.s]?.[lang]?.title ?? ""), featured[p.s]?.tag ?? "", featured[p.s]?.keywords ?? "", searchTermsBySlug.get(p.s) || ""].join(" "))
+    p.s, normalizeSearch([(p.s === "painel-chevette-injepro-t3k-t4k-t5k-t3000-t4000-t5000-chevette-1991-1994" ? p.n.replace(/\b(?:without|sem|sin)\s+wideband\b/gi, "") : p.n), p.s, p.b, p.v, p.t, ...["en","es","pt"].map(lang => featured[p.s]?.[lang]?.title ?? ""), featured[p.s]?.tag ?? "", featured[p.s]?.keywords ?? "", searchTermsBySlug.get(p.s) || ""].join(" "))
   ]));
   const t = () => STRINGS[state.lang] || STRINGS.en;
 

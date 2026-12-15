@@ -389,5 +389,205 @@ const FEATURED = {
       "title": "VW Gol G1 FuelTech vent mount",
       "path": "products/vw-gol-g1-fueltech-ft300-ft450-ft550-center-vent-mount.html"
     }
+  },
+  "universal-adjustable-fueltech-ecu-wideband-mount-ft300-ft350-ft400-ft450-ft500-f": {
+    "img": "catalog/fichas/img/21-01-fueltech-nano-pro-nano-v2-wideband-adjustable-mount-jg3d-works.webp",
+    "batch": 3,
+    "price": 10,
+    "count": 8,
+    "tag": "FT300 / FT350 / FT400 / FT450 / FT500 / FT500 Lite / FT550 / FT600",
+    "keywords": "suporte regulavel soporte ajustable adjustable mount nano antigo nano viejo wb02 nano pro nano v2 parasol viseira",
+    "es": {
+      "title": "Soporte articulado FuelTech FT300 a FT600 + Wideband",
+      "path": "es/productos/soporte-articulado-universal-fueltech-ft300-ft600-nano.html"
+    },
+    "pt": {
+      "title": "Suporte articulado FuelTech FT300 a FT600 + wideband",
+      "path": "pt/produtos/suporte-articulado-universal-fueltech-ft300-ft600-nano.html"
+    },
+    "en": {
+      "title": "Articulated FuelTech FT300–FT600 and wideband mount",
+      "path": "products/universal-articulated-fueltech-ft300-ft600-nano-mount.html"
+    }
+  },
+  "painel-chevette-injepro-t3k-t4k-t5k-t3000-t4000-t5000-chevette-1991-1994": {
+    "img": "catalog/fichas/img/22-01-painel-chevette-wideband-injepro-1991-1994-jg3d-works.webp",
+    "batch": 3,
+    "price": 40,
+    "count": 4,
+    "tag": "Chevette 1991–1994 · T3K / T4K / T5K · ECU",
+    "keywords": "painel tablero salpicadero instrument cluster dash chevrolet",
+    "es": {
+      "title": "Panel Injepro solo ECU para Chevette 1991–1994",
+      "path": "es/productos/panel-injepro-chevette-1991-1994-solo-ecu.html"
+    },
+    "pt": {
+      "title": "Painel Injepro só para a ECU do Chevette 1991–1994",
+      "path": "pt/produtos/painel-injepro-chevette-1991-1994-so-ecu.html"
+    },
+    "en": {
+      "title": "Injepro ECU-only dashboard for Chevette 1991–1994",
+      "path": "products/injepro-chevette-1991-1994-ecu-only-dashboard.html"
+    }
+  },
+  "painel-chevette-injepro-t3k-t4k-t5k-t3000-t4000-t5000-chevette-1991-1994-joacogelos": {
+    "img": "catalog/fichas/img/23-01-painel-injepro-chevette-turbo-impressao-3d-jg3d-works.webp",
+    "batch": 3,
+    "price": 40,
+    "count": 4,
+    "tag": "Chevette 1991–1994 · T3K / T4K / T5K · Wideband Injepro",
+    "keywords": "painel tablero salpicadero instrument cluster dash chevrolet wideband injepro",
+    "es": {
+      "title": "Panel Injepro + Wideband para Chevette 1991–1994",
+      "path": "es/productos/panel-injepro-chevette-1991-1994-con-wideband.html"
+    },
+    "pt": {
+      "title": "Painel Injepro + wideband para Chevette 1991–1994",
+      "path": "pt/produtos/painel-injepro-chevette-1991-1994-com-wideband.html"
+    },
+    "en": {
+      "title": "Injepro and wideband dashboard for Chevette 1991–1994",
+      "path": "products/injepro-chevette-1991-1994-wideband-dashboard.html"
+    }
+  },
+  "universal-adjustable-octtane-w4-wideband-mount-with-sun-visor": {
+    "img": "catalog/fichas/img/24-01-universal-wideband-mount-octtane-w4-motorsport-jg3d-works.webp",
+    "batch": 3,
+    "price": 8,
+    "count": 4,
+    "tag": "Octtane W4",
+    "keywords": "octtane w4 o2 suporte regulavel soporte ajustable adjustable mount viseira visor solar parasol sun visor",
+    "es": {
+      "title": "Soporte articulado Octtane W4 con visera",
+      "path": "es/productos/soporte-articulado-octtane-w4-con-visera.html"
+    },
+    "pt": {
+      "title": "Suporte articulado Octtane W4 com visor solar",
+      "path": "pt/produtos/suporte-articulado-octtane-w4-com-visor.html"
+    },
+    "en": {
+      "title": "Adjustable Octtane W4 mount with sun visor",
+      "path": "products/adjustable-octtane-w4-mount-with-sun-visor.html"
+    }
+  },
+  "universal-adjustable-fueltech-wideband-nano-pro-wb-o2-mount-with-sun-visor": {
+    "img": "catalog/fichas/img/25-01-universal-fueltech-nano-pro-wbo2-adjustable-mount-jg3d-works.webp",
+    "batch": 3,
+    "price": 8,
+    "count": 10,
+    "tag": "FuelTech Nano Pro / WB-O2 Nano",
+    "keywords": "nano antigo nano viejo old nano wb02 suporte regulavel adjustable mount visor solar parasol",
+    "es": {
+      "title": "Soporte articulado FuelTech Nano Pro y WB-O2",
+      "path": "es/productos/soporte-articulado-fueltech-nano-pro-wb-o2.html"
+    },
+    "pt": {
+      "title": "Suporte articulado FuelTech Nano Pro e WB-O2",
+      "path": "pt/produtos/suporte-articulado-fueltech-nano-pro-wb-o2.html"
+    },
+    "en": {
+      "title": "Adjustable FuelTech Nano Pro and WB-O2 mount",
+      "path": "products/adjustable-fueltech-nano-pro-wb-o2-mount.html"
+    }
+  },
+  "fueltech-wideband-nano-wb-o2-mount-bmw-e36-clock-storage-compartment": {
+    "img": "catalog/fichas/img/26-01-fueltech-wbo2-old-version-bmw-e36-clock-mount-jg3d-works.webp",
+    "batch": 3,
+    "price": 8,
+    "count": 4,
+    "tag": "BMW E36 · WB-O2 Nano",
+    "keywords": "porta objetos reloj relogio clock storage wb02 nano antigo nano viejo original old",
+    "es": {
+      "title": "Soporte BMW E36 para WB-O2 Nano clásica",
+      "path": "es/productos/soporte-reloj-bmw-e36-nano-wb-o2-clasica.html"
+    },
+    "pt": {
+      "title": "Suporte BMW E36 para WB-O2 Nano antiga",
+      "path": "pt/produtos/suporte-relogio-bmw-e36-nano-wb-o2-antiga.html"
+    },
+    "en": {
+      "title": "BMW E36 clock mount for original WB-O2 Nano",
+      "path": "products/bmw-e36-clock-mount-original-wb-o2-nano.html"
+    }
+  },
+  "fueltech-wideband-nano-pro-nano-v2-mount-bmw-e36-clock-storage-compartment": {
+    "img": "catalog/fichas/img/27-01-fueltech-nano-pro-nano-v2-bmw-e36-clock-mount-jg3d-works.webp",
+    "batch": 3,
+    "price": 8,
+    "count": 4,
+    "tag": "BMW E36 · Nano Pro / Nano V2",
+    "keywords": "porta objetos reloj relogio clock storage nano pro nano v2",
+    "es": {
+      "title": "Soporte BMW E36 para Nano Pro y Nano V2",
+      "path": "es/productos/soporte-reloj-bmw-e36-nano-pro-v2.html"
+    },
+    "pt": {
+      "title": "Suporte BMW E36 para Nano Pro e Nano V2",
+      "path": "pt/produtos/suporte-relogio-bmw-e36-nano-pro-v2.html"
+    },
+    "en": {
+      "title": "BMW E36 clock mount for Nano Pro and Nano V2",
+      "path": "products/bmw-e36-clock-mount-nano-pro-v2.html"
+    }
+  },
+  "fueltech-wideband-nano-pro-nano-v2-air-vent-mount-chevrolet-chevette": {
+    "img": "catalog/fichas/img/28-01-fueltech-nano-pro-nano-v2-chevette-air-vent-mount-jg3d-works.webp",
+    "batch": 3,
+    "price": 8,
+    "count": 8,
+    "tag": "Chevrolet Chevette · Nano Pro / Nano V2",
+    "keywords": "difusor saida de ar salida de aire rejilla air vent pod",
+    "es": {
+      "title": "Rejilla Chevette para FuelTech Nano Pro y V2",
+      "path": "es/productos/rejilla-chevette-fueltech-nano-pro-v2.html"
+    },
+    "pt": {
+      "title": "Difusor Chevette para FuelTech Nano Pro e V2",
+      "path": "pt/produtos/difusor-chevette-fueltech-nano-pro-v2.html"
+    },
+    "en": {
+      "title": "Chevette air-vent mount for FuelTech Nano Pro and V2",
+      "path": "products/chevrolet-chevette-air-vent-mount-nano-pro-v2.html"
+    }
+  },
+  "suporte-2-manometros-52mm-wideband-nano-pro-nano-v2-fueltech-console-gol-g1-qu": {
+    "img": "catalog/fichas/img/29-01-parati-saveiro-voyage-g1-wideband-manometro-52mm-jg3d-works.webp",
+    "batch": 3,
+    "price": 13,
+    "count": 7,
+    "tag": "Gol G1 · 2 × 52 mm · Nano Pro / Nano V2",
+    "keywords": "console central consola central center console gol quadrado two gauges manometros 52mm",
+    "es": {
+      "title": "Consola Gol G1 para 2 manómetros de 52 mm y Nano",
+      "path": "es/productos/consola-gol-g1-dos-manometros-52mm-nano-pro-v2.html"
+    },
+    "pt": {
+      "title": "Console Gol G1 para 2 manômetros de 52 mm e Nano",
+      "path": "pt/produtos/console-gol-g1-dois-manometros-52mm-nano-pro-v2.html"
+    },
+    "en": {
+      "title": "Gol G1 console mount for two 52 mm gauges and Nano",
+      "path": "products/gol-g1-console-two-52mm-gauges-nano-pro-v2.html"
+    }
+  },
+  "octtane-w4-o2-wideband-vent-pod-golf-mk3-gti-air-vent-mount-1991-1999": {
+    "img": "catalog/fichas/img/30-01-octtane-w4-o2-wideband-golf-mk3-gti-vent-pod-jg3d-works.webp",
+    "batch": 3,
+    "price": 8,
+    "count": 5,
+    "tag": "VW Golf MK3 / GTI · 1991–1999 · Octtane W4",
+    "keywords": "difusor saida de ar salida de aire rejilla air vent pod",
+    "es": {
+      "title": "Rejilla Octtane W4 para Golf MK3 y GTI",
+      "path": "es/productos/rejilla-golf-mk3-gti-octtane-w4.html"
+    },
+    "pt": {
+      "title": "Difusor Octtane W4 para Golf MK3 e GTI",
+      "path": "pt/produtos/difusor-golf-mk3-gti-octtane-w4.html"
+    },
+    "en": {
+      "title": "Octtane W4 air-vent mount for Golf MK3 and GTI",
+      "path": "products/golf-mk3-gti-octtane-w4-air-vent-mount.html"
+    }
   }
 };
