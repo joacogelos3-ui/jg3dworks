@@ -1,0 +1,1336 @@
+[
+  {
+    "slug": "w4-columna",
+    "paths": [
+      "soporte-octtane-w4-columna-direccion",
+      "suporte-octtane-w4-coluna-direcao",
+      "octtane-w4-steering-column-mount"
+    ],
+    "catalog": "octtane-w4-wideband-universal-steering-column-mount",
+    "price": 7,
+    "files": 1,
+    "images": {
+      "01-01-octtane-wideband-curved-base-support-jg3d-works": [
+        "Soporte de columna Octtane W4 · Instalación en Volkswagen",
+        "Suporte de coluna Octtane W4 · Instalação no Volkswagen",
+        "Octtane W4 steering column mount · Installed in a Volkswagen"
+      ],
+      "01-02-octtane-w4-o2-behind-steering-wheel-mount-jg3d-works": [
+        "Soporte de columna Octtane W4 · Vista en ángulo",
+        "Suporte de coluna Octtane W4 · Vista em ângulo",
+        "Octtane W4 steering column mount · Angled view"
+      ],
+      "01-03-octtane-w4-motorsport-wideband-mount-jg3d-works": [
+        "Soporte de columna Octtane W4 · Perfil lateral",
+        "Suporte de coluna Octtane W4 · Vista lateral",
+        "Octtane W4 steering column mount · Side profile"
+      ],
+      "01-04-octtane-w4-steering-column-3d-print-mount-jg3d-works": [
+        "Soporte de columna Octtane W4 · Vista frontal",
+        "Suporte de coluna Octtane W4 · Vista frontal",
+        "Octtane W4 steering column mount · Front view"
+      ],
+      "01-05-octtane-w4-wideband-universal-steering-column-mount-jg3d-works": [
+        "Soporte de columna Octtane W4 · Alojamiento sin equipo",
+        "Suporte de coluna Octtane W4 · Encaixe sem o módulo",
+        "Octtane W4 steering column mount · Empty housing"
+      ]
+    },
+    "category": [
+      "Columna de dirección",
+      "Coluna de direção",
+      "Steering column"
+    ],
+    "title": [
+      "Soporte de columna para Octtane W4",
+      "Suporte de coluna para Octtane W4",
+      "Octtane W4 steering column mount"
+    ],
+    "short": [
+      "Soporte de columna Octtane W4",
+      "Suporte de coluna Octtane W4",
+      "Octtane W4 steering column mount"
+    ],
+    "tag": "Octtane W4",
+    "seo": [
+      "Soporte Octtane W4 para columna de dirección · STL",
+      "Suporte Octtane W4 para coluna de direção · STL",
+      "Octtane W4 Wideband Steering Column Mount · STL"
+    ],
+    "description": [
+      "La base curva apoya sobre la cubierta de la columna de dirección. Te permite leer la wideband Octtane W4 entre el volante y el tablero.",
+      "A base curva acompanha a capa da coluna de direção e deixa a wideband Octtane W4 à vista entre o volante e o painel.",
+      "The curved base sits on the steering column cover, placing the Octtane W4 wideband between the steering wheel and the instrument cluster."
+    ],
+    "specs": [
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Octtane W4"
+      ],
+      [
+        [
+          "Ubicación",
+          "Local",
+          "Location"
+        ],
+        [
+          "Sobre la columna, detrás del volante",
+          "Sobre a coluna, atrás do volante",
+          "On the column behind the wheel"
+        ]
+      ],
+      [
+        [
+          "Fijación",
+          "Fixação",
+          "Attachment"
+        ],
+        [
+          "Cinta doble faz",
+          "Fita dupla face",
+          "Double-sided tape"
+        ]
+      ]
+    ],
+    "contents": [
+      "Un STL con el soporte completo para la W4. La base curva y el alojamiento del medidor se imprimen en una sola pieza.",
+      "Um STL com o suporte completo para a W4. A base curva e o alojamento do instrumento são impressos em uma só peça.",
+      "One STL for the W4 holder. The curved base and gauge housing print as a single part."
+    ],
+    "assembly": [
+      "Usá cinta doble faz automotriz de alta resistencia, apta para el calor. Presioná la base y respetá las instrucciones del adhesivo antes de colocar la W4. Comprobá la curvatura, la visibilidad del tablero y el movimiento libre del volante, los ajustes de la columna y los mandos. La base se fija sin perforaciones ni tornillos.",
+      "Use fita dupla face automotiva de alta resistência, própria para altas temperaturas. Pressione a base e siga as instruções da fita antes de instalar a W4. Confira a curvatura, a visibilidade do painel e o movimento livre do volante, da regulagem da coluna e dos comandos. A base dispensa furos e parafusos.",
+      "Use high-strength, heat-resistant automotive double-sided tape. Press the base firmly and follow the tape manufacturer’s instructions before fitting the W4. Check the curvature, instrument visibility and clearance for the wheel, column adjustments and controls. The base requires no drilling or screws."
+    ],
+    "printing": [
+      "PETG / ABS / ASA / PA6-CF. Usá 25–60 % de relleno e imprimí sin soportes. Evitá el PLA común porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA / PA6-CF. Use 25–60% de preenchimento e imprima sem suportes. Evite PLA comum, pois o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA / PA6-CF. Use 25–60% infill and print without supports. Standard PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "nano-columna",
+      "injepro-wide"
+    ],
+    "batch": 1,
+    "source": {
+      "design": "5453860",
+      "gallerySha256": [
+        "46a67c2e2eca4dffc04e5d418a7e494751449530b62b76b21260d8e255b2964d",
+        "6222068a0bd111aa806789ecd253b6aecf0bdf66c1a8b12a850c00a15cf43c84",
+        "a4ff30da578201da43faec81d795a866bd9102ff40814941f081a9658dfb79b7",
+        "8dc292078400b112b73d2db6c13f71de17655d9623e35eea916bb57fbcf56b89",
+        "77151a29240d16a202201f525bfddc0a427c90e127fdb9c15ba3a3a0e1107702"
+      ]
+    },
+    "fitting": false
+  },
+  {
+    "slug": "gol-g3-ft300",
+    "paths": [
+      "consola-gol-g3-fueltech-ft300-ft500-gear-controller",
+      "moldura-console-gol-g3-fueltech-ft300-ft500-gear-controller",
+      "vw-gol-g3-fueltech-ft300-ft500-gear-controller-console-mount"
+    ],
+    "catalog": "mount-vw-gol-g3-center-console-fueltech-ft300-ft350-ft400-ft500-ft500-lite-gear",
+    "price": 13,
+    "files": 3,
+    "images": {
+      "02-01-fueltech-ft300-ft350-ft400-ft500-gol-g3-console-mount-jg3d-works": [
+        "Consola FuelTech para Gol G3 · Vista frontal",
+        "Moldura FuelTech para Gol G3 · Vista frontal",
+        "VW Gol G3 FuelTech console mount · Front view"
+      ],
+      "02-02-fueltech-ft500-lite-vw-gol-g3-center-console-jg3d-works": [
+        "Consola FuelTech para Gol G3 · Vista en ángulo",
+        "Moldura FuelTech para Gol G3 · Vista em ângulo",
+        "VW Gol G3 FuelTech console mount · Angled view"
+      ],
+      "02-03-fueltech-gear-controller-gol-g3-mount-jg3d-works": [
+        "Consola FuelTech para Gol G3 · Gear Controller montado",
+        "Moldura FuelTech para Gol G3 · Gear Controller instalado",
+        "VW Gol G3 FuelTech console mount · Gear Controller fitted"
+      ],
+      "02-04-gol-g3-fueltech-ft500-ap-turbo-console-jg3d-works": [
+        "Consola FuelTech para Gol G3 · Componentes y puntos de unión",
+        "Moldura FuelTech para Gol G3 · Componentes e pontos de união",
+        "VW Gol G3 FuelTech console mount · Parts and mounting details"
+      ],
+      "02-05-vw-gol-g3-fueltech-ecu-dashboard-support-jg3d-works": [
+        "Consola FuelTech para Gol G3 · Parte trasera",
+        "Moldura FuelTech para Gol G3 · Vista traseira",
+        "VW Gol G3 FuelTech console mount · Rear view"
+      ],
+      "02-06-fueltech-smart-clip-ft300-ft350-ft400-ft500-jg3d-works": [
+        "Consola FuelTech para Gol G3 · Segunda perspectiva",
+        "Moldura FuelTech para Gol G3 · Outra perspectiva",
+        "VW Gol G3 FuelTech console mount · Alternate view"
+      ],
+      "02-07-vw-gol-g3-gear-controller-racing-mount-jg3d-works": [
+        "Consola FuelTech para Gol G3 · Perfil lateral",
+        "Moldura FuelTech para Gol G3 · Vista lateral",
+        "VW Gol G3 FuelTech console mount · Side profile"
+      ]
+    },
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "title": [
+      "Consola central FuelTech para Gol G3",
+      "Console central FuelTech para Gol G3",
+      "VW Gol G3 FuelTech center console mount"
+    ],
+    "short": [
+      "Consola FuelTech para Gol G3",
+      "Moldura FuelTech para Gol G3",
+      "VW Gol G3 FuelTech console mount"
+    ],
+    "tag": "FT300 / FT350 / FT400 / FT500 / FT500 Lite / Gear Controller",
+    "seo": [
+      "Consola Gol G3 FuelTech FT300, FT350, FT400, FT500 y Gear Controller · STL",
+      "Moldura Gol G3 FuelTech FT300, FT350, FT400, FT500 e Gear Controller · STL",
+      "VW Gol G3 FuelTech FT300, FT350, FT400, FT500 & Gear Controller Mount · STL"
+    ],
+    "description": [
+      "La moldura integra una FuelTech o un Gear Controller en la consola central del VW Gol G3. El soporte trasero se imprime por separado para mejorar el acabado del frente.",
+      "A moldura integra uma FuelTech ou um Gear Controller ao console central do VW Gol G3. O suporte traseiro é impresso separadamente para melhorar o acabamento da frente.",
+      "Fit a FuelTech ECU or Gear Controller in the VW Gol G3 center console. The rear bracket prints separately for a smoother finish on the front trim."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Volkswagen Gol G3"
+      ],
+      [
+        "ECU",
+        "FT300 / FT350 / FT400 / FT500 / FT500 Lite"
+      ],
+      [
+        [
+          "Otro equipo compatible",
+          "Outro módulo compatível",
+          "Also fits"
+        ],
+        "FuelTech Gear Controller"
+      ],
+      [
+        [
+          "Fijación",
+          "Fixação",
+          "Attachment"
+        ],
+        "Smart Clip"
+      ]
+    ],
+    "contents": [
+      "Los tres STL corresponden a la moldura central, el soporte trasero y el Smart Clip de acople rápido.",
+      "Os três STL incluem a moldura central, o suporte traseiro e o engate rápido Smart Clip.",
+      "Three STL files cover the center trim, rear bracket and Smart Clip quick release."
+    ],
+    "assembly": [
+      "Alineá el soporte en la parte trasera de la moldura y pegalo con cianoacrilato. Para sujetar el equipo podés usar el Smart Clip impreso o el original de FuelTech.",
+      "Alinhe o suporte na parte traseira da moldura e cole com cianoacrilato. Para fixar o módulo, use o Smart Clip impresso ou o original da FuelTech.",
+      "Align the rear bracket on the back of the trim and bond it with cyanoacrylate. Fit the printed Smart Clip or reuse your original FuelTech clip."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Usá 30–60 % de relleno o más e imprimí con soportes. Evitá el PLA común porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA. Use 30–60% de preenchimento ou mais e imprima com suportes. Evite PLA comum, pois o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA. Use 30–60% infill or higher and print with supports. Standard PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "gol-g2-injepro",
+      "jeep"
+    ],
+    "batch": 1,
+    "source": {
+      "design": "5448945",
+      "gallerySha256": [
+        "d8d684d80e73abef7043d6c86ca0a8f039968a052162733bb6ffce6d9852c540",
+        "e2cb04862fce0a5afe6cc2cd879e09b88f4c5893c3235aac232ec3c2cdca5261",
+        "a03b3cfcf8e073fcd487960d0d8dfe5ea744bd7faef715609749ea6adcc668fb",
+        "9e71ed4f1045c79154c417426cd77e8ce19c2db3a301af07326996d3e708bb94",
+        "3f40c54369502e45acb3e4075b9bc2653bd98f0931b9f0f11bb45cc9a80500ff",
+        "b63afbacac93218e4b2d9012047e463b8e215f40b21844228ee57bc5b87babc0",
+        "1e46eac537abc0a41641176845092358f004ec8abe8218477a151f533727102e"
+      ]
+    },
+    "fitting": false
+  },
+  {
+    "slug": "nano-columna",
+    "paths": [
+      "soporte-columna-fueltech-nano-pro-wb-o2-v2",
+      "suporte-coluna-fueltech-nano-pro-wb-o2-v2",
+      "fueltech-nano-pro-wb-o2-v2-steering-column-mount"
+    ],
+    "catalog": "fueltech-nano-pro-nano-v2-wb-o2-universal-steering-column-wideband-mount",
+    "price": 7,
+    "files": 2,
+    "images": {
+      "03-01-fueltech-nano-pro-nano-v2-wbo2-universal-mount-jg3d-works": [
+        "Soporte de columna FuelTech Nano · Posición detrás del volante",
+        "Suporte de coluna FuelTech Nano · Posição atrás do volante",
+        "FuelTech Nano steering column mount · Behind the steering wheel"
+      ],
+      "03-02-fueltech-wideband-double-sided-tape-mount-jg3d-works": [
+        "Soporte de columna FuelTech Nano · Componentes y puntos de unión",
+        "Suporte de coluna FuelTech Nano · Componentes e pontos de união",
+        "FuelTech Nano steering column mount · Parts and mounting details"
+      ],
+      "03-03-fueltech-nano-pro-behind-steering-wheel-mount-jg3d-works": [
+        "Soporte de columna FuelTech Nano · Vista con pantalla roja",
+        "Suporte de coluna FuelTech Nano · Vista com tela vermelha",
+        "FuelTech Nano steering column mount · Red display fitted"
+      ],
+      "03-04-fueltech-nano-wbo2-v1-steering-column-support-jg3d-works": [
+        "Soporte de columna FuelTech Nano · Vista frontal con Nano Pro",
+        "Suporte de coluna FuelTech Nano · Frente com Nano Pro",
+        "FuelTech Nano steering column mount · Front view with Nano Pro"
+      ],
+      "03-05-fueltech-wideband-steering-column-mount-jg3d-works": [
+        "Soporte de columna FuelTech Nano · Vista en ángulo",
+        "Suporte de coluna FuelTech Nano · Vista em ângulo",
+        "FuelTech Nano steering column mount · Angled view"
+      ],
+      "03-06-universal-afr-gauge-steering-column-pod-jg3d-works": [
+        "Soporte de columna FuelTech Nano · Vista lateral con Nano Pro",
+        "Suporte de coluna FuelTech Nano · Vista lateral com Nano Pro",
+        "FuelTech Nano steering column mount · Angled view with Nano Pro"
+      ]
+    },
+    "category": [
+      "Columna de dirección",
+      "Coluna de direção",
+      "Steering column"
+    ],
+    "title": [
+      "Soporte de columna para FuelTech Nano",
+      "Suporte de coluna para FuelTech Nano",
+      "FuelTech Nano steering column mount"
+    ],
+    "short": [
+      "Soporte de columna FuelTech Nano",
+      "Suporte de coluna FuelTech Nano",
+      "FuelTech Nano steering column mount"
+    ],
+    "tag": "Nano Pro / WB-O2 Nano / Nano V2",
+    "seo": [
+      "Soporte de columna FuelTech Nano Pro, WB-O2 y Nano V2 · STL",
+      "Suporte de coluna FuelTech Nano Pro, WB-O2 e Nano V2 · STL",
+      "FuelTech Nano Pro, WB-O2 & Nano V2 Steering Column Mount · STL"
+    ],
+    "description": [
+      "Montá la wideband FuelTech sobre la columna de dirección con una base curva. El separador incluido adapta el soporte a la WB-O2 Nano de primera generación.",
+      "Monte a wideband FuelTech na coluna de direção com uma base curva. O espaçador incluso adapta o suporte à WB-O2 Nano de primeira geração.",
+      "Mount a FuelTech wideband on the steering column with a curved base. The included spacer adapts the holder to the original WB-O2 Nano."
+    ],
+    "specs": [
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "Adaptador",
+          "Adaptador",
+          "Adapter"
+        ],
+        [
+          "WB-O2 Nano original",
+          "WB-O2 Nano original",
+          "Original WB-O2 Nano"
+        ]
+      ],
+      [
+        [
+          "Fijación",
+          "Fixação",
+          "Attachment"
+        ],
+        [
+          "Cinta doble faz",
+          "Fita dupla face",
+          "Double-sided tape"
+        ]
+      ]
+    ],
+    "contents": [
+      "El diseño incluye el soporte curvo y un archivo aparte para imprimir el separador de la Nano anterior.",
+      "O projeto inclui o suporte curvo e um arquivo separado para imprimir o espaçador da Nano antiga.",
+      "The download includes the curved mount and a separate file for the spacer used with the earlier Nano."
+    ],
+    "assembly": [
+      "Comprobá la curvatura y el espacio libre detrás del volante. Usá cinta doble faz automotriz de alta resistencia y apta para el calor. La Nano Pro y la V2 se montan directamente. La WB-O2 Nano V1 requiere el adaptador incluido.",
+      "Confira a curvatura e o espaço atrás do volante. Use fita dupla face automotiva de alta resistência, própria para altas temperaturas. A Nano Pro e a V2 encaixam diretamente. A WB-O2 Nano V1 requer o adaptador incluso.",
+      "Check the available space and curvature behind the steering wheel. Use high-strength, heat-resistant automotive double-sided tape. The Nano Pro and V2 fit directly. The WB-O2 Nano V1 requires the included adapter."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Usá 30–60 % de relleno e imprimí sin soportes. Evitá el PLA común porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA. Use 30–60% de preenchimento e imprima sem suportes. Evite PLA comum, pois o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA. Use 30–60% infill and print without supports. Standard PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "w4-columna",
+      "golf"
+    ],
+    "batch": 1,
+    "source": {
+      "design": "5447202",
+      "gallerySha256": [
+        "854da9ee0776f48bebd3e389819394c372d794b4c20011a5ea4e489adb64c185",
+        "9e8ceedbc7884c8db5c2ec2c77fec5417a046ecd9bd93e01dc63a01b76501876",
+        "8b990d44a8841ac6014460af0eebdc52f073ab3904c64a9c726129f12d4856ea",
+        "3b568cb408a1945930de96f6c42171b5dfab9776b1257b0219674e7f241b5d04",
+        "03b2ce8b94db36e188833e429837d9c64d92fb2e238104e11e2dba043a5c97fa",
+        "0f9f2aef5367ce745bb171e0f3a4177f17d342304b9c3945ff2e2e3e46e1dc34"
+      ]
+    },
+    "fitting": false
+  },
+  {
+    "slug": "gol-g2-injepro",
+    "paths": [
+      "panel-vw-gol-g2-parati-saveiro-injepro-t3k-t4k-t5k",
+      "painel-gol-bola-g2-parati-saveiro-injepro-t3k-t4k-t5k",
+      "vw-gol-g2-parati-saveiro-injepro-t3k-t4k-t5k-dash-panel"
+    ],
+    "catalog": "injepro-t3k-t4k-t5k-dashboard-instrument-panel-vw-gol-g2-parati-saveiro",
+    "price": 30,
+    "files": 4,
+    "images": {
+      "04-01-377919033ex-gol-bola-injepro-dashboard-jg3d-works": [
+        "Panel Injepro para Gol G2, Parati y Saveiro · Instalación en Volkswagen",
+        "Painel Injepro Gol Bola, Parati e Saveiro G2 · Instalação no Volkswagen",
+        "VW Gol G2, Parati & Saveiro Injepro panel · Installed in a Volkswagen"
+      ],
+      "04-02-injepro-t4k-gol-g2-parati-saveiro-dashboard-jg3d-works": [
+        "Panel Injepro para Gol G2, Parati y Saveiro · Vista en ángulo",
+        "Painel Injepro Gol Bola, Parati e Saveiro G2 · Vista em ângulo",
+        "VW Gol G2, Parati & Saveiro Injepro panel · Angled view"
+      ],
+      "04-03-injepro-t3k-t4k-t5k-dashboard-panel-vw-gol-g2-jg3d-works": [
+        "Panel Injepro para Gol G2, Parati y Saveiro · Alojamiento sin equipo",
+        "Painel Injepro Gol Bola, Parati e Saveiro G2 · Encaixe sem o módulo",
+        "VW Gol G2, Parati & Saveiro Injepro panel · Empty housing"
+      ],
+      "04-04-vw-gol-bola-injepro-t5k-instrument-cluster-jg3d-works": [
+        "Panel Injepro para Gol G2, Parati y Saveiro · Componentes y puntos de unión",
+        "Painel Injepro Gol Bola, Parati e Saveiro G2 · Componentes e pontos de união",
+        "VW Gol G2, Parati & Saveiro Injepro panel · Parts and mounting details"
+      ],
+      "04-05-painel-injepro-t3k-t4k-t5k-gol-bola-jg3d-works": [
+        "Panel Injepro para Gol G2, Parati y Saveiro · Vista frontal",
+        "Painel Injepro Gol Bola, Parati e Saveiro G2 · Vista frontal",
+        "VW Gol G2, Parati & Saveiro Injepro panel · Front view"
+      ],
+      "04-06-vw-gol-g2-injepro-ap-turbo-dashboard-panel-jg3d-works": [
+        "Panel Injepro para Gol G2, Parati y Saveiro · Segunda perspectiva",
+        "Painel Injepro Gol Bola, Parati e Saveiro G2 · Outra perspectiva",
+        "VW Gol G2, Parati & Saveiro Injepro panel · Alternate view"
+      ],
+      "04-07-injepro-t5k-split-dashboard-panel-gol-g2-jg3d-works": [
+        "Panel Injepro para Gol G2, Parati y Saveiro · Perfil lateral",
+        "Painel Injepro Gol Bola, Parati e Saveiro G2 · Vista lateral",
+        "VW Gol G2, Parati & Saveiro Injepro panel · Side profile"
+      ]
+    },
+    "category": [
+      "Panel de instrumentos",
+      "Painel de instrumentos",
+      "Instrument cluster"
+    ],
+    "title": [
+      "Panel Injepro para Gol G2, Parati y Saveiro",
+      "Painel Injepro para Gol Bola, Parati e Saveiro G2",
+      "Injepro dash panel for VW Gol G2, Parati & Saveiro"
+    ],
+    "short": [
+      "Panel Injepro para Gol G2, Parati y Saveiro",
+      "Painel Injepro Gol Bola, Parati e Saveiro G2",
+      "VW Gol G2, Parati & Saveiro Injepro panel"
+    ],
+    "tag": "Injepro T3K / T4K / T5K",
+    "seo": [
+      "Panel Gol G2, Parati y Saveiro para Injepro T3K, T4K y T5K · STL",
+      "Painel Gol Bola G2, Parati e Saveiro Injepro T3K T4K T5K · STL",
+      "VW Gol G2, Parati & Saveiro Injepro T3K, T4K, T5K Dash Panel · STL"
+    ],
+    "description": [
+      "Reemplazá el cuadro original del Gol G2, Parati o Saveiro por una Injepro T3K, T4K o T5K. El frente tiene una sola abertura para la ECU.",
+      "O painel ocupa o lugar do conjunto de instrumentos original do Gol Bola, Parati ou Saveiro G2. A abertura central recebe uma Injepro T3K, T4K ou T5K.",
+      "Replace the factory instrument cluster in a VW Gol G2, Parati or Saveiro. A single opening centers the Injepro T3K, T4K or T5K in the panel."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Gol G2 / Parati G2 / Saveiro G2"
+      ],
+      [
+        "ECU",
+        "Injepro T3K / T4K / T5K"
+      ],
+      [
+        [
+          "Referencias VW",
+          "Referências VW",
+          "VW references"
+        ],
+        "377.919.033.BQ / 377.919.033.EX"
+      ],
+      [
+        [
+          "Impresión",
+          "Impressão",
+          "Print layout"
+        ],
+        [
+          "Entero o en dos partes",
+          "Inteiro ou em duas partes",
+          "One piece or two halves"
+        ]
+      ]
+    ],
+    "contents": [
+      "Podés elegir entre el panel entero y las secciones A y B. El cuarto archivo es el soporte trasero de la ECU. Esta versión viene sin alojamiento para wideband.",
+      "Escolha o painel inteiro ou as seções A e B. O quarto arquivo é o suporte traseiro da ECU. Esta versão não tem alojamento para wideband.",
+      "Choose the complete panel or sections A and B. The fourth file is the rear ECU bracket. This version has no separate wideband opening."
+    ],
+    "assembly": [
+      "Si imprimís el panel en dos partes, alineá las secciones A y B y unilas con cianoacrilato. En ambas versiones, encajá y pegá el soporte de la ECU detrás del panel con el mismo adhesivo. Las referencias VW sirven para identificar el tablero.",
+      "Se imprimir o painel em duas partes, alinhe as seções A e B e una as metades com cianoacrilato. Nas duas versões, encaixe e cole o suporte da ECU na traseira do painel com o mesmo adesivo. As referências VW ajudam a identificar o painel.",
+      "When printing in two parts, align and bond sections A and B with cyanoacrylate. On either version, fit and bond the ECU bracket to the back of the panel with the same adhesive. VW part numbers are for identification only."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Usá 40–60 % de relleno e imprimí con soportes. Evitá el PLA común porque el calor del habitáculo puede deformar la pieza. Imprimir el soporte trasero por separado reduce el material de soporte y mejora el acabado del panel.",
+      "PETG / ABS / ASA. Use 40–60% de preenchimento e imprima com suportes. Evite PLA comum, pois o calor no interior do carro pode deformar a peça. Imprimir o suporte traseiro separado reduz o material de suporte e melhora o acabamento do painel.",
+      "PETG / ABS / ASA. Use 40–60% infill and print with supports. Standard PLA can warp in a hot cabin and is not recommended. Printing the rear bracket separately reduces support material and improves the panel finish."
+    ],
+    "related": [
+      "gol-g3-ft300",
+      "injepro-wide"
+    ],
+    "batch": 1,
+    "source": {
+      "design": "5445029",
+      "gallerySha256": [
+        "5ce0c51ce70cbd00d3c0d8128f4e23b25faeffdc56e5bb4b7f71cc94ff588cca",
+        "199e32f26eb16a510786bb418f739bfde529f47eeb2bdd90cb75473ae678e229",
+        "51b10670001ae55da61089fc7c79895b84751f71646f67bd830abe7f8871ea44",
+        "695445a2394af273e30f6170a6cf9a5d1c8e8c3d3613cf872c97356ac1887034",
+        "124f66bbfb119762defcb2ec454fdf1afdfb2819d052944db58463451f12f473",
+        "ce60ea1386c802fa5e446891541049ff3e039f6f9e2ed49470318c5b6ea90b1d",
+        "99439c784b4ad30f72fdcdabde6862b3acce2a854014bf63434119ffa69b4379"
+      ]
+    },
+    "fitting": false
+  },
+  {
+    "slug": "audi-8l",
+    "paths": [
+      "soporte-rejilla-audi-a3-s3-8l-fueltech-nano",
+      "suporte-difusor-audi-a3-s3-8l-fueltech-nano",
+      "audi-a3-s3-8l-fueltech-nano-vent-pod"
+    ],
+    "catalog": "vent-pod-audi-a3-s3-8l-1999-2003-fueltech-wideband-nano-pro-nano-v2",
+    "price": 8,
+    "files": 1,
+    "images": {
+      "05-01-audi-a3-8l-1999-2003-wideband-air-vent-mount-jg3d-works": [
+        "Soporte de rejilla Audi A3 y S3 8L · Montaje en la salida de aire",
+        "Suporte no difusor Audi A3 e S3 8L · Montagem no difusor de ar",
+        "Audi A3 & S3 8L vent pod · Installed in the air vent"
+      ],
+      "05-02-audi-a3-s3-8l-nano-v2-3d-print-vent-pod-jg3d-works": [
+        "Soporte de rejilla Audi A3 y S3 8L · Vista con pantalla roja",
+        "Suporte no difusor Audi A3 e S3 8L · Vista com tela vermelha",
+        "Audi A3 & S3 8L vent pod · Red display fitted"
+      ],
+      "05-03-fueltech-nano-v2-audi-a3-8l-dashboard-mount-jg3d-works": [
+        "Soporte de rejilla Audi A3 y S3 8L · Vista lateral con Nano Pro",
+        "Suporte no difusor Audi A3 e S3 8L · Vista lateral com Nano Pro",
+        "Audi A3 & S3 8L vent pod · Angled view with Nano Pro"
+      ],
+      "05-04-audi-s3-8l-fueltech-nano-pro-vent-pod-jg3d-works": [
+        "Soporte de rejilla Audi A3 y S3 8L · Vista frontal con Nano Pro",
+        "Suporte no difusor Audi A3 e S3 8L · Frente com Nano Pro",
+        "Audi A3 & S3 8L vent pod · Front view with Nano Pro"
+      ],
+      "05-05-audi-a3-s3-1-8t-20v-turbo-wideband-support-jg3d-works": [
+        "Soporte de rejilla Audi A3 y S3 8L · Alojamiento sin equipo",
+        "Suporte no difusor Audi A3 e S3 8L · Encaixe sem o módulo",
+        "Audi A3 & S3 8L vent pod · Empty housing"
+      ]
+    },
+    "category": [
+      "Salida de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "title": [
+      "Soporte de Nano para Audi A3 y S3 8L",
+      "Suporte de Nano para Audi A3 e S3 8L",
+      "Audi A3 & S3 8L FuelTech Nano vent pod"
+    ],
+    "short": [
+      "Soporte de rejilla Audi A3 y S3 8L",
+      "Suporte no difusor Audi A3 e S3 8L",
+      "Audi A3 & S3 8L vent pod"
+    ],
+    "tag": "1999–2003 · Nano Pro / Nano V2",
+    "seo": [
+      "Soporte de rejilla Audi A3/S3 8L para Nano Pro y Nano V2 · STL",
+      "Suporte difusor Audi A3/S3 8L FuelTech Nano Pro e Nano V2 · STL",
+      "Audi A3/S3 8L 1999–2003 FuelTech Nano Pro & V2 Vent Pod · STL"
+    ],
+    "description": [
+      "Ubicá la Nano Pro o la Nano V2 en la salida de aire rectangular del Audi A3 o S3 8L. El marco sigue el contorno de la rejilla del modelo 1999–2003.",
+      "Instale a Nano Pro ou Nano V2 na saída de ar retangular do Audi A3 ou S3 8L. A moldura segue o contorno do difusor dos modelos de 1999 a 2003.",
+      "Fit a Nano Pro or Nano V2 into the rectangular air vent of a 1999–2003 Audi A3 or S3 8L. The frame follows the outline of the original vent."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Audi A3 / S3 8L"
+      ],
+      [
+        [
+          "Años",
+          "Anos",
+          "Model years"
+        ],
+        "1999–2003"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "Ubicación",
+          "Local",
+          "Location"
+        ],
+        [
+          "Salida de aire original",
+          "Difusor de ar original",
+          "Factory air vent"
+        ]
+      ]
+    ],
+    "contents": [
+      "STL para imprimir el alojamiento de la wideband con el perfil de la salida de aire del 8L.",
+      "STL para imprimir o alojamento da wideband com o perfil do difusor do 8L.",
+      "STL for the wideband holder shaped to match the 8L air vent."
+    ],
+    "assembly": [
+      "El soporte ocupa la posición de la rejilla original del tablero en los Audi A3 y S3 8L de 1999 a 2003. El mismo diseño admite la Nano Pro y la WB-O2 Nano V2.",
+      "O suporte ocupa o lugar do difusor original do painel nos Audi A3 e S3 8L de 1999 a 2003. O mesmo projeto recebe a Nano Pro e a WB-O2 Nano V2.",
+      "The holder fits the factory dashboard vent location on 1999–2003 Audi A3 and S3 8L models. The same design accepts either a Nano Pro or a WB-O2 Nano V2."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Usá 40–60 % de relleno e imprimí con soportes. Evitá el PLA común porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA. Use 40–60% de preenchimento e imprima com suportes. Evite PLA comum, pois o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA. Use 40–60% infill and print with supports. Standard PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "audi-8v",
+      "golf"
+    ],
+    "batch": 1,
+    "source": {
+      "design": "5411615",
+      "gallerySha256": [
+        "5bdd682193eb0ab9d654ace6ca2195e0c96e0473d34d2321738a18c6fe743740",
+        "274273788ffa740c8bd5ed3278db84043d5beca3314d5aa2938c784b77c8b8b0",
+        "a3243badf6c6504b7d2e2a713987762e734462531c465837c9e85aa999eb0e0b",
+        "ecfc19253183bc362b3ad496969539350dc7388a13226f385445b89888b1c370",
+        "39ea8b5d3159569e4aef3b8583cbb4b6ca08f5379bd960df2c04fb9f698eaafb"
+      ]
+    },
+    "fitting": true
+  },
+  {
+    "slug": "audi-8v",
+    "paths": [
+      "soporte-reloj-52-mm-audi-a3-s3-rs3-8v",
+      "suporte-manometro-52-mm-audi-a3-s3-rs3-8v",
+      "audi-a3-s3-rs3-8v-52mm-air-vent-gauge-pod"
+    ],
+    "catalog": "gauge-air-vent-pod-52mm-audi-a3-s3-rs3-8v-2013-2020",
+    "price": 6,
+    "files": 1,
+    "images": {
+      "06-01-audi-a3-s3-rs3-8v-52mm-gauge-vent-pod-jg3d-works": [
+        "Soporte de reloj Audi A3, S3 y RS3 8V · Montaje en la salida de aire",
+        "Suporte de manômetro Audi A3, S3 e RS3 8V · Montagem no difusor de ar",
+        "Audi A3, S3 & RS3 8V gauge pod · Installed in the air vent"
+      ],
+      "06-02-audi-a3-8v-2013-2020-air-vent-gauge-mount-jg3d-works": [
+        "Soporte de reloj Audi A3, S3 y RS3 8V · Vista en ángulo",
+        "Suporte de manômetro Audi A3, S3 e RS3 8V · Vista em ângulo",
+        "Audi A3, S3 & RS3 8V gauge pod · Angled view"
+      ],
+      "06-03-audi-rs3-8v-dashboard-air-vent-mount-jg3d-works": [
+        "Soporte de reloj Audi A3, S3 y RS3 8V · Alojamiento sin equipo",
+        "Suporte de manômetro Audi A3, S3 e RS3 8V · Encaixe sem o módulo",
+        "Audi A3, S3 & RS3 8V gauge pod · Empty housing"
+      ],
+      "06-04-audi-s3-8v-52mm-turbo-boost-gauge-pod-jg3d-works": [
+        "Soporte de reloj Audi A3, S3 y RS3 8V · Segunda perspectiva",
+        "Suporte de manômetro Audi A3, S3 e RS3 8V · Outra perspectiva",
+        "Audi A3, S3 & RS3 8V gauge pod · Alternate view"
+      ]
+    },
+    "category": [
+      "Salida de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "title": [
+      "Soporte para reloj de 52 mm en Audi 8V",
+      "Suporte de manômetro 52 mm para Audi 8V",
+      "Audi 8V 52 mm air vent gauge pod"
+    ],
+    "short": [
+      "Soporte de reloj Audi A3, S3 y RS3 8V",
+      "Suporte de manômetro Audi A3, S3 e RS3 8V",
+      "Audi A3, S3 & RS3 8V gauge pod"
+    ],
+    "tag": "2013–2020 · Ø 52 mm",
+    "seo": [
+      "Soporte de reloj 52 mm en rejilla Audi A3/S3/RS3 8V · STL",
+      "Suporte de manômetro 52 mm no difusor Audi A3/S3/RS3 8V · STL",
+      "Audi A3/S3/RS3 8V 52mm Air Vent Gauge Pod 2013–2020 · STL"
+    ],
+    "description": [
+      "Adaptador para instalar un reloj estándar de 52 mm en la salida de aire original de los Audi A3, S3 y RS3 8V de 2013 a 2020.",
+      "Adaptador para instalar um manômetro padrão de 52 mm no difusor de ar original do Audi A3, S3 ou RS3 8V de 2013 a 2020.",
+      "Fit a standard 52 mm gauge in the original dashboard air vent of a 2013–2020 Audi A3, S3 or RS3 8V."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Audi A3 MK3 / S3 / RS3 8V"
+      ],
+      [
+        [
+          "Años",
+          "Anos",
+          "Model years"
+        ],
+        "2013–2020"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Ø 52 mm"
+      ],
+      [
+        [
+          "Ubicación",
+          "Local",
+          "Location"
+        ],
+        [
+          "Salida de aire original",
+          "Difusor de ar original",
+          "Factory air vent"
+        ]
+      ]
+    ],
+    "contents": [
+      "Modelo STL del adaptador circular para el instrumento de 52 mm. El reloj de la foto ilustra el montaje.",
+      "Modelo STL do adaptador circular para o instrumento de 52 mm. O manômetro da foto ilustra a montagem.",
+      "STL for the circular 52 mm gauge adapter. The gauge in the photo illustrates the installed position."
+    ],
+    "assembly": [
+      "Antes de comprar, compará la forma de la salida de aire de tu Audi con las fotos. La versión incluida es para un instrumento de 52 mm (2 1/16 pulgadas).",
+      "Antes de comprar, compare o formato do difusor do seu Audi com as fotos. A versão inclusa é para um instrumento de 52 mm (2 1/16 polegadas).",
+      "Before buying, compare the shape of your original vent with the photos. The included version fits a standard 52 mm (2-1/16 inch) gauge."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Usá 25–60 % de relleno e imprimí sin soportes. Evitá el PLA común porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA. Use 25–60% de preenchimento e imprima sem suportes. Evite PLA comum, pois o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA. Use 25–60% infill and print without supports. Standard PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "audi-8l",
+      "golf"
+    ],
+    "batch": 1,
+    "source": {
+      "design": "5406946",
+      "gallerySha256": [
+        "b961c019a9df70e9373b62b7e242d425dfea785725112322e5f2377c2408681e",
+        "ce8373ecef709c9d7a6aca3d3be197025646df63ac87b9813c3b1b8489cf911b",
+        "3713e6292068754c411608f3ff6563b16cd802e2139aeec86629c218a72cb794",
+        "fe5c4577c125abbfbf487b42ed4292243e52405c1769f9327414c1d354e6cc24"
+      ]
+    },
+    "fitting": true
+  },
+  {
+    "slug": "golf",
+    "paths": [
+      "soporte-rejilla-golf-mk7-mk7-5-fueltech-nano-pro",
+      "suporte-difusor-golf-mk7-mk7-5-fueltech-nano-pro",
+      "vw-golf-mk7-mk7-5-fueltech-nano-pro-vent-pod"
+    ],
+    "catalog": "fueltech-wideband-nano-pro-air-vent-pod-vw-golf-mk7-mk7-5-gti-tsi",
+    "price": 8,
+    "files": 1,
+    "images": {
+      "07-01-fueltech-nano-pro-vw-golf-mk7-mk75-vent-pod-jg3d-works": [
+        "Soporte FuelTech Nano para VW Golf · Montaje en la salida de aire",
+        "Suporte FuelTech Nano para VW Golf · Montagem no difusor de ar",
+        "VW Golf FuelTech Nano vent pod · Installed in the air vent"
+      ],
+      "07-02-golf-mk75-gti-fueltech-nano-pro-support-jg3d-works": [
+        "Soporte FuelTech Nano para VW Golf · Vista frontal con Nano Pro",
+        "Suporte FuelTech Nano para VW Golf · Frente com Nano Pro",
+        "VW Golf FuelTech Nano vent pod · Front view with Nano Pro"
+      ],
+      "07-03-volkswagen-golf-mk75-facelift-nano-pro-jg3d-works": [
+        "Soporte FuelTech Nano para VW Golf · Vista con pantalla roja",
+        "Suporte FuelTech Nano para VW Golf · Vista com tela vermelha",
+        "VW Golf FuelTech Nano vent pod · Red display fitted"
+      ],
+      "07-04-volkswagen-golf-mk7-wideband-air-vent-mount-jg3d-works": [
+        "Soporte FuelTech Nano para VW Golf · Alojamiento sin equipo",
+        "Suporte FuelTech Nano para VW Golf · Encaixe sem o módulo",
+        "VW Golf FuelTech Nano vent pod · Empty housing"
+      ],
+      "07-05-vw-golf-gti-mk7-afr-gauge-vent-pod-jg3d-works": [
+        "Soporte FuelTech Nano para VW Golf · Vista en ángulo",
+        "Suporte FuelTech Nano para VW Golf · Vista em ângulo",
+        "VW Golf FuelTech Nano vent pod · Angled view"
+      ]
+    },
+    "category": [
+      "Salida de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "title": [
+      "FuelTech Nano en la rejilla del Golf MK7 y MK7.5",
+      "Suporte de Nano no difusor do Golf MK7 e MK7.5",
+      "Golf MK7 & MK7.5 FuelTech Nano vent pod"
+    ],
+    "short": [
+      "Soporte FuelTech Nano para VW Golf",
+      "Suporte FuelTech Nano para VW Golf",
+      "VW Golf FuelTech Nano vent pod"
+    ],
+    "tag": "MK7 / MK7.5 · Nano Pro / Nano V2",
+    "seo": [
+      "Soporte de rejilla Golf MK7 y MK7.5 FuelTech Nano Pro y V2 · STL",
+      "Suporte difusor Golf MK7 e MK7.5 FuelTech Nano Pro e V2 · STL",
+      "VW Golf MK7/MK7.5 FuelTech Nano Pro & V2 Air Vent Pod · STL"
+    ],
+    "description": [
+      "La wideband se integra en la rejilla del VW Golf MK7 o MK7.5. Para las versiones GTI, TSI y GTE, compará el diseño de la salida de aire con la foto.",
+      "A wideband fica integrada ao difusor do VW Golf MK7 ou MK7.5. Nas versões GTI, TSI e GTE, confira se o desenho da saída de ar corresponde ao da foto.",
+      "Fit the wideband inside the factory vent of a VW Golf MK7 or MK7.5. On GTI, TSI and GTE trims, match the vent shape to the photo before printing."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Golf MK7 / MK7.5"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "Ubicación",
+          "Local",
+          "Location"
+        ],
+        [
+          "Salida de aire original",
+          "Difusor de ar original",
+          "Factory air vent"
+        ]
+      ]
+    ],
+    "contents": [
+      "Un STL para el soporte de la Nano Pro o WB-O2 Nano V2 en la rejilla del Golf.",
+      "Um STL do suporte para a Nano Pro ou WB-O2 Nano V2 no difusor do Golf.",
+      "One STL for the Golf air vent holder for a Nano Pro or WB-O2 Nano V2."
+    ],
+    "assembly": [
+      "El soporte se integra en el difusor original del Golf MK7 y MK7.5. Sirve para TSI, GTI, GTE, Comfortline y Highline y otras versiones con el mismo diseño de rejilla.",
+      "O suporte se integra ao difusor original do Golf MK7 e MK7.5. Serve em TSI, GTI, GTE, Comfortline, Highline e outras versões com o mesmo formato de saída de ar.",
+      "The pod fits the original vent on pre-facelift MK7 and facelift MK7.5 Golf models. It suits TSI, GTI, GTE, Comfortline, Highline and other trims with the same vent design."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Usá 40–60 % de relleno e imprimí con soportes. Evitá el PLA común porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA. Use 40–60% de preenchimento e imprima com suportes. Evite PLA comum, pois o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA. Use 40–60% infill and print with supports. Standard PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "audi-8l",
+      "civic-eg"
+    ],
+    "batch": 1,
+    "source": {
+      "design": "5406472",
+      "gallerySha256": [
+        "757b67cd454e19a8fdaafded22cad1ccbf6d585f6b03cd5453500d38ec702751",
+        "85950bffa05dcfc18b0c73a7d32e43fce35d38fc7a019418a70868ceebca9794",
+        "059773381415953d21100071b497d18b23f394bb932b1de8abdc38384cca4dd0",
+        "df0eb402d505cf342132ec6c8d50b40c5a6712774df86c8d1e31d4f487ff93fa",
+        "a2dd5a264b3baf458883777a0517c2c42fce72064ad95a2cc2a345e5058d9eac"
+      ]
+    },
+    "fitting": true
+  },
+  {
+    "slug": "jeep",
+    "paths": [
+      "panel-jeep-cherokee-xj-wrangler-tj-fueltech-ft450-ft550-nano",
+      "painel-jeep-cherokee-xj-wrangler-tj-fueltech-ft450-ft550-nano",
+      "jeep-cherokee-xj-wrangler-tj-fueltech-ft450-ft550-nano-dash-panel"
+    ],
+    "catalog": "fueltech-ft450-ft550-nano-pro-nano-v2-wb-o2-dashboard-panel-jeep-cherokee-xj-1",
+    "price": 35,
+    "files": 6,
+    "images": {
+      "08-01-jeep-cherokee-xj-wrangler-tj-fueltech-dashboard-panel-jg3d-works": [
+        "Panel Jeep Cherokee XJ y Wrangler TJ · Vista frontal",
+        "Painel Jeep Cherokee XJ e Wrangler TJ · Vista frontal",
+        "Jeep Cherokee XJ & Wrangler TJ dash panel · Front view"
+      ],
+      "08-02-fueltech-ft450-ft550-nano-pro-cherokee-xj-wrangler-tj-panel-jg3d-works": [
+        "Panel Jeep Cherokee XJ y Wrangler TJ · Panel impreso",
+        "Painel Jeep Cherokee XJ e Wrangler TJ · Painel impresso",
+        "Jeep Cherokee XJ & Wrangler TJ dash panel · Printed panel"
+      ],
+      "08-03-jeep-xj-tj-factory-cluster-fueltech-conversion-jg3d-works": [
+        "Panel Jeep Cherokee XJ y Wrangler TJ · Vista posterior de la pieza impresa",
+        "Painel Jeep Cherokee XJ e Wrangler TJ · Traseira da peça impressa",
+        "Jeep Cherokee XJ & Wrangler TJ dash panel · Back of the printed part"
+      ],
+      "08-04-wrangler-tj-cherokee-xj-nano-pro-dashboard-mount-jg3d-works": [
+        "Panel Jeep Cherokee XJ y Wrangler TJ · Componentes y puntos de unión",
+        "Painel Jeep Cherokee XJ e Wrangler TJ · Componentes e pontos de união",
+        "Jeep Cherokee XJ & Wrangler TJ dash panel · Parts and mounting details"
+      ],
+      "08-05-fueltech-old-nano-wbo2-adapter-jeep-panel-jg3d-works": [
+        "Panel Jeep Cherokee XJ y Wrangler TJ · Detalle del adaptador de la Nano",
+        "Painel Jeep Cherokee XJ e Wrangler TJ · Detalhe do adaptador da Nano",
+        "Jeep Cherokee XJ & Wrangler TJ dash panel · Nano adapter detail"
+      ],
+      "08-06-cherokee-xj-wrangler-tj-split-dashboard-panel-jg3d-works": [
+        "Panel Jeep Cherokee XJ y Wrangler TJ · Vista en ángulo",
+        "Painel Jeep Cherokee XJ e Wrangler TJ · Vista em ângulo",
+        "Jeep Cherokee XJ & Wrangler TJ dash panel · Angled view"
+      ],
+      "08-07-fueltech-ft450-ft550-jeep-xj-tj-cluster-panel-jg3d-works": [
+        "Panel Jeep Cherokee XJ y Wrangler TJ · Segunda perspectiva",
+        "Painel Jeep Cherokee XJ e Wrangler TJ · Outra perspectiva",
+        "Jeep Cherokee XJ & Wrangler TJ dash panel · Alternate view"
+      ],
+      "08-08-fueltech-nano-v2-jeep-wrangler-tj-panel-jg3d-works": [
+        "Panel Jeep Cherokee XJ y Wrangler TJ · Conjunto completo",
+        "Painel Jeep Cherokee XJ e Wrangler TJ · Conjunto completo",
+        "Jeep Cherokee XJ & Wrangler TJ dash panel · Complete assembly"
+      ]
+    },
+    "category": [
+      "Panel de instrumentos",
+      "Painel de instrumentos",
+      "Instrument cluster"
+    ],
+    "title": [
+      "Panel FuelTech para Cherokee XJ y Wrangler TJ",
+      "Painel FuelTech para Cherokee XJ e Wrangler TJ",
+      "Jeep Cherokee XJ & Wrangler TJ FuelTech dash panel"
+    ],
+    "short": [
+      "Panel Jeep Cherokee XJ y Wrangler TJ",
+      "Painel Jeep Cherokee XJ e Wrangler TJ",
+      "Jeep Cherokee XJ & Wrangler TJ dash panel"
+    ],
+    "tag": "FT450 / FT550 + Nano Pro / Nano V2 / WB-O2 Nano",
+    "seo": [
+      "Panel Jeep Cherokee XJ y Wrangler TJ FuelTech FT450/FT550 + Nano · STL",
+      "Painel Jeep Cherokee XJ e Wrangler TJ FuelTech FT450/FT550 + Nano · STL",
+      "Jeep Cherokee XJ & Wrangler TJ FT450/FT550 + Nano Dash Panel · STL"
+    ],
+    "description": [
+      "El panel reúne la FuelTech FT450 o FT550 y la wideband Nano en el lugar del instrumental original del Jeep. Elegí el frente entero o dividido según tu impresora.",
+      "O painel reúne a FuelTech FT450 ou FT550 e a wideband Nano no lugar do quadro de instrumentos original do Jeep. Escolha a peça inteira ou dividida conforme a impressora.",
+      "The panel fits a FuelTech FT450 or FT550 and a Nano wideband in the factory Jeep cluster opening. Choose the full panel or two halves to suit your printer."
+    ],
+    "specs": [
+      [
+        "Cherokee XJ",
+        "1997–2001"
+      ],
+      [
+        "Wrangler TJ",
+        "1997–2006"
+      ],
+      [
+        "ECU",
+        "FuelTech FT450 / FT550"
+      ],
+      [
+        "Wideband",
+        "Nano Pro / Nano V2 / WB-O2 Nano"
+      ]
+    ],
+    "contents": [
+      "Seis STL para el panel completo, las dos mitades, los soportes traseros de la ECU y la wideband, y el adaptador para la WB-O2 Nano original.",
+      "Seis STL para o painel inteiro, as duas metades, os suportes traseiros da ECU e da wideband e o adaptador para a WB-O2 Nano antiga.",
+      "Six STLs include the complete panel, both halves, separate rear brackets for the ECU and wideband, and an adapter for the original WB-O2 Nano."
+    ],
+    "assembly": [
+      "Antes de comprar, compará la forma del instrumental original con las fotos. Si imprimís las dos mitades, alinealas y unilas con cianoacrilato. En ambas versiones, encajá los dos soportes traseros y pegalos con cianoacrilato. Usá el adaptador para la Nano WB-O2 V1.",
+      "Antes da compra, compare o formato do painel original com as fotos. Se imprimir as duas metades, alinhe e cole com cianoacrilato. Nas duas versões, encaixe os dois suportes traseiros e cole com cianoacrilato. Use o adaptador para a Nano WB-O2 V1.",
+      "Compare the original cluster shape with the photos before buying. If using the split panel, align and bond both halves with cyanoacrylate. For either panel, fit and bond both rear brackets with cyanoacrylate. Use the adapter for the Nano WB-O2 V1."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Usá 30–60 % de relleno e imprimí con soportes. Evitá el PLA común porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA. Use 30–60% de preenchimento e imprima com suportes. Evite PLA comum, pois o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA. Use 30–60% infill and print with supports. Standard PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "gol-g2-injepro",
+      "gol-g3-ft300"
+    ],
+    "batch": 1,
+    "source": {
+      "design": "5405111",
+      "gallerySha256": [
+        "d43c9b45cbdab57a84d41d65b78d16047eb96431653e10e3434dc379476a5d06",
+        "99deeeeecd30b7209955aa4492c8a838115b415ee5be7426c769875aecf59fc7",
+        "70fd9bc90fd5fa2bdad1907f39a9e693072676a845f72d9a57cc655fca852b0a",
+        "2cb7c0a9a722878d511da4afd1b67e7b32a0df36fd526b3d753246cef256d0a3",
+        "17f020555f6551900203df06f2426a3f2deb6446860b602c7264ab1c3c5efcf0",
+        "5126287f4352b6da57ce798e479a9e6263171d6f229617a851f40d8fb6e37435",
+        "c9c15eeac6ce016b4efcf984a5a3c6e7527e7c4763afb41f6c0d5af1e7927a7c",
+        "19d06ef03edef34a0bf279ba445db264e61000f671ece4417117dfa829b7190f"
+      ]
+    },
+    "fitting": false
+  },
+  {
+    "slug": "civic-eg",
+    "paths": [
+      "soporte-rejilla-honda-civic-eg-nano-pro-v2",
+      "suporte-difusor-honda-civic-eg-nano-pro-v2",
+      "honda-civic-eg-fueltech-nano-pro-v2-vent-pod"
+    ],
+    "catalog": "fueltech-wideband-nano-pro-nano-v2-air-vent-pod-civic-eg-1992-1995",
+    "price": 8,
+    "files": 1,
+    "images": {
+      "09-01-fueltech-nano-pro-nano-v2-civic-eg-vent-pod-jg3d-works": [
+        "Soporte de rejilla Honda Civic EG · Vista en ángulo",
+        "Suporte no difusor Honda Civic EG · Vista em ângulo",
+        "Honda Civic EG vent pod · Angled view"
+      ],
+      "09-02-civic-eg-turbo-fueltech-afr-gauge-mount-jg3d-works": [
+        "Soporte de rejilla Honda Civic EG · Montaje en la salida de aire",
+        "Suporte no difusor Honda Civic EG · Montagem no difusor de ar",
+        "Honda Civic EG vent pod · Installed in the air vent"
+      ],
+      "09-03-civic-eg-wideband-dashboard-integration-jg3d-works": [
+        "Soporte de rejilla Honda Civic EG · Vista desde el volante",
+        "Suporte no difusor Honda Civic EG · Vista do motorista",
+        "Honda Civic EG vent pod · Driver’s view"
+      ],
+      "09-04-civic-eg-nano-v2-dashboard-vent-pod-jg3d-works": [
+        "Soporte de rejilla Honda Civic EG · Alojamiento sin equipo",
+        "Suporte no difusor Honda Civic EG · Encaixe sem o módulo",
+        "Honda Civic EG vent pod · Empty housing"
+      ],
+      "09-05-fueltech-nano-pro-civic-eg-air-vent-mount-jg3d-works": [
+        "Soporte de rejilla Honda Civic EG · Vista lateral con Nano Pro",
+        "Suporte no difusor Honda Civic EG · Vista lateral com Nano Pro",
+        "Honda Civic EG vent pod · Angled view with Nano Pro"
+      ],
+      "09-06-civic-eg-1992-1995-fueltech-wideband-mount-jg3d-works": [
+        "Soporte de rejilla Honda Civic EG · Parte trasera",
+        "Suporte no difusor Honda Civic EG · Vista traseira",
+        "Honda Civic EG vent pod · Rear view"
+      ]
+    },
+    "category": [
+      "Salida de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "title": [
+      "Soporte de rejilla para Civic EG y FuelTech Nano",
+      "Suporte para FuelTech Nano no difusor do Civic EG",
+      "Honda Civic EG FuelTech Nano vent pod"
+    ],
+    "short": [
+      "Soporte de rejilla Honda Civic EG",
+      "Suporte no difusor Honda Civic EG",
+      "Honda Civic EG vent pod"
+    ],
+    "tag": "1992–1995 · Nano Pro / Nano V2",
+    "seo": [
+      "Soporte de rejilla Civic EG 1992–1995 FuelTech Nano Pro y V2 · STL",
+      "Suporte difusor Civic EG 1992–1995 FuelTech Nano Pro e V2 · STL",
+      "Honda Civic EG 1992–1995 FuelTech Nano Pro & V2 Vent Pod · STL"
+    ],
+    "description": [
+      "El marco aloja la Nano Pro o la WB-O2 Nano V2 en la salida de aire del Honda Civic EG. Deja la lectura de la mezcla junto al instrumental del auto.",
+      "A moldura posiciona a Nano Pro ou a WB-O2 Nano V2 na saída de ar do Honda Civic EG. A leitura da mistura fica ao lado dos instrumentos do carro.",
+      "The frame places a Nano Pro or WB-O2 Nano V2 in the Honda Civic EG air vent, keeping the air-fuel reading beside the factory instruments."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        [
+          "Civic EG · 5.ª generación",
+          "Civic EG · 5ª geração",
+          "Civic EG · 5th generation"
+        ]
+      ],
+      [
+        [
+          "Años",
+          "Anos",
+          "Model years"
+        ],
+        "1992–1995"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "Ubicación",
+          "Local",
+          "Location"
+        ],
+        [
+          "Salida de aire original",
+          "Difusor de ar original",
+          "Factory air vent"
+        ]
+      ]
+    ],
+    "contents": [
+      "Un STL para imprimir el soporte compatible con la Nano Pro y la WB-O2 Nano V2.",
+      "Um STL para imprimir o suporte compatível com a Nano Pro e a WB-O2 Nano V2.",
+      "One STL for the vent pod that accepts both the Nano Pro and the WB-O2 Nano V2."
+    ],
+    "assembly": [
+      "El soporte se instala en la salida de aire original del Civic de quinta generación (EG). Ambas versiones de la wideband usan la misma pieza.",
+      "O suporte vai no difusor original do Civic de quinta geração (EG). As duas versões da wideband usam a mesma peça.",
+      "The pod fits the original air vent in the fifth-generation Civic (EG). Both widebands use the same part."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Usá 40–60 % de relleno e imprimí con soportes. Evitá el PLA común porque el calor del habitáculo puede deformar la pieza.",
+      "PETG / ABS / ASA. Use 40–60% de preenchimento e imprima com suportes. Evite PLA comum, pois o calor no interior do carro pode deformar a peça.",
+      "PETG / ABS / ASA. Use 40–60% infill and print with supports. Standard PLA can warp in a hot cabin and is not recommended."
+    ],
+    "related": [
+      "audi-8l",
+      "golf"
+    ],
+    "batch": 1,
+    "source": {
+      "design": "5402607",
+      "gallerySha256": [
+        "a46b7a0d93ff73479d2eb26ce8a8080ea742d1fd53dce355028b6c43e6413c24",
+        "efc20b5bab61974f74a59c8f2c0f5a069a32ffd67edf8ead061bb80c8cff7a64",
+        "31bae037c0b1e1c594eba85f48e67a47b0fda82b32a887be8568057a30ea72bd",
+        "54293aec30705f843268e3fa2658924e0ddeb90a1bc9e84f25a20c86ea259369",
+        "6417f53444e3664ad4169655e34c0263c6cec317ff6dc6d2f078c402b6e86862",
+        "72e541d989a5edeb937dd2049f3d94d9e44c7a61902806deb77afcf68f4bf08c"
+      ]
+    },
+    "fitting": true
+  },
+  {
+    "slug": "injepro-wide",
+    "paths": [
+      "soporte-articulado-injepro-t4k-wide-t5k-wide-t20k-visera",
+      "suporte-articulado-injepro-t4k-wide-t5k-wide-t20k-visor",
+      "injepro-t4k-wide-t5k-wide-t20k-adjustable-mount-sun-visor"
+    ],
+    "catalog": "injepro-t5k-wide-t4k-wide-t20k-universal-adjustable-mount-with-sun-visor",
+    "price": 12,
+    "files": 3,
+    "images": {
+      "10-01-suporte-articulado-injepro-t5k-wide-t4k-wide-t20k-jg3d-works": [
+        "Soporte Injepro con visera opcional · Montaje con visera",
+        "Suporte Injepro com visor solar opcional · Montagem com visor solar",
+        "Injepro mount with optional sun visor · With sun visor"
+      ],
+      "10-02-injepro-t5k-wide-suporte-universal-visor-solar-jg3d-works": [
+        "Soporte Injepro con visera opcional · Alojamiento sin equipo",
+        "Suporte Injepro com visor solar opcional · Encaixe sem o módulo",
+        "Injepro mount with optional sun visor · Empty housing"
+      ],
+      "10-03-injepro-t20k-suporte-universal-regulavel-jg3d-works": [
+        "Soporte Injepro con visera opcional · Soporte principal",
+        "Suporte Injepro com visor solar opcional · Suporte principal",
+        "Injepro mount with optional sun visor · Main bracket"
+      ],
+      "10-04-injepro-t4k-wide-suporte-articulado-tela-7-polegadas-jg3d-works": [
+        "Soporte Injepro con visera opcional · Perfil lateral",
+        "Suporte Injepro com visor solar opcional · Vista lateral",
+        "Injepro mount with optional sun visor · Side profile"
+      ],
+      "10-05-suporte-injepro-wide-visor-solar-parasol-jg3d-works": [
+        "Soporte Injepro con visera opcional · Parte trasera",
+        "Suporte Injepro com visor solar opcional · Vista traseira",
+        "Injepro mount with optional sun visor · Rear view"
+      ],
+      "10-06-nova-injepro-t5k-wide-t4k-wide-linha-k-jg3d-works": [
+        "Soporte Injepro con visera opcional · Vista en ángulo",
+        "Suporte Injepro com visor solar opcional · Vista em ângulo",
+        "Injepro mount with optional sun visor · Angled view"
+      ],
+      "10-07-injepro-t5k-wide-t4k-wide-racing-ecu-mount-jg3d-works": [
+        "Soporte Injepro con visera opcional · Vista frontal",
+        "Suporte Injepro com visor solar opcional · Vista frontal",
+        "Injepro mount with optional sun visor · Front view"
+      ]
+    },
+    "category": [
+      "Soporte articulado",
+      "Suporte articulado",
+      "Adjustable mount"
+    ],
+    "title": [
+      "Soporte articulado para Injepro Wide y T20K",
+      "Suporte articulado para Injepro Wide e T20K",
+      "Adjustable Injepro Wide & T20K mount"
+    ],
+    "short": [
+      "Soporte Injepro con visera opcional",
+      "Suporte Injepro com visor solar opcional",
+      "Injepro mount with optional sun visor"
+    ],
+    "tag": "T4K Wide / T5K Wide / T20K",
+    "seo": [
+      "Soporte articulado Injepro T4K Wide, T5K Wide y T20K con visera · STL",
+      "Suporte articulado Injepro T4K Wide, T5K Wide e T20K com visor · STL",
+      "Injepro T4K Wide, T5K Wide & T20K Adjustable Mount with Visor · STL"
+    ],
+    "description": [
+      "Ajustá el ángulo de la pantalla Injepro con el brazo articulado. Podés sumar la visera para reducir los reflejos o montar el equipo directamente sobre la base.",
+      "Regule a inclinação da tela Injepro pelo braço articulado. Use o visor solar para reduzir reflexos ou instale o módulo diretamente na base.",
+      "Tilt the Injepro display on the pivot arm. Add the sun visor to reduce glare or attach the unit directly to the main base."
+    ],
+    "specs": [
+      [
+        "ECU",
+        "Injepro T4K Wide / T5K Wide / T20K"
+      ],
+      [
+        [
+          "Opciones",
+          "Opções",
+          "Options"
+        ],
+        [
+          "Con o sin visera",
+          "Com ou sem visor solar",
+          "With or without sun visor"
+        ]
+      ],
+      [
+        [
+          "Ajuste",
+          "Ajuste",
+          "Adjustment"
+        ],
+        "M5 × 60"
+      ]
+    ],
+    "contents": [
+      "Tres STL para el soporte principal de la ECU, la base articulada universal y la visera opcional. Si preferís el montaje abierto, podés fijar el equipo al soporte principal sin imprimir la visera.",
+      "Três STL para o suporte principal da ECU, a base articulada universal e o visor solar opcional. Para uma montagem aberta, fixe o módulo no suporte principal sem imprimir o visor.",
+      "Three STL files include the main ECU bracket, the universal pivoting base and the optional sun visor. Mount the ECU directly to the main bracket if you prefer to skip the visor."
+    ],
+    "assembly": [
+      "Usá 4 tornillos M4 × 20 para el equipo, 1 M5 × 60 con tuerca para la articulación y 3 M5 para la base. Elegí el largo de estos últimos según el espesor de la superficie.",
+      "Use 4 parafusos M4 × 20 no módulo, 1 M5 × 60 com porca na articulação e 3 M5 na base. Escolha o comprimento dos três conforme a espessura da superfície.",
+      "Use four M4 × 20 screws for the unit, one M5 × 60 bolt and nut for the pivot, and three M5 screws for the base. Match the length of those three screws to the mounting surface."
+    ],
+    "printing": [
+      "PETG / ABS / ASA / PA6-CF. Usá 50–70 % de relleno e imprimí con soportes. Evitá el PLA común porque el calor del habitáculo puede deformar la pieza. Para competición también podés usar PA6-CF, nailon reforzado con fibra de carbono.",
+      "PETG / ABS / ASA / PA6-CF. Use 50–70% de preenchimento e imprima com suportes. Evite PLA comum, pois o calor no interior do carro pode deformar a peça. Para competição, também é possível usar PA6-CF, nylon reforçado com fibra de carbono.",
+      "PETG / ABS / ASA / PA6-CF. Use 50–70% infill and print with supports. Standard PLA can warp in a hot cabin and is not recommended. For motorsport use, PA6-CF is a carbon fiber reinforced nylon option."
+    ],
+    "related": [
+      "gol-g2-injepro",
+      "w4-columna"
+    ],
+    "batch": 1,
+    "source": {
+      "design": "5374811",
+      "gallerySha256": [
+        "c51461009cce09381fe1ef5899346b24550de6c7cd1616ebc5289e6cd4eec53d",
+        "0ddc68c22678f1dff5cdafa2f2220b0506e0c7c1cf008f05d32a6ea0e712d4c0",
+        "1ec3b6824a28f5664d3acdbbd9a2be0f287b80b7ad4983c01183dfb24b9591ad",
+        "7009911f20e947f75154c6ff8730e13c67aea75bf6854885a91daa8525ddd1bb",
+        "137718f1bd8114c5f4e2b02bd848ab130d1bc152c5cf9a81d6faf374c5a134c0",
+        "747c0e7cbe3ea6940a3dc7e4a02bbba8a6cb4e1e126b23426b862f825fa1268f",
+        "69944526fb3e499c45562a5279764440d82a5a48beb1724177a0320e501503c4"
+      ]
+    },
+    "fitting": false
+  }
+]

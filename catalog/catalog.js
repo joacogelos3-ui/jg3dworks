@@ -62,8 +62,16 @@
     }
   };
 
+  const featured = typeof FEATURED === "undefined" ? {} : FEATURED;
+  const headings = {
+    en: ["FEATURED", "Featured designs", "View details", "Explore the gallery and check fitment before buying the STL files on Cults3D."],
+    es: ["DESTACADOS", "Diseños destacados", "Ver ficha", "Mirá las fotos y comprobá la compatibilidad antes de comprar los archivos STL en Cults3D."],
+    pt: ["DESTAQUES", "Projetos em destaque", "Ver detalhes", "Confira as fotos e a compatibilidade antes de comprar os arquivos STL no Cults3D."]
+  };
+  const assetPrefix = "";
   const CHIPS = [
     { id: "all", match: () => true },
+    ...(Object.keys(featured).length ? [{ id: "featured", match: p => !!featured[p.s] }] : []),
     { id: "FUELTECH", match: p => p.b === "FUELTECH" },
     { id: "INJEPRO", match: p => p.b === "INJEPRO" },
     { id: "OCTTANE", match: p => p.b === "OCTTANE" },
@@ -458,11 +466,12 @@
     .replace(/\b(\d+)[\s-]+mm\b/g, "$1mm");
   const SEARCH_LINK_WORDS = new Set(["de", "do", "da", "del", "para", "for", "the"]);
   const searchIndex = new Map(CATALOG.map(p => [
-    p.s, normalizeSearch([p.n, p.s, p.b, p.v, p.t, searchTermsBySlug.get(p.s) || ""].join(" "))
+    p.s, normalizeSearch([p.n, p.s, p.b, p.v, p.t, ...["en","es","pt"].map(lang => featured[p.s]?.[lang]?.title ?? ""), featured[p.s]?.tag ?? "", searchTermsBySlug.get(p.s) || ""].join(" "))
   ]));
   const t = () => STRINGS[state.lang] || STRINGS.en;
 
   function chipLabel(chip) {
+    if (chip.id === "featured") return headings[state.lang][0];
     if (chip.id === "all") return t().chipAll;
     if (chip.id === "spares") return t().chipSpares;
     if (chip.id === "shop") return t().chipShop;
@@ -505,6 +514,27 @@
   function cardHTML(p) {
     const s = t();
     const label = [p.b, s.types[p.t] || p.t].filter(Boolean).join(" · ");
+    const card = featured[p.s];
+    if (card) {
+      const { title, path } = card[state.lang];
+      const href = assetPrefix + path;
+      return `<article class="cat-card has-detail">
+        <a class="cat-img" href="${href}">
+          ${isNew(p) ? `<span class="cat-badge">${s.isNew}</span>` : ""}
+          <span class="cat-photos">${s.photos(card.count)}</span>
+          <img src="${assetPrefix}${card.img}" alt="${title}" loading="lazy">
+        </a>
+        <div class="cat-body">
+          <small>${label}</small>
+          <h3><a href="${href}">${title}</a></h3>
+          <div class="cat-meta">${card.tag}</div>
+          <div class="cat-foot"><span class="cat-price"><i></i>US$ ${p.p}</span>
+            <a class="cat-cta view-detail" href="${href}">${headings[state.lang][2]} <svg width="12" height="12" viewBox="0 0 16 16" style="vertical-align:middle" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
+          </div>
+          <a class="cat-cta buy-direct" href="${p.u}" target="_blank" rel="noopener noreferrer">${s.cta} <svg width="12" height="12" viewBox="0 0 16 16" style="vertical-align:middle" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+        </div>
+      </article>`;
+    }
     const price = p.p > 0
       ? `<span class="cat-price"><i></i>$${p.p.toFixed(2)}</span>`
       : `<span class="cat-price free">${s.free}</span>`;
@@ -513,7 +543,7 @@
       <a class="cat-img" href="${p.u}" target="_blank" rel="noreferrer">
         ${isNew(p) ? `<span class="cat-badge">${s.isNew}</span>` : ""}
         <span class="cat-photos">${s.photos(p.g)}</span>
-        <img src="${p.img}" alt="${p.n.replace(/"/g, "&quot;")}" loading="lazy">
+        <img src="${assetPrefix}${p.img}" alt="${p.n.replace(/"/g, "&quot;")}" loading="lazy">
       </a>
       <div class="cat-body">
         <small>${label}</small>
@@ -527,10 +557,17 @@
   function renderChips() {
     $("#cat-chips").innerHTML = CHIPS.map(chip => {
       const n = CATALOG.filter(chip.match).length;
-      return `<button type="button" class="cat-chip${state.chip === chip.id ? " on" : ""}" data-chip="${chip.id}">${chipLabel(chip)} <b>${n}</b></button>`;
+      return `<button type="button" class="cat-chip${state.chip === chip.id ? " on" : ""}" data-chip="${chip.id}" aria-pressed="${state.chip === chip.id}">${chipLabel(chip)} <b>${n}</b></button>`;
     }).join("");
     document.querySelectorAll(".cat-chip").forEach(b => b.addEventListener("click", () => {
+      const wasFeatured = state.chip === "featured";
       state.chip = b.dataset.chip;
+      if (wasFeatured || state.chip === "featured") {
+        const url = new URL(location.href);
+        if (state.chip === "featured") url.searchParams.set("destacados", "1");
+        else url.searchParams.delete("destacados");
+        history.replaceState(null, "", url);
+      }
       render();
     }));
   }
@@ -541,6 +578,12 @@
     $("#cat-eyebrow-text").textContent = s.eyebrow;
     $("#cat-title").innerHTML = `${CATALOG.length} ${s.heading[0]}<br>${s.heading[1]}`;
     $("#cat-intro").textContent = s.intro;
+    const selected = state.chip === "featured";
+    $(".cat-section").classList.toggle("is-featured", selected);
+    if (selected) {
+      $("#cat-title").textContent = headings[state.lang][1];
+      $("#cat-intro").textContent = headings[state.lang][3];
+    }
     $("#cat-search").placeholder = s.searchPlaceholder;
     $("#cat-search").setAttribute("aria-label", s.searchLabel);
     $("#cat-sort").setAttribute("aria-label", s.sortAria);
@@ -576,6 +619,8 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    const params = new URLSearchParams(window.location.search);
+    if (Object.keys(featured).length && params.get("destacados") === "1") state.chip = "featured";
     try { state.lang = ["en", "es", "pt"].includes(localStorage.getItem("jg3d-language")) ? localStorage.getItem("jg3d-language") : "en"; } catch { /* file:// */ }
     const search = $("#cat-search");
     const query = new URLSearchParams(window.location.search).get("q") || "";
@@ -583,6 +628,7 @@
     // i18n.js ya maneja nav/menú; acá solo reaccionamos para re-renderizar los textos del catálogo
     document.querySelectorAll("[data-language]").forEach(b => b.addEventListener("click", () => {
       state.lang = b.dataset.language;
+      try { localStorage.setItem('jg3d-language-confirmed-v1', '1'); } catch { /* Private browsing */ }
       setSearchQuery(search, state.query);
       render();
     }));
@@ -590,7 +636,7 @@
     $("#cat-sort").addEventListener("change", e => { state.sort = e.target.value; render(); });
     $("#cat-empty-clear").addEventListener("click", e => {
       e.preventDefault();
-      state.chip = "all";
+      if (state.chip !== "featured") state.chip = "all";
       setSearchQuery(search, "");
       render();
     });
