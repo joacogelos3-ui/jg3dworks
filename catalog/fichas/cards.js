@@ -2409,5 +2409,465 @@ const FEATURED = {
       "title": "VW Golf and Bora MK4 / MK4.5 FuelTech Nano Pro and Nano V2 air vent pod",
       "path": "products/vw-golf-and-bora-mk4-mk4-5-fueltech-nano-pro-and-nano-v2-air-vent-pod.html"
     }
+  },
+  "support-fueltech-450-550-600": {
+    "img": "catalog/fichas/img/121-03-jg3d.webp",
+    "batch": 10,
+    "price": 5,
+    "count": 5,
+    "tag": "FuelTech FT450 / FT550",
+    "keywords": "Soporte articulado de cuatro puntos Suporte articulado de quatro pontos Four-point adjustable mount FuelTech FT450 / FT550",
+    "es": {
+      "title": "Soporte articulado de cuatro puntos FuelTech FT450 / FT550",
+      "path": "es/productos/soporte-articulado-de-cuatro-puntos-fueltech-ft450-ft550.html"
+    },
+    "pt": {
+      "title": "Suporte articulado de quatro pontos FuelTech FT450 / FT550",
+      "path": "pt/produtos/suporte-articulado-de-quatro-pontos-fueltech-ft450-ft550.html"
+    },
+    "en": {
+      "title": "Four-point adjustable mount FuelTech FT450 / FT550",
+      "path": "products/four-point-adjustable-mount-fueltech-ft450-ft550.html"
+    }
+  },
+  "seadoo-tooth-supercharger-gear-wrench-529036025": {
+    "img": "catalog/fichas/img/122-03-jg3d.webp",
+    "batch": 10,
+    "price": 2.0,
+    "count": 3,
+    "tag": "Sea-Doo 529036025",
+    "keywords": "Llave para engranaje del compresor Chave para engrenagem do compressor Supercharger gear wrench Sea-Doo 529036025",
+    "es": {
+      "title": "Llave para engranaje del compresor Sea-Doo 529036025",
+      "path": "es/productos/llave-para-engranaje-del-compresor-sea-doo-529036025.html"
+    },
+    "pt": {
+      "title": "Chave para engrenagem do compressor Sea-Doo 529036025",
+      "path": "pt/produtos/chave-para-engrenagem-do-compressor-sea-doo-529036025.html"
+    },
+    "en": {
+      "title": "Supercharger gear wrench Sea-Doo 529036025",
+      "path": "products/supercharger-gear-wrench-sea-doo-529036025.html"
+    }
+  },
+  "seadoo-impeller-impulsor-water-pump-420922801": {
+    "img": "catalog/fichas/img/123-01-jg3d.webp",
+    "batch": 10,
+    "price": 3.5,
+    "count": 4,
+    "tag": "Sea-Doo 420922801",
+    "keywords": "Impulsor de bomba de agua Rotor da bomba de água Water pump impeller Sea-Doo 420922801",
+    "es": {
+      "title": "Impulsor de bomba de agua Sea-Doo 420922801",
+      "path": "es/productos/impulsor-de-bomba-de-agua-sea-doo-420922801.html"
+    },
+    "pt": {
+      "title": "Rotor da bomba de água Sea-Doo 420922801",
+      "path": "pt/produtos/rotor-da-bomba-de-agua-sea-doo-420922801.html"
+    },
+    "en": {
+      "title": "Water pump impeller Sea-Doo 420922801",
+      "path": "products/water-pump-impeller-sea-doo-420922801.html"
+    }
+  },
+  "repuesto-de-mango-horqueta-para-piletas-vulcano": {
+    "img": "catalog/fichas/img/124-01-jg3d.webp",
+    "batch": 10,
+    "price": 1.4,
+    "count": 4,
+    "tag": "Vulcano",
+    "keywords": "Mango horqueta para accesorios de pileta Cabo em garfo para acessórios de piscina Pool accessory fork handle Vulcano",
+    "es": {
+      "title": "Mango horqueta para accesorios de pileta Vulcano",
+      "path": "es/productos/mango-horqueta-para-accesorios-de-pileta-vulcano.html"
+    },
+    "pt": {
+      "title": "Cabo em garfo para acessórios de piscina Vulcano",
+      "path": "pt/produtos/cabo-em-garfo-para-acessorios-de-piscina-vulcano.html"
+    },
+    "en": {
+      "title": "Pool accessory fork handle Vulcano",
+      "path": "products/pool-accessory-fork-handle-vulcano.html"
+    }
+  },
+  "karcher-outlet-elbow-part-4-063-914-0": {
+    "img": "catalog/fichas/img/125-01-jg3d.webp",
+    "batch": 10,
+    "price": 7.0,
+    "count": 5,
+    "tag": "Kärcher K2 · 4.063-914.0",
+    "keywords": "Codo de salida para hidrolavadora Cotovelo de saída para lavadora de alta pressão Pressure washer outlet elbow Kärcher K2 · 4.063-914.0",
+    "es": {
+      "title": "Codo de salida para hidrolavadora Kärcher K2 · 4.063-914.0",
+      "path": "es/productos/codo-de-salida-para-hidrolavadora-karcher-k2-4-063-914-0.html"
+    },
+    "pt": {
+      "title": "Cotovelo de saída para lavadora de alta pressão Kärcher K2 · 4.063-914.0",
+      "path": "pt/produtos/cotovelo-de-saida-para-lavadora-de-alta-pressao-karcher-k2-4-063-914-0.html"
+    },
+    "en": {
+      "title": "Pressure washer outlet elbow Kärcher K2 · 4.063-914.0",
+      "path": "products/pressure-washer-outlet-elbow-karcher-k2-4-063-914-0.html"
+    }
+  },
+  "rugged-box-storage": {
+    "img": "catalog/fichas/img/126-01-jg3d.webp",
+    "batch": 10,
+    "price": 2.0,
+    "count": 2,
+    "tag": "JG3D",
+    "keywords": "Caja robusta de almacenamiento con junta Caixa resistente para armazenamento com vedação Rugged storage box with gasket JG3D",
+    "es": {
+      "title": "Caja robusta de almacenamiento con junta JG3D",
+      "path": "es/productos/caja-robusta-de-almacenamiento-con-junta-jg3d.html"
+    },
+    "pt": {
+      "title": "Caixa resistente para armazenamento com vedação JG3D",
+      "path": "pt/produtos/caixa-resistente-para-armazenamento-com-vedacao-jg3d.html"
+    },
+    "en": {
+      "title": "Rugged storage box with gasket JG3D",
+      "path": "products/rugged-storage-box-with-gasket-jg3d.html"
+    }
+  },
+  "universal-hinges-for-tool-boxes-repair-your-toolbox": {
+    "img": "catalog/fichas/img/127-02-jg3d.webp",
+    "batch": 10,
+    "price": 1.0,
+    "count": 4,
+    "tag": "JG3D",
+    "keywords": "Bisagras universales para caja de herramientas Dobradiças universais para caixa de ferramentas Universal toolbox repair hinges JG3D",
+    "es": {
+      "title": "Bisagras universales para caja de herramientas JG3D",
+      "path": "es/productos/bisagras-universales-para-caja-de-herramientas-jg3d.html"
+    },
+    "pt": {
+      "title": "Dobradiças universais para caixa de ferramentas JG3D",
+      "path": "pt/produtos/dobradicas-universais-para-caixa-de-ferramentas-jg3d.html"
+    },
+    "en": {
+      "title": "Universal toolbox repair hinges JG3D",
+      "path": "products/universal-toolbox-repair-hinges-jg3d.html"
+    }
+  },
+  "milwaukee-m12-battery-holder-joacogelos": {
+    "img": "catalog/fichas/img/128-01-jg3d.webp",
+    "batch": 10,
+    "price": 2.0,
+    "count": 3,
+    "tag": "Milwaukee M12",
+    "keywords": "Soporte para batería Suporte para bateria Battery holder Milwaukee M12",
+    "es": {
+      "title": "Soporte para batería Milwaukee M12",
+      "path": "es/productos/soporte-para-bateria-milwaukee-m12.html"
+    },
+    "pt": {
+      "title": "Suporte para bateria Milwaukee M12",
+      "path": "pt/produtos/suporte-para-bateria-milwaukee-m12.html"
+    },
+    "en": {
+      "title": "Battery holder Milwaukee M12",
+      "path": "products/battery-holder-milwaukee-m12.html"
+    }
+  },
+  "ultra-resistant-screwless-box-storage": {
+    "img": "catalog/fichas/img/129-01-jg3d.webp",
+    "batch": 10,
+    "price": 3.5,
+    "count": 3,
+    "tag": "JG3D",
+    "keywords": "Caja de almacenamiento sin tornillos Caixa de armazenamento sem parafusos Screwless storage box JG3D",
+    "es": {
+      "title": "Caja de almacenamiento sin tornillos JG3D",
+      "path": "es/productos/caja-de-almacenamiento-sin-tornillos-jg3d.html"
+    },
+    "pt": {
+      "title": "Caixa de armazenamento sem parafusos JG3D",
+      "path": "pt/produtos/caixa-de-armazenamento-sem-parafusos-jg3d.html"
+    },
+    "en": {
+      "title": "Screwless storage box JG3D",
+      "path": "products/screwless-storage-box-jg3d.html"
+    }
+  },
+  "karcher-trigger-c-clip-50371850": {
+    "img": "catalog/fichas/img/130-03-jg3d.webp",
+    "batch": 10,
+    "price": 1.25,
+    "count": 3,
+    "tag": "Kärcher 50371850",
+    "keywords": "Clip en C para gatillo de hidrolavadora Presilha em C para gatilho da lavadora Pressure washer trigger C-clip Kärcher 50371850",
+    "es": {
+      "title": "Clip en C para gatillo de hidrolavadora Kärcher 50371850",
+      "path": "es/productos/clip-en-c-para-gatillo-de-hidrolavadora-karcher-50371850.html"
+    },
+    "pt": {
+      "title": "Presilha em C para gatilho da lavadora Kärcher 50371850",
+      "path": "pt/produtos/presilha-em-c-para-gatilho-da-lavadora-karcher-50371850.html"
+    },
+    "en": {
+      "title": "Pressure washer trigger C-clip Kärcher 50371850",
+      "path": "products/pressure-washer-trigger-c-clip-karcher-50371850.html"
+    }
+  },
+  "montaje-de-accesorios-para-hidrolavadoras-karcher-k2-k3": {
+    "img": "catalog/fichas/img/131-01-jg3d.webp",
+    "batch": 10,
+    "price": 1.5,
+    "count": 3,
+    "tag": "Kärcher K2 / K3 / K5",
+    "keywords": "Soporte para accesorios de hidrolavadora Suporte para acessórios de lavadora Pressure washer accessory holder Kärcher K2 / K3 / K5",
+    "es": {
+      "title": "Soporte para accesorios de hidrolavadora Kärcher K2 / K3 / K5",
+      "path": "es/productos/soporte-para-accesorios-de-hidrolavadora-karcher-k2-k3-k5.html"
+    },
+    "pt": {
+      "title": "Suporte para acessórios de lavadora Kärcher K2 / K3 / K5",
+      "path": "pt/produtos/suporte-para-acessorios-de-lavadora-karcher-k2-k3-k5.html"
+    },
+    "en": {
+      "title": "Pressure washer accessory holder Kärcher K2 / K3 / K5",
+      "path": "products/pressure-washer-accessory-holder-karcher-k2-k3-k5.html"
+    }
+  },
+  "caja-para-fuente-de-alimentacion-de-laboratorio-dps3003-o-dps3005-usb-c": {
+    "img": "catalog/fichas/img/132-04-jg3d.webp",
+    "batch": 10,
+    "price": 1.5,
+    "count": 6,
+    "tag": "DPS3003 / DPS3005 · USB-C",
+    "keywords": "Caja para fuente de laboratorio Gabinete para fonte de bancada Bench power supply enclosure DPS3003 / DPS3005 · USB-C",
+    "es": {
+      "title": "Caja para fuente de laboratorio DPS3003 / DPS3005 · USB-C",
+      "path": "es/productos/caja-para-fuente-de-laboratorio-dps3003-dps3005-usb-c.html"
+    },
+    "pt": {
+      "title": "Gabinete para fonte de bancada DPS3003 / DPS3005 · USB-C",
+      "path": "pt/produtos/gabinete-para-fonte-de-bancada-dps3003-dps3005-usb-c.html"
+    },
+    "en": {
+      "title": "Bench power supply enclosure DPS3003 / DPS3005 · USB-C",
+      "path": "products/bench-power-supply-enclosure-dps3003-dps3005-usb-c.html"
+    }
+  },
+  "soporte-baterias-milwaukee-m18": {
+    "img": "catalog/fichas/img/133-01-jg3d.webp",
+    "batch": 10,
+    "price": 2.0,
+    "count": 4,
+    "tag": "Milwaukee M18",
+    "keywords": "Soporte deslizante para batería Suporte de encaixe para bateria Slide-on battery holder Milwaukee M18",
+    "es": {
+      "title": "Soporte deslizante para batería Milwaukee M18",
+      "path": "es/productos/soporte-deslizante-para-bateria-milwaukee-m18.html"
+    },
+    "pt": {
+      "title": "Suporte de encaixe para bateria Milwaukee M18",
+      "path": "pt/produtos/suporte-de-encaixe-para-bateria-milwaukee-m18.html"
+    },
+    "en": {
+      "title": "Slide-on battery holder Milwaukee M18",
+      "path": "products/slide-on-battery-holder-milwaukee-m18.html"
+    }
+  },
+  "engranaje-para-hidrolavadora-karcher-k2-5-352-093": {
+    "img": "catalog/fichas/img/134-02-jg3d.webp",
+    "batch": 10,
+    "price": 3.0,
+    "count": 4,
+    "tag": "Kärcher K2 · 5.352-093",
+    "keywords": "Engranaje para hidrolavadora Engrenagem para lavadora de alta pressão Pressure washer gear Kärcher K2 · 5.352-093",
+    "es": {
+      "title": "Engranaje para hidrolavadora Kärcher K2 · 5.352-093",
+      "path": "es/productos/engranaje-para-hidrolavadora-karcher-k2-5-352-093.html"
+    },
+    "pt": {
+      "title": "Engrenagem para lavadora de alta pressão Kärcher K2 · 5.352-093",
+      "path": "pt/produtos/engrenagem-para-lavadora-de-alta-pressao-karcher-k2-5-352-093.html"
+    },
+    "en": {
+      "title": "Pressure washer gear Kärcher K2 · 5.352-093",
+      "path": "products/pressure-washer-gear-karcher-k2-5-352-093.html"
+    }
+  },
+  "protector-para-la-base-de-termo-stanley-1-4l": {
+    "img": "catalog/fichas/img/135-04-jg3d.webp",
+    "batch": 10,
+    "price": 0.0,
+    "count": 5,
+    "tag": "Stanley 1.4 L",
+    "keywords": "Protector de base para termo Protetor de base para garrafa térmica Vacuum flask base protector Stanley 1.4 L",
+    "es": {
+      "title": "Protector de base para termo Stanley 1.4 L",
+      "path": "es/productos/protector-de-base-para-termo-stanley-1-4-l.html"
+    },
+    "pt": {
+      "title": "Protetor de base para garrafa térmica Stanley 1.4 L",
+      "path": "pt/produtos/protetor-de-base-para-garrafa-termica-stanley-1-4-l.html"
+    },
+    "en": {
+      "title": "Vacuum flask base protector Stanley 1.4 L",
+      "path": "products/vacuum-flask-base-protector-stanley-1-4-l.html"
+    }
+  },
+  "soporte-para-herramientas-makita-12v-cxt": {
+    "img": "catalog/fichas/img/136-05-jg3d.webp",
+    "batch": 10,
+    "price": 1.2,
+    "count": 6,
+    "tag": "Makita 12V CXT",
+    "keywords": "Soporte para herramienta inalámbrica Suporte para ferramenta sem fio Cordless tool holder Makita 12V CXT",
+    "es": {
+      "title": "Soporte para herramienta inalámbrica Makita 12V CXT",
+      "path": "es/productos/soporte-para-herramienta-inalambrica-makita-12v-cxt.html"
+    },
+    "pt": {
+      "title": "Suporte para ferramenta sem fio Makita 12V CXT",
+      "path": "pt/produtos/suporte-para-ferramenta-sem-fio-makita-12v-cxt.html"
+    },
+    "en": {
+      "title": "Cordless tool holder Makita 12V CXT",
+      "path": "products/cordless-tool-holder-makita-12v-cxt.html"
+    }
+  },
+  "engranaje-del-actuador-de-ventilacion-971542e200-para-kia-sportage-y-hyundai-tuc-joacogelos": {
+    "img": "catalog/fichas/img/137-07-jg3d.webp",
+    "batch": 10,
+    "price": 5.0,
+    "count": 7,
+    "tag": "Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200",
+    "keywords": "Engranaje doble del actuador de ventilación Engrenagem dupla do atuador de ventilação HVAC actuator compound gear Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200",
+    "es": {
+      "title": "Engranaje doble del actuador de ventilación Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200",
+      "path": "es/productos/engranaje-doble-del-actuador-de-ventilacion-kia-sportage-hyundai-tucson-20062010-971542e200.html"
+    },
+    "pt": {
+      "title": "Engrenagem dupla do atuador de ventilação Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200",
+      "path": "pt/produtos/engrenagem-dupla-do-atuador-de-ventilacao-kia-sportage-hyundai-tucson-20062010-971542e200.html"
+    },
+    "en": {
+      "title": "HVAC actuator compound gear Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200",
+      "path": "products/hvac-actuator-compound-gear-kia-sportage-hyundai-tucson-20062010-971542e200.html"
+    }
+  },
+  "engranaje-actuador-aire-acondicionado-ford-fiesta-joacogelos": {
+    "img": "catalog/fichas/img/138-01-jg3d.webp",
+    "batch": 10,
+    "price": 5.0,
+    "count": 5,
+    "tag": "Ford Fiesta Kinetic · AE8H-19E616-FA",
+    "keywords": "Engranaje del actuador de aire acondicionado Engrenagem do atuador do ar-condicionado HVAC actuator gear Ford Fiesta Kinetic · AE8H-19E616-FA",
+    "es": {
+      "title": "Engranaje del actuador de aire acondicionado Ford Fiesta Kinetic · AE8H-19E616-FA",
+      "path": "es/productos/engranaje-del-actuador-de-aire-acondicionado-ford-fiesta-kinetic-ae8h-19e616-fa.html"
+    },
+    "pt": {
+      "title": "Engrenagem do atuador do ar-condicionado Ford Fiesta Kinetic · AE8H-19E616-FA",
+      "path": "pt/produtos/engrenagem-do-atuador-do-ar-condicionado-ford-fiesta-kinetic-ae8h-19e616-fa.html"
+    },
+    "en": {
+      "title": "HVAC actuator gear Ford Fiesta Kinetic · AE8H-19E616-FA",
+      "path": "products/hvac-actuator-gear-ford-fiesta-kinetic-ae8h-19e616-fa.html"
+    }
+  },
+  "dewalt-battery-holder-joacogelos": {
+    "img": "catalog/fichas/img/139-02-jg3d.webp",
+    "batch": 10,
+    "price": 1.0,
+    "count": 3,
+    "tag": "DeWalt 20V MAX",
+    "keywords": "Soporte para batería de herramientas Suporte para bateria de ferramentas Tool battery holder DeWalt 20V MAX",
+    "es": {
+      "title": "Soporte para batería de herramientas DeWalt 20V MAX",
+      "path": "es/productos/soporte-para-bateria-de-herramientas-dewalt-20v-max.html"
+    },
+    "pt": {
+      "title": "Suporte para bateria de ferramentas DeWalt 20V MAX",
+      "path": "pt/produtos/suporte-para-bateria-de-ferramentas-dewalt-20v-max.html"
+    },
+    "en": {
+      "title": "Tool battery holder DeWalt 20V MAX",
+      "path": "products/tool-battery-holder-dewalt-20v-max.html"
+    }
+  },
+  "caja-velocidad-makita-hp457d-pieza-de-remplazo": {
+    "img": "catalog/fichas/img/140-02-jg3d.webp",
+    "batch": 10,
+    "price": 1.3,
+    "count": 4,
+    "tag": "Makita HP457D",
+    "keywords": "Pieza de recambio para caja de velocidades Peça de reposição para caixa de velocidades Gearbox replacement part Makita HP457D",
+    "es": {
+      "title": "Pieza de recambio para caja de velocidades Makita HP457D",
+      "path": "es/productos/pieza-de-recambio-para-caja-de-velocidades-makita-hp457d.html"
+    },
+    "pt": {
+      "title": "Peça de reposição para caixa de velocidades Makita HP457D",
+      "path": "pt/produtos/peca-de-reposicao-para-caixa-de-velocidades-makita-hp457d.html"
+    },
+    "en": {
+      "title": "Gearbox replacement part Makita HP457D",
+      "path": "products/gearbox-replacement-part-makita-hp457d.html"
+    }
+  },
+  "makita-18v-holder": {
+    "img": "catalog/fichas/img/141-03-jg3d.webp",
+    "batch": 10,
+    "price": 1.5,
+    "count": 3,
+    "tag": "Makita 18V LXT",
+    "keywords": "Soporte para batería de taller Suporte de oficina para bateria Workshop battery holder Makita 18V LXT BL1815N BL1830B BL1860B",
+    "es": {
+      "title": "Soporte para batería de taller Makita 18V LXT",
+      "path": "es/productos/soporte-para-bateria-de-taller-makita-18v-lxt.html"
+    },
+    "pt": {
+      "title": "Suporte de oficina para bateria Makita 18V LXT",
+      "path": "pt/produtos/suporte-de-oficina-para-bateria-makita-18v-lxt.html"
+    },
+    "en": {
+      "title": "Workshop battery holder Makita 18V LXT",
+      "path": "products/workshop-battery-holder-makita-18v-lxt.html"
+    }
+  },
+  "soporte-de-bateria-makita-12v": {
+    "img": "catalog/fichas/img/142-04-jg3d.webp",
+    "batch": 10,
+    "price": 2.0,
+    "count": 7,
+    "tag": "Makita 12V MAX CXT",
+    "keywords": "Soporte para batería compacta Suporte para bateria compacta Compact battery holder Makita 12V MAX CXT BL1016 BL1021B BL1041B",
+    "es": {
+      "title": "Soporte para batería compacta Makita 12V MAX CXT",
+      "path": "es/productos/soporte-para-bateria-compacta-makita-12v-max-cxt.html"
+    },
+    "pt": {
+      "title": "Suporte para bateria compacta Makita 12V MAX CXT",
+      "path": "pt/produtos/suporte-para-bateria-compacta-makita-12v-max-cxt.html"
+    },
+    "en": {
+      "title": "Compact battery holder Makita 12V MAX CXT",
+      "path": "products/compact-battery-holder-makita-12v-max-cxt.html"
+    }
+  },
+  "citroen-c4-peugeot-307-ds-actuador-climatizador5e2222700-5e2222300-5e2222400": {
+    "img": "catalog/fichas/img/143-01-jg3d.webp",
+    "batch": 10,
+    "price": 7.0,
+    "count": 6,
+    "tag": "Citroën C4 / Peugeot 307 / DS",
+    "keywords": "Engranaje de actuador de climatización Engrenagem do atuador de climatização Climate control actuator gear Citroën C4 / Peugeot 307 / DS",
+    "es": {
+      "title": "Engranaje de actuador de climatización Citroën C4 / Peugeot 307 / DS",
+      "path": "es/productos/engranaje-de-actuador-de-climatizacion-citroen-c4-peugeot-307-ds.html"
+    },
+    "pt": {
+      "title": "Engrenagem do atuador de climatização Citroën C4 / Peugeot 307 / DS",
+      "path": "pt/produtos/engrenagem-do-atuador-de-climatizacao-citroen-c4-peugeot-307-ds.html"
+    },
+    "en": {
+      "title": "Climate control actuator gear Citroën C4 / Peugeot 307 / DS",
+      "path": "products/climate-control-actuator-gear-citroen-c4-peugeot-307-ds.html"
+    }
   }
 };

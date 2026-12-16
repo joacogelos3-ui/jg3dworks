@@ -87,6 +87,8 @@ def dimensions(model, key):
         return struct.unpack("<HH", header[6:10])
     if header[:4] == b"RIFF" and header[8:16] == b"WEBPVP8X":
         return tuple(1 + int.from_bytes(header[i:i+3], "little") for i in (24, 27))
+    if header[8:16] == b"WEBPVP8 " and header[23:26] == b"\x9d\x01\x2a":
+        return tuple(v & 0x3fff for v in struct.unpack("<HH", header[26:30]))
     assert header.startswith(b"\x89PNG\r\n\x1a\n") and header[12:16] == b"IHDR"
     return struct.unpack(">II", header[16:24])
 
@@ -274,7 +276,7 @@ def build():
                 data = (ROOT / photo_path(m, key)).read_bytes()
                 assert hashlib.sha256(data).hexdigest() == expected
                 assert min(dimensions(m, key)) > 0
-        assert m["files"] > 0
+        assert (m["files"] or 0) > 0 or (m["files"] is None and m.get("downloadLabel"))
         assert len(recommendations(m)) == 2
         for language in FOLDERS:
             url = path(m, language)
