@@ -5440,5 +5440,1289 @@
         "40-08-gabarito-chicote-fueltech-superseal-26-34-vias"
       ]
     }
+  },
+  {
+    "files": 28,
+    "slug": "amp-kit",
+    "paths": [
+      "kit-cubreconectores-amp-superseal-1-0-de-26-y-34-pines",
+      "kit-de-capas-bipartidas-amp-superseal-1-0-de-26-e-34-vias",
+      "amp-superseal-1-0-26-and-34-pin-split-backshell-kit"
+    ],
+    "title": [
+      "Kit cubreconectores AMP Superseal 1.0 de 26 y 34 pines",
+      "Kit de capas bipartidas AMP Superseal 1.0 de 26 e 34 vias",
+      "AMP Superseal 1.0 26 and 34 pin split backshell kit"
+    ],
+    "short": [
+      "Kit cubreconectores AMP Superseal 1.0 de 26 y 34 pines",
+      "Kit de capas bipartidas AMP Superseal 1.0 de 26 e 34 vias",
+      "AMP Superseal 1.0 26 and 34 pin split backshell kit"
+    ],
+    "seo": [
+      "Kit cubreconectores AMP Superseal 1.0 de 26 y 34 pines · STL | JG3D Works",
+      "Kit de capas bipartidas AMP Superseal 1.0 de 26 e 34 vias · STL | JG3D Works",
+      "AMP Superseal 1.0 26 and 34 pin split backshell kit · STL | JG3D Works"
+    ],
+    "category": [
+      "Cubreconectores",
+      "Capas de conector",
+      "Connector backshells"
+    ],
+    "tag": "Superseal 1.0 · 26 / 34 · 45° / 90°",
+    "description": [
+      "Cada cubierta se abre en dos mitades para instalarla sobre un ramal armado sin retirar los terminales. Hay siete salidas para cada tamaño de Superseal 1.0.",
+      "Cada capa se divide em duas metades para instalação no chicote pronto sem remover os terminais. São sete saídas para cada tamanho de Superseal 1.0.",
+      "Each two-piece backshell fits over a prewired harness without removing terminals. Choose from seven cable exits for each Superseal 1.0 size."
+    ],
+    "specs": [
+      [
+        "AMP Superseal 1.0",
+        "26 / 34"
+      ],
+      [
+        [
+          "Configuraciones",
+          "Configurações",
+          "Configurations"
+        ],
+        "14"
+      ]
+    ],
+    "contents": [
+      "28 STL distintos para 14 cubiertas de dos piezas. Cults también lista los archivos dentro del ZIP. Recta, 45° a izquierda y derecha, y 90° hacia arriba, abajo, izquierda y derecha.",
+      "28 STL distintos para 14 capas de duas peças. O Cults também lista os arquivos dentro do ZIP. Reta, 45° à esquerda e à direita e 90° para cima, baixo, esquerda e direita.",
+      "28 unique STL files for 14 two-piece covers. Cults also lists the files inside the ZIP. Straight, 45° left and right, and 90° up, down, left and right."
+    ],
+    "assembly": [
+      "Verificá el modelo y la cantidad de pines del conector de tu ECU. Imprimí las dos mitades de la misma salida, rodeá el ramal y unilas con tornillos. La tornillería no está incluida.",
+      "Confira o modelo e o número de vias do conector da ECU. Imprima as duas metades da mesma saída, posicione-as no chicote e una com parafusos. Parafusos não inclusos.",
+      "Check the actual ECU connector and pin count. Print both halves for the same exit, place them around the harness and secure them with screws. Screws are not included."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Imprimí en vertical con soportes y un mínimo de 40 % de relleno. Evitá el PLA en el vano motor o en zonas de alta temperatura.",
+      "PETG, ABS ou ASA. Imprima na vertical com suportes e pelo menos 40% de preenchimento. Evite PLA no cofre do motor ou em áreas quentes.",
+      "PETG, ABS or ASA. Print vertically with supports and at least 40% infill. Avoid PLA in the engine bay or other hot areas."
+    ],
+    "related": [
+      "jig-ft",
+      "sicma24"
+    ],
+    "fitting": false,
+    "keywords": "ramal chicote 26 34 pin vias cable boot bipartido recta straight",
+    "batch": 5,
+    "price": 24,
+    "catalog": "amp-superseal-1-0-26-34-pin-split-backshell-kit-straight-45-90-degree-connector",
+    "images": {
+      "41-01-amp-superseal-26-34-pin-split-backshell": [
+        "Cubierta abierta junto al conector cableado y ejemplo cerrado.",
+        "Capa aberta ao lado do conector com fios e exemplo fechado.",
+        "Open cover beside a wired connector and an assembled example."
+      ],
+      "41-02-amp-superseal-26-34-pin-split-backshell": [
+        "Unión de las dos mitades con los tornillos instalados.",
+        "União das duas metades com os parafusos instalados.",
+        "Joint between the halves with screws installed."
+      ],
+      "41-03-amp-superseal-26-34-pin-split-backshell": [
+        "Las dos mitades separadas junto al ramal armado.",
+        "As duas metades separadas ao lado do chicote pronto.",
+        "Both halves laid out beside the wired plug."
+      ],
+      "41-04-amp-superseal-26-34-pin-split-backshell": [
+        "Recorrido de los cables dentro de la cubierta abierta.",
+        "Trajeto dos fios dentro da capa aberta.",
+        "Cable routing inside the open shell."
+      ],
+      "41-05-amp-superseal-26-34-pin-split-backshell": [
+        "Vista del conector y la salida del ramal con la cubierta cerrada.",
+        "Conector e saída do chicote com a capa fechada.",
+        "Connector and harness exit with the shell closed."
+      ],
+      "41-06-amp-superseal-26-34-pin-split-backshell": [
+        "Comparación de las siete orientaciones para cada tamaño de Superseal.",
+        "Comparação das sete orientações para cada tamanho de Superseal.",
+        "Seven cable exit options for each Superseal size."
+      ],
+      "41-07-amp-superseal-26-34-pin-split-backshell": [
+        "Salidas recta, a 45° y a 90° para el Superseal de 26 pines.",
+        "Saídas reta, a 45° e a 90° para o Superseal de 26 vias.",
+        "Straight, 45° and 90° exits for the 26-pin Superseal."
+      ],
+      "41-08-amp-superseal-26-34-pin-split-backshell": [
+        "Opciones de salida del ramal para el Superseal de 34 pines.",
+        "Opções de saída do chicote para o Superseal de 34 vias.",
+        "Cable exit options for the 34-pin Superseal."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4742224",
+      "listing": "https://cults3d.com/en/3d-model/tool/amp-superseal-1-0-26-34-pin-split-backshell-kit-straight-45-90-degree-connector",
+      "gallerySha256": [
+        "8dd041eec25ee5055f8156f98e96c3d53505cc23a6c6200c6a42365413d0c5a0",
+        "093da1d1188e1594cc7b7275697960ed0e3dc15edf089b88f62d1f471b0ecfe5",
+        "ba4d0a8ee72c82415d9df1ee2ed0f157b74bdae087ca139bdac8a56c764735b5",
+        "ff2620c83d38b306e11fa4c760a5be1af73afb65c5ed91d562b2ade7dec71ac9",
+        "5040db225bbdce3a9615ed5ad0b532df3e42a0952ddc412a1e71b1cd4a241bea",
+        "a0512c8418c2eb7f2d61b9263cb4722560e2853ce159973a8f201b022a926d6c",
+        "00ca72227a573d3c27e7acab0304066716c69254df8e71390f11e0fafc7f3b00",
+        "d796e3e338d19daf256dbb4f5354887c930fc9e87ee5824d6999cea6f2945c32"
+      ],
+      "originalSha256": [
+        "8b9f950ab65718b6d4ab09ab2ad7054a6b0a7820724b62090a6ccf69d26d97eb",
+        "209eb7c872ca20d691bf23b8be64e73b8c3a7ba2ecbcf48bbfac03059e438610",
+        "eb7114c77acaf01dcffa36ca1cecdd64124a2a5eed3da2b06c4182025eac4f19",
+        "a8623e4874f6117d80c90348be7ec19bb92998156523daa9f3ef02b1dbc502db",
+        "c56d6eceb654680ca3994c16bf2356352aba85bea17c0062d2633cdb8ee6b247",
+        "27947a02d31234ce0a87e60557243f6a5323baf0830b95c3d3ad7ac09099b28d",
+        "416b9188aadce546461d2ca016242a92ef62e8deba4f201c69dc9ac84ac52827",
+        "8e1527918392db0e65b5f154ff6dafbbab486d35f8ef06e0df4fcf0bf28b0d00"
+      ]
+    }
+  },
+  {
+    "files": 6,
+    "slug": "sicma24",
+    "paths": [
+      "cubreconector-sicma-delphi-de-24-pines-para-ecumaster-emu-black",
+      "capa-sicma-delphi-24-vias-para-ecumaster-emu-black",
+      "ecumaster-emu-black-sicma-delphi-24-pin-split-backshell"
+    ],
+    "title": [
+      "Cubreconector SICMA Delphi de 24 pines para ECUMaster EMU Black",
+      "Capa SICMA Delphi 24 vias para ECUMaster EMU Black",
+      "ECUMaster EMU Black SICMA Delphi 24 pin split backshell"
+    ],
+    "short": [
+      "Cubreconector SICMA Delphi de 24 pines para ECUMaster EMU Black",
+      "Capa SICMA Delphi 24 vias para ECUMaster EMU Black",
+      "ECUMaster EMU Black SICMA Delphi 24 pin split backshell"
+    ],
+    "seo": [
+      "Cubreconector SICMA Delphi de 24 pines para ECUMaster EMU Black · STL | JG3D Works",
+      "Capa SICMA Delphi 24 vias para ECUMaster EMU Black · STL | JG3D Works",
+      "ECUMaster EMU Black SICMA Delphi 24 pin split backshell · STL | JG3D Works"
+    ],
+    "category": [
+      "Cubreconectores",
+      "Capas de conector",
+      "Connector backshells"
+    ],
+    "tag": "SICMA / Delphi / FCI · 211PC249S0033",
+    "description": [
+      "Cubierta partida para el conector SICMA de 24 pines de la EMU Black. Dos precintos sujetan las mitades sin sacar los terminales del ramal.",
+      "Capa bipartida para o conector SICMA de 24 vias da EMU Black. Duas abraçadeiras unem as metades sem retirar os terminais do chicote.",
+      "Split cover for the EMU Black 24-pin SICMA connector. Two cable ties hold the halves together without depinning the harness."
+    ],
+    "specs": [
+      [
+        "SICMA / Delphi / FCI",
+        "211PC249S0033"
+      ],
+      [
+        "ECU",
+        "ECUMaster EMU Black"
+      ]
+    ],
+    "contents": [
+      "6 STL. Dos mitades para cada salida de cable, recta, 45° a la izquierda o 45° a la derecha.",
+      "6 STL. Duas metades para cada saída de cabo, reta, 45° à esquerda ou 45° à direita.",
+      "6 STL files include a pair of halves for each cable exit, straight, 45° left or 45° right."
+    ],
+    "assembly": [
+      "Comprobá la referencia 211PC249S0033. Colocá las mitades alrededor del conector y pasá un precinto por la ranura delantera y otro por la trasera. Los precintos se compran aparte.",
+      "Confira o código 211PC249S0033. Posicione as metades no conector e passe uma abraçadeira pela ranhura dianteira e outra pela traseira. Abraçadeiras não inclusas.",
+      "Check for part number 211PC249S0033. Fit the halves around the connector and secure one cable tie in the front slot and another in the rear slot. Ties are not included."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Imprimí en vertical con soportes y 40–60 % de relleno. Evitá el PLA en el vano motor o en zonas de alta temperatura.",
+      "PETG, ABS ou ASA. Imprima na vertical com suportes e 40–60% de preenchimento. Evite PLA no cofre do motor ou em áreas quentes.",
+      "PETG, ABS or ASA. Print vertically with supports and 40–60% infill. Avoid PLA in the engine bay or other hot areas."
+    ],
+    "related": [
+      "amp-kit",
+      "mx120"
+    ],
+    "fitting": false,
+    "keywords": "ramal chicote 24 pin fci capa precintos zip ties",
+    "batch": 5,
+    "price": 24,
+    "catalog": "sicma-delphi-24-pin-split-backshell-kit-ecumaster-emu-black-straight-45-degree",
+    "images": {
+      "42-01-sicma-delphi-24-pin-emu-black": [
+        "Mitad impresa con el canal de salida de los cables a la vista.",
+        "Metade impressa com o canal de saída dos fios à vista.",
+        "Printed half showing the cable channel."
+      ],
+      "42-03-sicma-delphi-24-pin-emu-black": [
+        "Conector de 24 pines y las tres orientaciones disponibles.",
+        "Conector de 24 vias e as três orientações disponíveis.",
+        "24-pin connector and the three cable exit options."
+      ],
+      "42-04-sicma-delphi-24-pin-emu-black": [
+        "Perfil de la cubierta con la salida inclinada a 45°.",
+        "Perfil da capa com a saída inclinada a 45°.",
+        "Side profile of the shell with a 45° outlet."
+      ],
+      "42-05-sicma-delphi-24-pin-emu-black": [
+        "Vista desde la boca de salida del ramal.",
+        "Vista pela abertura de saída do chicote.",
+        "View into the harness outlet."
+      ],
+      "42-06-sicma-delphi-24-pin-emu-black": [
+        "Frente del conector SICMA con la cubierta trasera montada.",
+        "Frente do conector SICMA com a capa traseira instalada.",
+        "Front of the SICMA plug with the backshell installed."
+      ],
+      "42-07-sicma-delphi-24-pin-emu-black": [
+        "Perfil opuesto de la salida angulada y ranura de fijación.",
+        "Perfil oposto da saída inclinada e ranhura de fixação.",
+        "Opposite side of the angled exit and tie slot."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4726666",
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/sicma-delphi-24-pin-split-backshell-kit-ecumaster-emu-black-straight-45-degree",
+      "gallerySha256": [
+        "8728c07cf4137dc436647ef09535b23d25a1a32be07eaf38e3a44eb11884cc9b",
+        "e2c5596164a1847925d77b55b2d03c90322b64f49836f125ecd7685072766e45",
+        "e781509dcc2f820bf6e175e65910c56eeb1bcb8d3b1a00da82dfc9d93ab2d00d",
+        "3c0b3f69e533a83e8960dc9d7ad437f051234612855498462f96c46d6613184d",
+        "22bbbde7594966966ebde58c7544a1f0e683cd784f352738084ac44ee6ed8484",
+        "a55af44aed53f504af8925efe5c52f3f41530adc2017155358a86641b7260c46"
+      ],
+      "originalSha256": [
+        "38c60e47abfb25acae0c6623cb2b77eb9252e8b1126becef4e2b06e69bb5723c",
+        "9fd54a17e5c78ca3b1936fc450c7cce4ffacd082a22812b7a2023a2c5dc24882",
+        "56d182c30414831f094a15e996751f2bb432daf5a578492597da8f39fb55a71f",
+        "5150bc44456a3d34972962a87cd99b716b77d960e3b979b33d1c6dae98797302",
+        "83a9eae3572dc68a3cd9812baec6829e09272c81625acbeafa9349854d1b5ba4",
+        "ce25b125dc4e70c8597d9902b0c9b83c49bcbd09a3a0b6442b5afd810b142f5e"
+      ]
+    }
+  },
+  {
+    "files": 14,
+    "slug": "mx120",
+    "paths": [
+      "cubreconector-molex-mx120g-para-fueltech-nano-pro-y-wb-o2",
+      "capa-molex-mx120g-para-fueltech-nano-pro-e-wb-o2",
+      "molex-mx120g-backshell-for-fueltech-nano-pro-and-wb-o2"
+    ],
+    "title": [
+      "Cubreconector Molex MX120G para FuelTech Nano Pro y WB-O2",
+      "Capa Molex MX120G para FuelTech Nano Pro e WB-O2",
+      "Molex MX120G backshell for FuelTech Nano Pro and WB-O2"
+    ],
+    "short": [
+      "Cubreconector Molex MX120G para FuelTech Nano Pro y WB-O2",
+      "Capa Molex MX120G para FuelTech Nano Pro e WB-O2",
+      "Molex MX120G backshell for FuelTech Nano Pro and WB-O2"
+    ],
+    "seo": [
+      "Cubreconector Molex MX120G para FuelTech Nano Pro y WB-O2 · STL | JG3D Works",
+      "Capa Molex MX120G para FuelTech Nano Pro e WB-O2 · STL | JG3D Works",
+      "Molex MX120G backshell for FuelTech Nano Pro and WB-O2 · STL | JG3D Works"
+    ],
+    "category": [
+      "Cubreconectores",
+      "Capas de conector",
+      "Connector backshells"
+    ],
+    "tag": "Molex MX120G · Nano Pro / Nano WB-O2",
+    "description": [
+      "La cubierta trasera del Molex MX120G permite orientar la salida de los cables de la wideband sin desarmar el ramal. Se instala en dos partes con dos tornillos.",
+      "A capa traseira do Molex MX120G permite direcionar os fios da wideband sem desmontar o chicote. As duas metades são unidas com dois parafusos.",
+      "Route the wideband wires in seven directions with this split Molex MX120G backshell. Two screws join the halves around an assembled harness."
+    ],
+    "specs": [
+      [
+        "FuelTech",
+        "Nano Pro / Nano WB-O2"
+      ],
+      [
+        "Molex",
+        "MX120G"
+      ]
+    ],
+    "contents": [
+      "14 STL, dos por orientación. Recta, 45° a izquierda y derecha, y 90° hacia arriba, abajo, izquierda y derecha.",
+      "14 STL, dois por orientação. Reta, 45° à esquerda e à direita e 90° para cima, baixo, esquerda e direita.",
+      "14 STL files, two per direction. Straight, 45° left and right, and 90° up, down, left and right."
+    ],
+    "assembly": [
+      "Verificá que tu wideband use el MX120G. Imprimí las dos partes de la misma orientación y cerralas con dos tornillos M3 de 7 u 8 mm alrededor del conector.",
+      "Confirme que a wideband usa o MX120G. Imprima as duas peças da mesma orientação e feche a capa ao redor do conector com dois parafusos M3 de 7 ou 8 mm.",
+      "Confirm the display uses an MX120G. Print both parts of the chosen exit and fasten them around the connector with two M3 screws, 7 or 8 mm long."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Imprimí con soportes y 40–60 % de relleno. Evitá el PLA en el vano motor o en zonas de alta temperatura.",
+      "PETG, ABS ou ASA. Imprima com suportes e 40–60% de preenchimento. Evite PLA no cofre do motor ou em áreas quentes.",
+      "PETG, ABS or ASA. Print with supports and 40–60% infill. Avoid PLA in the engine bay or other hot areas."
+    ],
+    "related": [
+      "amp-kit",
+      "nano-articulado"
+    ],
+    "fitting": false,
+    "keywords": "ramal chicote wideband 45 90 bipartido split capa",
+    "batch": 5,
+    "price": 20,
+    "catalog": "molex-mx120g-backshell-connector-cover-fueltech-nano-pro-wb-o2",
+    "images": {
+      "43-01-molex-mx120g-fueltech-nano": [
+        "Cubierta impresa en blanco instalada en el conector Molex.",
+        "Capa impressa em branco montada no conector Molex.",
+        "White printed cover fitted to the Molex connector."
+      ],
+      "43-02-molex-mx120g-fueltech-nano": [
+        "Las siete orientaciones del MX120G alrededor del conector.",
+        "As sete orientações do MX120G ao redor do conector.",
+        "Seven MX120G cable exit options shown with the plug."
+      ],
+      "43-03-molex-mx120g-fueltech-nano": [
+        "Vista superior del conjunto y unión de las mitades.",
+        "Vista superior do conjunto e união das metades.",
+        "Top view of the assembly and the seam between the halves."
+      ],
+      "43-04-molex-mx120g-fueltech-nano": [
+        "Vista desde la salida circular del cableado.",
+        "Vista pela saída circular dos fios.",
+        "View from the round cable outlet."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4715957",
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/molex-mx120g-backshell-connector-cover-fueltech-nano-pro-wb-o2",
+      "gallerySha256": [
+        "dba018ca2c0c8e26c4da1a7f024055380f498cfc9c607601716f4acae1f2d892",
+        "b35a17b4298582a08fb32cc265ab6e74248aca12fcaafc75def1611fdf3c981e",
+        "8db73151da77585048208f8d03087b521bf2162a45369c8090a52b4ac3e5f523",
+        "4e11b7dccfaad298c32538c334d3903882cdee9e3304731e6220154c829426e3"
+      ],
+      "originalSha256": [
+        "97aba19d74aecc8d520d4aa1822c918f2721e452dd9767260a651e98a7d342bd",
+        "f045a448ae1627010063df4451ce736a330ae3f41b56941bc20bf4950fe1974f",
+        "0235bbf3292c6e4629a084d84bcfaa890b339b1593adcf9b21af2fed5d17cfb9",
+        "bfbceb14bdfebb37ebdad23e370ab5fd60dfd2fccc322f0e55ec137dbbeab4b0"
+      ]
+    }
+  },
+  {
+    "files": 1,
+    "slug": "g1-dual-old",
+    "paths": [
+      "consola-gol-g1-para-2-manometros-de-52-mm-y-fueltech-nano-wb-o2-clasica",
+      "console-gol-quadrado-para-2-manometros-de-52-mm-e-fueltech-nano-wb-o2-antiga",
+      "vw-gol-g1-dual-52-mm-gauge-panel-with-original-fueltech-wb-o2-nano"
+    ],
+    "title": [
+      "Consola Gol G1 para 2 manómetros de 52 mm y FuelTech Nano WB-O2 clásica",
+      "Console Gol Quadrado para 2 manômetros de 52 mm e FuelTech Nano WB-O2 antiga",
+      "VW Gol G1 dual 52 mm gauge panel with original FuelTech WB-O2 Nano"
+    ],
+    "short": [
+      "Consola Gol G1 para 2 manómetros de 52 mm y FuelTech Nano WB-O2 clásica",
+      "Console Gol Quadrado para 2 manômetros de 52 mm e FuelTech Nano WB-O2 antiga",
+      "VW Gol G1 dual 52 mm gauge panel with original FuelTech WB-O2 Nano"
+    ],
+    "seo": [
+      "Consola Gol G1 para 2 manómetros de 52 mm y FuelTech Nano WB-O2 clásica · STL | JG3D Works",
+      "Console Gol Quadrado para 2 manômetros de 52 mm e FuelTech Nano WB-O2 antiga · STL | JG3D Works",
+      "VW Gol G1 dual 52 mm gauge panel with original FuelTech WB-O2 Nano · STL | JG3D Works"
+    ],
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "tag": "VW G1 · 1988–1995 · Nano WB-O2",
+    "description": [
+      "La placa ubica la FuelTech Nano WB-O2 clásica entre dos manómetros de 52 mm en la consola del Gol, Parati, Voyage y Saveiro G1 de 1988 a 1995.",
+      "A placa posiciona a FuelTech Nano WB-O2 antiga entre dois manômetros de 52 mm no console do Gol, Parati, Voyage e Saveiro G1 de 1988 a 1995.",
+      "This panel centers the original FuelTech WB-O2 Nano between two 52 mm gauges in the 1988–1995 VW Gol, Parati, Voyage and Saveiro G1 console."
+    ],
+    "specs": [
+      [
+        "VW G1",
+        "Gol / Parati / Voyage / Saveiro"
+      ],
+      [
+        [
+          "Instrumentos",
+          "Instrumentos",
+          "Gauges"
+        ],
+        "2 × Ø 52 mm"
+      ],
+      [
+        "Wideband",
+        [
+          "Nano WB-O2 clásica",
+          "Nano WB-O2 antiga",
+          "Original WB-O2 Nano"
+        ]
+      ]
+    ],
+    "contents": [
+      "1 STL de la placa con dos aberturas circulares y el alojamiento central de la Nano WB-O2.",
+      "1 STL da placa com dois furos circulares e o encaixe central da Nano WB-O2.",
+      "1 STL file for the insert with two round gauge openings and a center WB-O2 Nano recess."
+    ],
+    "assembly": [
+      "La placa admite únicamente la Nano WB-O2 de primera generación. La Nano Pro y la Nano V2 requieren otra placa.",
+      "A placa aceita apenas a Nano WB-O2 de primeira geração. A Nano Pro e a Nano V2 exigem outra placa.",
+      "This insert fits only the original WB-O2 Nano. The Nano Pro and Nano V2 require a different insert."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 40–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "gol-g1-52-nano",
+      "g1-console-old"
+    ],
+    "fitting": true,
+    "keywords": "parati voyage saveiro 52mm wb02 vieja antiga clasica",
+    "batch": 5,
+    "price": 13,
+    "catalog": "suporte-2-manometros-52mm-wideband-nano-fueltech-console-gol-g1-quadrado",
+    "images": {
+      "44-01-gol-g1-52mm-nano-wbo2": [
+        "Dos manómetros y una Nano instalados debajo del estéreo.",
+        "Dois manômetros e uma Nano instalados abaixo do rádio.",
+        "Two gauges and a Nano fitted below the stereo."
+      ],
+      "44-02-gol-g1-52mm-nano-wbo2": [
+        "Placa verde con los dos manómetros y el centro libre.",
+        "Placa verde com os dois manômetros e o centro livre.",
+        "Green insert with both gauges fitted and the center open."
+      ],
+      "44-03-gol-g1-52mm-nano-wbo2": [
+        "Placa impresa con los tres alojamientos vacíos.",
+        "Placa impressa com os três encaixes vazios.",
+        "Printed insert with all three openings empty."
+      ],
+      "44-04-gol-g1-52mm-nano-wbo2": [
+        "La Nano entre los dos instrumentos de 52 mm.",
+        "A Nano entre os dois instrumentos de 52 mm.",
+        "Nano between the two 52 mm gauges."
+      ],
+      "44-05-gol-g1-52mm-nano-wbo2": [
+        "Vista en ángulo del hueco central con los manómetros colocados.",
+        "Vista em ângulo da abertura central com os manômetros instalados.",
+        "Angled view of the center opening with both gauges fitted."
+      ],
+      "44-06-gol-g1-52mm-nano-wbo2": [
+        "Parte trasera con las dos aberturas circulares y el rebaje central.",
+        "Parte traseira com os dois furos circulares e o rebaixo central.",
+        "Rear view of both gauge openings and the center recess."
+      ],
+      "44-07-gol-g1-52mm-nano-wbo2": [
+        "Vista frontal con la Nano y los dos espacios para manómetros.",
+        "Vista frontal com a Nano e os dois espaços para manômetros.",
+        "Front view of the Nano and both empty gauge openings."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4697614",
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/suporte-2-manometros-52mm-wideband-nano-fueltech-console-gol-g1-quadrado",
+      "gallerySha256": [
+        "253004c9b0aba209e7305121e287770ac7a0413a8e32b8f7e44f97dd1fb8aa43",
+        "213a8e44965670b7b89ac6d14bcd69a70b19f4ca089961d522495a0194c67c8e",
+        "7a89b9341e07b58745b67f7508f9b49412dc2028ae0d4262e7b897beac80aaf7",
+        "16c1b99ffad4c606fca952e258aee8e17fb8a6c5cc65f748d137e361759ed495",
+        "f99531ea06863f95ffaa6c1d2aad05e8ccf774fbdaef0250afae7ec5479f0227",
+        "23b30f26a5fafafd3bcd824a0db855c5513d24e8f2201a864b63faf667730add",
+        "f42004c2bdd0c9716b8f6cb397ad8c2317ecbb8ed41f13da8d96f45f40291833"
+      ],
+      "originalSha256": [
+        "b25d85f9a4b7cf0fb4a1d61adc6f6006a72ec572fabee9301413a3a9c293587d",
+        "b9eb2780e8025b3d63c23804c64c33e510b2dab4d0c7b3ddca29b76bf2fe41b4",
+        "a134cfd5d471c44c83c26ab1bb23a9fffce755442293358f24a5d4a8c4f4bb7c",
+        "5cd2ef1bc6461b372ae32eddde1197b02206b1cea8ee1741bc1c9685d0804131",
+        "f9d22b1b1cc688065a0ee278094fd90fdce34c17b4bde110010b20aa94b66beb",
+        "955a8c305818f621673c1b6796a2e8546bb96cfca23d8053f8f7d0be237fb74d",
+        "c13f359a3501ffeda1fae4aa488fbd2f7fff18fd0bb602c84c8f47e26855e96e"
+      ]
+    }
+  },
+  {
+    "files": 3,
+    "slug": "g3-450",
+    "paths": [
+      "soporte-de-consola-gol-g3-para-fueltech-ft450-y-ft550",
+      "suporte-de-console-gol-g3-para-fueltech-ft450-e-ft550",
+      "vw-gol-g3-fueltech-ft450-and-ft550-center-console-mount"
+    ],
+    "title": [
+      "Soporte de consola Gol G3 para FuelTech FT450 y FT550",
+      "Suporte de console Gol G3 para FuelTech FT450 e FT550",
+      "VW Gol G3 FuelTech FT450 and FT550 center console mount"
+    ],
+    "short": [
+      "Soporte de consola Gol G3 para FuelTech FT450 y FT550",
+      "Suporte de console Gol G3 para FuelTech FT450 e FT550",
+      "VW Gol G3 FuelTech FT450 and FT550 center console mount"
+    ],
+    "seo": [
+      "Soporte de consola Gol G3 para FuelTech FT450 y FT550 · STL | JG3D Works",
+      "Suporte de console Gol G3 para FuelTech FT450 e FT550 · STL | JG3D Works",
+      "VW Gol G3 FuelTech FT450 and FT550 center console mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "tag": "Gol G3 · FT450 / FT550",
+    "description": [
+      "La moldura encastra en la consola central del Gol G3 frente a la palanca de cambios. Permite instalar la FT450 o FT550 sin perforar la consola original.",
+      "A moldura encaixa no console central do Gol G3 à frente da alavanca de câmbio. Instale a FT450 ou FT550 sem furar o console original.",
+      "This insert fits into the Gol G3 center console ahead of the shifter. Mount a FuelTech FT450 or FT550 without drilling the original console."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G3"
+      ],
+      [
+        "ECU",
+        "FuelTech FT450 / FT550"
+      ]
+    ],
+    "contents": [
+      "3 STL. Soporte entero y partes 1 y 2 de la versión dividida. Imprimí el entero o las dos partes para reducir soportes y mejorar la terminación.",
+      "3 STL. Suporte inteiro e partes 1 e 2 da versão dividida. Imprima a peça inteira ou as duas partes para reduzir suportes e melhorar o acabamento.",
+      "3 STL files include the complete mount and both halves of the split version. Print either the complete part or the two halves to reduce supports and improve the finish."
+    ],
+    "assembly": [
+      "Si imprimís las dos partes, encastralas y pegalas con cianoacrilato. El conjunto entra a presión en la consola. Podés reforzar el encastre con cinta doble faz.",
+      "Se imprimir em duas partes, encaixe e cole com cianoacrilato. A montagem no console é por encaixe. Para reforçar a fixação, use fita dupla face.",
+      "For the split version, fit the two parts together and bond with cyanoacrylate. Press the assembly into the console. Double-sided tape is optional for extra retention."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 50 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 50 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 50–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "g3-clip",
+      "gol-g3-ft470"
+    ],
+    "fitting": false,
+    "keywords": "console central encaixe cinta doble faz",
+    "batch": 5,
+    "price": 15,
+    "catalog": "fueltech-ft450-ft550-center-console-mount-vw-gol-g3",
+    "images": {
+      "45-01-gol-g3-fueltech-ft450-ft550": [
+        "FuelTech instalada frente a la palanca de cambios del Gol G3.",
+        "FuelTech instalada à frente da alavanca de câmbio do Gol G3.",
+        "FuelTech fitted ahead of the Gol G3 gear lever."
+      ],
+      "45-02-gol-g3-fueltech-ft450-ft550": [
+        "Vista en ángulo de la pantalla en la consola.",
+        "Vista em ângulo da tela no console.",
+        "Angled view of the display in the console."
+      ],
+      "45-03-gol-g3-fueltech-ft450-ft550": [
+        "Las flechas distinguen la base principal del soporte FT450/550.",
+        "As setas identificam a base principal e o suporte FT450/550.",
+        "Arrows identify the main base and the FT450/550 bracket."
+      ],
+      "45-04-gol-g3-fueltech-ft450-ft550": [
+        "Posición frontal de la pantalla en la moldura.",
+        "Posição frontal da tela na moldura.",
+        "Front view of the display in the trim panel."
+      ],
+      "45-05-gol-g3-fueltech-ft450-ft550": [
+        "Ubicación del encastre en la consola original, sin la ECU.",
+        "Posição do encaixe no console original sem a ECU.",
+        "Mount location in the original console without the ECU."
+      ],
+      "45-06-gol-g3-fueltech-ft450-ft550": [
+        "Marco sin pantalla con el rebaje para la FuelTech.",
+        "Moldura sem tela com o rebaixo da FuelTech.",
+        "Empty frame showing the recess for the FuelTech."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4648274",
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/fueltech-ft450-ft550-center-console-mount-vw-gol-g3",
+      "gallerySha256": [
+        "ed2af12c2d5769bedca510c96b980af252e2824274c7c55a2833aecdf8684316",
+        "53556013078a889abb965d48ec887d78b990fb236fe304d17bc89126783a0842",
+        "dc45cd799f52b7a4b49b0fadfd9c808b3c68751ad7657f651b7fdb406854f57f",
+        "3d8fa28a0760970b2ee8a8f534a77848c4fa6579a35a6be506f6bb58ec90d244",
+        "7c1318d2c13ec346fa4e083ce87994fe23fa8ef3d7432424ace06f4345200d26",
+        "52aee4035dcec93379277878f71c8d95e9774c51a9e067d56084d87d3e60b5fa"
+      ],
+      "originalSha256": [
+        "b1edb9e1efa462a95207e73832ddc02b4f4c9e364fcdd60560bb2af7bcdf3f15",
+        "39b33c8691d465cc3be1502e17ad4edb9a186dd96d93dddfaccd442e6879d125",
+        "00a8cb335a10c6b889e6a696e7c98aad76f8fe11aefb06dbb19f189a8904473e",
+        "d4f2b74fb707cffb81c09ef1421d5453ef76d404d55b3a895165d50cab4ec996",
+        "9f27ee2296803592977faf1236a5f988a8e8975aa49ac09842d1e791568e80eb",
+        "c7eb7fec8d5b6f5f6477ec25e27246235ec90defc146ea8bda354fc7b6adeff7"
+      ]
+    }
+  },
+  {
+    "files": 5,
+    "slug": "chev91-ft",
+    "paths": [
+      "panel-chevette-1991-1994-para-fueltech-ft450-ft550-y-nano-pro-o-v2",
+      "painel-chevette-1991-1994-fueltech-ft450-ft550-e-nano-pro-ou-v2",
+      "chevette-1991-1994-fueltech-ft450-ft550-and-nano-pro-v2-dash-panel"
+    ],
+    "title": [
+      "Panel Chevette 1991–1994 para FuelTech FT450 FT550 y Nano Pro o V2",
+      "Painel Chevette 1991–1994 FuelTech FT450 FT550 e Nano Pro ou V2",
+      "Chevette 1991–1994 FuelTech FT450 FT550 and Nano Pro V2 dash panel"
+    ],
+    "short": [
+      "Panel Chevette 1991–1994 para FuelTech FT450 FT550 y Nano Pro o V2",
+      "Painel Chevette 1991–1994 FuelTech FT450 FT550 e Nano Pro ou V2",
+      "Chevette 1991–1994 FuelTech FT450 FT550 and Nano Pro V2 dash panel"
+    ],
+    "seo": [
+      "Panel Chevette 1991–1994 para FuelTech FT450 FT550 y Nano Pro o V2 · STL | JG3D Works",
+      "Painel Chevette 1991–1994 FuelTech FT450 FT550 e Nano Pro ou V2 · STL | JG3D Works",
+      "Chevette 1991–1994 FuelTech FT450 FT550 and Nano Pro V2 dash panel · STL | JG3D Works"
+    ],
+    "category": [
+      "Panel de instrumentos",
+      "Painel de instrumentos",
+      "Instrument panel"
+    ],
+    "tag": "Chevette 1991–1994 · FT450 / FT550",
+    "description": [
+      "Panel de instrumentos del Chevette 1991–1994 para FT450 o FT550 con la Nano Pro o Nano V2 a la derecha. Los soportes de los dos equipos se imprimen por separado.",
+      "Painel do Chevette 1991–1994 para FT450 ou FT550 com a Nano Pro ou Nano V2 à direita. Os suportes dos dois módulos são impressos separadamente.",
+      "This 1991–1994 Chevette panel places a Nano Pro or Nano V2 to the right of an FT450 or FT550. Each display has a separate printable bracket."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Chevrolet Chevette 1991–1994"
+      ],
+      [
+        "ECU",
+        "FuelTech FT450 / FT550"
+      ],
+      [
+        "Wideband",
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ]
+    ],
+    "contents": [
+      "5 STL. Frente completo, dos mitades alternativas, soporte para FT450/FT550 y soporte para Nano Pro/Nano V2.",
+      "5 STL. Frente inteira, duas metades alternativas, suporte para FT450/FT550 e suporte para Nano Pro/Nano V2.",
+      "5 STL files include the whole panel, two alternative halves, an FT450/FT550 bracket and a Nano Pro/Nano V2 bracket."
+    ],
+    "assembly": [
+      "Con unos 330 mm de largo útil de cama podés imprimir el frente entero. En una cama más chica imprimí y uní las dos mitades. Encastrá los soportes y pegá las uniones con cianoacrilato.",
+      "Com cerca de 330 mm úteis de mesa, imprima a frente inteira. Em uma mesa menor, imprima e una as duas metades. Encaixe os suportes e cole as uniões com cianoacrilato.",
+      "Print the whole panel on a bed with about 330 mm of usable length. On a smaller bed, print and join both halves. Fit the brackets and bond the joints with cyanoacrylate."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 50 al 70 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 50 a 70%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 50–70% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "chev-ft-pro",
+      "chevette-injepro-wb"
+    ],
+    "fitting": false,
+    "keywords": "chevrolet painel tablero wideband",
+    "batch": 5,
+    "price": 40,
+    "catalog": "painel-fueltech-chevette-ft450-ft550-wideband-nano-pro-chevette-1991-1994",
+    "images": {
+      "46-01-chevette-1991-1994-ft450-ft550-nano-pro": [
+        "Panel instalado en el tablero del Chevette, visto de frente.",
+        "Painel instalado no Chevette, visto de frente.",
+        "Front view of the panel in the Chevette dashboard."
+      ],
+      "46-02-chevette-1991-1994-ft450-ft550-nano-pro": [
+        "Vista en ángulo de la FuelTech junto al volante.",
+        "Vista em ângulo da FuelTech ao lado do volante.",
+        "Angled view of the FuelTech beside the steering wheel."
+      ],
+      "46-03-chevette-1991-1994-ft450-ft550-nano-pro": [
+        "Posición del instrumental desde el asiento del conductor.",
+        "Posição dos instrumentos vista do banco do motorista.",
+        "Instrument position from the driver’s seat."
+      ],
+      "46-06-chevette-1991-1994-ft450-ft550-nano-pro": [
+        "Parte 1, panel. Parte 2, soporte FT450/550. Parte 3, soporte de la Nano.",
+        "Parte 1, painel. Parte 2, suporte FT450/550. Parte 3, suporte da Nano.",
+        "Part 1 is the panel, part 2 the FT450/550 bracket and part 3 the Nano bracket."
+      ],
+      "46-07-chevette-1991-1994-ft450-ft550-nano-pro": [
+        "Detalle de la textura junto al alojamiento de la pantalla.",
+        "Detalhe da textura junto ao encaixe da tela.",
+        "Surface texture next to the display recess."
+      ],
+      "46-08-chevette-1991-1994-ft450-ft550-nano-pro": [
+        "Panel con la FuelTech instalada y el espacio de la Nano libre.",
+        "Painel com a FuelTech instalada e o espaço da Nano livre.",
+        "Panel with the ECU in place and Nano opening empty."
+      ],
+      "46-09-chevette-1991-1994-ft450-ft550-nano-pro": [
+        "Conjunto con la FuelTech y la Nano Pro a la derecha.",
+        "Conjunto com a FuelTech e a Nano Pro à direita.",
+        "Assembled panel with the Nano Pro to the right of the ECU."
+      ],
+      "46-10-chevette-1991-1994-ft450-ft550-nano-pro": [
+        "Aberturas del panel sin los equipos instalados.",
+        "Aberturas do painel sem os equipamentos instalados.",
+        "Panel openings with both displays removed."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4642239",
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/painel-fueltech-chevette-ft450-ft550-wideband-nano-pro-chevette-1991-1994",
+      "gallerySha256": [
+        "646a5b134ec63a8e1ca8cfbfeb04c6192b5d54e33028708d6dd6492ff4f51b64",
+        "141a65d7d362db74d01ad9c7b40106ecb38a6d55f51c5df5b92bf43f59a07d30",
+        "6b4734cfc834b5b9fd76f7952e1e4c16725fdfd5bf4ddce089d51f82accc25e4",
+        "7f939f3f730b3bcfeacf8946dcdeae135ce5e4209b15c5fb524c7612f183867b",
+        "b2206aa4ddc97ffe848dcf8d399b5cb2b8aaf739710c8231af6a3ca4716b7bd7",
+        "64ca1ca7eed684ba5bcdd4a72979de0155d0abcaad3a028dd26a5380ca33f375",
+        "1e2e722c436d9e422ad62392f79f639fd326e578dd31eab9264fca28d9d8b124",
+        "abafb9eebbb92aa278bf8282aa665df2c9370b12f2ff3d322df15bde5816d357"
+      ],
+      "originalSha256": [
+        "6d5dd166eaff43f6e5aeb487626efd65f348c0bf14a433b926a6e39f29de0b3a",
+        "e82152cf5982e3350302a9be46d0bbcf90fdad8d15aad8f286ea8c10b3b33bb5",
+        "48d88f3508e6d11c2e9e764c5742163073e1a4477d793e900bbb0f6fa219aa0f",
+        "5d5186da76ebe5e79e08541d37b708364d371694168d94a5491a56aa821c1822",
+        "62e93e625a27666d65eb2eb58d5da17b7871424c50784b95edd91555941d895d",
+        "8250c42de521e62392ebc44af961dc3a62a0156b14b4eb5656bdcef862f0cfb7",
+        "8ae2c83e19802968c2405e19cf7acdcfe821c45f89365329984230efff4a3cf6",
+        "638c0d92e2510787d2e068e3a25b4db3e3558a3b3293344dac2ae9c0d0dd4b1c"
+      ]
+    }
+  },
+  {
+    "files": 5,
+    "slug": "ft-switch",
+    "paths": [
+      "soporte-fueltech-switch-panel-de-8-botones-y-parada-de-emergencia",
+      "suporte-fueltech-switch-panel-8-botoes-e-parada-de-emergencia",
+      "fueltech-8-button-racing-switch-panel-and-emergency-stop-mount"
+    ],
+    "title": [
+      "Soporte FuelTech Switch Panel de 8 botones y parada de emergencia",
+      "Suporte FuelTech Switch Panel 8 botões e parada de emergência",
+      "FuelTech 8-button racing switch panel and emergency stop mount"
+    ],
+    "short": [
+      "Soporte FuelTech Switch Panel de 8 botones y parada de emergencia",
+      "Suporte FuelTech Switch Panel 8 botões e parada de emergência",
+      "FuelTech 8-button racing switch panel and emergency stop mount"
+    ],
+    "seo": [
+      "Soporte FuelTech Switch Panel de 8 botones y parada de emergencia · STL | JG3D Works",
+      "Suporte FuelTech Switch Panel 8 botões e parada de emergência · STL | JG3D Works",
+      "FuelTech 8-button racing switch panel and emergency stop mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Soporte articulado",
+      "Suporte articulado",
+      "Articulated mount"
+    ],
+    "tag": "FuelTech 5022100302 · Ø 22 mm",
+    "description": [
+      "El soporte articula la botonera FuelTech de ocho botones retroiluminados y deja un alojamiento de 22 mm para el pulsador de emergencia. Elegí brazo corto o largo.",
+      "O suporte articula a botoeira FuelTech de oito botões iluminados e inclui um furo de 22 mm para a parada de emergência. Escolha o braço curto ou longo.",
+      "Position the backlit FuelTech eight-button switch panel on a short or long articulated arm. The frame has a 22 mm hole for an emergency stop button."
+    ],
+    "specs": [
+      [
+        "FuelTech",
+        "8 Gang Racing Switch Panel"
+      ],
+      [
+        [
+          "Referencia",
+          "Referência",
+          "Part number"
+        ],
+        "5022100302"
+      ],
+      [
+        [
+          "Emergencia",
+          "Emergência",
+          "Emergency stop"
+        ],
+        "Ø 22 mm"
+      ]
+    ],
+    "contents": [
+      "5 STL. Panel principal, soporte en L, brazo superior y dos versiones del primer brazo, corta y larga.",
+      "5 STL. Painel principal, suporte em L, braço superior e duas versões do primeiro braço, curta e longa.",
+      "5 STL files include the main panel, L-bracket, upper arm and short and long versions of the first arm."
+    ],
+    "assembly": [
+      "Elegí uno de los dos largos según el alcance que necesitás. El orificio lateral de 22 mm está destinado al pulsador de emergencia.",
+      "Escolha o comprimento do braço conforme o alcance desejado. O furo lateral de 22 mm é para o botão de emergência.",
+      "Choose the first arm length to suit the reach you need. The 22 mm side opening takes the emergency stop button."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Imprimí con soportes y 50–70 % de relleno. Evitá el PLA por el calor y las vibraciones.",
+      "PETG, ABS ou ASA. Imprima com suportes e 50–70% de preenchimento. Evite PLA devido ao calor e às vibrações.",
+      "PETG, ABS or ASA. Print with supports and 50–70% infill. Avoid PLA due to heat and vibration."
+    ],
+    "related": [
+      "ft600-universal",
+      "ft470-17"
+    ],
+    "fitting": false,
+    "keywords": "botonera botoeira 8 gang racing led 22mm",
+    "batch": 5,
+    "price": 10,
+    "catalog": "articulated-mount-for-fueltech-8-button-racing-switch-panel-emergency-stop-but",
+    "images": {
+      "47-01-fueltech-switch-panel-8-button": [
+        "Botonera de ocho teclas y orificio lateral para el pulsador.",
+        "Botoeira de oito teclas e furo lateral para o botão.",
+        "Eight-button panel and side opening for the stop button."
+      ],
+      "47-02-fueltech-switch-panel-8-button": [
+        "Vista en ángulo del brazo articulado detrás de la botonera.",
+        "Vista em ângulo do braço articulado atrás da botoeira.",
+        "Angled view of the arm behind the switch panel."
+      ],
+      "47-03-fueltech-switch-panel-8-button": [
+        "Marco vacío con el orificio de emergencia de 22 mm.",
+        "Moldura vazia com o furo de emergência de 22 mm.",
+        "Empty frame with the 22 mm stop button hole."
+      ],
+      "47-04-fueltech-switch-panel-8-button": [
+        "Vista trasera del brazo y del soporte en L.",
+        "Vista traseira do braço e do suporte em L.",
+        "Rear view of the arm and L-bracket."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4638438",
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/articulated-mount-for-fueltech-8-button-racing-switch-panel-emergency-stop-but",
+      "gallerySha256": [
+        "470cce85bcb936573c09d8b04b6cd3aa4906d867ccc30618c2663a97b19ce1f1",
+        "7795c4e5c89c33053e8ab88deb9a98a38c8a9be597dc97d44512ec6ce94ea3a8",
+        "b6753fe11f20d61c3d361ac5a62d9b9495970d90b2fe148be11291069cd8c963",
+        "ac7dbfdab7bb99e6fbf4679dc79dfb9eaa13178b9ec0f700d753a5d481c29bc9"
+      ],
+      "originalSha256": [
+        "075e8807371462edde317b3c215ecbc48beaf08005c2309cdb211638aa4ecce5",
+        "96c9019e33e008fb73e267d2bdbe01aab07c1b7a39e64dee043d38fdaa537b7e",
+        "5e344afd6035ab5b2ca51ef10a9c933af6561e2227043bd45214c255d20f67f3",
+        "f1bab44ad57db1b1b86f09c3ef1290255adf0eb8224284fe7b9b381aa1cf66c7"
+      ]
+    }
+  },
+  {
+    "files": 1,
+    "slug": "chev82-nano",
+    "paths": [
+      "soporte-chevette-1982-1993-para-fueltech-nano-pro-y-v2",
+      "suporte-chevette-1982-1993-para-fueltech-nano-pro-e-v2",
+      "chevette-1982-1993-fueltech-nano-pro-and-nano-v2-mount"
+    ],
+    "title": [
+      "Soporte Chevette 1982–1993 para FuelTech Nano Pro y V2",
+      "Suporte Chevette 1982–1993 para FuelTech Nano Pro e V2",
+      "Chevette 1982–1993 FuelTech Nano Pro and Nano V2 mount"
+    ],
+    "short": [
+      "Soporte Chevette 1982–1993 para FuelTech Nano Pro y V2",
+      "Suporte Chevette 1982–1993 para FuelTech Nano Pro e V2",
+      "Chevette 1982–1993 FuelTech Nano Pro and Nano V2 mount"
+    ],
+    "seo": [
+      "Soporte Chevette 1982–1993 para FuelTech Nano Pro y V2 · STL | JG3D Works",
+      "Suporte Chevette 1982–1993 para FuelTech Nano Pro e V2 · STL | JG3D Works",
+      "Chevette 1982–1993 FuelTech Nano Pro and Nano V2 mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Soporte de wideband",
+      "Suporte de wideband",
+      "Wideband mount"
+    ],
+    "tag": "Chevette III / IV · Nano Pro / V2",
+    "description": [
+      "Soporte para integrar la FuelTech Nano Pro o WB-O2 Nano V2 en el Chevrolet Chevette Serie III y IV. La wideband se fija a la pieza con cuatro tornillos.",
+      "Suporte para integrar a FuelTech Nano Pro ou WB-O2 Nano V2 ao Chevrolet Chevette séries III e IV. Quatro parafusos prendem a wideband à peça.",
+      "Mount a FuelTech Nano Pro or WB-O2 Nano V2 in a Series III or IV Chevrolet Chevette. Four screws secure the wideband to the printed bracket."
+    ],
+    "specs": [
+      [
+        [
+          "Serie III",
+          "Série III",
+          "Series III"
+        ],
+        "1982–1987"
+      ],
+      [
+        [
+          "Serie IV",
+          "Série IV",
+          "Series IV"
+        ],
+        "1987–1993"
+      ],
+      [
+        "Wideband",
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ]
+    ],
+    "contents": [
+      "1 STL del soporte para Nano Pro o Nano V2.",
+      "1 STL do suporte para Nano Pro ou Nano V2.",
+      "1 STL file for the Nano Pro or Nano V2 bracket."
+    ],
+    "assembly": [
+      "Usá 4 tornillos M4×10 mm para fijar la wideband al soporte. La vista trasera muestra los cuatro puntos alrededor de la abertura.",
+      "Use 4 parafusos M4×10 mm para fixar a wideband ao suporte. A vista traseira mostra os quatro pontos ao redor da abertura.",
+      "Use 4 M4×10 mm screws to fasten the wideband to the bracket. The rear view shows the four mounting points around the cutout."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 40–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "chevette-nano-air",
+      "chev-ft-pro"
+    ],
+    "fitting": false,
+    "keywords": "chevrolet wideband serie 3 4",
+    "batch": 5,
+    "price": 8,
+    "catalog": "fueltech-wideband-nano-pro-mount-for-chevette-1982-1993",
+    "images": {
+      "48-01-chevette-1982-1993-nano-pro-v2": [
+        "Nano Pro instalada encima de los fusibles del Chevette.",
+        "Nano Pro instalada acima dos fusíveis do Chevette.",
+        "Nano Pro mounted above the Chevette fuse panel."
+      ],
+      "48-02-chevette-1982-1993-nano-pro-v2": [
+        "Vista en ángulo del marco con la Nano Pro instalada.",
+        "Vista em ângulo da moldura com a Nano Pro instalada.",
+        "Angled view of the frame with the Nano Pro installed."
+      ],
+      "48-03-chevette-1982-1993-nano-pro-v2": [
+        "Cuatro puntos de fijación M4 alrededor de la abertura.",
+        "Quatro pontos de fixação M4 ao redor da abertura.",
+        "Four M4 mounting points around the opening."
+      ],
+      "48-04-chevette-1982-1993-nano-pro-v2": [
+        "Vista desde el lado opuesto de la pantalla y la moldura.",
+        "Vista do lado oposto da tela e da moldura.",
+        "Opposite view of the display and trim."
+      ],
+      "48-05-chevette-1982-1993-nano-pro-v2": [
+        "Perfil del soporte y profundidad del alojamiento.",
+        "Perfil do suporte e profundidade do encaixe.",
+        "Side profile showing the depth of the housing."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4577077",
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/fueltech-wideband-nano-pro-mount-for-chevette-1982-1993",
+      "gallerySha256": [
+        "c3fd0d0bb99a84574e07b48a7656cce3f668faab077c8c7b77b40861286f09e5",
+        "13d5e055b3d138ef30ef22af9283737ef659c5f00ad5b0d563354dad3d7b8bee",
+        "610f11e1fbc948ad7d4976fcdd642c68075243155450bcd8e6f5bb0cc4c36e47",
+        "511bc1d45e2de0c81f567d0cb6570fd2024f11afaec4aca605bdd6660407cc06",
+        "236c6f6011e91da035161feed829f643b58c03c50610397471defa5348ba798c"
+      ],
+      "originalSha256": [
+        "73314e5dcd4023f819a48c1a1130c1142b739292eee2758fa4991bcdfade467f",
+        "55db272707ca80cadfba01a358882f85429aa44e8800da54184ab93c26c0c32d",
+        "a7bfafc41250d0f311b856b89e961df18b2eadb8cda1a588645a39923fb7e6b5",
+        "a5e7ca5b63c5caf40916f9a356f37b29174108340fd8d386078d2485237e7f37",
+        "61fdb101e02c9f6f6874cf7b997abf9263282df781cdbb46a100abe9b5a56eed"
+      ]
+    }
+  },
+  {
+    "files": 4,
+    "slug": "gol-ash-ft",
+    "paths": [
+      "soporte-de-cenicero-gol-g1-para-fueltech-ft250-a-ft500-y-nano",
+      "suporte-de-cinzeiro-gol-quadrado-ft250-a-ft500-e-nano",
+      "vw-gol-g1-fueltech-ft250-to-ft500-and-nano-ashtray-mount"
+    ],
+    "title": [
+      "Soporte de cenicero Gol G1 para FuelTech FT250 a FT500 y Nano",
+      "Suporte de cinzeiro Gol Quadrado FT250 a FT500 e Nano",
+      "VW Gol G1 FuelTech FT250 to FT500 and Nano ashtray mount"
+    ],
+    "short": [
+      "Soporte de cenicero Gol G1 para FuelTech FT250 a FT500 y Nano",
+      "Suporte de cinzeiro Gol Quadrado FT250 a FT500 e Nano",
+      "VW Gol G1 FuelTech FT250 to FT500 and Nano ashtray mount"
+    ],
+    "seo": [
+      "Soporte de cenicero Gol G1 para FuelTech FT250 a FT500 y Nano · STL | JG3D Works",
+      "Suporte de cinzeiro Gol Quadrado FT250 a FT500 e Nano · STL | JG3D Works",
+      "VW Gol G1 FuelTech FT250 to FT500 and Nano ashtray mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Cenicero",
+      "Cinzeiro",
+      "Ashtray"
+    ],
+    "tag": "Gol G1 · FT250 / FT300 / FT350 / FT400 / FT500",
+    "description": [
+      "La base reemplaza el cenicero del Gol G1 para montar la ECU FuelTech junto a la wideband. Incluye adaptadores distintos para la Nano clásica y la Nano Pro o V2.",
+      "A base substitui o cinzeiro do Gol Quadrado para instalar a FuelTech ao lado da wideband. Há adaptadores separados para a Nano antiga e a Nano Pro ou V2.",
+      "Replace the Gol G1 ashtray with a mount for a FuelTech ECU and wideband. Separate adapters fit the original Nano and the Nano Pro or V2."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G1 / Gol Quadrado"
+      ],
+      [
+        "FuelTech",
+        "FT250 / FT300 / FT350 / FT400 / FT500"
+      ],
+      [
+        "Wideband",
+        "Nano Pro / Nano V2 / WB-O2 Nano"
+      ]
+    ],
+    "contents": [
+      "4 STL. Base principal, soporte para la ECU, soporte de la Nano Pro/V2 y soporte de la WB-O2 Nano clásica.",
+      "4 STL. Base principal, suporte da ECU, suporte da Nano Pro/V2 e suporte da WB-O2 Nano antiga.",
+      "4 STL files include the main base, ECU bracket, Nano Pro/V2 bracket and original WB-O2 Nano bracket."
+    ],
+    "assembly": [
+      "La base ocupa el lugar del cenicero original. Imprimí el soporte de ECU y elegí el adaptador lateral según la generación de tu wideband.",
+      "A base ocupa o lugar do cinzeiro original. Imprima o suporte da ECU e escolha o adaptador lateral conforme a geração da wideband.",
+      "The base fits in the original ashtray position. Print the ECU bracket and choose the side adapter that matches your wideband generation."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 50 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 50 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 50–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "gol-ash-oct",
+      "gol-g1-20"
+    ],
+    "fitting": false,
+    "keywords": "ashtray cinzeiro gol quadrado wideband vieja antigo",
+    "batch": 5,
+    "price": 10,
+    "catalog": "fueltech-ft250-ft300-ft350-ft400-ft500-nano-nano-pro-ashtray-mount-vw-gol-g1",
+    "images": {
+      "49-01-gol-g1-fueltech-ashtray-ft250-ft500-nano": [
+        "ECU y Nano en el lugar del cenicero, debajo de los manómetros.",
+        "ECU e Nano no lugar do cinzeiro, abaixo dos manômetros.",
+        "ECU and Nano in the ashtray position below the gauges."
+      ],
+      "49-02-gol-g1-fueltech-ashtray-ft250-ft500-nano": [
+        "Ubicación de la ECU con respecto al estéreo y la palanca.",
+        "Posição da ECU em relação ao rádio e à alavanca.",
+        "ECU location relative to the stereo and gear lever."
+      ],
+      "49-03-gol-g1-fueltech-ashtray-ft250-ft500-nano": [
+        "Base verde y soportes impresos junto a los dos equipos.",
+        "Base verde e suportes impressos ao lado dos dois aparelhos.",
+        "Green base and printed brackets beside the two units."
+      ],
+      "49-04-gol-g1-fueltech-ashtray-ft250-ft500-nano": [
+        "Prueba de montaje de la ECU y la Nano en la base impresa.",
+        "Teste de montagem da ECU e da Nano na base impressa.",
+        "Test fit of the ECU and Nano on the printed base."
+      ],
+      "49-05-gol-g1-fueltech-ashtray-ft250-ft500-nano": [
+        "Vista de la ECU con la WB-O2 Nano clásica al costado.",
+        "Vista da ECU com a WB-O2 Nano antiga ao lado.",
+        "ECU with the original WB-O2 Nano on the side."
+      ],
+      "49-06-gol-g1-fueltech-ashtray-ft250-ft500-nano": [
+        "Base y puntos de fijación con la wideband en el extremo.",
+        "Base e pontos de fixação com a wideband na extremidade.",
+        "Base and mounting points with the wideband at the end."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4576874",
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/fueltech-ft250-ft300-ft350-ft400-ft500-nano-nano-pro-ashtray-mount-vw-gol-g1",
+      "gallerySha256": [
+        "d125c9e9aa90a43cf7f67692b480295cfe7653030924155df8cb295bbcfc4689",
+        "09dbc2675339d85486596073b9fcdcd7b9f2ed793da07d19168d4ee7ba328f73",
+        "a2f55c1fe15d517a56f01666f5ddc82b93060dc8ac4ddf71d45940bd61c28537",
+        "da77c3f5d66aa8435097d33f4388a52af28c000e753339947f49eae9fb294e70",
+        "4682946b87a0ac0856f09ffb7e97e4c5a990926c56ed135b21976ab8e7602194",
+        "b8d60cd6e2ff50f29279937c8c8dd51e0222c8d8907c9f99a59bd19f117a1fb0"
+      ],
+      "originalSha256": [
+        "15a9b75a2ef50b640475cc3c65b875353c19624ab594fba8edccd383d11d8d37",
+        "2121ecca9e59a6bf48fa7a7b5053c3dc87664a6f0c9be93d28258655318bf99b",
+        "2f21af059c499edb7dd21950a1f152d314493a54a66438e9f9b6cbb8b2ab10f8",
+        "a6fea1258a166e426f31671447e6a1c2c89258deb4d124db90d1ec5b98b6184b",
+        "04c5384ae86ae025ece08401a3b31255e8404b6908934b4752d912fc9c9349d2",
+        "54829f45f1776bd1e99912fd64c63466a038aed05c7b032712100ff26cefd9f1"
+      ]
+    }
+  },
+  {
+    "files": 1,
+    "slug": "gol-ash-oct",
+    "paths": [
+      "soporte-de-cenicero-gol-g1-para-octtane-t1-t2-t3",
+      "suporte-octtane-t1-t2-t3-no-cinzeiro-do-gol-quadrado-g1",
+      "vw-gol-g1-octtane-t1-t2-t3-ashtray-ecu-mount"
+    ],
+    "title": [
+      "Soporte de cenicero Gol G1 para Octtane T1 T2 T3",
+      "Suporte Octtane T1 T2 T3 no cinzeiro do Gol Quadrado G1",
+      "VW Gol G1 Octtane T1 T2 T3 ashtray ECU mount"
+    ],
+    "short": [
+      "Soporte de cenicero Gol G1 para Octtane T1 T2 T3",
+      "Suporte Octtane T1 T2 T3 no cinzeiro do Gol Quadrado G1",
+      "VW Gol G1 Octtane T1 T2 T3 ashtray ECU mount"
+    ],
+    "seo": [
+      "Soporte de cenicero Gol G1 para Octtane T1 T2 T3 · STL | JG3D Works",
+      "Suporte Octtane T1 T2 T3 no cinzeiro do Gol Quadrado G1 · STL | JG3D Works",
+      "VW Gol G1 Octtane T1 T2 T3 ashtray ECU mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Cenicero",
+      "Cinzeiro",
+      "Ashtray"
+    ],
+    "tag": "Gol G1 · Octtane T1 / T2 / T3",
+    "description": [
+      "El soporte coloca la ECU Octtane en el espacio del cenicero original del VW Gol G1. La misma pieza admite siete variantes de las líneas T1, T2 y T3.",
+      "O suporte instala a ECU Octtane no lugar do cinzeiro original do Gol Quadrado. A mesma peça atende a sete versões das linhas T1, T2 e T3.",
+      "Fit an Octtane ECU in the original VW Gol G1 ashtray opening. A single bracket fits seven variants across the T1, T2 and T3 ranges."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G1 / Gol Quadrado"
+      ],
+      [
+        "Octtane",
+        "T1 G3 / T1S G3 / T2 G2 / T2S G2 / T3 / T3S / T3SR"
+      ]
+    ],
+    "contents": [
+      "1 STL del soporte para el cenicero del Gol G1.",
+      "1 STL do suporte para o cinzeiro do Gol Quadrado.",
+      "1 STL file for the Gol G1 ashtray bracket."
+    ],
+    "assembly": [
+      "Verificá la generación de tu Octtane antes de imprimir. G3 corresponde a T1 y T1S, y G2 a T2 y T2S. El vehículo es el Gol G1.",
+      "Confira a geração da Octtane antes de imprimir. G3 se refere à T1 e à T1S, e G2 à T2 e à T2S. O veículo é o Gol G1.",
+      "Check the ECU generation before printing. G3 refers to the T1 and T1S, and G2 to the T2 and T2S. The vehicle is the Gol G1."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 50 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 50 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 50–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "gol-ash-ft",
+      "gol-g3-octtane"
+    ],
+    "fitting": true,
+    "keywords": "cinzeiro ashtray t1s g3 t2s g2 t3s t3sr",
+    "batch": 5,
+    "price": 10,
+    "catalog": "ashtray-mount-vw-gol-g1-octtane-t1-g3-t1s-g3-t2-g2-t2s-g2-t3-t3s-t3sr",
+    "images": {
+      "50-01-gol-g1-octtane-t1-t2-t3-ashtray": [
+        "Octtane instalada en el espacio del cenicero del Gol G1.",
+        "Octtane instalada no lugar do cinzeiro do Gol G1.",
+        "Octtane fitted in the Gol G1 ashtray opening."
+      ],
+      "50-02-gol-g1-octtane-t1-t2-t3-ashtray": [
+        "Vista frontal del soporte vacío con las pestañas laterales.",
+        "Vista frontal do suporte vazio com as abas laterais.",
+        "Front view of the empty bracket and side tabs."
+      ],
+      "50-03-gol-g1-octtane-t1-t2-t3-ashtray": [
+        "Pantalla Octtane montada sobre la base.",
+        "Tela Octtane instalada sobre a base.",
+        "Octtane display on the base."
+      ],
+      "50-04-gol-g1-octtane-t1-t2-t3-ashtray": [
+        "Vista en ángulo del encastre sin la ECU.",
+        "Vista em ângulo do encaixe sem a ECU.",
+        "Angled view of the mount without the ECU."
+      ],
+      "50-05-gol-g1-octtane-t1-t2-t3-ashtray": [
+        "Apoyos inferiores visibles debajo de la pantalla.",
+        "Apoios inferiores visíveis sob a tela.",
+        "Lower supports visible beneath the display."
+      ],
+      "50-06-gol-g1-octtane-t1-t2-t3-ashtray": [
+        "Vista posterior del conjunto armado.",
+        "Vista traseira do conjunto montado.",
+        "Rear view of the assembled unit."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4483647",
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/ashtray-mount-vw-gol-g1-octtane-t1-g3-t1s-g3-t2-g2-t2s-g2-t3-t3s-t3sr",
+      "gallerySha256": [
+        "66827782772f3a6a5c411437585c310d213b9a6c73f03cec1fdf642dbd7b6a57",
+        "b9b48ee61d6b4c8860c967ae5082bc26deb4ddd71da1575a4504580f4b6d0907",
+        "9d5faabb8552d474babd096d15b58b8e0457031ea180a58bd05ba6a97783fce0",
+        "c84648e327f76b16d8396cc93f9a3c73a887a15dab230b3bda195a7dd027c47d",
+        "6c7e81db179aeac6afc7aab6754c127ba303bf11a6dbba0c5eef73c4928371a2",
+        "808fa9cd8a2892eecc86d9aa17c2358af3eb80809828b014a4cb4b47e406cf32"
+      ],
+      "originalSha256": [
+        "f5457eae1405234d1320791653c8f5bcc684d6695aa756c6689769515425d160",
+        "61db754f567657659042b63a39ae8fa99c08144b315eab9671e00e6c572fc474",
+        "e99c1cbe01f395aa0589fdc1e251d9c28fe3061375badb290a8b4f36f360ccd4",
+        "f2a816d3f87b410ed3ab1903f72598fbfd4fe78beeb7e0d8f4756322382ab092",
+        "fa25b2c351b8f07967f39e0518cbd56421dde8a06293e3efd27c76f7bbb41795",
+        "1079ab0aa518e4c74afbef10cd4a3c1d050547a00aff8647f1e2526eac0380c9"
+      ]
+    }
   }
 ]

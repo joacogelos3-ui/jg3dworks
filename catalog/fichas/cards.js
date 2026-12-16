@@ -789,5 +789,205 @@ const FEATURED = {
       "title": "FuelTech FT450 FT550 FT600 Superseal wiring harness jig",
       "path": "products/fueltech-ft450-ft550-ft600-superseal-wiring-harness-jig.html"
     }
+  },
+  "amp-superseal-1-0-26-34-pin-split-backshell-kit-straight-45-90-degree-connector": {
+    "img": "catalog/fichas/img/41-01-amp-superseal-26-34-pin-split-backshell.webp",
+    "batch": 5,
+    "price": 24,
+    "count": 8,
+    "tag": "Superseal 1.0 · 26 / 34 · 45° / 90°",
+    "keywords": "ramal chicote 26 34 pin vias cable boot bipartido recta straight",
+    "es": {
+      "title": "Kit cubreconectores AMP Superseal 1.0 de 26 y 34 pines",
+      "path": "es/productos/kit-cubreconectores-amp-superseal-1-0-de-26-y-34-pines.html"
+    },
+    "pt": {
+      "title": "Kit de capas bipartidas AMP Superseal 1.0 de 26 e 34 vias",
+      "path": "pt/produtos/kit-de-capas-bipartidas-amp-superseal-1-0-de-26-e-34-vias.html"
+    },
+    "en": {
+      "title": "AMP Superseal 1.0 26 and 34 pin split backshell kit",
+      "path": "products/amp-superseal-1-0-26-and-34-pin-split-backshell-kit.html"
+    }
+  },
+  "sicma-delphi-24-pin-split-backshell-kit-ecumaster-emu-black-straight-45-degree": {
+    "img": "catalog/fichas/img/42-01-sicma-delphi-24-pin-emu-black.webp",
+    "batch": 5,
+    "price": 24,
+    "count": 6,
+    "tag": "SICMA / Delphi / FCI · 211PC249S0033",
+    "keywords": "ramal chicote 24 pin fci capa precintos zip ties",
+    "es": {
+      "title": "Cubreconector SICMA Delphi de 24 pines para ECUMaster EMU Black",
+      "path": "es/productos/cubreconector-sicma-delphi-de-24-pines-para-ecumaster-emu-black.html"
+    },
+    "pt": {
+      "title": "Capa SICMA Delphi 24 vias para ECUMaster EMU Black",
+      "path": "pt/produtos/capa-sicma-delphi-24-vias-para-ecumaster-emu-black.html"
+    },
+    "en": {
+      "title": "ECUMaster EMU Black SICMA Delphi 24 pin split backshell",
+      "path": "products/ecumaster-emu-black-sicma-delphi-24-pin-split-backshell.html"
+    }
+  },
+  "molex-mx120g-backshell-connector-cover-fueltech-nano-pro-wb-o2": {
+    "img": "catalog/fichas/img/43-01-molex-mx120g-fueltech-nano.webp",
+    "batch": 5,
+    "price": 20,
+    "count": 4,
+    "tag": "Molex MX120G · Nano Pro / Nano WB-O2",
+    "keywords": "ramal chicote wideband 45 90 bipartido split capa",
+    "es": {
+      "title": "Cubreconector Molex MX120G para FuelTech Nano Pro y WB-O2",
+      "path": "es/productos/cubreconector-molex-mx120g-para-fueltech-nano-pro-y-wb-o2.html"
+    },
+    "pt": {
+      "title": "Capa Molex MX120G para FuelTech Nano Pro e WB-O2",
+      "path": "pt/produtos/capa-molex-mx120g-para-fueltech-nano-pro-e-wb-o2.html"
+    },
+    "en": {
+      "title": "Molex MX120G backshell for FuelTech Nano Pro and WB-O2",
+      "path": "products/molex-mx120g-backshell-for-fueltech-nano-pro-and-wb-o2.html"
+    }
+  },
+  "suporte-2-manometros-52mm-wideband-nano-fueltech-console-gol-g1-quadrado": {
+    "img": "catalog/fichas/img/44-01-gol-g1-52mm-nano-wbo2.webp",
+    "batch": 5,
+    "price": 13,
+    "count": 7,
+    "tag": "VW G1 · 1988–1995 · Nano WB-O2",
+    "keywords": "parati voyage saveiro 52mm wb02 vieja antiga clasica",
+    "es": {
+      "title": "Consola Gol G1 para 2 manómetros de 52 mm y FuelTech Nano WB-O2 clásica",
+      "path": "es/productos/consola-gol-g1-para-2-manometros-de-52-mm-y-fueltech-nano-wb-o2-clasica.html"
+    },
+    "pt": {
+      "title": "Console Gol Quadrado para 2 manômetros de 52 mm e FuelTech Nano WB-O2 antiga",
+      "path": "pt/produtos/console-gol-quadrado-para-2-manometros-de-52-mm-e-fueltech-nano-wb-o2-antiga.html"
+    },
+    "en": {
+      "title": "VW Gol G1 dual 52 mm gauge panel with original FuelTech WB-O2 Nano",
+      "path": "products/vw-gol-g1-dual-52-mm-gauge-panel-with-original-fueltech-wb-o2-nano.html"
+    }
+  },
+  "fueltech-ft450-ft550-center-console-mount-vw-gol-g3": {
+    "img": "catalog/fichas/img/45-01-gol-g3-fueltech-ft450-ft550.webp",
+    "batch": 5,
+    "price": 15,
+    "count": 6,
+    "tag": "Gol G3 · FT450 / FT550",
+    "keywords": "console central encaixe cinta doble faz",
+    "es": {
+      "title": "Soporte de consola Gol G3 para FuelTech FT450 y FT550",
+      "path": "es/productos/soporte-de-consola-gol-g3-para-fueltech-ft450-y-ft550.html"
+    },
+    "pt": {
+      "title": "Suporte de console Gol G3 para FuelTech FT450 e FT550",
+      "path": "pt/produtos/suporte-de-console-gol-g3-para-fueltech-ft450-e-ft550.html"
+    },
+    "en": {
+      "title": "VW Gol G3 FuelTech FT450 and FT550 center console mount",
+      "path": "products/vw-gol-g3-fueltech-ft450-and-ft550-center-console-mount.html"
+    }
+  },
+  "painel-fueltech-chevette-ft450-ft550-wideband-nano-pro-chevette-1991-1994": {
+    "img": "catalog/fichas/img/46-01-chevette-1991-1994-ft450-ft550-nano-pro.webp",
+    "batch": 5,
+    "price": 40,
+    "count": 8,
+    "tag": "Chevette 1991–1994 · FT450 / FT550",
+    "keywords": "chevrolet painel tablero wideband",
+    "es": {
+      "title": "Panel Chevette 1991–1994 para FuelTech FT450 FT550 y Nano Pro o V2",
+      "path": "es/productos/panel-chevette-1991-1994-para-fueltech-ft450-ft550-y-nano-pro-o-v2.html"
+    },
+    "pt": {
+      "title": "Painel Chevette 1991–1994 FuelTech FT450 FT550 e Nano Pro ou V2",
+      "path": "pt/produtos/painel-chevette-1991-1994-fueltech-ft450-ft550-e-nano-pro-ou-v2.html"
+    },
+    "en": {
+      "title": "Chevette 1991–1994 FuelTech FT450 FT550 and Nano Pro V2 dash panel",
+      "path": "products/chevette-1991-1994-fueltech-ft450-ft550-and-nano-pro-v2-dash-panel.html"
+    }
+  },
+  "articulated-mount-for-fueltech-8-button-racing-switch-panel-emergency-stop-but": {
+    "img": "catalog/fichas/img/47-01-fueltech-switch-panel-8-button.webp",
+    "batch": 5,
+    "price": 10,
+    "count": 4,
+    "tag": "FuelTech 5022100302 · Ø 22 mm",
+    "keywords": "botonera botoeira 8 gang racing led 22mm",
+    "es": {
+      "title": "Soporte FuelTech Switch Panel de 8 botones y parada de emergencia",
+      "path": "es/productos/soporte-fueltech-switch-panel-de-8-botones-y-parada-de-emergencia.html"
+    },
+    "pt": {
+      "title": "Suporte FuelTech Switch Panel 8 botões e parada de emergência",
+      "path": "pt/produtos/suporte-fueltech-switch-panel-8-botoes-e-parada-de-emergencia.html"
+    },
+    "en": {
+      "title": "FuelTech 8-button racing switch panel and emergency stop mount",
+      "path": "products/fueltech-8-button-racing-switch-panel-and-emergency-stop-mount.html"
+    }
+  },
+  "fueltech-wideband-nano-pro-mount-for-chevette-1982-1993": {
+    "img": "catalog/fichas/img/48-01-chevette-1982-1993-nano-pro-v2.webp",
+    "batch": 5,
+    "price": 8,
+    "count": 5,
+    "tag": "Chevette III / IV · Nano Pro / V2",
+    "keywords": "chevrolet wideband serie 3 4",
+    "es": {
+      "title": "Soporte Chevette 1982–1993 para FuelTech Nano Pro y V2",
+      "path": "es/productos/soporte-chevette-1982-1993-para-fueltech-nano-pro-y-v2.html"
+    },
+    "pt": {
+      "title": "Suporte Chevette 1982–1993 para FuelTech Nano Pro e V2",
+      "path": "pt/produtos/suporte-chevette-1982-1993-para-fueltech-nano-pro-e-v2.html"
+    },
+    "en": {
+      "title": "Chevette 1982–1993 FuelTech Nano Pro and Nano V2 mount",
+      "path": "products/chevette-1982-1993-fueltech-nano-pro-and-nano-v2-mount.html"
+    }
+  },
+  "fueltech-ft250-ft300-ft350-ft400-ft500-nano-nano-pro-ashtray-mount-vw-gol-g1": {
+    "img": "catalog/fichas/img/49-01-gol-g1-fueltech-ashtray-ft250-ft500-nano.webp",
+    "batch": 5,
+    "price": 10,
+    "count": 6,
+    "tag": "Gol G1 · FT250 / FT300 / FT350 / FT400 / FT500",
+    "keywords": "ashtray cinzeiro gol quadrado wideband vieja antigo",
+    "es": {
+      "title": "Soporte de cenicero Gol G1 para FuelTech FT250 a FT500 y Nano",
+      "path": "es/productos/soporte-de-cenicero-gol-g1-para-fueltech-ft250-a-ft500-y-nano.html"
+    },
+    "pt": {
+      "title": "Suporte de cinzeiro Gol Quadrado FT250 a FT500 e Nano",
+      "path": "pt/produtos/suporte-de-cinzeiro-gol-quadrado-ft250-a-ft500-e-nano.html"
+    },
+    "en": {
+      "title": "VW Gol G1 FuelTech FT250 to FT500 and Nano ashtray mount",
+      "path": "products/vw-gol-g1-fueltech-ft250-to-ft500-and-nano-ashtray-mount.html"
+    }
+  },
+  "ashtray-mount-vw-gol-g1-octtane-t1-g3-t1s-g3-t2-g2-t2s-g2-t3-t3s-t3sr": {
+    "img": "catalog/fichas/img/50-01-gol-g1-octtane-t1-t2-t3-ashtray.webp",
+    "batch": 5,
+    "price": 10,
+    "count": 6,
+    "tag": "Gol G1 · Octtane T1 / T2 / T3",
+    "keywords": "cinzeiro ashtray t1s g3 t2s g2 t3s t3sr",
+    "es": {
+      "title": "Soporte de cenicero Gol G1 para Octtane T1 T2 T3",
+      "path": "es/productos/soporte-de-cenicero-gol-g1-para-octtane-t1-t2-t3.html"
+    },
+    "pt": {
+      "title": "Suporte Octtane T1 T2 T3 no cinzeiro do Gol Quadrado G1",
+      "path": "pt/produtos/suporte-octtane-t1-t2-t3-no-cinzeiro-do-gol-quadrado-g1.html"
+    },
+    "en": {
+      "title": "VW Gol G1 Octtane T1 T2 T3 ashtray ECU mount",
+      "path": "products/vw-gol-g1-octtane-t1-t2-t3-ashtray-ecu-mount.html"
+    }
   }
 };
