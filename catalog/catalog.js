@@ -70,7 +70,19 @@
   };
   const assetPrefix = "";
   // A shared batch link can show one group of finished galleries.
-  const batch = Number(new URLSearchParams(window.location.search).get("tanda"));
+  // Product links open a new catalog entry, without the previous history.state.
+  const returnKey = "jg3d-catalog-return";
+  function readReturn() {
+    try {
+      const previous = JSON.parse(sessionStorage.getItem(returnKey));
+      sessionStorage.removeItem(returnKey);
+      if (previous && !history.state?.catalog && !location.search && !location.hash &&
+          previous.product === document.referrer) return previous;
+    } catch { /* Storage is optional. */ }
+  }
+  const returning = readReturn();
+  const batch = Number(new URLSearchParams(location.search).get("tanda") ??
+    history.state?.catalog?.batch ?? returning?.batch);
   const hasBatch = batch > 0 && Object.values(featured).some(p => p.batch === batch);
   const batchLabel = () => ({es:"Selección", pt:"Seleção", en:"Selection"})[state.lang] + " " + batch;
   const hasFeatured = CATALOG.some(p => featured[p.s]) && CATALOG.some(p => !featured[p.s]);
@@ -609,7 +621,7 @@
     // Keep each history entry independent, including when the browser rebuilds the page.
     const { query, chip, sort } = state;
     try {
-      history.replaceState({ ...history.state, catalog: { query, chip, sort } }, "");
+      history.replaceState({ ...history.state, catalog: { query, chip, sort, batch } }, "");
     } catch { /* Browsers may throttle history writes during rapid input. */ }
     const items = filtered();
     renderStatics();
@@ -638,7 +650,7 @@
     if (hasBatch) state.chip = "batch";
     try { state.lang = ["en", "es", "pt"].includes(localStorage.getItem("jg3d-language")) ? localStorage.getItem("jg3d-language") : "en"; } catch { /* file:// */ }
     const search = $("#cat-search");
-    const saved = history.state?.catalog;
+    const saved = history.state?.catalog ?? returning;
     const sort = $("#cat-sort");
     if (CHIPS.some(c => c.id === saved?.chip)) state.chip = saved.chip;
     if ([...sort.options].some(o => o.value === saved?.sort)) state.sort = saved.sort;
@@ -660,6 +672,17 @@
       setSearchQuery(search, "");
       render();
     });
+    $("#cat-grid").addEventListener("click", event => {
+      const link = event.target.closest("a");
+      if (!link || link.origin !== location.origin || event.metaKey || event.ctrlKey || event.shiftKey) return;
+      try {
+        sessionStorage.setItem(returnKey, JSON.stringify({
+          product: link.href, query: state.query, chip: state.chip, sort: state.sort,
+          batch: state.chip === "batch" ? batch : 0, y: window.scrollY
+        }));
+      } catch { /* Browser Back still uses history.state. */ }
+    });
     render();
+    if (returning) window.scrollTo({ top: returning.y, behavior: "instant" });
   });
 })();
