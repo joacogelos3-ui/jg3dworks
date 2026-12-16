@@ -109,4 +109,4 @@
   .has-detail .view-detail{font-size:10px;white-space:normal;padding:11px 7px}
 }
 
-.cat-card.has-detail .cat-img img{object-fit:contain;transform:none}
+.cat-card.has-detail .cat-img img{object-fit:contain}
