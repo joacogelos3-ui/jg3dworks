@@ -1989,5 +1989,425 @@ const FEATURED = {
       "title": "Johnson Evinrude 323797 0323797 shift and throttle lever cover 1979–1981",
       "path": "products/johnson-evinrude-323797-0323797-shift-and-throttle-lever-cover-1979-1981.html"
     }
+  },
+  "fueltech-ft-250-350-400-500-bracket-bracket-wideband-wb-o2-nano": {
+    "img": "catalog/fichas/img/101-02-ft250-ft500-column.webp",
+    "batch": 9,
+    "price": 7.0,
+    "count": 8,
+    "tag": "FuelTech · ECU + WB-O2 Nano",
+    "keywords": "FuelTech ECU + WB-O2 Nano Columna de dirección Coluna de direção Steering column",
+    "es": {
+      "title": "Soporte de columna de 45 mm para ECU FuelTech y WB-O2 Nano",
+      "path": "es/productos/soporte-de-columna-de-45-mm-para-ecu-fueltech-y-wb-o2-nano.html"
+    },
+    "pt": {
+      "title": "Suporte de coluna de 45 mm para ECU FuelTech e WB-O2 Nano",
+      "path": "pt/produtos/suporte-de-coluna-de-45-mm-para-ecu-fueltech-e-wb-o2-nano.html"
+    },
+    "en": {
+      "title": "45 mm steering column mount for FuelTech ECU and WB-O2 Nano",
+      "path": "products/45-mm-steering-column-mount-for-fueltech-ecu-and-wb-o2-nano.html"
+    }
+  },
+  "support-for-fueltech-ft-450-550-honda-civic-eg-ek-hatchback": {
+    "img": "catalog/fichas/img/102-04-civic-eg-ek-ft450.webp",
+    "batch": 9,
+    "price": 10,
+    "count": 6,
+    "tag": "Honda Civic EG / EK Hatchback · FuelTech FT450 / FT550",
+    "keywords": "Honda Civic EG / EK Hatchback FuelTech FT450 / FT550 Consola central Console central Center console",
+    "es": {
+      "title": "Soporte FuelTech FT450 y FT550 para Honda Civic EG/EK Hatchback",
+      "path": "es/productos/soporte-fueltech-ft450-y-ft550-para-honda-civic-eg-ek-hatchback.html"
+    },
+    "pt": {
+      "title": "Suporte FuelTech FT450 e FT550 para Honda Civic EG/EK Hatchback",
+      "path": "pt/produtos/suporte-fueltech-ft450-e-ft550-para-honda-civic-eg-ek-hatchback.html"
+    },
+    "en": {
+      "title": "Honda Civic EG/EK Hatchback FuelTech FT450 and FT550 mount",
+      "path": "products/honda-civic-eg-ek-hatchback-fueltech-ft450-and-ft550-mount.html"
+    }
+  },
+  "soporte-fueltech-wideband-nano-compatible-con-volkswagen-bora-golf-saveiro": {
+    "img": "catalog/fichas/img/103-08-vw-nano-wb02.webp",
+    "batch": 9,
+    "price": 5.0,
+    "count": 8,
+    "tag": "VW Bora / Golf / Saveiro / Gol · FuelTech WB02 Nano",
+    "keywords": "VW Bora / Golf / Saveiro / Gol FuelTech WB02 Nano Tablero Painel Dashboard",
+    "es": {
+      "title": "Soporte FuelTech WB02 Nano para VW Bora, Golf, Saveiro y Gol",
+      "path": "es/productos/soporte-fueltech-wb02-nano-para-vw-bora-golf-saveiro-y-gol.html"
+    },
+    "pt": {
+      "title": "Suporte FuelTech WB02 Nano para VW Bora, Golf, Saveiro e Gol",
+      "path": "pt/produtos/suporte-fueltech-wb02-nano-para-vw-bora-golf-saveiro-e-gol.html"
+    },
+    "en": {
+      "title": "VW Bora, Golf, Saveiro and Gol FuelTech WB02 Nano mount",
+      "path": "products/vw-bora-golf-saveiro-and-gol-fueltech-wb02-nano-mount.html"
+    }
+  },
+  "soporte-wideband-fueltech-wb-02-nano-para-moldura-radio-volkswagen-gol-g2": {
+    "img": "catalog/fichas/img/104-05-gol-g2-radio.webp",
+    "batch": 9,
+    "price": 5.0,
+    "count": 5,
+    "tag": "VW Gol G2 · FuelTech WB-02 Nano",
+    "keywords": "VW Gol G2 FuelTech WB-02 Nano Moldura de radio Moldura do rádio Radio trim",
+    "es": {
+      "title": "Soporte WB-02 Nano para moldura de radio VW Gol G2",
+      "path": "es/productos/soporte-wb-02-nano-para-moldura-de-radio-vw-gol-g2.html"
+    },
+    "pt": {
+      "title": "Suporte WB-02 Nano para moldura do rádio VW Gol G2",
+      "path": "pt/produtos/suporte-wb-02-nano-para-moldura-do-radio-vw-gol-g2.html"
+    },
+    "en": {
+      "title": "VW Gol G2 radio trim FuelTech WB-02 Nano mount",
+      "path": "products/vw-gol-g2-radio-trim-fueltech-wb-02-nano-mount.html"
+    }
+  },
+  "yamaha-yz-150-cubre-pinon": {
+    "img": "catalog/fichas/img/105-02-yz150.webp",
+    "batch": 9,
+    "price": 6.0,
+    "count": 4,
+    "tag": "Yamaha YZ 150",
+    "keywords": "Yamaha YZ 150 Yamaha Piñón Pinhão Front sprocket",
+    "es": {
+      "title": "Cubrepiñón para Yamaha YZ 150",
+      "path": "es/productos/cubrepinon-para-yamaha-yz-150.html"
+    },
+    "pt": {
+      "title": "Protetor de pinhão Yamaha YZ 150",
+      "path": "pt/produtos/protetor-de-pinhao-yamaha-yz-150.html"
+    },
+    "en": {
+      "title": "Yamaha YZ 150 front sprocket cover",
+      "path": "products/yamaha-yz-150-front-sprocket-cover.html"
+    }
+  },
+  "pod-for-fueltech-wideband-nano-vw-golf-gti-mk3-jetta": {
+    "img": "catalog/fichas/img/106-04-golf-mk3-nano.webp",
+    "batch": 9,
+    "price": 6.0,
+    "count": 5,
+    "tag": "VW Golf MK3 GTI / Jetta MK3 · FuelTech Nano Pro / WB-O2 Nano V2",
+    "keywords": "VW Golf MK3 GTI / Jetta MK3 FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
+    "es": {
+      "title": "Soporte de rejilla para FuelTech Nano Pro / WB-O2 Nano V2 en VW Golf MK3 GTI / Jetta MK3",
+      "path": "es/productos/soporte-de-rejilla-para-fueltech-nano-pro-wb-o2-nano-v2-en-vw-golf-mk3-gti-jetta-mk3.html"
+    },
+    "pt": {
+      "title": "Suporte de difusor para FuelTech Nano Pro / WB-O2 Nano V2 no VW Golf MK3 GTI / Jetta MK3",
+      "path": "pt/produtos/suporte-de-difusor-para-fueltech-nano-pro-wb-o2-nano-v2-no-vw-golf-mk3-gti-jetta-mk3.html"
+    },
+    "en": {
+      "title": "VW Golf MK3 GTI / Jetta MK3 air vent pod for FuelTech Nano Pro / WB-O2 Nano V2",
+      "path": "products/vw-golf-mk3-gti-jetta-mk3-air-vent-pod-for-fueltech-nano-pro-wb-o2-nano-v2.html"
+    }
+  },
+  "angle-grinder-125mm-holder-for-wall": {
+    "img": "catalog/fichas/img/107-01-grinder-125.webp",
+    "batch": 9,
+    "price": 1.25,
+    "count": 1,
+    "tag": "125 mm",
+    "keywords": "125 mm 125 mm Pared Parede Wall",
+    "es": {
+      "title": "Soporte de pared para amoladora angular de 125 mm",
+      "path": "es/productos/soporte-de-pared-para-amoladora-angular-de-125-mm.html"
+    },
+    "pt": {
+      "title": "Suporte de parede para esmerilhadeira angular de 125 mm",
+      "path": "pt/produtos/suporte-de-parede-para-esmerilhadeira-angular-de-125-mm.html"
+    },
+    "en": {
+      "title": "125 mm angle grinder wall holder",
+      "path": "products/125-mm-angle-grinder-wall-holder.html"
+    }
+  },
+  "fueltech-ft450-550-600-bracket-bracket-wideband-wb-o2-nano-dash-bracket-joacogelos": {
+    "img": "catalog/fichas/img/108-01-ft600-wb02.webp",
+    "batch": 9,
+    "price": 7.0,
+    "count": 8,
+    "tag": "FuelTech · FT450 / FT550 / FT600 + WB-O2 Nano",
+    "keywords": "FuelTech FT450 / FT550 / FT600 + WB-O2 Nano Tablero Painel Dashboard",
+    "es": {
+      "title": "Soporte de tablero FuelTech FT450 / FT550 / FT600 con WB-O2 Nano",
+      "path": "es/productos/soporte-de-tablero-fueltech-ft450-ft550-ft600-con-wb-o2-nano.html"
+    },
+    "pt": {
+      "title": "Suporte de painel FuelTech FT450 / FT550 / FT600 com WB-O2 Nano",
+      "path": "pt/produtos/suporte-de-painel-fueltech-ft450-ft550-ft600-com-wb-o2-nano.html"
+    },
+    "en": {
+      "title": "FuelTech FT450 / FT550 / FT600 dashboard mount with WB-O2 Nano",
+      "path": "products/fueltech-ft450-ft550-ft600-dashboard-mount-with-wb-o2-nano.html"
+    }
+  },
+  "fueltech-ft450-550-600-bracket-bracket-wideband-nano-pro-dash-bracket": {
+    "img": "catalog/fichas/img/109-02-ft550-nano-pro.webp",
+    "batch": 9,
+    "price": 7.0,
+    "count": 7,
+    "tag": "FuelTech · FT450 / FT550 + Nano Pro",
+    "keywords": "FuelTech FT450 / FT550 + Nano Pro Tablero Painel Dashboard",
+    "es": {
+      "title": "Soporte de tablero FuelTech FT450 / FT550 con Nano Pro",
+      "path": "es/productos/soporte-de-tablero-fueltech-ft450-ft550-con-nano-pro.html"
+    },
+    "pt": {
+      "title": "Suporte de painel FuelTech FT450 / FT550 com Nano Pro",
+      "path": "pt/produtos/suporte-de-painel-fueltech-ft450-ft550-com-nano-pro.html"
+    },
+    "en": {
+      "title": "FuelTech FT450 / FT550 dashboard mount with Nano Pro",
+      "path": "products/fueltech-ft450-ft550-dashboard-mount-with-nano-pro.html"
+    }
+  },
+  "citroen-c4-picasso-side-wing-mirror-inner-tube-bdp1010": {
+    "img": "catalog/fichas/img/110-03-c4-bdp1010.webp",
+    "batch": 9,
+    "price": 5.0,
+    "count": 4,
+    "tag": "Citroën C4 Picasso · BDP1010 / BDP969",
+    "keywords": "Citroën C4 Picasso BDP1010 / BDP969 Retrovisor Retrovisor Side mirror",
+    "es": {
+      "title": "Tubo interior de espejo Citroën C4 Picasso BDP1010 / BDP969",
+      "path": "es/productos/tubo-interior-de-espejo-citroen-c4-picasso-bdp1010-bdp969.html"
+    },
+    "pt": {
+      "title": "Tubo interno do retrovisor Citroën C4 Picasso BDP1010 / BDP969",
+      "path": "pt/produtos/tubo-interno-do-retrovisor-citroen-c4-picasso-bdp1010-bdp969.html"
+    },
+    "en": {
+      "title": "Citroën C4 Picasso side mirror inner tube BDP1010 / BDP969",
+      "path": "products/citroen-c4-picasso-side-mirror-inner-tube-bdp1010-bdp969.html"
+    }
+  },
+  "grand-cherokee-blend-door-actuator-gear-68214880aa": {
+    "img": "catalog/fichas/img/111-01-jeep-68214880aa.webp",
+    "batch": 9,
+    "price": 5.0,
+    "count": 6,
+    "tag": "Jeep Grand Cherokee / Dodge Durango 2011–2018 · 68214880AA / 926-133 / T6247",
+    "keywords": "Jeep Grand Cherokee / Dodge Durango 2011–2018 68214880AA / 926-133 / T6247 Climatización Climatização HVAC",
+    "es": {
+      "title": "Engranaje del actuador de climatización Grand Cherokee / Durango 68214880AA",
+      "path": "es/productos/engranaje-del-actuador-de-climatizacion-grand-cherokee-durango-68214880aa.html"
+    },
+    "pt": {
+      "title": "Engrenagem do atuador de climatização Grand Cherokee / Durango 68214880AA",
+      "path": "pt/produtos/engrenagem-do-atuador-de-climatizacao-grand-cherokee-durango-68214880aa.html"
+    },
+    "en": {
+      "title": "Grand Cherokee / Durango HVAC blend door actuator gear 68214880AA",
+      "path": "products/grand-cherokee-durango-hvac-blend-door-actuator-gear-68214880aa.html"
+    }
+  },
+  "civic-ep3-vent-gauge-pod-ventilation-grill-air-vent-mount-civic-type-r": {
+    "img": "catalog/fichas/img/112-03-civic-ep3-52.webp",
+    "batch": 9,
+    "price": 5.0,
+    "count": 3,
+    "tag": "Honda Civic EP3 Type R · Ø 52 mm",
+    "keywords": "Honda Civic EP3 Type R Ø 52 mm Rejilla de aire Difusor de ar Air vent",
+    "es": {
+      "title": "Soporte de rejilla para 52 mm en Honda Civic EP3 Type R",
+      "path": "es/productos/soporte-de-rejilla-para-52-mm-en-honda-civic-ep3-type-r.html"
+    },
+    "pt": {
+      "title": "Suporte de difusor para 52 mm no Honda Civic EP3 Type R",
+      "path": "pt/produtos/suporte-de-difusor-para-52-mm-no-honda-civic-ep3-type-r.html"
+    },
+    "en": {
+      "title": "Honda Civic EP3 Type R air vent pod for 52 mm",
+      "path": "products/honda-civic-ep3-type-r-air-vent-pod-for-52-mm.html"
+    }
+  },
+  "gauge-pod-corsa-vent-52mm": {
+    "img": "catalog/fichas/img/113-02-corsa-52.webp",
+    "batch": 9,
+    "price": 6.0,
+    "count": 5,
+    "tag": "Chevrolet Corsa · Ø 52 mm",
+    "keywords": "Chevrolet Corsa Ø 52 mm Rejilla de aire Difusor de ar Air vent",
+    "es": {
+      "title": "Soporte de rejilla para 52 mm en Chevrolet Corsa",
+      "path": "es/productos/soporte-de-rejilla-para-52-mm-en-chevrolet-corsa.html"
+    },
+    "pt": {
+      "title": "Suporte de difusor para 52 mm no Chevrolet Corsa",
+      "path": "pt/produtos/suporte-de-difusor-para-52-mm-no-chevrolet-corsa.html"
+    },
+    "en": {
+      "title": "Chevrolet Corsa air vent pod for 52 mm",
+      "path": "products/chevrolet-corsa-air-vent-pod-for-52-mm.html"
+    }
+  },
+  "support-for-wideband-fueltech-nano-pro": {
+    "img": "catalog/fichas/img/114-01-nano-pro.webp",
+    "batch": 9,
+    "price": 6.0,
+    "count": 3,
+    "tag": "FuelTech · Nano Pro",
+    "keywords": "FuelTech Nano Pro Universal Universal Universal",
+    "es": {
+      "title": "Soporte universal para wideband FuelTech Nano Pro",
+      "path": "es/productos/soporte-universal-para-wideband-fueltech-nano-pro.html"
+    },
+    "pt": {
+      "title": "Suporte universal para wideband FuelTech Nano Pro",
+      "path": "pt/produtos/suporte-universal-para-wideband-fueltech-nano-pro.html"
+    },
+    "en": {
+      "title": "Universal FuelTech Nano Pro wideband mount",
+      "path": "products/universal-fueltech-nano-pro-wideband-mount.html"
+    }
+  },
+  "support-for-wideband-fueltech-nano-wb-02": {
+    "img": "catalog/fichas/img/115-02-nano-wb02.webp",
+    "batch": 9,
+    "price": 6.0,
+    "count": 3,
+    "tag": "FuelTech · Nano WB-02",
+    "keywords": "FuelTech Nano WB-02 Base articulada Base articulada Pivoting base",
+    "es": {
+      "title": "Soporte universal para wideband FuelTech Nano WB-02",
+      "path": "es/productos/soporte-universal-para-wideband-fueltech-nano-wb-02.html"
+    },
+    "pt": {
+      "title": "Suporte universal para wideband FuelTech Nano WB-02",
+      "path": "pt/produtos/suporte-universal-para-wideband-fueltech-nano-wb-02.html"
+    },
+    "en": {
+      "title": "Universal FuelTech Nano WB-02 wideband mount",
+      "path": "products/universal-fueltech-nano-wb-02-wideband-mount.html"
+    }
+  },
+  "pod-for-fueltech-wideband-nano-vw-golf-gti-mk4-bora": {
+    "img": "catalog/fichas/img/116-03-golf-mk4-nano.webp",
+    "batch": 9,
+    "price": 5.0,
+    "count": 6,
+    "tag": "VW Golf / GTI / Bora / Jetta MK4 · FuelTech Nano Pro / WB-O2 Nano V2",
+    "keywords": "VW Golf / GTI / Bora / Jetta MK4 FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
+    "es": {
+      "title": "Soporte FuelTech Nano Pro y Nano V2 para Golf GTI, Bora y Jetta MK4",
+      "path": "es/productos/soporte-fueltech-nano-pro-y-nano-v2-para-golf-gti-bora-y-jetta-mk4.html"
+    },
+    "pt": {
+      "title": "Suporte FuelTech Nano Pro e Nano V2 para Golf GTI, Bora e Jetta MK4",
+      "path": "pt/produtos/suporte-fueltech-nano-pro-e-nano-v2-para-golf-gti-bora-e-jetta-mk4.html"
+    },
+    "en": {
+      "title": "Golf GTI, Bora and Jetta MK4 FuelTech Nano Pro and Nano V2 vent pod",
+      "path": "products/golf-gti-bora-and-jetta-mk4-fueltech-nano-pro-and-nano-v2-vent-pod.html"
+    }
+  },
+  "pod-gauge-central-vw-golf-mk4-bora-52mm-joacogelos": {
+    "img": "catalog/fichas/img/117-01-golf-mk4-52.webp",
+    "batch": 9,
+    "price": 5.0,
+    "count": 5,
+    "tag": "VW Golf MK4 / Bora · Ø 52 mm · 0° / 10°",
+    "keywords": "VW Golf MK4 / Bora Ø 52 mm · 0° / 10° Rejilla central Difusor central Center vent",
+    "es": {
+      "title": "Soporte central de 52 mm para VW Golf MK4 y Bora, recto y a 10°",
+      "path": "es/productos/soporte-central-de-52-mm-para-vw-golf-mk4-y-bora-recto-y-a-10.html"
+    },
+    "pt": {
+      "title": "Suporte central de 52 mm para VW Golf MK4 e Bora, reto e a 10°",
+      "path": "pt/produtos/suporte-central-de-52-mm-para-vw-golf-mk4-e-bora-reto-e-a-10.html"
+    },
+    "en": {
+      "title": "VW Golf MK4 and Bora 52 mm center vent pod, straight and 10°",
+      "path": "products/vw-golf-mk4-and-bora-52-mm-center-vent-pod-straight-and-10.html"
+    }
+  },
+  "gear-remplacement-for-heater-air-door-actuator-acdelco-15-74122": {
+    "img": "catalog/fichas/img/118-04-acdelco-15-74122.webp",
+    "batch": 9,
+    "price": 3.0,
+    "count": 4,
+    "tag": "Buick / Cadillac / Chevrolet / Pontiac · ACDelco 15-74122",
+    "keywords": "Buick / Cadillac / Chevrolet / Pontiac ACDelco 15-74122 Climatización Climatização HVAC",
+    "es": {
+      "title": "Engranaje del actuador de climatización ACDelco 15-74122",
+      "path": "es/productos/engranaje-del-actuador-de-climatizacion-acdelco-15-74122.html"
+    },
+    "pt": {
+      "title": "Engrenagem do atuador de climatização ACDelco 15-74122",
+      "path": "pt/produtos/engrenagem-do-atuador-de-climatizacao-acdelco-15-74122.html"
+    },
+    "en": {
+      "title": "ACDelco HVAC blend door actuator gear 15-74122",
+      "path": "products/acdelco-hvac-blend-door-actuator-gear-15-74122.html"
+    }
+  },
+  "ford-mustang-fiesta-a-c-blend-door-actuator-gear-replacement-6r33-19e616-ba": {
+    "img": "catalog/fichas/img/119-03-ford-6r33-19e616-ba.webp",
+    "batch": 9,
+    "price": 5.0,
+    "count": 4,
+    "tag": "Ford Mustang / Fiesta · 6R33-19E616-BA",
+    "keywords": "Ford Mustang / Fiesta 6R33-19E616-BA Climatización Climatização HVAC",
+    "es": {
+      "title": "Engranaje del actuador de climatización Ford Mustang / Fiesta 6R33-19E616-BA",
+      "path": "es/productos/engranaje-del-actuador-de-climatizacion-ford-mustang-fiesta-6r33-19e616-ba.html"
+    },
+    "pt": {
+      "title": "Engrenagem do atuador de climatização Ford Mustang / Fiesta 6R33-19E616-BA",
+      "path": "pt/produtos/engrenagem-do-atuador-de-climatizacao-ford-mustang-fiesta-6r33-19e616-ba.html"
+    },
+    "en": {
+      "title": "Ford Mustang / Fiesta HVAC blend door actuator gear 6R33-19E616-BA",
+      "path": "products/ford-mustang-fiesta-hvac-blend-door-actuator-gear-6r33-19e616-ba.html"
+    }
+  },
+  "articulated-fueltech-450-550-600-support-dash-bracket-adjustable-bottom-moun": {
+    "img": "catalog/fichas/img/120-01-ft450-ft600-bottom.webp",
+    "batch": 9,
+    "price": 5.0,
+    "count": 5,
+    "tag": "FuelTech · FT450 / FT550 / FT600",
+    "keywords": "FuelTech FT450 / FT550 / FT600 Tablero Painel Dashboard",
+    "es": {
+      "title": "Soporte inferior articulado FuelTech FT450, FT550 y FT600 para tablero",
+      "path": "es/productos/soporte-inferior-articulado-fueltech-ft450-ft550-y-ft600-para-tablero.html"
+    },
+    "pt": {
+      "title": "Suporte inferior articulado de painel FuelTech FT450, FT550 e FT600",
+      "path": "pt/produtos/suporte-inferior-articulado-de-painel-fueltech-ft450-ft550-e-ft600.html"
+    },
+    "en": {
+      "title": "FuelTech FT450, FT550 and FT600 adjustable bottom dash mount",
+      "path": "products/fueltech-ft450-ft550-and-ft600-adjustable-bottom-dash-mount.html"
+    }
+  },
+  "air-vent-pod-vw-golf-bora-mk4-mk4-5-fueltech-wideband-nano-pro-nano-v2": {
+    "img": "catalog/fichas/img/144-01-golf-bora-mk45-nano.webp",
+    "batch": 9,
+    "price": 7,
+    "count": 5,
+    "tag": "VW Golf / Golf GTI / Bora MK4 / MK4.5 · FuelTech Nano Pro / WB-O2 Nano V2",
+    "keywords": "VW Golf / Golf GTI / Bora MK4 / MK4.5 FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
+    "es": {
+      "title": "Soporte de rejilla VW Golf y Bora MK4 / MK4.5 para FuelTech Nano Pro y Nano V2",
+      "path": "es/productos/soporte-de-rejilla-vw-golf-y-bora-mk4-mk4-5-para-fueltech-nano-pro-y-nano-v2.html"
+    },
+    "pt": {
+      "title": "Suporte de difusor VW Golf e Bora MK4 / MK4.5 para FuelTech Nano Pro e Nano V2",
+      "path": "pt/produtos/suporte-de-difusor-vw-golf-e-bora-mk4-mk4-5-para-fueltech-nano-pro-e-nano-v2.html"
+    },
+    "en": {
+      "title": "VW Golf and Bora MK4 / MK4.5 FuelTech Nano Pro and Nano V2 air vent pod",
+      "path": "products/vw-golf-and-bora-mk4-mk4-5-fueltech-nano-pro-and-nano-v2-air-vent-pod.html"
+    }
   }
 };

@@ -14003,5 +14003,2816 @@
         ]
       }
     }
+  },
+  {
+    "batch": 9,
+    "catalog": "fueltech-ft-250-350-400-500-bracket-bracket-wideband-wb-o2-nano",
+    "price": 7.0,
+    "files": 4,
+    "title": [
+      "Soporte de columna de 45 mm para ECU FuelTech y WB-O2 Nano",
+      "Suporte de coluna de 45 mm para ECU FuelTech e WB-O2 Nano",
+      "45 mm steering column mount for FuelTech ECU and WB-O2 Nano"
+    ],
+    "description": [
+      "Soporte articulado para ECU y wideband.",
+      "Suporte articulado para ECU e wideband.",
+      "Adjustable ECU and wideband mount."
+    ],
+    "assembly": [
+      "La abrazadera se divide en dos mitades alrededor de la columna de dirección de 45 mm. El soporte principal se articula sobre la base y el marco lateral aloja la WB-O2 Nano.",
+      "A abraçadeira é dividida em duas metades ao redor da coluna de direção de 45 mm. O suporte principal articula na base e a moldura lateral recebe a WB-O2 Nano.",
+      "The two clamp halves fit around the 45 mm steering column. The main bracket pivots on the base and the side frame holds the WB-O2 Nano."
+    ],
+    "contents": [
+      "4 STL",
+      "4 STL",
+      "4 STL"
+    ],
+    "printing": [
+      "PETG / ABS / PLA. Relleno ≥ 40 %. Con soportes.",
+      "PETG / ABS / PLA. Preenchimento ≥ 40 %. Com suportes.",
+      "PETG / ABS / PLA. Infill ≥ 40 %. Use supports."
+    ],
+    "slug": "ft-column-wb",
+    "paths": [
+      "soporte-de-columna-de-45-mm-para-ecu-fueltech-y-wb-o2-nano",
+      "suporte-de-coluna-de-45-mm-para-ecu-fueltech-e-wb-o2-nano",
+      "45-mm-steering-column-mount-for-fueltech-ecu-and-wb-o2-nano"
+    ],
+    "short": [
+      "Soporte de columna de 45 mm para ECU FuelTech y WB-O2 Nano",
+      "Suporte de coluna de 45 mm para ECU FuelTech e WB-O2 Nano",
+      "45 mm steering column mount for FuelTech ECU and WB-O2 Nano"
+    ],
+    "seo": [
+      "Soporte de columna de 45 mm para ECU FuelTech y WB-O2 Nano · STL | JG3D Works",
+      "Suporte de coluna de 45 mm para ECU FuelTech e WB-O2 Nano · STL | JG3D Works",
+      "45 mm steering column mount for FuelTech ECU and WB-O2 Nano · STL | JG3D Works"
+    ],
+    "category": [
+      "Columna de dirección",
+      "Coluna de direção",
+      "Steering column"
+    ],
+    "tag": "FuelTech · ECU + WB-O2 Nano",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "FuelTech"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "ECU + WB-O2 Nano"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Columna de dirección",
+          "Coluna de direção",
+          "Steering column"
+        ]
+      ]
+    ],
+    "related": [
+      "ft-nano-arm",
+      "nano-columna"
+    ],
+    "keywords": "FuelTech ECU + WB-O2 Nano Columna de dirección Coluna de direção Steering column",
+    "images": {
+      "101-02-ft250-ft500-column": [
+        "FuelTech con WB-O2 Nano a la derecha",
+        "FuelTech com WB-O2 Nano à direita",
+        "FuelTech with WB-O2 Nano on the right"
+      ],
+      "101-01-ft250-ft500-column": [
+        "Abrazadera roja y brazo articulado",
+        "Abraçadeira vermelha e braço articulado",
+        "Red clamp and pivot arm"
+      ],
+      "101-03-ft250-ft500-column": [
+        "Marco lateral vacío y base de columna",
+        "Moldura lateral vazia e base da coluna",
+        "Empty side frame and column base"
+      ],
+      "101-04-ft250-ft500-column": [
+        "Fijaciones traseras de la ECU",
+        "Fixações traseiras da ECU",
+        "Rear ECU fasteners"
+      ],
+      "101-05-ft250-ft500-column": [
+        "Perfil de los dos equipos montados",
+        "Perfil dos dois aparelhos montados",
+        "Side view of both units mounted"
+      ],
+      "101-06-ft250-ft500-column": [
+        "Abrazadera impresa vista desde abajo",
+        "Abraçadeira impressa vista de baixo",
+        "Printed clamp seen from below"
+      ],
+      "101-07-ft250-ft500-column": [
+        "Horquilla y tornillos del soporte impreso",
+        "Garfo e parafusos do suporte impresso",
+        "Printed fork and clamp bolts"
+      ],
+      "101-08-ft250-ft500-column": [
+        "Esquema de la abrazadera en dos partes y soportes de ECU y WB02",
+        "Esquema da abraçadeira bipartida e suportes da ECU e WB02",
+        "Diagram of split clamp, ECU bracket and WB02 holder"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/fueltech-ft-250-350-400-500-bracket-bracket-wideband-wb-o2-nano",
+      "gallerySha256": [
+        "64b56774aaa77b7ee2145b68c1037fe583299b21769dc9df9bc837ed2986519a",
+        "60efe21b66d537acdf57e1188e3c369aeb0ce78f23f27b0e135a5771ce49edf9",
+        "e4c4e4598e7a7f27b2afaa8d301df005179099aa03c927c9fdbb3ace3643d656",
+        "e641a52f64532ab234d87fc7f68a3b723705be7c9a64b3e41c13ce13ef7799e3",
+        "beeac49d657568b00276cc281586ef1f52df1f9977b0adec4ec925fe30bbe56c",
+        "06f75c8ff70e41b2edcd249fa86360752f8259c2ae17ca6be937d0d8a3503cfd",
+        "16e1dfdeeed2979af1337ff85061b33582b85b0907d8dc5e1ba89b1c8c0564ca",
+        "e6fe2e0c6c620fc6801140315641dbc56aee450d95a3ef238215f794d5af84cd"
+      ],
+      "originalSha256": [
+        "4556eaa34e5834064724cd1a5c8c642f0fd50315355d5978d6d19648bc3e679c",
+        "f53b08ba1fbf0cacaeb3bab62856504f0159b7a41f3913522d5c7a687d84f5fa",
+        "18a2c2d8bcdb93512f2b4a7752eeca76a1181954b3d92fbc0f442b7215101cf2",
+        "2037bcc9ec92e50a370919398d40b57ffffc7835d399a24427f3cd5b6cb348e0",
+        "0f2b76cb43051d678b0d8dfd9b4ec10642336b2995358a04efec0a276a6d7182",
+        "7a44a6efa7ead284314fc0f60fcd70126d5704f98d7fbd212d1d020a5d1ef6af",
+        "effb6ee53b2b2e68c51d1eac7d1b0805a5b9c9ac56f7089f23c1a7b8cca985f4",
+        "22d2de22b435638d6a932419401d105666463c677212f2780ef7513809b66a73"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "support-for-fueltech-ft-450-550-honda-civic-eg-ek-hatchback",
+    "price": 10,
+    "files": 3,
+    "title": [
+      "Soporte FuelTech FT450 y FT550 para Honda Civic EG/EK Hatchback",
+      "Suporte FuelTech FT450 e FT550 para Honda Civic EG/EK Hatchback",
+      "Honda Civic EG/EK Hatchback FuelTech FT450 and FT550 mount"
+    ],
+    "description": [
+      "Integra la pantalla FuelTech en el interior del Civic hatchback. Podés imprimir el soporte entero o dividirlo en dos piezas.",
+      "Integra a tela FuelTech ao interior do Civic hatch. Dá para imprimir o suporte inteiro ou em duas peças.",
+      "Integrate the FuelTech display into the Civic hatchback interior with a choice of single-piece or split printing."
+    ],
+    "assembly": [
+      "Elegí el archivo completo o las dos partes de la versión dividida. El logo y los cambios de diseño se cotizan aparte.",
+      "Escolha o arquivo inteiro ou as duas partes da versão dividida. Logotipos e alterações são orçados à parte.",
+      "Choose the complete file or both halves of the split version. Custom logos and design changes are quoted separately."
+    ],
+    "contents": [
+      "3 STL, uno completo y dos para la versión dividida.",
+      "3 STL, um inteiro e dois para a versão dividida.",
+      "3 STL files, one complete mount and two split parts."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Relleno 50–70 %. Con soportes. Evitá el PLA por el calor.",
+      "PETG / ABS / ASA. Preenchimento 50–70 %. Com suportes. Evite PLA devido ao calor.",
+      "PETG / ABS / ASA. Infill 50–70 %. Use supports. Avoid PLA due to heat exposure."
+    ],
+    "slug": "eg-ek-ft",
+    "paths": [
+      "soporte-fueltech-ft450-y-ft550-para-honda-civic-eg-ek-hatchback",
+      "suporte-fueltech-ft450-e-ft550-para-honda-civic-eg-ek-hatchback",
+      "honda-civic-eg-ek-hatchback-fueltech-ft450-and-ft550-mount"
+    ],
+    "short": [
+      "Soporte FuelTech FT450 y FT550 para Honda Civic EG/EK Hatchback",
+      "Suporte FuelTech FT450 e FT550 para Honda Civic EG/EK Hatchback",
+      "Honda Civic EG/EK Hatchback FuelTech FT450 and FT550 mount"
+    ],
+    "seo": [
+      "Soporte FuelTech FT450 y FT550 para Honda Civic EG/EK Hatchback · STL | JG3D Works",
+      "Suporte FuelTech FT450 e FT550 para Honda Civic EG/EK Hatchback · STL | JG3D Works",
+      "Honda Civic EG/EK Hatchback FuelTech FT450 and FT550 mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "tag": "Honda Civic EG / EK Hatchback · FuelTech FT450 / FT550",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Honda Civic EG / EK Hatchback"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech FT450 / FT550"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Consola central",
+          "Console central",
+          "Center console"
+        ]
+      ]
+    ],
+    "related": [
+      "civic-eg",
+      "ep3-52"
+    ],
+    "keywords": "Honda Civic EG / EK Hatchback FuelTech FT450 / FT550 Consola central Console central Center console",
+    "images": {
+      "102-04-civic-eg-ek-ft450": [
+        "FuelTech en la consola del Civic",
+        "FuelTech no console do Civic",
+        "FuelTech in the Civic console"
+      ],
+      "102-01-civic-eg-ek-ft450": [
+        "Pantalla en la moldura del Civic",
+        "Tela na moldura do Civic",
+        "Display in the Civic trim"
+      ],
+      "102-02-civic-eg-ek-ft450": [
+        "Profundidad del marco en perspectiva",
+        "Profundidade da moldura em perspectiva",
+        "Angled view of trim depth"
+      ],
+      "102-03-civic-eg-ek-ft450": [
+        "Abertura central y recortes laterales",
+        "Abertura central e recortes laterais",
+        "Center opening and side cutouts"
+      ],
+      "102-05-civic-eg-ek-ft450": [
+        "Versión dividida en moldura del Civic y soporte FT450/550",
+        "Versão dividida em moldura do Civic e suporte FT450/550",
+        "Split version with Civic trim and FT450/550 bracket"
+      ],
+      "102-06-civic-eg-ek-ft450": [
+        "Vista frontal de la pantalla instalada",
+        "Vista frontal da tela instalada",
+        "Front view of installed display"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/en/3d-model/tool/support-for-fueltech-ft-450-550-honda-civic-eg-ek-hatchback",
+      "gallerySha256": [
+        "a038d627e94eaec36f930b33bdd5e5c5140eac39d073f04dc2b5eacff077942e",
+        "6d6e6d08449075d33ed7e6985adfacfe61fec885c6f1a65becc453861f434a96",
+        "83b43533df8ae10c51a70224bdbc108beedba775f7b9b9c334d9029851004ad3",
+        "f53c3eff32e181af490f567c3391cbeed2194c9b3f84612a2f13d9122f89597e",
+        "e20554c77a7d9b70429a964bda51a34edd5a3e3d08e41ae65c84fdef35db4680",
+        "81ff2bbb4bbd653fa8ab0d666a9e3a72c6913815cb38529a593bac23fa87b807"
+      ],
+      "originalSha256": [
+        "809b1f217a563defaa1468ab9b20fd1f78ec534cad9aec02f612bc8e4ef05c58",
+        "591f5d857c6bfc91248249e0354493407788747d524ed87aa24d5a55f61205dc",
+        "d264986a396ff3aeadcda698aa7cfdee56acae22c5c1fdb83abe60c3ec5b6106",
+        "f617fa1a9de09153f856631bf9aefad6f8760085070b74c17d1a292ab5ff6f85",
+        "8bf087325bf2df314c87d56e96c2c553fddbeb530a8445bba07b3ab47473e0b6",
+        "6b2f5d69df891c70ab91629528190f09de93800aa0b95381af22620f105add15"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "soporte-fueltech-wideband-nano-compatible-con-volkswagen-bora-golf-saveiro",
+    "price": 5.0,
+    "files": 2,
+    "title": [
+      "Soporte FuelTech WB02 Nano para VW Bora, Golf, Saveiro y Gol",
+      "Suporte FuelTech WB02 Nano para VW Bora, Golf, Saveiro e Gol",
+      "VW Bora, Golf, Saveiro and Gol FuelTech WB02 Nano mount"
+    ],
+    "description": [
+      "Carcasa compacta de dos piezas para la wideband FuelTech WB02 Nano.",
+      "Carcaça compacta de duas peças para a wideband FuelTech WB02 Nano.",
+      "Compact two-piece housing for the FuelTech WB02 Nano wideband."
+    ],
+    "assembly": [
+      "Uní las carcasas con 2 M3×15 y 2 tuercas M3. Fijá la Nano con 4 M3×5.",
+      "Una as carcaças com 2 M3×15 e 2 porcas M3. Fixe a Nano com 4 M3×5.",
+      "Join the shells with two M3×15 screws and two M3 nuts. Secure the Nano with four M3×5 screws."
+    ],
+    "contents": [
+      "2 STL",
+      "2 STL",
+      "2 STL"
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Relleno ≥ 60 %. Con soportes. Evitá el PLA por el calor.",
+      "PETG / ABS / ASA. Preenchimento ≥ 60 %. Com suportes. Evite PLA devido ao calor.",
+      "PETG / ABS / ASA. Infill ≥ 60 %. Use supports. Avoid PLA due to heat exposure."
+    ],
+    "slug": "vw-round",
+    "paths": [
+      "soporte-fueltech-wb02-nano-para-vw-bora-golf-saveiro-y-gol",
+      "suporte-fueltech-wb02-nano-para-vw-bora-golf-saveiro-e-gol",
+      "vw-bora-golf-saveiro-and-gol-fueltech-wb02-nano-mount"
+    ],
+    "short": [
+      "Soporte FuelTech WB02 Nano para VW Bora, Golf, Saveiro y Gol",
+      "Suporte FuelTech WB02 Nano para VW Bora, Golf, Saveiro e Gol",
+      "VW Bora, Golf, Saveiro and Gol FuelTech WB02 Nano mount"
+    ],
+    "seo": [
+      "Soporte FuelTech WB02 Nano para VW Bora, Golf, Saveiro y Gol · STL | JG3D Works",
+      "Suporte FuelTech WB02 Nano para VW Bora, Golf, Saveiro e Gol · STL | JG3D Works",
+      "VW Bora, Golf, Saveiro and Gol FuelTech WB02 Nano mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Tablero",
+      "Painel",
+      "Dashboard"
+    ],
+    "tag": "VW Bora / Golf / Saveiro / Gol · FuelTech WB02 Nano",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Bora / Golf / Saveiro / Gol"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech WB02 Nano"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Tablero",
+          "Painel",
+          "Dashboard"
+        ]
+      ]
+    ],
+    "related": [
+      "nano-wb02",
+      "mk4-nano"
+    ],
+    "keywords": "VW Bora / Golf / Saveiro / Gol FuelTech WB02 Nano Tablero Painel Dashboard",
+    "images": {
+      "103-08-vw-nano-wb02": [
+        "WB02 Nano colocada sobre la base circular",
+        "WB02 Nano instalada na base circular",
+        "WB02 Nano on the round base"
+      ],
+      "103-01-vw-nano-wb02": [
+        "Ubicación sobre el tablero señalada con una flecha",
+        "Posição sobre o painel indicada pela seta",
+        "Arrow showing the mounting point on top of the dashboard"
+      ],
+      "103-02-vw-nano-wb02": [
+        "Base circular con paso rectangular",
+        "Base circular com passagem retangular",
+        "Round base with rectangular opening"
+      ],
+      "103-03-vw-nano-wb02": [
+        "Conector trasero de la Nano",
+        "Conector traseiro da Nano",
+        "Rear Nano connector"
+      ],
+      "103-04-vw-nano-wb02": [
+        "Base y carcasa impresas por separado",
+        "Base e carcaça impressas separadamente",
+        "Base and housing printed separately"
+      ],
+      "103-05-vw-nano-wb02": [
+        "Piezas azules y conjunto armado",
+        "Peças azuis e conjunto montado",
+        "Blue parts and assembled mount"
+      ],
+      "103-06-vw-nano-wb02": [
+        "Interior del marco sobre la base",
+        "Interior da moldura sobre a base",
+        "Inside the frame on its base"
+      ],
+      "103-07-vw-nano-wb02": [
+        "Orificios de la carcasa trasera",
+        "Furos da carcaça traseira",
+        "Rear housing holes"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/soporte-fueltech-wideband-nano-compatible-con-volkswagen-bora-golf-saveiro",
+      "gallerySha256": [
+        "0bec9dd3d376f0eaee0d42cea66e7898aabf704ddb2ead6ac4458e80f6a8452e",
+        "9e23c7a8c6125d59b3e49a81c1524c9f348a999666631194ea7c5a52ced84675",
+        "02ae282a407fe1057573b91513bf7fc3d6b6e7ffefd8bf90ff2a3da347c46c49",
+        "ece370d473c5d17637b7b17be7adc1264a2f3938d20af40b2d0258a2f30ef126",
+        "deaab2ca5d485b226dcdbdfc09915a165f0c4439b6d9c8668c33565e071f5d77",
+        "3c8bd66fe8333ab85485a9c70bbfaef43b25de3b28c8bb2f6aced50587473c8a",
+        "2d6702095d08d02223686c8ad71436a7a5e2381363c4600eb7b7e3914b133e08",
+        "8f543bf0469d2e8c3f80288f9a50e52c7ca6259e240b69339fcf4c2b47ebd714"
+      ],
+      "originalSha256": [
+        "673bd70827d1ef1fd29091f706ee58a4be0b677403bda100071501d30a117c75",
+        "f3d912a137044f0ea3aa16507b142f41320f6e05ac45899d997e1981bd2cc16a",
+        "e0ab66c7e14fdbf34154bb7ad87047640ffdd34d888691b4e86506ca1d55202b",
+        "5b66e0de6adc8da68480ad3b6516ef41a4f4a7945c392df7f9990eda95097a57",
+        "2b98eeb1aae2ec396dee4e478d1bb0bd48b73874049583936ee56782a0e7ebb0",
+        "bc6a2eae0c2770c74283aef6a2277db64f9089d4de53839a07b0a11c384ea199",
+        "042ca8124828f822dca6483b885a560984c6a5f53f511132d8d9dd6d1391fc6b",
+        "05dc5d69e37b4c831efac3469aa8a2b90bf964336511a0071f8c7dff8dab2cc9"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "soporte-wideband-fueltech-wb-02-nano-para-moldura-radio-volkswagen-gol-g2",
+    "price": 5.0,
+    "files": 1,
+    "title": [
+      "Soporte WB-02 Nano para moldura de radio VW Gol G2",
+      "Suporte WB-02 Nano para moldura do rádio VW Gol G2",
+      "VW Gol G2 radio trim FuelTech WB-02 Nano mount"
+    ],
+    "description": [
+      "Permite instalar la wideband FuelTech WB-02 Nano en la moldura de la radio del Gol G2.",
+      "Permite instalar a wideband FuelTech WB-02 Nano na moldura do rádio do Gol G2.",
+      "Fits the FuelTech WB-02 Nano wideband into the Gol G2 radio trim."
+    ],
+    "assembly": [
+      "Montaje en la moldura de la consola central.",
+      "Montagem na moldura do console central.",
+      "Mounts in the center console trim."
+    ],
+    "contents": [
+      "1 STL",
+      "1 STL",
+      "1 STL"
+    ],
+    "printing": [
+      "PETG / ABS / PLA. Relleno ≥ 20 %. Con soportes.",
+      "PETG / ABS / PLA. Preenchimento ≥ 20 %. Com suportes.",
+      "PETG / ABS / PLA. Infill ≥ 20 %. Use supports."
+    ],
+    "slug": "g2-radio",
+    "paths": [
+      "soporte-wb-02-nano-para-moldura-de-radio-vw-gol-g2",
+      "suporte-wb-02-nano-para-moldura-do-radio-vw-gol-g2",
+      "vw-gol-g2-radio-trim-fueltech-wb-02-nano-mount"
+    ],
+    "short": [
+      "Soporte WB-02 Nano para moldura de radio VW Gol G2",
+      "Suporte WB-02 Nano para moldura do rádio VW Gol G2",
+      "VW Gol G2 radio trim FuelTech WB-02 Nano mount"
+    ],
+    "seo": [
+      "Soporte WB-02 Nano para moldura de radio VW Gol G2 · STL | JG3D Works",
+      "Suporte WB-02 Nano para moldura do rádio VW Gol G2 · STL | JG3D Works",
+      "VW Gol G2 radio trim FuelTech WB-02 Nano mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Moldura de radio",
+      "Moldura do rádio",
+      "Radio trim"
+    ],
+    "tag": "VW Gol G2 · FuelTech WB-02 Nano",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G2"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech WB-02 Nano"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Moldura de radio",
+          "Moldura do rádio",
+          "Radio trim"
+        ]
+      ]
+    ],
+    "related": [
+      "gol-g2-ft450",
+      "g3-nano-v1"
+    ],
+    "keywords": "VW Gol G2 FuelTech WB-02 Nano Moldura de radio Moldura do rádio Radio trim",
+    "images": {
+      "104-05-gol-g2-radio": [
+        "Nano instalada sobre la radio del Gol G2",
+        "Nano instalada acima do rádio do Gol G2",
+        "Nano installed above the Gol G2 radio"
+      ],
+      "104-01-gol-g2-radio": [
+        "Moldura con abertura para la Nano",
+        "Moldura com abertura para a Nano",
+        "Trim with Nano opening"
+      ],
+      "104-02-gol-g2-radio": [
+        "Indicador en el centro de la moldura",
+        "Indicador no centro da moldura",
+        "Gauge centered in the trim"
+      ],
+      "104-03-gol-g2-radio": [
+        "Frente de la WB-02 con lectura roja",
+        "Frente da WB-02 com leitura vermelha",
+        "Front of WB-02 with red readout"
+      ],
+      "104-04-gol-g2-radio": [
+        "Parte trasera del conjunto",
+        "Parte traseira do conjunto",
+        "Rear of the assembly"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/soporte-wideband-fueltech-wb-02-nano-para-moldura-radio-volkswagen-gol-g2",
+      "gallerySha256": [
+        "d861abf9726af34b34bc8c2b3f2ebe24a88266535d85b2d9df13185c2dc5064e",
+        "40d0ce893c5be5e81b31f6119d8241e9f6cf7825348b1f79273c8eecdd2fc1b2",
+        "57ce484056dd1300ea4f2f1917411f60d327284ab84d7407ae0cd18bc8c2d21e",
+        "5e503156ae054e38392092ded94fee9806d4cf0c80d6226d240fdfd3730f9aea",
+        "e756c3d1f64ecf13b2757b65137189e50ae5aacb8dc8123831230dc14b9c539f"
+      ],
+      "originalSha256": [
+        "0beb476946bf8778733115eda6b9ed48c6ea9cb95bdac6ac75389ddad2d2686a",
+        "e926f543a3a8dc477b2df5dc079795e53e5b226a3f542f8868f160353d49233a",
+        "50f8c9143c27c91028155fff3348195a75c0d35e70934e43fcfdc3495cefb598",
+        "6f36ab23eb67da64889c7a380062d165269a47cc57892e7bb8e2fec25016f217",
+        "55e82ef96dc8d5b5d85aa343bedbdf9e349dcb81d72282c17b3448350eadbcd6"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "yamaha-yz-150-cubre-pinon",
+    "price": 6.0,
+    "files": 1,
+    "title": [
+      "Cubrepiñón para Yamaha YZ 150",
+      "Protetor de pinhão Yamaha YZ 150",
+      "Yamaha YZ 150 front sprocket cover"
+    ],
+    "description": [
+      "Cubierta para el piñón de transmisión de la Yamaha YZ 150 de motocross.",
+      "Cobertura para o pinhão de transmissão da Yamaha YZ 150 de motocross.",
+      "Front drive sprocket cover for the Yamaha YZ 150 motocross bike."
+    ],
+    "assembly": [
+      "Verificá la forma y los puntos de fijación en tu moto.",
+      "Confira o formato e os pontos de fixação na moto.",
+      "Check the shape and mounting points against your bike."
+    ],
+    "contents": [
+      "1 STL",
+      "1 STL",
+      "1 STL"
+    ],
+    "printing": [
+      "PETG / ABS. Relleno ≥ 40 %. Con soportes. Capa de 0,2 mm y boquilla de 0,4 o 0,6 mm.",
+      "PETG / ABS. Preenchimento ≥ 40 %. Com suportes. Camada de 0,2 mm e bico de 0,4 ou 0,6 mm.",
+      "PETG / ABS. Infill ≥ 40 %. Use supports. 0.2 mm layer height and 0.4 or 0.6 mm nozzle."
+    ],
+    "slug": "yz150",
+    "paths": [
+      "cubrepinon-para-yamaha-yz-150",
+      "protetor-de-pinhao-yamaha-yz-150",
+      "yamaha-yz-150-front-sprocket-cover"
+    ],
+    "short": [
+      "Cubrepiñón para Yamaha YZ 150",
+      "Protetor de pinhão Yamaha YZ 150",
+      "Yamaha YZ 150 front sprocket cover"
+    ],
+    "seo": [
+      "Cubrepiñón para Yamaha YZ 150 · STL | JG3D Works",
+      "Protetor de pinhão Yamaha YZ 150 · STL | JG3D Works",
+      "Yamaha YZ 150 front sprocket cover · STL | JG3D Works"
+    ],
+    "category": [
+      "Piñón",
+      "Pinhão",
+      "Front sprocket"
+    ],
+    "tag": "Yamaha YZ 150",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Yamaha YZ 150"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Piñón",
+          "Pinhão",
+          "Front sprocket"
+        ]
+      ]
+    ],
+    "related": [
+      "rocam",
+      "grinder"
+    ],
+    "keywords": "Yamaha YZ 150 Yamaha Piñón Pinhão Front sprocket",
+    "images": {
+      "105-02-yz150": [
+        "Aberturas y puntos de fijación",
+        "Aberturas e pontos de fixação",
+        "Openings and mounting points"
+      ],
+      "105-01-yz150": [
+        "Vista oblicua del cubrepiñón",
+        "Vista oblíqua do protetor de pinhão",
+        "Angled view of the sprocket cover"
+      ],
+      "105-03-yz150": [
+        "Perfil de los anclajes",
+        "Perfil das fixações",
+        "Side profile of mounting points"
+      ],
+      "105-04-yz150": [
+        "Cara opuesta del protector",
+        "Face oposta do protetor",
+        "Opposite face of the guard"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/yamaha-yz-150-cubre-pinon",
+      "gallerySha256": [
+        "64906f2f308e7a2431b16db74f0426ef7b3302d0ddc577053108c587cabb06a1",
+        "9d0369164263fe6e7f3077831bc9428b4294e139d96c2c954bf57307c208827b",
+        "fc7eb78a12a0bf3bb8e50a630e8489bcdae7134b641aa4801ff97d53807d4ef2",
+        "77e88fc84ef7261b26c7d69b7128f6820283c27f52cc3b6cc1c319b5bc4cde7c"
+      ],
+      "originalSha256": [
+        "b5a43b1b0ba6c2c48bb6d88601851437a8a9e7e78fce86c54b0417d842a557fc",
+        "5a8ec82a91a4d9543ebae5c99d43ddd3113351d80522e2d727a819da30d9040d",
+        "e3c45ec5dd573292e088d5c5867e90b885d0811ef101ab05d5be7640d2a8a210",
+        "67acfd2a6b118e36b424f52192eb98bba74b1a5d3fb4ad3dfff042891cdc7d14"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "pod-for-fueltech-wideband-nano-vw-golf-gti-mk3-jetta",
+    "price": 6.0,
+    "files": 1,
+    "title": [
+      "Soporte de rejilla para FuelTech Nano Pro / WB-O2 Nano V2 en VW Golf MK3 GTI / Jetta MK3",
+      "Suporte de difusor para FuelTech Nano Pro / WB-O2 Nano V2 no VW Golf MK3 GTI / Jetta MK3",
+      "VW Golf MK3 GTI / Jetta MK3 air vent pod for FuelTech Nano Pro / WB-O2 Nano V2"
+    ],
+    "description": [
+      "El soporte integra el indicador FuelTech Nano Pro / WB-O2 Nano V2 en la salida de aire del tablero del VW Golf MK3 GTI / Jetta MK3.",
+      "O suporte integra o indicador FuelTech Nano Pro / WB-O2 Nano V2 à saída de ar do painel do VW Golf MK3 GTI / Jetta MK3.",
+      "The pod fits the FuelTech Nano Pro / WB-O2 Nano V2 gauge into the dashboard air vent of the VW Golf MK3 GTI / Jetta MK3."
+    ],
+    "assembly": [
+      "Compará la forma del difusor original con las fotos antes de imprimir.",
+      "Compare o formato do difusor original com as fotos antes de imprimir.",
+      "Match your original vent shape to the photos before printing."
+    ],
+    "contents": [
+      "1 STL",
+      "1 STL",
+      "1 STL"
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Relleno ≥ 40 %. Con soportes. Evitá el PLA por el calor.",
+      "PETG / ABS / ASA. Preenchimento ≥ 40 %. Com suportes. Evite PLA devido ao calor.",
+      "PETG / ABS / ASA. Infill ≥ 40 %. Use supports. Avoid PLA due to heat exposure."
+    ],
+    "slug": "mk3-nano",
+    "paths": [
+      "soporte-de-rejilla-para-fueltech-nano-pro-wb-o2-nano-v2-en-vw-golf-mk3-gti-jetta-mk3",
+      "suporte-de-difusor-para-fueltech-nano-pro-wb-o2-nano-v2-no-vw-golf-mk3-gti-jetta-mk3",
+      "vw-golf-mk3-gti-jetta-mk3-air-vent-pod-for-fueltech-nano-pro-wb-o2-nano-v2"
+    ],
+    "short": [
+      "Soporte de rejilla para FuelTech Nano Pro / WB-O2 Nano V2 en VW Golf MK3 GTI / Jetta MK3",
+      "Suporte de difusor para FuelTech Nano Pro / WB-O2 Nano V2 no VW Golf MK3 GTI / Jetta MK3",
+      "VW Golf MK3 GTI / Jetta MK3 air vent pod for FuelTech Nano Pro / WB-O2 Nano V2"
+    ],
+    "seo": [
+      "Soporte de rejilla para FuelTech Nano Pro / WB-O2 Nano V2 en VW Golf MK3 GTI / Jetta MK3 · STL | JG3D Works",
+      "Suporte de difusor para FuelTech Nano Pro / WB-O2 Nano V2 no VW Golf MK3 GTI / Jetta MK3 · STL | JG3D Works",
+      "VW Golf MK3 GTI / Jetta MK3 air vent pod for FuelTech Nano Pro / WB-O2 Nano V2 · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "tag": "VW Golf MK3 GTI / Jetta MK3 · FuelTech Nano Pro / WB-O2 Nano V2",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Golf MK3 GTI / Jetta MK3"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla de aire",
+          "Difusor de ar",
+          "Air vent"
+        ]
+      ]
+    ],
+    "related": [
+      "mk4-nano",
+      "mk5-nano"
+    ],
+    "keywords": "VW Golf MK3 GTI / Jetta MK3 FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
+    "images": {
+      "106-04-golf-mk3-nano": [
+        "Wideband con lectura roja en el difusor MK3",
+        "Wideband com leitura vermelha no difusor MK3",
+        "Wideband with red readout in the MK3 vent"
+      ],
+      "106-01-golf-mk3-nano": [
+        "Marco vacío entre las aletas",
+        "Moldura vazia entre as aletas",
+        "Empty frame between the louvers"
+      ],
+      "106-02-golf-mk3-nano": [
+        "Alojamiento visto desde el lado opuesto",
+        "Encaixe visto pelo lado oposto",
+        "Opening seen from the opposite side"
+      ],
+      "106-03-golf-mk3-nano": [
+        "Perfil de la Nano y conector trasero",
+        "Perfil da Nano e conector traseiro",
+        "Nano profile and rear connector"
+      ],
+      "106-05-golf-mk3-nano": [
+        "Reverso de la rejilla con la Nano",
+        "Verso do difusor com a Nano",
+        "Back of the vent with Nano fitted"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/pod-for-fueltech-wideband-nano-vw-golf-gti-mk3-jetta",
+      "gallerySha256": [
+        "23ddf1dbc72c44d642725b83adcbdc0923e4ff9277acdb5e278993b60bc8e661",
+        "a4e97a48c04decd669b8f0520341e83564cb27badff9d0b4f4e07996bd3ec4c2",
+        "4985caf6f7a68b9a498f823476470d9d861a62ad73498bf65cd45da8ba62503e",
+        "95840fdb403b957dd98811c71db02f9070b3fbf87e3cb743e8368d4dca1a20fb",
+        "d2c9d360dafce54d91aa9b0f593e3a3ec0a4877308630ead3eb2d14871ab6df7"
+      ],
+      "originalSha256": [
+        "b42c9fcddde29a80738cc59eba7f4355806a32959368d0b24b83ab1d6d877acc",
+        "17dbc3e7b8a501594a683cd19c964fb8091804c3e3ab757255b22eba94e8721e",
+        "952b8bda1e1338e6c6b13999d3a34aa00644b7a737bb1d5ed5c8b2a20dd1584e",
+        "4c77dd36d39636bc14ec89d6daa3d4e443aae63a24585d4eb221089128edf112",
+        "0de31c63cec20e201c49ab74427efd9247daedc213cb4439888beaa796a5390a"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "angle-grinder-125mm-holder-for-wall",
+    "price": 1.25,
+    "files": 2,
+    "title": [
+      "Soporte de pared para amoladora angular de 125 mm",
+      "Suporte de parede para esmerilhadeira angular de 125 mm",
+      "125 mm angle grinder wall holder"
+    ],
+    "description": [
+      "Permite guardar en la pared amoladoras angulares de 125 mm de distintas marcas.",
+      "Permite guardar na parede esmerilhadeiras de 125 mm de várias marcas.",
+      "Wall storage for 125 mm angle grinders from different brands."
+    ],
+    "assembly": [
+      "Se fija a la pared con tres tornillos.",
+      "Fixação na parede com três parafusos.",
+      "Attaches to the wall with three screws."
+    ],
+    "contents": [
+      "2 archivos en formatos STL y 3MF.",
+      "2 arquivos em STL e 3MF.",
+      "2 files in STL and 3MF formats."
+    ],
+    "printing": [
+      "Relleno 20 %. Con soportes. Capa de 0,2 mm y boquilla de 0,4 o 0,6 mm.",
+      "Preenchimento 20 %. Com suportes. Camada de 0,2 mm e bico de 0,4 ou 0,6 mm.",
+      "Infill 20 %. Use supports. 0.2 mm layer height and 0.4 or 0.6 mm nozzle."
+    ],
+    "slug": "grinder",
+    "paths": [
+      "soporte-de-pared-para-amoladora-angular-de-125-mm",
+      "suporte-de-parede-para-esmerilhadeira-angular-de-125-mm",
+      "125-mm-angle-grinder-wall-holder"
+    ],
+    "short": [
+      "Soporte de pared para amoladora angular de 125 mm",
+      "Suporte de parede para esmerilhadeira angular de 125 mm",
+      "125 mm angle grinder wall holder"
+    ],
+    "seo": [
+      "Soporte de pared para amoladora angular de 125 mm · STL | JG3D Works",
+      "Suporte de parede para esmerilhadeira angular de 125 mm · STL | JG3D Works",
+      "125 mm angle grinder wall holder · STL | JG3D Works"
+    ],
+    "category": [
+      "Pared",
+      "Parede",
+      "Wall"
+    ],
+    "tag": "125 mm",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "125 mm"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Pared",
+          "Parede",
+          "Wall"
+        ]
+      ]
+    ],
+    "related": [
+      "jig-ft",
+      "yz150"
+    ],
+    "keywords": "125 mm 125 mm Pared Parede Wall",
+    "images": {
+      "107-01-grinder-125": [
+        "Soporte curvo de pared para amoladora de 125 mm",
+        "Suporte curvo de parede para esmerilhadeira de 125 mm",
+        "Curved wall holder for a 125 mm angle grinder"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/angle-grinder-125mm-holder-for-wall",
+      "gallerySha256": [
+        "d43db923288070ae81f4ff0a81d81488e6f3a84c84fac78fe8fa08376836f668"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "fueltech-ft450-550-600-bracket-bracket-wideband-wb-o2-nano-dash-bracket-joacogelos",
+    "price": 7.0,
+    "files": 5,
+    "title": [
+      "Soporte de tablero FuelTech FT450 / FT550 / FT600 con WB-O2 Nano",
+      "Suporte de painel FuelTech FT450 / FT550 / FT600 com WB-O2 Nano",
+      "FuelTech FT450 / FT550 / FT600 dashboard mount with WB-O2 Nano"
+    ],
+    "description": [
+      "El brazo articulado permite orientar la ECU y la wideband WB-O2 Nano desde una misma base.",
+      "O braço articulado permite orientar a ECU e a wideband WB-O2 Nano na mesma base.",
+      "The pivot arm lets you angle the ECU and WB-O2 Nano wideband on a shared base."
+    ],
+    "assembly": [
+      "FT600 usa 4 tornillos de ¼″×15. Para la wideband, 4 M3×25. Para su soporte, 2 M4×14 y 2 tuercas. Base con 2 M4×10 y brazo con 1 M4×30 y tuerca.",
+      "FT600 usa 4 parafusos de ¼″×15. Wideband com 4 M3×25. Suporte lateral com 2 M4×14 e 2 porcas. Base com 2 M4×10 e braço com 1 M4×30 e porca.",
+      "FT600 uses four ¼″×15 screws. Fit the wideband with four M3×25 screws and its bracket with two M4×14 screws and two nuts. Use two M4×10 screws for the base and one M4×30 screw with a nut for the arm."
+    ],
+    "contents": [
+      "5 STL. Elegí el soporte FT450/550 o el específico para FT600.",
+      "5 STL. Escolha o suporte FT450/550 ou o específico para FT600.",
+      "5 STL files. Choose the FT450/550 bracket or the dedicated FT600 bracket."
+    ],
+    "printing": [
+      "PETG / ABS / PLA. Relleno ≥ 60 %. Con soportes.",
+      "PETG / ABS / PLA. Preenchimento ≥ 60 %. Com suportes.",
+      "PETG / ABS / PLA. Infill ≥ 60 %. Use supports."
+    ],
+    "slug": "ft600-wb",
+    "paths": [
+      "soporte-de-tablero-fueltech-ft450-ft550-ft600-con-wb-o2-nano",
+      "suporte-de-painel-fueltech-ft450-ft550-ft600-com-wb-o2-nano",
+      "fueltech-ft450-ft550-ft600-dashboard-mount-with-wb-o2-nano"
+    ],
+    "short": [
+      "Soporte de tablero FuelTech FT450 / FT550 / FT600 con WB-O2 Nano",
+      "Suporte de painel FuelTech FT450 / FT550 / FT600 com WB-O2 Nano",
+      "FuelTech FT450 / FT550 / FT600 dashboard mount with WB-O2 Nano"
+    ],
+    "seo": [
+      "Soporte de tablero FuelTech FT450 / FT550 / FT600 con WB-O2 Nano · STL | JG3D Works",
+      "Suporte de painel FuelTech FT450 / FT550 / FT600 com WB-O2 Nano · STL | JG3D Works",
+      "FuelTech FT450 / FT550 / FT600 dashboard mount with WB-O2 Nano · STL | JG3D Works"
+    ],
+    "category": [
+      "Tablero",
+      "Painel",
+      "Dashboard"
+    ],
+    "tag": "FuelTech · FT450 / FT550 / FT600 + WB-O2 Nano",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "FuelTech"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FT450 / FT550 / FT600 + WB-O2 Nano"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Tablero",
+          "Painel",
+          "Dashboard"
+        ]
+      ]
+    ],
+    "related": [
+      "ft550-pro",
+      "ft-bottom"
+    ],
+    "keywords": "FuelTech FT450 / FT550 / FT600 + WB-O2 Nano Tablero Painel Dashboard",
+    "images": {
+      "108-01-ft600-wb02": [
+        "FuelTech con Nano a la derecha",
+        "FuelTech com Nano à direita",
+        "FuelTech with Nano on the right"
+      ],
+      "108-02-ft600-wb02": [
+        "Marco rojo y soporte lateral vacío",
+        "Moldura vermelha e suporte lateral vazio",
+        "Red frame and empty side bracket"
+      ],
+      "108-03-ft600-wb02": [
+        "Refuerzos traseros con la ECU instalada",
+        "Reforços traseiros com a ECU instalada",
+        "Rear braces with ECU installed"
+      ],
+      "108-04-ft600-wb02": [
+        "Vista posterior del marco sin equipos",
+        "Vista traseira da moldura vazia",
+        "Rear view of the empty frame"
+      ],
+      "108-05-ft600-wb02": [
+        "Unión del brazo lateral y la base",
+        "União do braço lateral e da base",
+        "Side arm and base joint"
+      ],
+      "108-06-ft600-wb02": [
+        "Posición en el tablero señalada con una flecha",
+        "Posição no painel indicada pela seta",
+        "Arrow showing dashboard location"
+      ],
+      "108-07-ft600-wb02": [
+        "Soporte azul en perspectiva",
+        "Suporte azul em perspectiva",
+        "Angled view of the blue bracket"
+      ],
+      "108-08-ft600-wb02": [
+        "Detalle del marco lateral azul",
+        "Detalhe da moldura lateral azul",
+        "Detail of the blue side frame"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/fueltech-ft450-550-600-bracket-bracket-wideband-wb-o2-nano-dash-bracket-joacogelos",
+      "gallerySha256": [
+        "9bff0694757c774fd9a2b6ac3df6f9dd4c1fa31d8d7103bc075f175bc64d8d23",
+        "d258436701729a5f1c1db0b285227e5970bd186a8c0af7b242849a405d9ab8e4",
+        "0c37f7baa71a7b369ffc256f5e1ce78074b6a24ad61780dacdba52877bb8310d",
+        "fef493be517be6a1287e16990f624e051d8bc1a56075a7dc44490d39d5fd9b28",
+        "7062525eec3aff1099cea43812e98f44868fd21ce07be59f9bbdc50919ba337c",
+        "3c40baa18e1d0e6591c73c28933dacbe34f1d506ab659eb0148d617bd4637e38",
+        "fe724760970fbbed859f84645be028291f97834a2d54e8490e7dd1eeb222d1ae",
+        "e24ecc85d6fd92aea7079c3063d8e94a2ec00bc9ddbe64976b9aa67a724c75e2"
+      ],
+      "originalSha256": [
+        "6b8428bf1aa92675aec38eabe03a39a91d178ff9091ed8c79a1d1b9eae7af7b3",
+        "9e5dfb2b21dc8cf408d99ffbda7aa87317fac06af310b648926f52a4047050a2",
+        "3cce0566f63d8ecfdf4333cfed841de468acb52038350e7e29835bf0f72f2104",
+        "f5cd868276133156803c749392c831bd0bfef8572ba23d804e2e7d737d0d525a",
+        "12ff3c3cef3469e78bf6bf0cf027762216f18970e8e4eaec78c6b2e3498216eb",
+        "75bcadc9666dd8be35274fab4c5a07f9a17a96716212c62a618b866e57986537",
+        "750fb04b6c9f7ca707d57922c3bd178d9bcdaa5158829840c4a802da9dd5c089",
+        "94567230a7894fbb48176f6e8fad589fba42c649399d46a8ce5438544a6be974"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "fueltech-ft450-550-600-bracket-bracket-wideband-nano-pro-dash-bracket",
+    "price": 7.0,
+    "files": 4,
+    "title": [
+      "Soporte de tablero FuelTech FT450 / FT550 con Nano Pro",
+      "Suporte de painel FuelTech FT450 / FT550 com Nano Pro",
+      "FuelTech FT450 / FT550 dashboard mount with Nano Pro"
+    ],
+    "description": [
+      "El brazo articulado permite orientar la ECU y la wideband Nano Pro desde una misma base.",
+      "O braço articulado permite orientar a ECU e a wideband Nano Pro na mesma base.",
+      "The pivot arm lets you angle the ECU and Nano Pro wideband on a shared base."
+    ],
+    "assembly": [
+      "FT450 / FT550 usa 4 tornillos de ¼″×15. Para la wideband, 4 M4×30. Para su soporte, 2 M4×14 y 2 tuercas. Base con 2 M4×10 y brazo con 1 M4×30 y tuerca.",
+      "FT450 / FT550 usa 4 parafusos de ¼″×15. Wideband com 4 M4×30. Suporte lateral com 2 M4×14 e 2 porcas. Base com 2 M4×10 e braço com 1 M4×30 e porca.",
+      "FT450 / FT550 uses four ¼″×15 screws. Fit the wideband with four M4×30 screws and its bracket with two M4×14 screws and two nuts. Use two M4×10 screws for the base and one M4×30 screw with a nut for the arm."
+    ],
+    "contents": [
+      "4 STL",
+      "4 STL",
+      "4 STL"
+    ],
+    "printing": [
+      "PETG / ABS / PLA. Relleno ≥ 60 %. Con soportes.",
+      "PETG / ABS / PLA. Preenchimento ≥ 60 %. Com suportes.",
+      "PETG / ABS / PLA. Infill ≥ 60 %. Use supports."
+    ],
+    "slug": "ft550-pro",
+    "paths": [
+      "soporte-de-tablero-fueltech-ft450-ft550-con-nano-pro",
+      "suporte-de-painel-fueltech-ft450-ft550-com-nano-pro",
+      "fueltech-ft450-ft550-dashboard-mount-with-nano-pro"
+    ],
+    "short": [
+      "Soporte de tablero FuelTech FT450 / FT550 con Nano Pro",
+      "Suporte de painel FuelTech FT450 / FT550 com Nano Pro",
+      "FuelTech FT450 / FT550 dashboard mount with Nano Pro"
+    ],
+    "seo": [
+      "Soporte de tablero FuelTech FT450 / FT550 con Nano Pro · STL | JG3D Works",
+      "Suporte de painel FuelTech FT450 / FT550 com Nano Pro · STL | JG3D Works",
+      "FuelTech FT450 / FT550 dashboard mount with Nano Pro · STL | JG3D Works"
+    ],
+    "category": [
+      "Tablero",
+      "Painel",
+      "Dashboard"
+    ],
+    "tag": "FuelTech · FT450 / FT550 + Nano Pro",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "FuelTech"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FT450 / FT550 + Nano Pro"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Tablero",
+          "Painel",
+          "Dashboard"
+        ]
+      ]
+    ],
+    "related": [
+      "ft600-wb",
+      "ft-bottom"
+    ],
+    "keywords": "FuelTech FT450 / FT550 + Nano Pro Tablero Painel Dashboard",
+    "images": {
+      "109-02-ft550-nano-pro": [
+        "FT450/550 junto a la Nano Pro",
+        "FT450/550 ao lado da Nano Pro",
+        "FT450/550 beside the Nano Pro"
+      ],
+      "109-01-ft550-nano-pro": [
+        "Articulación roja en la base del marco",
+        "Articulação vermelha na base da moldura",
+        "Red pivot at the frame base"
+      ],
+      "109-03-ft550-nano-pro": [
+        "Parte trasera de la ECU y la wideband",
+        "Traseira da ECU e da wideband",
+        "Rear of ECU and wideband"
+      ],
+      "109-04-ft550-nano-pro": [
+        "Marcos vacíos vistos de frente",
+        "Molduras vazias vistas de frente",
+        "Front of the empty frames"
+      ],
+      "109-05-ft550-nano-pro": [
+        "Vista trasera del conjunto con base roja",
+        "Vista traseira do conjunto com base vermelha",
+        "Rear assembly view with red base"
+      ],
+      "109-06-ft550-nano-pro": [
+        "Brazos del soporte lateral sin pantalla",
+        "Braços do suporte lateral sem tela",
+        "Side arms without the display"
+      ],
+      "109-07-ft550-nano-pro": [
+        "Detalle de la fijación de la Nano Pro",
+        "Detalhe da fixação da Nano Pro",
+        "Nano Pro fastening detail"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/fueltech-ft450-550-600-bracket-bracket-wideband-nano-pro-dash-bracket",
+      "gallerySha256": [
+        "84bd3d12e9b323d46421b73559be1566d8a5b5851c457854db85291c3145ecb9",
+        "37acaa05d3a4470b69dff2e5c188ec8282b83f995501153397a80f0b792e66d7",
+        "35dfa02c7e5228bbc794cda481c7d9ba6900fd093800f2076d70e9ecc8e54868",
+        "8863113cb9ba865bab8ebb8e8c2afe20d2c5cc5211f705efd5fc2d7b44bafcca",
+        "2d1858e29db8c7aa964596eed02083aa3a9523b9cf6e1ccec388f0de32ec91d2",
+        "f97553a95f190a5233d713f883fcb936e8b6f15493010be8bb470548accc2673",
+        "3945911f3cdfde97964514ed2d992ba5df04462174bc67152bb80b41c63deda6"
+      ],
+      "originalSha256": [
+        "f66cd83d72f7a42354cb1ffa8a10851fca9e124e2f09392bb2bc0bfdcae6e01c",
+        "38cce59dec5b4ae782b569a288a4cf99b4e9be4f664f1d8681b6ed7222fb48ad",
+        "bfd5c6418d31e95128c6a2bfa9eb5440d20fe2bf0c69dc736925ec4feb416585",
+        "ebc7f688525e992602843fb69f2c8e9503abca1f350bf9a2ca3cd05100e4f879",
+        "3adc601334a66c00069e906904755a7d4fac05b1e1715244f55f3052a739a38a",
+        "1ac13671b1041e2281b10bef0bed2028c2d7b08e8c2bb16932d8e509a191bb4a",
+        "3e590a858deffd34ed26230f95e120dbde6596f3a5320e531d6838b00f30b231"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "citroen-c4-picasso-side-wing-mirror-inner-tube-bdp1010",
+    "price": 5.0,
+    "files": 1,
+    "title": [
+      "Tubo interior de espejo Citroën C4 Picasso BDP1010 / BDP969",
+      "Tubo interno do retrovisor Citroën C4 Picasso BDP1010 / BDP969",
+      "Citroën C4 Picasso side mirror inner tube BDP1010 / BDP969"
+    ],
+    "description": [
+      "Repuesto del soporte interior del espejo lateral del C4 Picasso.",
+      "Reposição do suporte interno do retrovisor externo do C4 Picasso.",
+      "Replacement inner support for the C4 Picasso side mirror."
+    ],
+    "assembly": [
+      "Compará las referencias BDP1010 y BDP969 con la pieza original.",
+      "Confira as referências BDP1010 e BDP969 na peça original.",
+      "Check BDP1010 and BDP969 against your original part."
+    ],
+    "contents": [
+      "1 STL del tubo. Espejo y accesorios excluidos.",
+      "1 STL do tubo. Espelho e acessórios à parte.",
+      "1 STL for the tube. Mirror and hardware excluded."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Relleno 100 %. Con soportes.",
+      "PETG / ABS / ASA. Preenchimento 100 %. Com suportes.",
+      "PETG / ABS / ASA. Infill 100 %. Use supports."
+    ],
+    "slug": "picasso",
+    "paths": [
+      "tubo-interior-de-espejo-citroen-c4-picasso-bdp1010-bdp969",
+      "tubo-interno-do-retrovisor-citroen-c4-picasso-bdp1010-bdp969",
+      "citroen-c4-picasso-side-mirror-inner-tube-bdp1010-bdp969"
+    ],
+    "short": [
+      "Tubo interior de espejo Citroën C4 Picasso BDP1010 / BDP969",
+      "Tubo interno do retrovisor Citroën C4 Picasso BDP1010 / BDP969",
+      "Citroën C4 Picasso side mirror inner tube BDP1010 / BDP969"
+    ],
+    "seo": [
+      "Tubo interior de espejo Citroën C4 Picasso BDP1010 / BDP969 · STL | JG3D Works",
+      "Tubo interno do retrovisor Citroën C4 Picasso BDP1010 / BDP969 · STL | JG3D Works",
+      "Citroën C4 Picasso side mirror inner tube BDP1010 / BDP969 · STL | JG3D Works"
+    ],
+    "category": [
+      "Retrovisor",
+      "Retrovisor",
+      "Side mirror"
+    ],
+    "tag": "Citroën C4 Picasso · BDP1010 / BDP969",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Citroën C4 Picasso"
+      ],
+      [
+        [
+          "Referencia",
+          "Referência",
+          "Part number"
+        ],
+        "BDP1010 / BDP969"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Retrovisor",
+          "Retrovisor",
+          "Side mirror"
+        ]
+      ]
+    ],
+    "related": [
+      "jeep-gear",
+      "ford-gear"
+    ],
+    "keywords": "Citroën C4 Picasso BDP1010 / BDP969 Retrovisor Retrovisor Side mirror",
+    "images": {
+      "110-03-c4-bdp1010": [
+        "Plano con altura y diámetros del tubo",
+        "Desenho com altura e diâmetros do tubo",
+        "Drawing with tube height and diameters"
+      ],
+      "110-01-c4-bdp1010": [
+        "Ubicación del tubo en el espejo",
+        "Posição do tubo no retrovisor",
+        "Tube position in the mirror"
+      ],
+      "110-02-c4-bdp1010": [
+        "Tubo de repuesto del C4 Picasso",
+        "Tubo de reposição do C4 Picasso",
+        "C4 Picasso replacement tube"
+      ],
+      "110-04-c4-bdp1010": [
+        "Perfil de la base ensanchada",
+        "Perfil da base alargada",
+        "Flared base profile"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/citroen-c4-picasso-side-wing-mirror-inner-tube-bdp1010",
+      "gallerySha256": [
+        "73cfb021abffbad0d0d9fba8a78d7863a666f37b093b0302963d10ed205a6f99",
+        "764348c5fea91a563ad9b853a56ec80ad376a55ea50dc96d2c3c6afe4911041f",
+        "e9bcfcfbe73f9713c7e487662a53546bc56e97dcce4d12b456d3f65f770cbcc6",
+        "c274032ecd98afe91e6bac143ed1aa218ceade215e9dc434b1533ad55f678091"
+      ],
+      "originalSha256": [
+        "18af7aa29c40a0548e000a9431ecff7edc02f4dbaba4d7a5a3248c4ee7ecc736",
+        "d1ef85f8ffdd4961ab5cd4bc656efa44c027aa2e5f57237ea5fc7ce36dd0d760",
+        "89bacfa74a9d677e5e5e965d10b287c7da37c5bf459d2505a5cac79bbe6015cd",
+        "26d7df26dc1bb0cbb9a563bd1eb9181218312d773f9d6ee79d982d6e33e2d2b3"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "grand-cherokee-blend-door-actuator-gear-68214880aa",
+    "price": 5.0,
+    "files": 1,
+    "title": [
+      "Engranaje del actuador de climatización Grand Cherokee / Durango 68214880AA",
+      "Engrenagem do atuador de climatização Grand Cherokee / Durango 68214880AA",
+      "Grand Cherokee / Durango HVAC blend door actuator gear 68214880AA"
+    ],
+    "description": [
+      "Engranaje de recambio para el actuador de la compuerta de mezcla de aire 68214880AA.",
+      "Engrenagem de reposição do atuador da portinhola de mistura de ar 68214880AA.",
+      "Replacement gear for the 68214880AA air blend door actuator."
+    ],
+    "assembly": [
+      "Jeep Grand Cherokee y Dodge Durango 2011–2018. Referencias 926-133 y T6247.",
+      "Jeep Grand Cherokee e Dodge Durango 2011–2018. Referências 926-133 e T6247.",
+      "2011–2018 Jeep Grand Cherokee and Dodge Durango. Cross-references 926-133 and T6247."
+    ],
+    "contents": [
+      "1 STL del engranaje.",
+      "1 STL da engrenagem.",
+      "1 STL file for the gear."
+    ],
+    "printing": [
+      "PETG / ABS. Relleno ≥ 80 %. Con soportes. Evitá el PLA por el calor.",
+      "PETG / ABS. Preenchimento ≥ 80 %. Com suportes. Evite PLA devido ao calor.",
+      "PETG / ABS. Infill ≥ 80 %. Use supports. Avoid PLA due to heat exposure."
+    ],
+    "slug": "jeep-gear",
+    "paths": [
+      "engranaje-del-actuador-de-climatizacion-grand-cherokee-durango-68214880aa",
+      "engrenagem-do-atuador-de-climatizacao-grand-cherokee-durango-68214880aa",
+      "grand-cherokee-durango-hvac-blend-door-actuator-gear-68214880aa"
+    ],
+    "short": [
+      "Engranaje del actuador de climatización Grand Cherokee / Durango 68214880AA",
+      "Engrenagem do atuador de climatização Grand Cherokee / Durango 68214880AA",
+      "Grand Cherokee / Durango HVAC blend door actuator gear 68214880AA"
+    ],
+    "seo": [
+      "Engranaje del actuador de climatización Grand Cherokee / Durango 68214880AA · STL | JG3D Works",
+      "Engrenagem do atuador de climatização Grand Cherokee / Durango 68214880AA · STL | JG3D Works",
+      "Grand Cherokee / Durango HVAC blend door actuator gear 68214880AA · STL | JG3D Works"
+    ],
+    "category": [
+      "Climatización",
+      "Climatização",
+      "HVAC"
+    ],
+    "tag": "Jeep Grand Cherokee / Dodge Durango 2011–2018 · 68214880AA / 926-133 / T6247",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Jeep Grand Cherokee / Dodge Durango 2011–2018"
+      ],
+      [
+        [
+          "Referencia",
+          "Referência",
+          "Part number"
+        ],
+        "68214880AA / 926-133 / T6247"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Climatización",
+          "Climatização",
+          "HVAC"
+        ]
+      ]
+    ],
+    "related": [
+      "acdelco",
+      "ford-gear"
+    ],
+    "keywords": "Jeep Grand Cherokee / Dodge Durango 2011–2018 68214880AA / 926-133 / T6247 Climatización Climatização HVAC",
+    "images": {
+      "111-01-jeep-68214880aa": [
+        "Ubicación del engranaje en el actuador",
+        "Posição da engrenagem no atuador",
+        "Gear position in the actuator"
+      ],
+      "111-02-jeep-68214880aa": [
+        "Perfil de los dientes",
+        "Perfil dos dentes",
+        "Gear tooth profile"
+      ],
+      "111-03-jeep-68214880aa": [
+        "Sentido de giro marcado con flecha",
+        "Sentido de rotação indicado pela seta",
+        "Arrow showing rotation direction"
+      ],
+      "111-04-jeep-68214880aa": [
+        "Engranaje original en perspectiva",
+        "Engrenagem original em perspectiva",
+        "Angled view of the original gear"
+      ],
+      "111-05-jeep-68214880aa": [
+        "Vista animada del engranaje",
+        "Vista animada da engrenagem",
+        "Animated gear view"
+      ],
+      "111-06-jeep-68214880aa": [
+        "Detalle del encastre central",
+        "Detalhe do encaixe central",
+        "Center fitting detail"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/grand-cherokee-blend-door-actuator-gear-68214880aa",
+      "gallerySha256": [
+        "bd89dc5b5630760dd14ec5fbadcab61ecf7898117a3515b784ea35b4260ae10e",
+        "5dfd1ed1c5e1c74d1699e76d328076ea42c96bb89b8c863811c640789e72832e",
+        "f6a526f006088fc7de21b389c20d1a38d659023f3c4c584d5bf3119d429f9081",
+        "01c2fddd02300f042c6aabf846c66c54bdb961b6cec42f710ab6c0bcd08c8503",
+        "25fc8028a2877d96d860157dfd7ff5cbd57abf140aa1e3ad85ffb527a8185afc",
+        "369fa52f887d4d4528f33f9abb185bcdf74d36b14c73ab9be2597ad4dcbc520d"
+      ],
+      "originalSha256": [
+        "4113d41f8a21a43e1a841ad551debcfa7bd479268caddcccefc811993ae203e7",
+        "f8b0c4bc34edeaeecd54e78802b773b1593b388864e0474c84855cf097bfcd4f",
+        "af119e33e0c4ab590cb7235e83589699e847bae94e66e0168564628b39632657",
+        "ad2537f3043ec6bc217485f1ea4c6d19c4146b779f740a9e08e4b574b690fa15",
+        "7e4c5b859de6c08af5f06448ea8869978d762e07e843b85e877e4e13d58dd5a5",
+        "7f5e72d12052d06ddc1da7ee93cad7bdb32647ce8ff9745fc831b9f26b989705"
+      ],
+      "gifOriginals": [
+        "111-05-jeep-68214880aa"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "civic-ep3-vent-gauge-pod-ventilation-grill-air-vent-mount-civic-type-r",
+    "price": 5.0,
+    "files": 1,
+    "title": [
+      "Soporte de rejilla para 52 mm en Honda Civic EP3 Type R",
+      "Suporte de difusor para 52 mm no Honda Civic EP3 Type R",
+      "Honda Civic EP3 Type R air vent pod for 52 mm"
+    ],
+    "description": [
+      "El soporte integra el indicador 52 mm en la salida de aire del tablero del Honda Civic EP3 Type R.",
+      "O suporte integra o indicador 52 mm à saída de ar do painel do Honda Civic EP3 Type R.",
+      "The pod fits the 52 mm gauge into the dashboard air vent of the Honda Civic EP3 Type R."
+    ],
+    "assembly": [
+      "Compará la forma del difusor original con las fotos antes de imprimir.",
+      "Compare o formato do difusor original com as fotos antes de imprimir.",
+      "Match your original vent shape to the photos before printing."
+    ],
+    "contents": [
+      "1 STL",
+      "1 STL",
+      "1 STL"
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Relleno ≥ 60 %. Con soportes. Evitá el PLA por el calor.",
+      "PETG / ABS / ASA. Preenchimento ≥ 60 %. Com suportes. Evite PLA devido ao calor.",
+      "PETG / ABS / ASA. Infill ≥ 60 %. Use supports. Avoid PLA due to heat exposure."
+    ],
+    "slug": "ep3-52",
+    "paths": [
+      "soporte-de-rejilla-para-52-mm-en-honda-civic-ep3-type-r",
+      "suporte-de-difusor-para-52-mm-no-honda-civic-ep3-type-r",
+      "honda-civic-ep3-type-r-air-vent-pod-for-52-mm"
+    ],
+    "short": [
+      "Soporte de rejilla para 52 mm en Honda Civic EP3 Type R",
+      "Suporte de difusor para 52 mm no Honda Civic EP3 Type R",
+      "Honda Civic EP3 Type R air vent pod for 52 mm"
+    ],
+    "seo": [
+      "Soporte de rejilla para 52 mm en Honda Civic EP3 Type R · STL | JG3D Works",
+      "Suporte de difusor para 52 mm no Honda Civic EP3 Type R · STL | JG3D Works",
+      "Honda Civic EP3 Type R air vent pod for 52 mm · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "tag": "Honda Civic EP3 Type R · Ø 52 mm",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Honda Civic EP3 Type R"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Ø 52 mm"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla de aire",
+          "Difusor de ar",
+          "Air vent"
+        ]
+      ]
+    ],
+    "related": [
+      "corsa52",
+      "mk4-52"
+    ],
+    "keywords": "Honda Civic EP3 Type R Ø 52 mm Rejilla de aire Difusor de ar Air vent",
+    "images": {
+      "112-03-civic-ep3-52": [
+        "Reloj de 52 mm montado en el difusor",
+        "Manômetro de 52 mm instalado no difusor",
+        "52 mm gauge fitted in the vent"
+      ],
+      "112-01-civic-ep3-52": [
+        "Abertura de 52 mm en la rejilla del EP3",
+        "Abertura de 52 mm no difusor do EP3",
+        "52 mm opening in the EP3 vent"
+      ],
+      "112-02-civic-ep3-52": [
+        "Parte posterior del alojamiento",
+        "Parte traseira do encaixe",
+        "Back of the housing"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/civic-ep3-vent-gauge-pod-ventilation-grill-air-vent-mount-civic-type-r",
+      "gallerySha256": [
+        "028c5c9bba8951f6e9ecb4406cb249fcd266fc7be84d485b56780589c5990230",
+        "5c166d5dabfafb399f3042a3e01d0b9f9fadb39780e78fa19928f7b4e899635a",
+        "7055a5f90a2351d17f3cbe2d0e5049704fbb58581a8f70aa3dfda155b4f7d2d4"
+      ],
+      "originalSha256": [
+        "1f117c7d9a2a610bdceb986b3737f65b8882a2794f23d2b7890a541d509f75b9",
+        "43c43d41588a71fbc75fbe49d3f3d2911d76b7af31f5a56d495f4aaa3a8ab649",
+        "a1bfca4a5921b2843bd4163308fad98de545d1434a59ba3dcc143214021eb8bf"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "gauge-pod-corsa-vent-52mm",
+    "price": 6.0,
+    "files": 1,
+    "title": [
+      "Soporte de rejilla para 52 mm en Chevrolet Corsa",
+      "Suporte de difusor para 52 mm no Chevrolet Corsa",
+      "Chevrolet Corsa air vent pod for 52 mm"
+    ],
+    "description": [
+      "El soporte integra el indicador 52 mm en la salida de aire del tablero del Chevrolet Corsa.",
+      "O suporte integra o indicador 52 mm à saída de ar do painel do Chevrolet Corsa.",
+      "The pod fits the 52 mm gauge into the dashboard air vent of the Chevrolet Corsa."
+    ],
+    "assembly": [
+      "Compará la forma del difusor original con las fotos antes de imprimir.",
+      "Compare o formato do difusor original com as fotos antes de imprimir.",
+      "Match your original vent shape to the photos before printing."
+    ],
+    "contents": [
+      "1 STL",
+      "1 STL",
+      "1 STL"
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Relleno ≥ 60 %. Con soportes. Evitá el PLA por el calor.",
+      "PETG / ABS / ASA. Preenchimento ≥ 60 %. Com suportes. Evite PLA devido ao calor.",
+      "PETG / ABS / ASA. Infill ≥ 60 %. Use supports. Avoid PLA due to heat exposure."
+    ],
+    "slug": "corsa52",
+    "paths": [
+      "soporte-de-rejilla-para-52-mm-en-chevrolet-corsa",
+      "suporte-de-difusor-para-52-mm-no-chevrolet-corsa",
+      "chevrolet-corsa-air-vent-pod-for-52-mm"
+    ],
+    "short": [
+      "Soporte de rejilla para 52 mm en Chevrolet Corsa",
+      "Suporte de difusor para 52 mm no Chevrolet Corsa",
+      "Chevrolet Corsa air vent pod for 52 mm"
+    ],
+    "seo": [
+      "Soporte de rejilla para 52 mm en Chevrolet Corsa · STL | JG3D Works",
+      "Suporte de difusor para 52 mm no Chevrolet Corsa · STL | JG3D Works",
+      "Chevrolet Corsa air vent pod for 52 mm · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "tag": "Chevrolet Corsa · Ø 52 mm",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Chevrolet Corsa"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Ø 52 mm"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla de aire",
+          "Difusor de ar",
+          "Air vent"
+        ]
+      ]
+    ],
+    "related": [
+      "ep3-52",
+      "chevette-52"
+    ],
+    "keywords": "Chevrolet Corsa Ø 52 mm Rejilla de aire Difusor de ar Air vent",
+    "images": {
+      "113-02-corsa-52": [
+        "Reloj de 52 mm en la rejilla del Corsa",
+        "Manômetro de 52 mm no difusor do Corsa",
+        "52 mm gauge in the Corsa vent"
+      ],
+      "113-01-corsa-52": [
+        "Perfil del alojamiento con ranura",
+        "Perfil do alojamento com rasgo",
+        "Slotted housing profile"
+      ],
+      "113-03-corsa-52": [
+        "Prueba de encastre en el tablero",
+        "Teste de encaixe no painel",
+        "Test fit in the dashboard"
+      ],
+      "113-04-corsa-52": [
+        "Vista frontal del orificio circular",
+        "Vista frontal da abertura circular",
+        "Front view of the round opening"
+      ],
+      "113-05-corsa-52": [
+        "Vista oblicua del alojamiento vacío",
+        "Vista oblíqua do encaixe vazio",
+        "Angled view of the empty housing"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/gauge-pod-corsa-vent-52mm",
+      "gallerySha256": [
+        "ee81eae24e37723048a7a4d34b25edbe82efb43bbf65bfbf0327660f205cd3c7",
+        "3ad10dc5f4a8b078f72efa747d50ef2a8e6dfb4c73680b3f4197c58f7ff98f9c",
+        "899e68c2b07cfa41b9bc1559e70cf7c98113c6d3a0559c8b64f2b89e99e6690e",
+        "75a29a994840f9564863f57bfe645738b9f36296dea0d1e1b66894535fdc9b7d",
+        "0dafa867f687be88723eac65f2e0830f17a027ee7f29d5c8aaf5d3658c25c098"
+      ],
+      "originalSha256": [
+        "ffab49997e17b46485e8e6fd6330e9aedf4c581179a76da8f191775ea61f69b4",
+        "002b875e6a38c310efe6f5ccb3738deb4b295a635ccab0155d0234b349f859e8",
+        "6fe96bbd63394704a3adb87353925ab5206282f81532f54ff538787a11fc01d0",
+        "fb9a0ed3c7f30e3cf988f1d547f980e3c1a0dd60230cd20b4ff21ff884bbf06e",
+        "901a6e17b01139c52bb4000fa1ecbcb05151a796fb038bcc497e7ddd94caa233"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "support-for-wideband-fueltech-nano-pro",
+    "price": 6.0,
+    "files": 1,
+    "title": [
+      "Soporte universal para wideband FuelTech Nano Pro",
+      "Suporte universal para wideband FuelTech Nano Pro",
+      "Universal FuelTech Nano Pro wideband mount"
+    ],
+    "description": [
+      "Soporte individual para colocar la FuelTech Nano Pro en el interior del auto.",
+      "Suporte individual para instalar a FuelTech Nano Pro no interior do carro.",
+      "Standalone mount for the FuelTech Nano Pro inside the vehicle."
+    ],
+    "assembly": [
+      "Dos orificios de 4 mm para tornillos Allen M3.",
+      "Dois furos de 4 mm para parafusos Allen M3.",
+      "Two 4 mm holes for M3 socket head screws."
+    ],
+    "contents": [
+      "1 STL",
+      "1 STL",
+      "1 STL"
+    ],
+    "printing": [
+      "Relleno 40 %. Sin soportes. Capa de 0,2 mm y boquilla de 0,4 o 0,6 mm.",
+      "Preenchimento 40 %. Sem suportes. Camada de 0,2 mm e bico de 0,4 ou 0,6 mm.",
+      "Infill 40 %. No supports needed. 0.2 mm layer height and 0.4 or 0.6 mm nozzle."
+    ],
+    "slug": "nano-pro-solo",
+    "paths": [
+      "soporte-universal-para-wideband-fueltech-nano-pro",
+      "suporte-universal-para-wideband-fueltech-nano-pro",
+      "universal-fueltech-nano-pro-wideband-mount"
+    ],
+    "short": [
+      "Soporte universal para wideband FuelTech Nano Pro",
+      "Suporte universal para wideband FuelTech Nano Pro",
+      "Universal FuelTech Nano Pro wideband mount"
+    ],
+    "seo": [
+      "Soporte universal para wideband FuelTech Nano Pro · STL | JG3D Works",
+      "Suporte universal para wideband FuelTech Nano Pro · STL | JG3D Works",
+      "Universal FuelTech Nano Pro wideband mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Universal",
+      "Universal",
+      "Universal"
+    ],
+    "tag": "FuelTech · Nano Pro",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "FuelTech"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Nano Pro"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Universal",
+          "Universal",
+          "Universal"
+        ]
+      ]
+    ],
+    "related": [
+      "nano-wb02",
+      "nano-articulado"
+    ],
+    "keywords": "FuelTech Nano Pro Universal Universal Universal",
+    "images": {
+      "114-01-nano-pro": [
+        "Nano Pro instalada en la carcasa azul",
+        "Nano Pro instalada na carcaça azul",
+        "Nano Pro in the blue housing"
+      ],
+      "114-02-nano-pro": [
+        "Interior de la carcasa sin pantalla",
+        "Interior da carcaça sem tela",
+        "Inside the housing without the display"
+      ],
+      "114-03-nano-pro": [
+        "Parte trasera con el conector a la vista",
+        "Traseira com conector visível",
+        "Rear view with exposed connector"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/support-for-wideband-fueltech-nano-pro",
+      "gallerySha256": [
+        "e0306e6ef2e35bce1c0bf404902472b4c17e7b5d8dd7142e7ddef4dc033025d5",
+        "e9bdd9596d4c7379b3f852d1eec5972bbc5ccaf5b2f13723fb3f868b7c5b010f",
+        "58348a3141d7a0af1bfef21b023405d6bb06939656da34890a5b87c544382a7a"
+      ],
+      "originalSha256": [
+        "9b9eb8c5c557352fecae62af8fa216b83f2e7c6dda5405df8ee7122406eeb2c7",
+        "ad58bf3bb9e9f262e6d30a8fa4679db72303a9058e568d20b4340e4b00b92b39",
+        "da620dadb81191add09ea3695a381d40104670c506bdb776e564190f803eddc8"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "support-for-wideband-fueltech-nano-wb-02",
+    "price": 6.0,
+    "files": 1,
+    "title": [
+      "Soporte universal para wideband FuelTech Nano WB-02",
+      "Suporte universal para wideband FuelTech Nano WB-02",
+      "Universal FuelTech Nano WB-02 wideband mount"
+    ],
+    "description": [
+      "Soporte individual para colocar la FuelTech Nano WB-02 en el interior del auto.",
+      "Suporte individual para instalar a FuelTech Nano WB-02 no interior do carro.",
+      "Standalone mount for the FuelTech Nano WB-02 inside the vehicle."
+    ],
+    "assembly": [
+      "Dos orificios de 4 mm para tornillos Allen M3. También admite adhesivo o cinta doble faz.",
+      "Dois furos de 4 mm para parafusos Allen M3. Também aceita adesivo ou fita dupla face.",
+      "Two 4 mm holes for M3 socket head screws. Adhesive or double-sided tape can also be used."
+    ],
+    "contents": [
+      "1 STL",
+      "1 STL",
+      "1 STL"
+    ],
+    "printing": [
+      "PETG / ABS. Relleno ≥ 60 %. Sin soportes.",
+      "PETG / ABS. Preenchimento ≥ 60 %. Sem suportes.",
+      "PETG / ABS. Infill ≥ 60 %. No supports needed."
+    ],
+    "slug": "nano-wb02",
+    "paths": [
+      "soporte-universal-para-wideband-fueltech-nano-wb-02",
+      "suporte-universal-para-wideband-fueltech-nano-wb-02",
+      "universal-fueltech-nano-wb-02-wideband-mount"
+    ],
+    "short": [
+      "Soporte universal para wideband FuelTech Nano WB-02",
+      "Suporte universal para wideband FuelTech Nano WB-02",
+      "Universal FuelTech Nano WB-02 wideband mount"
+    ],
+    "seo": [
+      "Soporte universal para wideband FuelTech Nano WB-02 · STL | JG3D Works",
+      "Suporte universal para wideband FuelTech Nano WB-02 · STL | JG3D Works",
+      "Universal FuelTech Nano WB-02 wideband mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Base articulada",
+      "Base articulada",
+      "Pivoting base"
+    ],
+    "tag": "FuelTech · Nano WB-02",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "FuelTech"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Nano WB-02"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Base articulada",
+          "Base articulada",
+          "Pivoting base"
+        ]
+      ]
+    ],
+    "related": [
+      "nano-pro-solo",
+      "nano-articulado"
+    ],
+    "keywords": "FuelTech Nano WB-02 Base articulada Base articulada Pivoting base",
+    "images": {
+      "115-02-nano-wb02": [
+        "Nano WB-02 dentro del soporte",
+        "Nano WB-02 dentro do suporte",
+        "Nano WB-02 fitted into the mount"
+      ],
+      "115-01-nano-wb02": [
+        "Puntos de fijación en la cara trasera",
+        "Pontos de fixação na face traseira",
+        "Rear fastening points"
+      ],
+      "115-03-nano-wb02": [
+        "Marco vacío visto de frente",
+        "Moldura vazia vista de frente",
+        "Front of the empty frame"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/support-for-wideband-fueltech-nano-wb-02",
+      "gallerySha256": [
+        "cb55028d88f7698cec4651af34c4fd3bb9395dbb76a5f093dee457b047b3cc3b",
+        "f5a3a5c07fb630ad0254383b817498e3ec2ea0884277d69785367a6a0148ff77",
+        "a9c74b73698ee0de94de359442c4fb71ead1b04f48292ce7dde74c404a81f5f7"
+      ],
+      "originalSha256": [
+        "d29be343caad602b62f0cc414a50480a49a73ebbbd06f618bf8fd13c2fb7dfb0",
+        "a57d661e296b77b81c625b58a27859c70fdb0c285e3252b1eec804eb861c07f4",
+        "b0fc458ec71eca15c7a36c02b7e5c359ab6d156c41520cfcf5a21d2ddc5ac0bb"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "pod-for-fueltech-wideband-nano-vw-golf-gti-mk4-bora",
+    "price": 5.0,
+    "files": 1,
+    "title": [
+      "Soporte FuelTech Nano Pro y Nano V2 para Golf GTI, Bora y Jetta MK4",
+      "Suporte FuelTech Nano Pro e Nano V2 para Golf GTI, Bora e Jetta MK4",
+      "Golf GTI, Bora and Jetta MK4 FuelTech Nano Pro and Nano V2 vent pod"
+    ],
+    "description": [
+      "Integra la Nano Pro o WB-O2 Nano V2 en la rejilla del Golf MK4, Golf GTI MK4, Bora o Jetta MK4.",
+      "Integra a Nano Pro ou WB-O2 Nano V2 ao difusor do Golf MK4, Golf GTI MK4, Bora ou Jetta MK4.",
+      "Fits the Nano Pro or WB-O2 Nano V2 into the air vent on the MK4 Golf, Golf GTI, Bora or Jetta."
+    ],
+    "assembly": [
+      "Se recomiendan 4 tornillos M3×10 para la pantalla.",
+      "Recomendam-se 4 parafusos M3×10 para a tela.",
+      "Four M3×10 screws are recommended for the display."
+    ],
+    "contents": [
+      "1 STL",
+      "1 STL",
+      "1 STL"
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Relleno ≥ 60 %. Sin soportes. Evitá el PLA por el calor.",
+      "PETG / ABS / ASA. Preenchimento ≥ 60 %. Sem suportes. Evite PLA devido ao calor.",
+      "PETG / ABS / ASA. Infill ≥ 60 %. No supports needed. Avoid PLA due to heat exposure."
+    ],
+    "slug": "mk4-nano",
+    "paths": [
+      "soporte-fueltech-nano-pro-y-nano-v2-para-golf-gti-bora-y-jetta-mk4",
+      "suporte-fueltech-nano-pro-e-nano-v2-para-golf-gti-bora-e-jetta-mk4",
+      "golf-gti-bora-and-jetta-mk4-fueltech-nano-pro-and-nano-v2-vent-pod"
+    ],
+    "short": [
+      "Soporte FuelTech Nano Pro y Nano V2 para Golf GTI, Bora y Jetta MK4",
+      "Suporte FuelTech Nano Pro e Nano V2 para Golf GTI, Bora e Jetta MK4",
+      "Golf GTI, Bora and Jetta MK4 FuelTech Nano Pro and Nano V2 vent pod"
+    ],
+    "seo": [
+      "Soporte FuelTech Nano Pro y Nano V2 para Golf GTI, Bora y Jetta MK4 · STL | JG3D Works",
+      "Suporte FuelTech Nano Pro e Nano V2 para Golf GTI, Bora e Jetta MK4 · STL | JG3D Works",
+      "Golf GTI, Bora and Jetta MK4 FuelTech Nano Pro and Nano V2 vent pod · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "tag": "VW Golf / GTI / Bora / Jetta MK4 · FuelTech Nano Pro / WB-O2 Nano V2",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Golf / GTI / Bora / Jetta MK4"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla de aire",
+          "Difusor de ar",
+          "Air vent"
+        ]
+      ]
+    ],
+    "related": [
+      "mk45-nano",
+      "mk4-52"
+    ],
+    "keywords": "VW Golf / GTI / Bora / Jetta MK4 FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
+    "images": {
+      "116-03-golf-mk4-nano": [
+        "Instalación junto al volante sobre el mando de luces",
+        "Instalação junto ao volante acima do comando de luzes",
+        "Installed beside the steering wheel above the light switch"
+      ],
+      "116-01-golf-mk4-nano": [
+        "Abertura y orificios del marco MK4",
+        "Abertura e furos da moldura MK4",
+        "MK4 frame opening and holes"
+      ],
+      "116-02-golf-mk4-nano": [
+        "Perfil de la wideband instalada",
+        "Perfil da wideband instalada",
+        "Side view of the installed wideband"
+      ],
+      "116-04-golf-mk4-nano": [
+        "Conector trasero entre las aletas",
+        "Conector traseiro entre as aletas",
+        "Rear connector between the louvers"
+      ],
+      "116-05-golf-mk4-nano": [
+        "Detalle de los tornillos de fijación",
+        "Detalhe dos parafusos de fixação",
+        "Mounting screw detail"
+      ],
+      "116-06-golf-mk4-nano": [
+        "Vista frontal de la Nano en el difusor",
+        "Vista frontal da Nano no difusor",
+        "Front view of the Nano in the vent"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/pod-for-fueltech-wideband-nano-vw-golf-gti-mk4-bora",
+      "gallerySha256": [
+        "b884c5ffeacf253729f4551850f9c3e23f8f5dc3ab3aa1e2521ba5e69e0c4d88",
+        "ca626e8e2cfe37fc646c5284278bea1c614901f42e82f39f4b7145c1572496cd",
+        "4b0a316b4677c18e10b5e530a5997ac6dca58d73bfed5140a684280db1f85fba",
+        "db3ace1c6192da47c61f975bfe1da4310a1e46d1d44855e472768e23b3fc2c42",
+        "f5454c85c9d8c4a01c0378c73acfe58da06ae20163fa1fc8e8a8fed63f028720",
+        "9582070178d046947d058bed36d01f51bdbc576372c5255a6dfc5e2bade75ca4"
+      ],
+      "originalSha256": [
+        "32cfd484d43e8aefa52fc3e4045527cdabaded4332d8b67393cb466a53797f7d",
+        "b4266e86bcca39663f323901d887fb37dc1cdc53a5916533cc45c3cbee1e7bb2",
+        "873d620b339eaddd92f96951316ab5ae7adafe4e535d5d6563d8ad24476f1763",
+        "dac8435797549db62bf8fc30178ae22f30cbf191868fc9a4b397ba35154a4e5b",
+        "9321c06147abd2ed329f1f891e147b9412e63879dbb4b7e0c4506fa3b63f6759",
+        "ebd6e8e320f4e45e7dddb7d666c55eec367242e4f1b2fa4dbdb1c75371fe91d4"
+      ],
+      "jpegSizes": {
+        "116-04-golf-mk4-nano": [
+          1920,
+          1080
+        ]
+      }
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "pod-gauge-central-vw-golf-mk4-bora-52mm-joacogelos",
+    "price": 5.0,
+    "files": 2,
+    "title": [
+      "Soporte central de 52 mm para VW Golf MK4 y Bora, recto y a 10°",
+      "Suporte central de 52 mm para VW Golf MK4 e Bora, reto e a 10°",
+      "VW Golf MK4 and Bora 52 mm center vent pod, straight and 10°"
+    ],
+    "description": [
+      "Permite instalar un reloj de 52 mm de presión de turbo, aceite o mezcla en el difusor central.",
+      "Permite instalar um manômetro de 52 mm de pressão de turbo, óleo ou mistura no difusor central.",
+      "Fits a 52 mm boost, oil pressure or air-fuel ratio gauge in the center vent."
+    ],
+    "assembly": [
+      "Elegí la versión recta o la inclinada 10° hacia el conductor.",
+      "Escolha a versão reta ou a inclinada 10° para o motorista.",
+      "Choose a straight view or a 10° tilt toward the driver."
+    ],
+    "contents": [
+      "2 STL, uno por orientación.",
+      "2 STL, um por orientação.",
+      "2 STL files, one for each angle."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Relleno 40–60 %. Sin soportes. Evitá el PLA por el calor.",
+      "PETG / ABS / ASA. Preenchimento 40–60 %. Sem suportes. Evite PLA devido ao calor.",
+      "PETG / ABS / ASA. Infill 40–60 %. No supports needed. Avoid PLA due to heat exposure."
+    ],
+    "slug": "mk4-52",
+    "paths": [
+      "soporte-central-de-52-mm-para-vw-golf-mk4-y-bora-recto-y-a-10",
+      "suporte-central-de-52-mm-para-vw-golf-mk4-e-bora-reto-e-a-10",
+      "vw-golf-mk4-and-bora-52-mm-center-vent-pod-straight-and-10"
+    ],
+    "short": [
+      "Soporte central de 52 mm para VW Golf MK4 y Bora, recto y a 10°",
+      "Suporte central de 52 mm para VW Golf MK4 e Bora, reto e a 10°",
+      "VW Golf MK4 and Bora 52 mm center vent pod, straight and 10°"
+    ],
+    "seo": [
+      "Soporte central de 52 mm para VW Golf MK4 y Bora, recto y a 10° · STL | JG3D Works",
+      "Suporte central de 52 mm para VW Golf MK4 e Bora, reto e a 10° · STL | JG3D Works",
+      "VW Golf MK4 and Bora 52 mm center vent pod, straight and 10° · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla central",
+      "Difusor central",
+      "Center vent"
+    ],
+    "tag": "VW Golf MK4 / Bora · Ø 52 mm · 0° / 10°",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Golf MK4 / Bora"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Ø 52 mm · 0° / 10°"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla central",
+          "Difusor central",
+          "Center vent"
+        ]
+      ]
+    ],
+    "related": [
+      "mk4-nano",
+      "mk45-nano"
+    ],
+    "keywords": "VW Golf MK4 / Bora Ø 52 mm · 0° / 10° Rejilla central Difusor central Center vent",
+    "images": {
+      "117-01-golf-mk4-52": [
+        "Reloj instalado en el tablero del VW",
+        "Manômetro instalado no painel do VW",
+        "Gauge fitted in the VW dashboard"
+      ],
+      "117-02-golf-mk4-52": [
+        "Vista frontal del reloj entre las aletas",
+        "Vista frontal do manômetro entre as aletas",
+        "Front view of gauge between the louvers"
+      ],
+      "117-03-golf-mk4-52": [
+        "Aro de 52 mm y lateral derecho",
+        "Aro de 52 mm e lateral direita",
+        "52 mm ring and right side"
+      ],
+      "117-04-golf-mk4-52": [
+        "Vista oblicua del aro vacío",
+        "Vista oblíqua do aro vazio",
+        "Angled view of the empty ring"
+      ],
+      "117-05-golf-mk4-52": [
+        "Perfil del aro y orificio lateral",
+        "Perfil do aro e furo lateral",
+        "Ring profile and side hole"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/pod-gauge-central-vw-golf-mk4-bora-52mm-joacogelos",
+      "gallerySha256": [
+        "58d948ab7d6d2a8fd9e4cac0574b27dfe269815d032ef31904ac2eba600fc304",
+        "7e2bbb5782464509834d9553eb79b4567d68e486f83c65ecf497c8313b0c3692",
+        "f4965b91f7546c4c66ac3f61b0c00e9f3115ed42e3c4172f9fb449721dcb456a",
+        "6da5023eced4f481d5f35434747aa3cffba7f6b47e78523259e767432fb801de",
+        "1c04911ecfa8aca5bae9221cf5dde19fe20b0c144a827d6cd67647d781eff5e7"
+      ],
+      "originalSha256": [
+        "20e10d877ca6729d31ddeb1b3d373bb412423478f26b9ec4bef085ef2d852aae",
+        "f17a4503e055d0e5f01a0ad652f9b05413a6042829eb64fa70caa897d208fa3e",
+        "dad002369fdb929a1bf71026e96232bb273e97c96d2eb7bc5d912a632db4f600",
+        "6fbf1f55844c61ac35691b44ac76a50581f680089524e89d060006309e833f9e",
+        "a0b563925d14611ee7eb051e36ddc30efe1333c32fd55ecd46570e75ffc61a14"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "gear-remplacement-for-heater-air-door-actuator-acdelco-15-74122",
+    "price": 3.0,
+    "files": 1,
+    "title": [
+      "Engranaje del actuador de climatización ACDelco 15-74122",
+      "Engrenagem do atuador de climatização ACDelco 15-74122",
+      "ACDelco HVAC blend door actuator gear 15-74122"
+    ],
+    "description": [
+      "Engranaje de recambio para el actuador de la compuerta de mezcla de aire 15-74122.",
+      "Engrenagem de reposição do atuador da portinhola de mistura de ar 15-74122.",
+      "Replacement gear for the 15-74122 air blend door actuator."
+    ],
+    "assembly": [
+      "Buick Allure / LaCrosse 2005–2009, Cadillac XLR 2004–2009, Chevrolet Corvette 2005–2013, Impala 2004–2013, Impala Limited 2014–2016, Malibu 2004–2008, Monte Carlo 2004–2007, Pontiac Grand Prix 2004–2008.",
+      "Buick Allure / LaCrosse 2005–2009, Cadillac XLR 2004–2009, Chevrolet Corvette 2005–2013, Impala 2004–2013, Impala Limited 2014–2016, Malibu 2004–2008, Monte Carlo 2004–2007, Pontiac Grand Prix 2004–2008.",
+      "Buick Allure / LaCrosse 2005–2009, Cadillac XLR 2004–2009, Chevrolet Corvette 2005–2013, Impala 2004–2013, Impala Limited 2014–2016, Malibu 2004–2008, Monte Carlo 2004–2007, Pontiac Grand Prix 2004–2008."
+    ],
+    "contents": [
+      "1 STL del engranaje.",
+      "1 STL da engrenagem.",
+      "1 STL file for the gear."
+    ],
+    "printing": [
+      "PLA. Relleno < 20 %. Con soportes. Capa de 0,15 mm. La balsa es opcional.",
+      "PLA. Preenchimento < 20 %. Com suportes. Camada de 0,15 mm. A balsa é opcional.",
+      "PLA. Infill < 20 %. Use supports. 0.15 mm layers. Raft optional."
+    ],
+    "slug": "acdelco",
+    "paths": [
+      "engranaje-del-actuador-de-climatizacion-acdelco-15-74122",
+      "engrenagem-do-atuador-de-climatizacao-acdelco-15-74122",
+      "acdelco-hvac-blend-door-actuator-gear-15-74122"
+    ],
+    "short": [
+      "Engranaje del actuador de climatización ACDelco 15-74122",
+      "Engrenagem do atuador de climatização ACDelco 15-74122",
+      "ACDelco HVAC blend door actuator gear 15-74122"
+    ],
+    "seo": [
+      "Engranaje del actuador de climatización ACDelco 15-74122 · STL | JG3D Works",
+      "Engrenagem do atuador de climatização ACDelco 15-74122 · STL | JG3D Works",
+      "ACDelco HVAC blend door actuator gear 15-74122 · STL | JG3D Works"
+    ],
+    "category": [
+      "Climatización",
+      "Climatização",
+      "HVAC"
+    ],
+    "tag": "Buick / Cadillac / Chevrolet / Pontiac · ACDelco 15-74122",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Buick / Cadillac / Chevrolet / Pontiac"
+      ],
+      [
+        [
+          "Referencia",
+          "Referência",
+          "Part number"
+        ],
+        "ACDelco 15-74122"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Climatización",
+          "Climatização",
+          "HVAC"
+        ]
+      ]
+    ],
+    "related": [
+      "ford-gear",
+      "jeep-gear"
+    ],
+    "keywords": "Buick / Cadillac / Chevrolet / Pontiac ACDelco 15-74122 Climatización Climatização HVAC",
+    "images": {
+      "118-04-acdelco-15-74122": [
+        "Piñón central y corona en perspectiva",
+        "Pinhão central e coroa em perspectiva",
+        "Angled view of pinion and gear"
+      ],
+      "118-01-acdelco-15-74122": [
+        "Engranajes dentro del actuador abierto",
+        "Engrenagens dentro do atuador aberto",
+        "Gears inside the open actuator"
+      ],
+      "118-02-acdelco-15-74122": [
+        "Identificación del actuador ACDelco",
+        "Identificação do atuador ACDelco",
+        "ACDelco actuator identification"
+      ],
+      "118-03-acdelco-15-74122": [
+        "Vista superior de la corona dentada",
+        "Vista superior da coroa dentada",
+        "Top view of the gear teeth"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/gear-remplacement-for-heater-air-door-actuator-acdelco-15-74122",
+      "gallerySha256": [
+        "9ac04bbce337a7167e81473826afcbfdb839dc3a81152b65356234046ebbae39",
+        "95c1e8ac415ff4a7f2b57bd0c59380d766807db605f1c972357f22d27b68e723",
+        "9115d26c757c07143800d5d392a81ac61e442ecc7df5270d5091cf5756ba9259",
+        "580e176fb3af32c5a5d41894f6f2bc4cac824c3be8f41ed105897166f578e92b"
+      ],
+      "originalSha256": [
+        "3ad2669ced477014e1addceac2941973334729d6838ff0010656022471a6b671",
+        "1a8f82c7c25fc3cb1ca725426a8f675422651521f2a768ce18cb0a1fa40b0b21",
+        "7c13e4472a1d897ae882cd06e1be54f3df8c6fc91e238f136181f7392903ee66",
+        "5c1cf0ae299d857ed23c22bfb3ab365ea24155728b74889c5662ed2ba14d8a8f"
+      ],
+      "jpegSizes": {
+        "118-03-acdelco-15-74122": [
+          1920,
+          1080
+        ]
+      }
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "ford-mustang-fiesta-a-c-blend-door-actuator-gear-replacement-6r33-19e616-ba",
+    "price": 5.0,
+    "files": 1,
+    "title": [
+      "Engranaje del actuador de climatización Ford Mustang / Fiesta 6R33-19E616-BA",
+      "Engrenagem do atuador de climatização Ford Mustang / Fiesta 6R33-19E616-BA",
+      "Ford Mustang / Fiesta HVAC blend door actuator gear 6R33-19E616-BA"
+    ],
+    "description": [
+      "Engranaje de recambio para el actuador de la compuerta de mezcla de aire 6R33-19E616-BA.",
+      "Engrenagem de reposição do atuador da portinhola de mistura de ar 6R33-19E616-BA.",
+      "Replacement gear for the 6R33-19E616-BA air blend door actuator."
+    ],
+    "assembly": [
+      "Verificá el código 6R33-19E616-BA en el actuador del Mustang o Fiesta.",
+      "Confira o código 6R33-19E616-BA no atuador do Mustang ou Fiesta.",
+      "Check for 6R33-19E616-BA on the Mustang or Fiesta actuator."
+    ],
+    "contents": [
+      "1 STL del engranaje.",
+      "1 STL da engrenagem.",
+      "1 STL file for the gear."
+    ],
+    "printing": [
+      "ABS / ASA / Nylon. Relleno 100 %. Con soportes. Evitá el PLA por el calor.",
+      "ABS / ASA / Nylon. Preenchimento 100 %. Com suportes. Evite PLA devido ao calor.",
+      "ABS / ASA / Nylon. Infill 100 %. Use supports. Avoid PLA due to heat exposure."
+    ],
+    "slug": "ford-gear",
+    "paths": [
+      "engranaje-del-actuador-de-climatizacion-ford-mustang-fiesta-6r33-19e616-ba",
+      "engrenagem-do-atuador-de-climatizacao-ford-mustang-fiesta-6r33-19e616-ba",
+      "ford-mustang-fiesta-hvac-blend-door-actuator-gear-6r33-19e616-ba"
+    ],
+    "short": [
+      "Engranaje del actuador de climatización Ford Mustang / Fiesta 6R33-19E616-BA",
+      "Engrenagem do atuador de climatização Ford Mustang / Fiesta 6R33-19E616-BA",
+      "Ford Mustang / Fiesta HVAC blend door actuator gear 6R33-19E616-BA"
+    ],
+    "seo": [
+      "Engranaje del actuador de climatización Ford Mustang / Fiesta 6R33-19E616-BA · STL | JG3D Works",
+      "Engrenagem do atuador de climatização Ford Mustang / Fiesta 6R33-19E616-BA · STL | JG3D Works",
+      "Ford Mustang / Fiesta HVAC blend door actuator gear 6R33-19E616-BA · STL | JG3D Works"
+    ],
+    "category": [
+      "Climatización",
+      "Climatização",
+      "HVAC"
+    ],
+    "tag": "Ford Mustang / Fiesta · 6R33-19E616-BA",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Ford Mustang / Fiesta"
+      ],
+      [
+        [
+          "Referencia",
+          "Referência",
+          "Part number"
+        ],
+        "6R33-19E616-BA"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Climatización",
+          "Climatização",
+          "HVAC"
+        ]
+      ]
+    ],
+    "related": [
+      "acdelco",
+      "jeep-gear"
+    ],
+    "keywords": "Ford Mustang / Fiesta 6R33-19E616-BA Climatización Climatização HVAC",
+    "images": {
+      "119-03-ford-6r33-19e616-ba": [
+        "Piñón y corona en la cara opuesta",
+        "Pinhão e coroa na face oposta",
+        "Pinion and gear on the opposite side"
+      ],
+      "119-01-ford-6r33-19e616-ba": [
+        "Actuador Ford con palanca de salida",
+        "Atuador Ford com alavanca de saída",
+        "Ford actuator with output lever"
+      ],
+      "119-02-ford-6r33-19e616-ba": [
+        "Cara plana del engranaje",
+        "Face plana da engrenagem",
+        "Flat face of the gear"
+      ],
+      "119-04-ford-6r33-19e616-ba": [
+        "Carcasa y conector del actuador",
+        "Carcaça e conector do atuador",
+        "Actuator housing and connector"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/ford-mustang-fiesta-a-c-blend-door-actuator-gear-replacement-6r33-19e616-ba",
+      "gallerySha256": [
+        "b8fe5658381a4853907b824b29843769c4787c1e984199df4ea576656308fa1b",
+        "43538a5b94eda55659da581a11b1e0592d4718f58a9273a4806333a50a2c391c",
+        "50fe067a1affc1a163c267c47655830291591b5cb4e8dc3cae93967d304fa157",
+        "177ab0270b66b6cb7331cb48a2396f5ac62696d513b3767e69e7b569fbbc7950"
+      ],
+      "originalSha256": [
+        "7857215c69f9dfa0de2af1dba57e7d282cdad4cb023c619a3126a21ad6983f4a",
+        "dd52c001cdf37991b68d725fa011a4604b0da2a7a896b6e22ab7a05b94a1b672",
+        "190fa3ca657033108c0536ed9355acb176aedb3e65634e113b6cffede41fff2d",
+        "783ae00aed47a76edbd81beb1000dace1700d262ed6a46a3f2139d00130d6c19"
+      ]
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "articulated-fueltech-450-550-600-support-dash-bracket-adjustable-bottom-moun",
+    "price": 5.0,
+    "files": 4,
+    "title": [
+      "Soporte inferior articulado FuelTech FT450, FT550 y FT600 para tablero",
+      "Suporte inferior articulado de painel FuelTech FT450, FT550 e FT600",
+      "FuelTech FT450, FT550 and FT600 adjustable bottom dash mount"
+    ],
+    "description": [
+      "La articulación inferior permite ajustar la inclinación de la ECU sobre el tablero.",
+      "A articulação inferior permite regular a inclinação da ECU no painel.",
+      "The lower pivot lets you adjust the ECU angle on the dashboard."
+    ],
+    "assembly": [
+      "Elegí la fijación de dos tornillos o la reforzada de cuatro. Usá dos M4 para fijar la base al tablero.",
+      "Escolha a fixação com dois parafusos ou a reforçada com quatro. Use dois M4 para fixar a base ao painel.",
+      "Choose the two-screw mount or the reinforced four-screw version. Secure the base to the dash with two M4 screws."
+    ],
+    "contents": [
+      "4 STL. Hay archivos distintos para FT450/550 y FT600.",
+      "4 STL. Há arquivos distintos para FT450/550 e FT600.",
+      "4 STL files with separate versions for FT450/550 and FT600."
+    ],
+    "printing": [
+      "PETG / ABS / PLA. Relleno ≥ 20 %. Con soportes.",
+      "PETG / ABS / PLA. Preenchimento ≥ 20 %. Com suportes.",
+      "PETG / ABS / PLA. Infill ≥ 20 %. Use supports."
+    ],
+    "slug": "ft-bottom",
+    "paths": [
+      "soporte-inferior-articulado-fueltech-ft450-ft550-y-ft600-para-tablero",
+      "suporte-inferior-articulado-de-painel-fueltech-ft450-ft550-e-ft600",
+      "fueltech-ft450-ft550-and-ft600-adjustable-bottom-dash-mount"
+    ],
+    "short": [
+      "Soporte inferior articulado FuelTech FT450, FT550 y FT600 para tablero",
+      "Suporte inferior articulado de painel FuelTech FT450, FT550 e FT600",
+      "FuelTech FT450, FT550 and FT600 adjustable bottom dash mount"
+    ],
+    "seo": [
+      "Soporte inferior articulado FuelTech FT450, FT550 y FT600 para tablero · STL | JG3D Works",
+      "Suporte inferior articulado de painel FuelTech FT450, FT550 e FT600 · STL | JG3D Works",
+      "FuelTech FT450, FT550 and FT600 adjustable bottom dash mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Tablero",
+      "Painel",
+      "Dashboard"
+    ],
+    "tag": "FuelTech · FT450 / FT550 / FT600",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "FuelTech"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FT450 / FT550 / FT600"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Tablero",
+          "Painel",
+          "Dashboard"
+        ]
+      ]
+    ],
+    "related": [
+      "ft600-wb",
+      "ft550-pro"
+    ],
+    "keywords": "FuelTech FT450 / FT550 / FT600 Tablero Painel Dashboard",
+    "images": {
+      "120-01-ft450-ft600-bottom": [
+        "Frente de la FuelTech sobre la base inferior",
+        "Frente da FuelTech sobre a base inferior",
+        "Front of the FuelTech on the bottom mount"
+      ],
+      "120-02-ft450-ft600-bottom": [
+        "Marco sin la ECU",
+        "Moldura sem a ECU",
+        "Frame without the ECU"
+      ],
+      "120-03-ft450-ft600-bottom": [
+        "Fijaciones traseras del marco",
+        "Fixações traseiras da moldura",
+        "Rear frame fasteners"
+      ],
+      "120-04-ft450-ft600-bottom": [
+        "Detalle de la articulación inferior roja",
+        "Detalhe da articulação inferior vermelha",
+        "Close-up of the red lower pivot"
+      ],
+      "120-05-ft450-ft600-bottom": [
+        "Perfil de la ECU y la base",
+        "Perfil da ECU e da base",
+        "Side view of the ECU and base"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/articulated-fueltech-450-550-600-support-dash-bracket-adjustable-bottom-moun",
+      "gallerySha256": [
+        "cf0fdeb542ce3585c5c1a0cf287c34e2136a7b10f492e1652a1627d1f9081a31",
+        "af301c1c0b4b86b0d6c4d1608116b2bd90d4ebe30041c63ad653583a28946832",
+        "7057edd9facf9bf1520d1b1c13a2f59e9ea665b35b31e06fdf7521e7b2ba1bd6",
+        "83943ee515292ee9a2363b5daec2d6610c7add758b10ea54b356139fff112275",
+        "f5ecc58b5c9441449e67684e46b3aa6668c8014a604ad012aa7763b1cdc655f8"
+      ],
+      "originalSha256": [
+        "42ae177966316b8b8c40b2a47832c506385dfe900df0e6fa1e4a75beaa660b05",
+        "6f01cfbe3007cd142b0e0401547781635717920ae138c539062e15ac5ae526e1",
+        "618efe6b7a200e83670a022040abdf146a1072e8269e6ddb049d37b805cfc05f",
+        "b24806a7e2e8dc250bba3f2fe6a7071c7df2a3a193eed092870c96fb08a14c80",
+        "be8136a95d35d4f6e7ce43768ad4974ab4bf6f02da55483d93d0bcc1b2b9f188"
+      ],
+      "jpegSizes": {
+        "120-01-ft450-ft600-bottom": [
+          1920,
+          1080
+        ],
+        "120-02-ft450-ft600-bottom": [
+          1920,
+          1080
+        ],
+        "120-03-ft450-ft600-bottom": [
+          1920,
+          1080
+        ],
+        "120-04-ft450-ft600-bottom": [
+          1920,
+          1080
+        ],
+        "120-05-ft450-ft600-bottom": [
+          1920,
+          1080
+        ]
+      }
+    }
+  },
+  {
+    "batch": 9,
+    "catalog": "air-vent-pod-vw-golf-bora-mk4-mk4-5-fueltech-wideband-nano-pro-nano-v2",
+    "price": 7,
+    "files": 1,
+    "title": [
+      "Soporte de rejilla VW Golf y Bora MK4 / MK4.5 para FuelTech Nano Pro y Nano V2",
+      "Suporte de difusor VW Golf e Bora MK4 / MK4.5 para FuelTech Nano Pro e Nano V2",
+      "VW Golf and Bora MK4 / MK4.5 FuelTech Nano Pro and Nano V2 air vent pod"
+    ],
+    "description": [
+      "Colocá la wideband FuelTech Nano Pro o Nano V2 en la salida de aire original del Golf o Bora MK4 y MK4.5, incluido el Golf GTI.",
+      "Instale a wideband FuelTech Nano Pro ou Nano V2 no difusor original do Golf ou Bora MK4 e MK4.5, incluindo o Golf GTI.",
+      "Fit the FuelTech Nano Pro or Nano V2 wideband in the original dashboard vent of the MK4 and MK4.5 Golf or Bora, including the Golf GTI."
+    ],
+    "assembly": [
+      "Antes de comprar, compará la forma del difusor de tu tablero con las fotos. Se pueden cotizar otros ángulos, logos y acabados.",
+      "Antes de comprar, compare o formato do difusor do painel com as fotos. Outros ângulos, logotipos e acabamentos podem ser orçados à parte.",
+      "Compare your dashboard vent shape with the photos before purchase. Other angles, logos and finishes can be quoted separately."
+    ],
+    "contents": [
+      "1 STL del soporte. Las adaptaciones para otros indicadores se piden aparte.",
+      "1 STL do suporte. Adaptações para outros instrumentos são solicitadas à parte.",
+      "1 mount STL. Adaptations for other gauges are available on request."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Relleno 30–50 %. Con soportes. Evitá el PLA por el calor.",
+      "PETG / ABS / ASA. Preenchimento 30–50 %. Com suportes. Evite PLA devido ao calor.",
+      "PETG / ABS / ASA. Infill 30–50 %. Use supports. Avoid PLA due to heat exposure."
+    ],
+    "slug": "mk45-nano",
+    "paths": [
+      "soporte-de-rejilla-vw-golf-y-bora-mk4-mk4-5-para-fueltech-nano-pro-y-nano-v2",
+      "suporte-de-difusor-vw-golf-e-bora-mk4-mk4-5-para-fueltech-nano-pro-e-nano-v2",
+      "vw-golf-and-bora-mk4-mk4-5-fueltech-nano-pro-and-nano-v2-air-vent-pod"
+    ],
+    "short": [
+      "Soporte de rejilla VW Golf y Bora MK4 / MK4.5 para FuelTech Nano Pro y Nano V2",
+      "Suporte de difusor VW Golf e Bora MK4 / MK4.5 para FuelTech Nano Pro e Nano V2",
+      "VW Golf and Bora MK4 / MK4.5 FuelTech Nano Pro and Nano V2 air vent pod"
+    ],
+    "seo": [
+      "Soporte de rejilla VW Golf y Bora MK4 / MK4.5 para FuelTech Nano Pro y Nano V2 · STL | JG3D Works",
+      "Suporte de difusor VW Golf e Bora MK4 / MK4.5 para FuelTech Nano Pro e Nano V2 · STL | JG3D Works",
+      "VW Golf and Bora MK4 / MK4.5 FuelTech Nano Pro and Nano V2 air vent pod · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "tag": "VW Golf / Golf GTI / Bora MK4 / MK4.5 · FuelTech Nano Pro / WB-O2 Nano V2",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Golf / Golf GTI / Bora MK4 / MK4.5"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla de aire",
+          "Difusor de ar",
+          "Air vent"
+        ]
+      ]
+    ],
+    "related": [
+      "mk4-nano",
+      "mk4-52"
+    ],
+    "keywords": "VW Golf / Golf GTI / Bora MK4 / MK4.5 FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
+    "images": {
+      "144-01-golf-bora-mk45-nano": [
+        "Nano Pro instalada sobre el mando de luces del Golf/Bora",
+        "Nano Pro instalada acima do comando de luzes do Golf/Bora",
+        "Nano Pro installed above the Golf/Bora light switch"
+      ],
+      "144-02-golf-bora-mk45-nano": [
+        "Vista oblicua de la Nano Pro en la rejilla",
+        "Vista oblíqua da Nano Pro no difusor",
+        "Angled view of the Nano Pro in the vent"
+      ],
+      "144-03-golf-bora-mk45-nano": [
+        "Marco vacío con cuatro orificios de fijación",
+        "Moldura vazia com quatro furos de fixação",
+        "Empty frame with four mounting holes"
+      ],
+      "144-04-golf-bora-mk45-nano": [
+        "Nano V2 sobre la abertura del mando de luces",
+        "Nano V2 acima da abertura do comando de luzes",
+        "Nano V2 above the light switch opening"
+      ],
+      "144-05-golf-bora-mk45-nano": [
+        "Frente de la Nano Pro entre las aletas laterales",
+        "Frente da Nano Pro entre as aletas laterais",
+        "Front of the Nano Pro between the side louvers"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/pt/modelo-3d/ferramentas/air-vent-pod-vw-golf-bora-mk4-mk4-5-fueltech-wideband-nano-pro-nano-v2",
+      "gallerySha256": [
+        "17980f848b00675a1aa846362ae465e71a3ddbc53efb6d74d8a74ac5779db77d",
+        "485e01989231ae5abde3cc11338cc2b2dbf6dba67515382d3f5a6966c26c8a67",
+        "fa63e22dfc7b400a5b6c04003f32dec4b37aedcee13a5769d5396c7a4048a760",
+        "7d748d384591098b6412c38635768b6a9c59bd378ce204bb8195ebda542981ff",
+        "9833e88e837dab253e7669b4d9401ec13bde77f1f225e205e9613a8f704fab56"
+      ],
+      "originalSha256": [
+        "e51a21c3370a3f2b80e04c57ea92e8d671e90472d801f339077a2e513a225eaf",
+        "2a30f94a04fc08a1130deadae24d8916143be17eb701ab2103ab9cc73b9135f2",
+        "9e108142654dae3d96722b9f95d03dfffb51083d765cbb3d935e7c0a14a4d175",
+        "8bfd389abe767e4f57d140d252397085c9b6aa8c6cfea280286bb5f3f52e16ea",
+        "1b7ae7a85cfc22aa57981c41f44030a3c3ea70a49bf570142b9adc3d84d253d1"
+      ]
+    }
   }
 ]
