@@ -71,6 +71,8 @@ def photo_path(model, key):
         ext = ".webp" if key in model["source"].get("webpOriginals", []) else ".png"
         if key in model["source"].get("jpegSizes", {}):
             ext = ".jpeg"
+        if key in model["source"].get("gifOriginals", []):
+            ext = ".gif"
         return "catalog/fichas/originals/" + key + ext
     return img_path(model, key)
 
@@ -81,6 +83,8 @@ def dimensions(model, key):
         return tuple(model["source"]["jpegSizes"][key])
     with (ROOT / photo_path(model, key)).open("rb") as png:
         header = png.read(30)
+    if header[:6] in (b"GIF87a", b"GIF89a"):
+        return struct.unpack("<HH", header[6:10])
     if header[:4] == b"RIFF" and header[8:16] == b"WEBPVP8X":
         return tuple(1 + int.from_bytes(header[i:i+3], "little") for i in (24, 27))
     assert header.startswith(b"\x89PNG\r\n\x1a\n") and header[12:16] == b"IHDR"

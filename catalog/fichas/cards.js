@@ -1589,5 +1589,405 @@ const FEATURED = {
       "title": "Removable steering wheel holder for 38 mm or 44 mm roll cage tubing",
       "path": "products/removable-steering-wheel-holder-for-38-mm-or-44-mm-roll-cage-tubing.html"
     }
+  },
+  "soporte-de-techo-para-la-antena-starlink-mini-mastil-integrado-uso-exterior": {
+    "img": "catalog/fichas/img/81-06-starlink-mini-roof.webp",
+    "batch": 8,
+    "price": 4.0,
+    "count": 6,
+    "tag": "Starlink Mini",
+    "keywords": "Starlink Mini Starlink Mini Techo Telhado Roof",
+    "es": {
+      "title": "Soporte de techo Starlink Mini con mástil integrado",
+      "path": "es/productos/soporte-de-techo-starlink-mini-con-mastil-integrado.html"
+    },
+    "pt": {
+      "title": "Suporte de teto Starlink Mini com mastro integrado",
+      "path": "pt/produtos/suporte-de-teto-starlink-mini-com-mastro-integrado.html"
+    },
+    "en": {
+      "title": "Starlink Mini roof mount with integrated mast",
+      "path": "products/starlink-mini-roof-mount-with-integrated-mast.html"
+    }
+  },
+  "vent-grille-pod-for-fueltech-wb-o2-nano-v2-nano-pro-volkswagen-golf-mk5-200": {
+    "img": "catalog/fichas/img/82-03-golf-mk5-nano.webp",
+    "batch": 8,
+    "price": 8.0,
+    "count": 6,
+    "tag": "VW Golf MK5 2003–2009 · FuelTech WB-O2 Nano V2 / Nano Pro",
+    "keywords": "VW Golf MK5 2003–2009 FuelTech WB-O2 Nano V2 / Nano Pro Rejilla del conductor Difusor do motorista Driver-side vent",
+    "es": {
+      "title": "Soporte de rejilla VW Golf MK5 2003–2009 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "path": "es/productos/soporte-de-rejilla-vw-golf-mk5-2003-2009-para-fueltech-wb-o2-nano-v2-nano-pro.html"
+    },
+    "pt": {
+      "title": "Suporte de difusor VW Golf MK5 2003–2009 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "path": "pt/produtos/suporte-de-difusor-vw-golf-mk5-2003-2009-para-fueltech-wb-o2-nano-v2-nano-pro.html"
+    },
+    "en": {
+      "title": "VW Golf MK5 2003–2009 FuelTech WB-O2 Nano V2 / Nano Pro vent pod",
+      "path": "products/vw-golf-mk5-2003-2009-fueltech-wb-o2-nano-v2-nano-pro-vent-pod.html"
+    }
+  },
+  "center-vent-grille-mount-for-wb-o2-nano-v2-nano-pro-audi-a4-s4-b8-b8-5-2008": {
+    "img": "catalog/fichas/img/83-03-audi-b8-nano.webp",
+    "batch": 8,
+    "price": 9.0,
+    "count": 6,
+    "tag": "Audi A4 / S4 B8 / B8.5 2008–2016 · FuelTech WB-O2 Nano V2 / Nano Pro",
+    "keywords": "Audi A4 / S4 B8 / B8.5 2008–2016 FuelTech WB-O2 Nano V2 / Nano Pro Rejilla central Difusor central Center vent",
+    "es": {
+      "title": "Soporte de rejilla Audi A4/S4 B8 / B8.5 2008–2016 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "path": "es/productos/soporte-de-rejilla-audi-a4-s4-b8-b8-5-2008-2016-para-fueltech-wb-o2-nano-v2-nano-pro.html"
+    },
+    "pt": {
+      "title": "Suporte de difusor Audi A4/S4 B8 / B8.5 2008–2016 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "path": "pt/produtos/suporte-de-difusor-audi-a4-s4-b8-b8-5-2008-2016-para-fueltech-wb-o2-nano-v2-nano-pro.html"
+    },
+    "en": {
+      "title": "Audi A4/S4 B8 / B8.5 2008–2016 FuelTech WB-O2 Nano V2 / Nano Pro vent pod",
+      "path": "products/audi-a4-s4-b8-b8-5-2008-2016-fueltech-wb-o2-nano-v2-nano-pro-vent-pod.html"
+    }
+  },
+  "soporte-de-ventilacion-vw-gol-g3-g4-para-fueltech-wb02-wideband-air-vent-mount-joacogelos": {
+    "img": "catalog/fichas/img/84-01-gol-g3-g4-wb02.webp",
+    "batch": 8,
+    "price": 8.0,
+    "count": 5,
+    "tag": "VW Gol G3 / G4 · FuelTech WB02",
+    "keywords": "VW Gol G3 / G4 FuelTech WB02 Difusor circular Difusor circular Round vent",
+    "es": {
+      "title": "Soporte de ventilación Gol G3 y G4 para FuelTech WB02",
+      "path": "es/productos/soporte-de-ventilacion-gol-g3-y-g4-para-fueltech-wb02.html"
+    },
+    "pt": {
+      "title": "Suporte FuelTech WB02 no difusor do Gol G3 e G4",
+      "path": "pt/produtos/suporte-fueltech-wb02-no-difusor-do-gol-g3-e-g4.html"
+    },
+    "en": {
+      "title": "VW Gol G3 and G4 FuelTech WB02 wideband vent mount",
+      "path": "products/vw-gol-g3-and-g4-fueltech-wb02-wideband-vent-mount.html"
+    }
+  },
+  "bmw-e34-1988-1995-center-vent-pod-for-fueltech-wb-o2-nano-v2-nano-pro-wideba-joacogelos-2": {
+    "img": "catalog/fichas/img/85-02-bmw-e34-nano.webp",
+    "batch": 8,
+    "price": 9.0,
+    "count": 6,
+    "tag": "BMW E34 1988–1995 · FuelTech WB-O2 Nano V2 / Nano Pro",
+    "keywords": "BMW E34 1988–1995 FuelTech WB-O2 Nano V2 / Nano Pro Rejilla central Difusor central Center vent",
+    "es": {
+      "title": "Soporte de rejilla BMW E34 1988–1995 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "path": "es/productos/soporte-de-rejilla-bmw-e34-1988-1995-para-fueltech-wb-o2-nano-v2-nano-pro.html"
+    },
+    "pt": {
+      "title": "Suporte de difusor BMW E34 1988–1995 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "path": "pt/produtos/suporte-de-difusor-bmw-e34-1988-1995-para-fueltech-wb-o2-nano-v2-nano-pro.html"
+    },
+    "en": {
+      "title": "BMW E34 1988–1995 FuelTech WB-O2 Nano V2 / Nano Pro vent pod",
+      "path": "products/bmw-e34-1988-1995-fueltech-wb-o2-nano-v2-nano-pro-vent-pod.html"
+    }
+  },
+  "bmw-e30-vent-pod-fueltech-wb-o2-nano-v2-nano-pro-wideband-mount": {
+    "img": "catalog/fichas/img/86-06-bmw-e30-nano.webp",
+    "batch": 8,
+    "price": 9.0,
+    "count": 7,
+    "tag": "BMW E30 · FuelTech WB-O2 Nano V2 / Nano Pro",
+    "keywords": "BMW E30 FuelTech WB-O2 Nano V2 / Nano Pro Rejilla central Difusor central Center vent",
+    "es": {
+      "title": "Soporte de rejilla BMW E30 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "path": "es/productos/soporte-de-rejilla-bmw-e30-para-fueltech-wb-o2-nano-v2-nano-pro.html"
+    },
+    "pt": {
+      "title": "Suporte de difusor BMW E30 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "path": "pt/produtos/suporte-de-difusor-bmw-e30-para-fueltech-wb-o2-nano-v2-nano-pro.html"
+    },
+    "en": {
+      "title": "BMW E30 FuelTech WB-O2 Nano V2 / Nano Pro vent pod",
+      "path": "products/bmw-e30-fueltech-wb-o2-nano-v2-nano-pro-vent-pod.html"
+    }
+  },
+  "ecumaster-usb-to-can-module-holder-secure-mount-bracket": {
+    "img": "catalog/fichas/img/87-02-ecumaster-usb-can.webp",
+    "batch": 8,
+    "price": 4.0,
+    "count": 4,
+    "tag": "ECUMaster · USB to CAN",
+    "keywords": "ECUMaster USB to CAN Bandeja Bandeja Tray",
+    "es": {
+      "title": "Soporte para módulo ECUMaster USB a CAN",
+      "path": "es/productos/soporte-para-modulo-ecumaster-usb-a-can.html"
+    },
+    "pt": {
+      "title": "Suporte para módulo ECUMaster USB para CAN",
+      "path": "pt/produtos/suporte-para-modulo-ecumaster-usb-para-can.html"
+    },
+    "en": {
+      "title": "ECUMaster USB to CAN interface mounting bracket",
+      "path": "products/ecumaster-usb-to-can-interface-mounting-bracket.html"
+    }
+  },
+  "bracket-fueltech-ft-250-350-400-500-bracket-wideband-wb-o2-nano": {
+    "img": "catalog/fichas/img/88-02-ft250-ft500-nano.webp",
+    "batch": 8,
+    "price": 7.0,
+    "count": 6,
+    "tag": "FuelTech · FT250 / FT350 / FT400 / FT500 / FT500 Lite + WB-O2 Nano",
+    "keywords": "FuelTech FT250 / FT350 / FT400 / FT500 / FT500 Lite + WB-O2 Nano Base articulada Base articulada Pivoting base",
+    "es": {
+      "title": "Soporte articulado FuelTech FT250 FT350 FT400 FT500 y WB-O2 Nano",
+      "path": "es/productos/soporte-articulado-fueltech-ft250-ft350-ft400-ft500-y-wb-o2-nano.html"
+    },
+    "pt": {
+      "title": "Suporte articulado FuelTech FT250 FT350 FT400 FT500 e WB-O2 Nano",
+      "path": "pt/produtos/suporte-articulado-fueltech-ft250-ft350-ft400-ft500-e-wb-o2-nano.html"
+    },
+    "en": {
+      "title": "FuelTech FT250 FT350 FT400 FT500 adjustable mount with WB-O2 Nano",
+      "path": "products/fueltech-ft250-ft350-ft400-ft500-adjustable-mount-with-wb-o2-nano.html"
+    }
+  },
+  "wideband-mini-injepro-mount-compact-racing-bracket-for-custom-installs-joacogelos": {
+    "img": "catalog/fichas/img/89-01-injepro-wb-mini.webp",
+    "batch": 8,
+    "price": 5.0,
+    "count": 5,
+    "tag": "Injepro · Wideband Mini",
+    "keywords": "Injepro Wideband Mini Soporte compacto Suporte compacto Compact mount",
+    "es": {
+      "title": "Soporte compacto para Injepro Wideband Mini",
+      "path": "es/productos/soporte-compacto-para-injepro-wideband-mini.html"
+    },
+    "pt": {
+      "title": "Suporte compacto para Injepro Wideband Mini",
+      "path": "pt/produtos/suporte-compacto-para-injepro-wideband-mini.html"
+    },
+    "en": {
+      "title": "Injepro Wideband Mini compact mounting bracket",
+      "path": "products/injepro-wideband-mini-compact-mounting-bracket.html"
+    }
+  },
+  "adjustable-mount-for-injepro-t3000-t4000-t5000-wideband-mini-race-car-ecu-ho": {
+    "img": "catalog/fichas/img/90-01-injepro-t3000-t5000-adjustable.webp",
+    "batch": 8,
+    "price": 8.0,
+    "count": 7,
+    "tag": "Injepro · T3000 / T4000 / T5000 + Wideband Mini",
+    "keywords": "Injepro T3000 / T4000 / T5000 + Wideband Mini Base articulada Base articulada Pivoting base",
+    "es": {
+      "title": "Soporte articulado Injepro T3000 T4000 T5000 con Wideband Mini",
+      "path": "es/productos/soporte-articulado-injepro-t3000-t4000-t5000-con-wideband-mini.html"
+    },
+    "pt": {
+      "title": "Suporte articulado Injepro T3000 T4000 T5000 com Wideband Mini",
+      "path": "pt/produtos/suporte-articulado-injepro-t3000-t4000-t5000-com-wideband-mini.html"
+    },
+    "en": {
+      "title": "Injepro T3000 T4000 T5000 adjustable ECU and Wideband Mini mount",
+      "path": "products/injepro-t3000-t4000-t5000-adjustable-ecu-and-wideband-mini-mount.html"
+    }
+  },
+  "adaptador-starlink-mini-para-cano-directv-soporte-para-starlink-mini": {
+    "img": "catalog/fichas/img/91-07-starlink-mini-directv.webp",
+    "batch": 8,
+    "price": 4.0,
+    "count": 7,
+    "tag": "DirecTV · Ø 41 / 42 / 43 mm · Starlink Mini",
+    "keywords": "DirecTV · Ø 41 / 42 / 43 mm Starlink Mini Caño de antena Tubo de antena Antenna pole",
+    "es": {
+      "title": "Adaptador Starlink Mini para caño DirecTV de 41, 42 o 43 mm",
+      "path": "es/productos/adaptador-starlink-mini-para-cano-directv-de-41-42-o-43-mm.html"
+    },
+    "pt": {
+      "title": "Adaptador Starlink Mini para tubo DirecTV de 41, 42 ou 43 mm",
+      "path": "pt/produtos/adaptador-starlink-mini-para-tubo-directv-de-41-42-ou-43-mm.html"
+    },
+    "en": {
+      "title": "Starlink Mini adapter for 41, 42 or 43 mm DirecTV poles",
+      "path": "products/starlink-mini-adapter-for-41-42-or-43-mm-directv-poles.html"
+    }
+  },
+  "articulated-gopro-mount-for-38mm-1-5-roll-cage-racing-track-use": {
+    "img": "catalog/fichas/img/92-03-gopro-38mm.webp",
+    "batch": 8,
+    "price": 5.0,
+    "count": 9,
+    "tag": "Ø 38 mm · GoPro",
+    "keywords": "Ø 38 mm GoPro Jaula antivuelco Santo Antônio Roll cage",
+    "es": {
+      "title": "Soporte articulado GoPro para jaula de 38 mm",
+      "path": "es/productos/soporte-articulado-gopro-para-jaula-de-38-mm.html"
+    },
+    "pt": {
+      "title": "Suporte articulado GoPro para gaiola de 38 mm",
+      "path": "pt/produtos/suporte-articulado-gopro-para-gaiola-de-38-mm.html"
+    },
+    "en": {
+      "title": "GoPro adjustable roll cage mount for 38 mm tubing",
+      "path": "products/gopro-adjustable-roll-cage-mount-for-38-mm-tubing.html"
+    }
+  },
+  "steering-column-mount-for-motec-c125-5-inch-display": {
+    "img": "catalog/fichas/img/93-05-motec-c125-c185-column.webp",
+    "batch": 8,
+    "price": 7.0,
+    "count": 7,
+    "tag": "Ø 44,5 mm · MoTeC C125 / C185",
+    "keywords": "Ø 44,5 mm MoTeC C125 / C185 Columna de dirección Coluna de direção Steering column",
+    "es": {
+      "title": "Soporte de columna MoTeC C125 y C185 de 5 pulgadas para 44,5 mm",
+      "path": "es/productos/soporte-de-columna-motec-c125-y-c185-de-5-pulgadas-para-44-5-mm.html"
+    },
+    "pt": {
+      "title": "Suporte de coluna 44,5 mm para MoTeC C125 e C185 de 5 polegadas",
+      "path": "pt/produtos/suporte-de-coluna-44-5-mm-para-motec-c125-e-c185-de-5-polegadas.html"
+    },
+    "en": {
+      "title": "MoTeC C125 C185 5-inch display mount for 1.75-inch steering columns",
+      "path": "products/motec-c125-c185-5-inch-display-mount-for-1-75-inch-steering-columns.html"
+    }
+  },
+  "articulated-mount-for-ecu-master-adu-7-7-inch-display-joacogelos": {
+    "img": "catalog/fichas/img/94-03-ecumaster-adu7.webp",
+    "batch": 8,
+    "price": 8.0,
+    "count": 5,
+    "tag": "ECUMaster · ADU 7",
+    "keywords": "ECUMaster ADU 7 Base articulada Base articulada Pivoting base",
+    "es": {
+      "title": "Soporte articulado ECUMaster ADU 7 para display de 7 pulgadas",
+      "path": "es/productos/soporte-articulado-ecumaster-adu-7-para-display-de-7-pulgadas.html"
+    },
+    "pt": {
+      "title": "Suporte articulado ECUMaster ADU 7 para tela de 7 polegadas",
+      "path": "pt/produtos/suporte-articulado-ecumaster-adu-7-para-tela-de-7-polegadas.html"
+    },
+    "en": {
+      "title": "ECUMaster ADU 7 adjustable 7-inch dash display mount",
+      "path": "products/ecumaster-adu-7-adjustable-7-inch-dash-display-mount.html"
+    }
+  },
+  "mount-for-ecu-master-emu-black-stl-file-for-3d-printing": {
+    "img": "catalog/fichas/img/95-02-ecumaster-emu-black-old.webp",
+    "batch": 8,
+    "price": 7.0,
+    "count": 6,
+    "tag": "ECUMaster · EMU Black",
+    "keywords": "ECUMaster EMU Black Soporte de ECU Suporte de ECU ECU bracket",
+    "es": {
+      "title": "Soporte ECUMaster EMU Black modelo antiguo",
+      "path": "es/productos/soporte-ecumaster-emu-black-modelo-antiguo.html"
+    },
+    "pt": {
+      "title": "Suporte ECUMaster EMU Black modelo antigo",
+      "path": "pt/produtos/suporte-ecumaster-emu-black-modelo-antigo.html"
+    },
+    "en": {
+      "title": "ECUMaster EMU Black mounting bracket for the older model",
+      "path": "products/ecumaster-emu-black-mounting-bracket-for-the-older-model.html"
+    }
+  },
+  "soporte-doble-din-para-fueltech-volkswagen-gol-g3-ft450-ft550": {
+    "img": "catalog/fichas/img/96-01-gol-g3-2din-ft450-ft550.webp",
+    "batch": 8,
+    "price": 8.0,
+    "count": 5,
+    "tag": "VW Gol G3 · FuelTech FT450 / FT550",
+    "keywords": "VW Gol G3 FuelTech FT450 / FT550 Doble DIN Duplo DIN Double DIN",
+    "es": {
+      "title": "Soporte doble DIN VW Gol G3 para FuelTech FT450 / FT550",
+      "path": "es/productos/soporte-doble-din-vw-gol-g3-para-fueltech-ft450-ft550.html"
+    },
+    "pt": {
+      "title": "Moldura 2 DIN VW Gol G3 para FuelTech FT450 / FT550",
+      "path": "pt/produtos/moldura-2-din-vw-gol-g3-para-fueltech-ft450-ft550.html"
+    },
+    "en": {
+      "title": "VW Gol G3 double DIN FuelTech FT450 / FT550 dash mount",
+      "path": "products/vw-gol-g3-double-din-fueltech-ft450-ft550-dash-mount.html"
+    }
+  },
+  "racing-car-mount-motec-c125-c127-c185-c187": {
+    "img": "catalog/fichas/img/97-01-motec-c127-c187.webp",
+    "batch": 8,
+    "price": 8.0,
+    "count": 5,
+    "tag": "MoTeC · C127 / C187",
+    "keywords": "MoTeC C127 / C187 Base articulada Base articulada Pivoting base",
+    "es": {
+      "title": "Soporte de tablero articulado MoTeC C127 y C187",
+      "path": "es/productos/soporte-de-tablero-articulado-motec-c127-y-c187.html"
+    },
+    "pt": {
+      "title": "Suporte articulado de painel MoTeC C127 e C187",
+      "path": "pt/produtos/suporte-articulado-de-painel-motec-c127-e-c187.html"
+    },
+    "en": {
+      "title": "MoTeC C127 and C187 adjustable dashboard mount",
+      "path": "products/motec-c127-and-c187-adjustable-dashboard-mount.html"
+    }
+  },
+  "double-din-mount-for-fueltech-ft450-400-550-nissan-300zx": {
+    "img": "catalog/fichas/img/98-02-nissan-300zx-fueltech.webp",
+    "batch": 8,
+    "price": 9.0,
+    "count": 6,
+    "tag": "Nissan 300ZX · FuelTech FT400 / FT450 / FT550",
+    "keywords": "Nissan 300ZX FuelTech FT400 / FT450 / FT550 Doble DIN Duplo DIN Double DIN",
+    "es": {
+      "title": "Soporte doble DIN Nissan 300ZX para FuelTech FT400 / FT450 / FT550",
+      "path": "es/productos/soporte-doble-din-nissan-300zx-para-fueltech-ft400-ft450-ft550.html"
+    },
+    "pt": {
+      "title": "Moldura 2 DIN Nissan 300ZX para FuelTech FT400 / FT450 / FT550",
+      "path": "pt/produtos/moldura-2-din-nissan-300zx-para-fueltech-ft400-ft450-ft550.html"
+    },
+    "en": {
+      "title": "Nissan 300ZX double DIN FuelTech FT400 / FT450 / FT550 dash mount",
+      "path": "products/nissan-300zx-double-din-fueltech-ft400-ft450-ft550-dash-mount.html"
+    }
+  },
+  "keychain-for-johnson-evinrude-outboard-motors-nautical-accessory": {
+    "img": "catalog/fichas/img/99-06-johnson-evinrude-keychain.webp",
+    "batch": 8,
+    "price": 1.25,
+    "count": 7,
+    "tag": "Johnson / Evinrude",
+    "keywords": "Johnson / Evinrude Johnson / Evinrude Llaveros Chaveiros Keychains",
+    "es": {
+      "title": "Llaveros Johnson y Evinrude para motores fuera de borda",
+      "path": "es/productos/llaveros-johnson-y-evinrude-para-motores-fuera-de-borda.html"
+    },
+    "pt": {
+      "title": "Chaveiros Johnson e Evinrude para motores de popa",
+      "path": "pt/produtos/chaveiros-johnson-e-evinrude-para-motores-de-popa.html"
+    },
+    "en": {
+      "title": "Johnson and Evinrude outboard motor keychains",
+      "path": "products/johnson-and-evinrude-outboard-motor-keychains.html"
+    }
+  },
+  "johnson-evinrude-323797-0323797-control-box-shift-throttle-lever-cover-1979-81": {
+    "img": "catalog/fichas/img/100-10-johnson-evinrude-323797.webp",
+    "batch": 8,
+    "price": 14.0,
+    "count": 12,
+    "tag": "Johnson / Evinrude 1979–1981 · 323797 / 0323797",
+    "keywords": "Johnson / Evinrude 1979–1981 323797 / 0323797 Palanca de mando Alavanca de comando Control lever",
+    "es": {
+      "title": "Tapa de palanca Johnson Evinrude 323797 / 0323797 de 1979 a 1981",
+      "path": "es/productos/tapa-de-palanca-johnson-evinrude-323797-0323797-de-1979-a-1981.html"
+    },
+    "pt": {
+      "title": "Tampa da alavanca Johnson Evinrude 323797 / 0323797 de 1979 a 1981",
+      "path": "pt/produtos/tampa-da-alavanca-johnson-evinrude-323797-0323797-de-1979-a-1981.html"
+    },
+    "en": {
+      "title": "Johnson Evinrude 323797 0323797 shift and throttle lever cover 1979–1981",
+      "path": "products/johnson-evinrude-323797-0323797-shift-and-throttle-lever-cover-1979-1981.html"
+    }
   }
 };

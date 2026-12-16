@@ -11127,5 +11127,2881 @@
         "7cd91b9dc1e3ec8a7d4be47c6a57f8a4953c8a3ef5f5b99c47ef46e755d05210"
       ]
     }
+  },
+  {
+    "batch": 8,
+    "catalog": "soporte-de-techo-para-la-antena-starlink-mini-mastil-integrado-uso-exterior",
+    "price": 4.0,
+    "files": 1,
+    "title": [
+      "Soporte de techo Starlink Mini con mástil integrado",
+      "Suporte de teto Starlink Mini com mastro integrado",
+      "Starlink Mini roof mount with integrated mast"
+    ],
+    "description": [
+      "La base cuadrada incorpora el mástil para la antena Starlink Mini y un punto de fijación en cada esquina.",
+      "A base quadrada integra o mastro da antena Starlink Mini e tem um ponto de fixação em cada canto.",
+      "The square roof plate incorporates the Starlink Mini mast and has a mounting hole at each corner."
+    ],
+    "assembly": [
+      "La publicación indica 4 tornillos del 8, 4 tarugos del 8 y silicona para sellar las perforaciones.",
+      "A publicação indica 4 parafusos nº 8, 4 buchas nº 8 e silicone para vedar os furos.",
+      "The listing specifies four size 8 screws, four size 8 plugs and silicone to seal the holes."
+    ],
+    "contents": [
+      "1 STL del soporte.",
+      "1 STL do suporte.",
+      "1 STL file for the mount."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Relleno mínimo del 25 %. Imprimí con soportes.",
+      "PETG / ABS / ASA. Preenchimento mínimo de 25%. Imprima com suportes.",
+      "PETG / ABS / ASA. Minimum 25% infill. Print with supports."
+    ],
+    "slug": "star-roof",
+    "paths": [
+      "soporte-de-techo-starlink-mini-con-mastil-integrado",
+      "suporte-de-teto-starlink-mini-com-mastro-integrado",
+      "starlink-mini-roof-mount-with-integrated-mast"
+    ],
+    "short": [
+      "Soporte de techo Starlink Mini con mástil integrado",
+      "Suporte de teto Starlink Mini com mastro integrado",
+      "Starlink Mini roof mount with integrated mast"
+    ],
+    "seo": [
+      "Soporte de techo Starlink Mini con mástil integrado · STL | JG3D Works",
+      "Suporte de teto Starlink Mini com mastro integrado · STL | JG3D Works",
+      "Starlink Mini roof mount with integrated mast · STL | JG3D Works"
+    ],
+    "category": [
+      "Techo",
+      "Telhado",
+      "Roof"
+    ],
+    "tag": "Starlink Mini",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "Starlink Mini"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Techo",
+          "Telhado",
+          "Roof"
+        ]
+      ]
+    ],
+    "related": [
+      "star-directv",
+      "gopro38"
+    ],
+    "keywords": "Starlink Mini Starlink Mini Techo Telhado Roof",
+    "images": {
+      "81-06-starlink-mini-roof": [
+        "Starlink Mini instalada en el techo",
+        "Starlink Mini instalada no telhado",
+        "Starlink Mini installed on the roof"
+      ],
+      "81-01-starlink-mini-roof": [
+        "Base fijada al techo antes de colocar la antena",
+        "Base fixada no telhado antes de instalar a antena",
+        "Roof base before antenna installation"
+      ],
+      "81-02-starlink-mini-roof": [
+        "Mástil integrado visto desde abajo",
+        "Mastro integrado visto de baixo",
+        "Low-angle view of the integrated mast"
+      ],
+      "81-03-starlink-mini-roof": [
+        "Orificio lateral del mástil",
+        "Furo lateral do mastro",
+        "Side hole in the mast"
+      ],
+      "81-04-starlink-mini-roof": [
+        "Vista superior de la base cuadrada",
+        "Vista superior da base quadrada",
+        "Square base viewed from above"
+      ],
+      "81-05-starlink-mini-roof": [
+        "Los cuatro orificios de fijación",
+        "Os quatro furos de fixação",
+        "Four mounting holes"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/soporte-de-techo-para-la-antena-starlink-mini-mastil-integrado-uso-exterior",
+      "gallerySha256": [
+        "2854e575b27bd69a8a58cd5066123bfc00833ad0df7f05462c083bfdae22d415",
+        "c2f14f64c8fb5d4a8949dc612df3d82821038bf685097e7caa05f46df53081aa",
+        "60f624bad391e8cb2082245d46a8cc107915a6e8e2c9bda87eed68eb4a5ceedd",
+        "60f624bad391e8cb2082245d46a8cc107915a6e8e2c9bda87eed68eb4a5ceedd",
+        "3ceecf939930b4ee7916c972bacc67a7cb2db50a5fe4b343d51687635ebc32a0",
+        "f72fd6329de2bd4f98ca467531c2d7b70a86e7ca4141058478373ad2159c4182"
+      ],
+      "originalSha256": [
+        "7f7497d0b63894b49ffef4a4b063547c75e9dfe0f9e0ff8bdb83fd12b13e0fd5",
+        "03c2049bd45936cdfcfd7291022105e84f9b0ce3120dfd4b913bf80aa5c1b0cb",
+        "26a65a1e46bcbb18cc2d3b418850f3c02141a6f57a6377681bf760def14b1070",
+        "26a65a1e46bcbb18cc2d3b418850f3c02141a6f57a6377681bf760def14b1070",
+        "88682111b18519a4c617577b59dc042ea3aba62dbb3db7969c1a4d13fb92d716",
+        "4c3ea0b947edf1ccbb8f941b5847f5cc5da47859f14af618e7b292cede3ede2e"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "vent-grille-pod-for-fueltech-wb-o2-nano-v2-nano-pro-volkswagen-golf-mk5-200",
+    "price": 8.0,
+    "files": 1,
+    "title": [
+      "Soporte de rejilla VW Golf MK5 2003–2009 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "Suporte de difusor VW Golf MK5 2003–2009 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "VW Golf MK5 2003–2009 FuelTech WB-O2 Nano V2 / Nano Pro vent pod"
+    ],
+    "description": [
+      "La pieza aloja el display de la Nano V2 o Nano Pro en la rejilla del conductor del VW Golf MK5 2003–2009.",
+      "A peça acomoda o visor da Nano V2 ou Nano Pro no difusor do motorista do VW Golf MK5 2003–2009.",
+      "This pod fits the Nano V2 or Nano Pro display into the driver-side air vent of the VW Golf MK5 2003–2009."
+    ],
+    "assembly": [
+      "Encastre sin perforaciones. La pantalla queda orientada hacia el conductor y el aire circula alrededor del instrumento.",
+      "Encaixe sem furos. O visor fica voltado para o motorista e o ar circula ao redor do instrumento.",
+      "The pod fits without drilling, angles the screen toward the driver and allows air to flow around the gauge."
+    ],
+    "contents": [
+      "1 STL del soporte.",
+      "1 STL do suporte.",
+      "1 STL file for the mount."
+    ],
+    "printing": [
+      "PETG / ABS. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG / ABS. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG / ABS. Minimum 60% infill. Print with supports."
+    ],
+    "slug": "mk5-nano",
+    "paths": [
+      "soporte-de-rejilla-vw-golf-mk5-2003-2009-para-fueltech-wb-o2-nano-v2-nano-pro",
+      "suporte-de-difusor-vw-golf-mk5-2003-2009-para-fueltech-wb-o2-nano-v2-nano-pro",
+      "vw-golf-mk5-2003-2009-fueltech-wb-o2-nano-v2-nano-pro-vent-pod"
+    ],
+    "short": [
+      "Soporte de rejilla VW Golf MK5 2003–2009 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "Suporte de difusor VW Golf MK5 2003–2009 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "VW Golf MK5 2003–2009 FuelTech WB-O2 Nano V2 / Nano Pro vent pod"
+    ],
+    "seo": [
+      "Soporte de rejilla VW Golf MK5 2003–2009 para FuelTech WB-O2 Nano V2 / Nano Pro · STL | JG3D Works",
+      "Suporte de difusor VW Golf MK5 2003–2009 para FuelTech WB-O2 Nano V2 / Nano Pro · STL | JG3D Works",
+      "VW Golf MK5 2003–2009 FuelTech WB-O2 Nano V2 / Nano Pro vent pod · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla del conductor",
+      "Difusor do motorista",
+      "Driver-side vent"
+    ],
+    "tag": "VW Golf MK5 2003–2009 · FuelTech WB-O2 Nano V2 / Nano Pro",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Golf MK5 2003–2009"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech WB-O2 Nano V2 / Nano Pro"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla del conductor",
+          "Difusor do motorista",
+          "Driver-side vent"
+        ]
+      ]
+    ],
+    "related": [
+      "mk3-pro",
+      "audi-b8"
+    ],
+    "keywords": "VW Golf MK5 2003–2009 FuelTech WB-O2 Nano V2 / Nano Pro Rejilla del conductor Difusor do motorista Driver-side vent",
+    "images": {
+      "82-03-golf-mk5-nano": [
+        "Nano Pro en el difusor del Golf MK5",
+        "Nano Pro no difusor do Golf MK5",
+        "Nano Pro in the Golf MK5 vent"
+      ],
+      "82-01-golf-mk5-nano": [
+        "Nano con lectura roja en la rejilla",
+        "Nano com leitura vermelha no difusor",
+        "Nano with red readout in the vent"
+      ],
+      "82-02-golf-mk5-nano": [
+        "Alojamiento vacío y ranuras laterales",
+        "Encaixe vazio e saídas de ar laterais",
+        "Empty opening and side air slots"
+      ],
+      "82-04-golf-mk5-nano": [
+        "Perfil de las aletas laterales",
+        "Perfil das aletas laterais",
+        "Side profile of the louvers"
+      ],
+      "82-05-golf-mk5-nano": [
+        "Abertura trasera y puntos de fijación",
+        "Abertura traseira e pontos de fixação",
+        "Rear opening and mounting points"
+      ],
+      "82-06-golf-mk5-nano": [
+        "Ubicación a la izquierda del volante",
+        "Posição à esquerda do volante",
+        "Location to the left of the steering wheel"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/vent-grille-pod-for-fueltech-wb-o2-nano-v2-nano-pro-volkswagen-golf-mk5-200",
+      "gallerySha256": [
+        "b35ac4850db9d0115c754bf6ca8905dbbc4b75e27f2b5105505b55f5a7ee0d46",
+        "863c5c417271c7fbaffa07f490f8ce7f9dd997772478cb7deaf5bf6c2b0cd1fb",
+        "323b1ff3742406a3c839b367b04f27c62eff8a07cfc142254adbfd3ff1204b3f",
+        "2c07c80ba4e4bc03833e3998ee42b500644f6afd82fa0b339a33290c1f74c248",
+        "37231e08b2bec9c4bf103807e0d1b4645527765eecbb485208864a23b5d94057",
+        "7edde8455f559c209abfc28e50008ce44f68e757cb8bcc4961e7ad330d43b3bd"
+      ],
+      "originalSha256": [
+        "e5b074aed21bb463bced4290e1447a52e3c17a042204e9e2aefd6457b3510c69",
+        "836a7d7ad93136a336782bba7d8ef75194d4a65f8a3f8d02cc6a43e8c73743b1",
+        "070ebf43c2416238921d8f2c052790f322ef4a5fe081f3c9d56478d15ed12ceb",
+        "cc4e1bd56bbb999f744dfba972884b721edb198e60ef84108f5797fc4f769eed",
+        "713acc3287efff1934e5f620eceab57d7dda65b701c927a14808b3b96251c063",
+        "8624bea2e8d22372e857b710f316112d7752ea7738458509c6a2ba5fe95f08e1"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "center-vent-grille-mount-for-wb-o2-nano-v2-nano-pro-audi-a4-s4-b8-b8-5-2008",
+    "price": 9.0,
+    "files": 1,
+    "title": [
+      "Soporte de rejilla Audi A4/S4 B8 / B8.5 2008–2016 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "Suporte de difusor Audi A4/S4 B8 / B8.5 2008–2016 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "Audi A4/S4 B8 / B8.5 2008–2016 FuelTech WB-O2 Nano V2 / Nano Pro vent pod"
+    ],
+    "description": [
+      "La pieza aloja el display de la Nano V2 o Nano Pro en la rejilla central del Audi A4/S4 B8 / B8.5 2008–2016.",
+      "A peça acomoda o visor da Nano V2 ou Nano Pro no difusor central do Audi A4/S4 B8 / B8.5 2008–2016.",
+      "This pod fits the Nano V2 or Nano Pro display into the center air vent of the Audi A4/S4 B8 / B8.5 2008–2016."
+    ],
+    "assembly": [
+      "Encastre sin perforaciones. La pantalla queda orientada hacia el conductor y el aire circula alrededor del instrumento.",
+      "Encaixe sem furos. O visor fica voltado para o motorista e o ar circula ao redor do instrumento.",
+      "The pod fits without drilling, angles the screen toward the driver and allows air to flow around the gauge."
+    ],
+    "contents": [
+      "1 STL del soporte.",
+      "1 STL do suporte.",
+      "1 STL file for the mount."
+    ],
+    "printing": [
+      "PETG / ABS. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG / ABS. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG / ABS. Minimum 60% infill. Print with supports."
+    ],
+    "slug": "audi-b8",
+    "paths": [
+      "soporte-de-rejilla-audi-a4-s4-b8-b8-5-2008-2016-para-fueltech-wb-o2-nano-v2-nano-pro",
+      "suporte-de-difusor-audi-a4-s4-b8-b8-5-2008-2016-para-fueltech-wb-o2-nano-v2-nano-pro",
+      "audi-a4-s4-b8-b8-5-2008-2016-fueltech-wb-o2-nano-v2-nano-pro-vent-pod"
+    ],
+    "short": [
+      "Soporte de rejilla Audi A4/S4 B8 / B8.5 2008–2016 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "Suporte de difusor Audi A4/S4 B8 / B8.5 2008–2016 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "Audi A4/S4 B8 / B8.5 2008–2016 FuelTech WB-O2 Nano V2 / Nano Pro vent pod"
+    ],
+    "seo": [
+      "Soporte de rejilla Audi A4/S4 B8 / B8.5 2008–2016 para FuelTech WB-O2 Nano V2 / Nano Pro · STL | JG3D Works",
+      "Suporte de difusor Audi A4/S4 B8 / B8.5 2008–2016 para FuelTech WB-O2 Nano V2 / Nano Pro · STL | JG3D Works",
+      "Audi A4/S4 B8 / B8.5 2008–2016 FuelTech WB-O2 Nano V2 / Nano Pro vent pod · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla central",
+      "Difusor central",
+      "Center vent"
+    ],
+    "tag": "Audi A4 / S4 B8 / B8.5 2008–2016 · FuelTech WB-O2 Nano V2 / Nano Pro",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Audi A4 / S4 B8 / B8.5 2008–2016"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech WB-O2 Nano V2 / Nano Pro"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla central",
+          "Difusor central",
+          "Center vent"
+        ]
+      ]
+    ],
+    "related": [
+      "audi-8v-nano",
+      "mk5-nano"
+    ],
+    "keywords": "Audi A4 / S4 B8 / B8.5 2008–2016 FuelTech WB-O2 Nano V2 / Nano Pro Rejilla central Difusor central Center vent",
+    "images": {
+      "83-03-audi-b8-nano": [
+        "Nano Pro en la rejilla central del Audi",
+        "Nano Pro no difusor central do Audi",
+        "Nano Pro in the Audi center vent"
+      ],
+      "83-01-audi-b8-nano": [
+        "Marco vacío con aletas laterales largas",
+        "Moldura vazia com aletas laterais longas",
+        "Empty frame with extended side louvers"
+      ],
+      "83-02-audi-b8-nano": [
+        "Nano con dígitos rojos en el soporte",
+        "Nano com dígitos vermelhos no suporte",
+        "Nano with red digits in the mount"
+      ],
+      "83-04-audi-b8-nano": [
+        "Detalle de la profundidad del alojamiento",
+        "Detalhe da profundidade do encaixe",
+        "Close-up of the housing depth"
+      ],
+      "83-05-audi-b8-nano": [
+        "Vista superior del conjunto",
+        "Vista superior do conjunto",
+        "Assembly viewed from above"
+      ],
+      "83-06-audi-b8-nano": [
+        "Abertura y orificios traseros",
+        "Abertura e furos traseiros",
+        "Rear opening and holes"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/center-vent-grille-mount-for-wb-o2-nano-v2-nano-pro-audi-a4-s4-b8-b8-5-2008",
+      "gallerySha256": [
+        "6c0bb4b53114b559c284047222de58ec4bc8027707da3cc95ecf3685400153f5",
+        "67b75b93711acfd2bf59264f54810ed61fdc1ecef5e8f954db93e6709e661086",
+        "7852c4bb9382547767b78aabcd16986b83efc9a7a89333a1760384ef7bdc31df",
+        "e45589836f7dc22653e1dc2c063cf3a0537ff544d83ad9cf0291dd0ec0e533ce",
+        "1bcc041d7391a69f2663962285c56205bc33c6bd572970b9d570a0261eba5813",
+        "151713cd193c16b9b359dd8f8a589b8027e79a5a1355b348fe5cbe188c69bc39"
+      ],
+      "originalSha256": [
+        "af3725fcdd62f60cdd66ce98269ddf8e5db28f624774ae69ef24b118ef507813",
+        "0368ebdc3790cc880a9e41623f63942d2611d0c2cf46fef0866790b526fdedbb",
+        "d5dabe3fa41fdb817df6cb8be25ddc5a7e20ae79638cbfe4f5e5d737addcd51d",
+        "145084361f96300acf5a75e51ac2907d307a129a06c218896babdb2a0a257b11",
+        "d9c363a1adbca8141e97f585c06bbe58d898e1ee282b22b41936408b0a9a6446",
+        "95a8422d3afb1d8e0d92bc564174bd31ded41288149e557892a869f72fccd6ab"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "soporte-de-ventilacion-vw-gol-g3-g4-para-fueltech-wb02-wideband-air-vent-mount-joacogelos",
+    "price": 8.0,
+    "files": 1,
+    "title": [
+      "Soporte de ventilación Gol G3 y G4 para FuelTech WB02",
+      "Suporte FuelTech WB02 no difusor do Gol G3 e G4",
+      "VW Gol G3 and G4 FuelTech WB02 wideband vent mount"
+    ],
+    "description": [
+      "El soporte integra la wideband WB02 en la salida de aire del Gol G3 o G4. Las rejillas dejan pasar el aire junto a la pantalla.",
+      "O suporte integra a wideband WB02 à saída de ar do Gol G3 ou G4. As grades permitem a circulação de ar ao redor do visor.",
+      "The WB02 mounts in the Gol G3 or G4 air outlet. Grille openings keep air moving around the display."
+    ],
+    "assembly": [
+      "Encastre en la salida original sin modificar el tablero.",
+      "Encaixe na saída original sem alterar o painel.",
+      "Fits the factory outlet without dashboard modifications."
+    ],
+    "contents": [
+      "1 STL del soporte.",
+      "1 STL do suporte.",
+      "1 STL file for the mount."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG / ABS / ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG / ABS / ASA. Minimum 60% infill. Print with supports."
+    ],
+    "slug": "g34-wb02",
+    "paths": [
+      "soporte-de-ventilacion-gol-g3-y-g4-para-fueltech-wb02",
+      "suporte-fueltech-wb02-no-difusor-do-gol-g3-e-g4",
+      "vw-gol-g3-and-g4-fueltech-wb02-wideband-vent-mount"
+    ],
+    "short": [
+      "Soporte de ventilación Gol G3 y G4 para FuelTech WB02",
+      "Suporte FuelTech WB02 no difusor do Gol G3 e G4",
+      "VW Gol G3 and G4 FuelTech WB02 wideband vent mount"
+    ],
+    "seo": [
+      "Soporte de ventilación Gol G3 y G4 para FuelTech WB02 · STL | JG3D Works",
+      "Suporte FuelTech WB02 no difusor do Gol G3 e G4 · STL | JG3D Works",
+      "VW Gol G3 and G4 FuelTech WB02 wideband vent mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Difusor circular",
+      "Difusor circular",
+      "Round vent"
+    ],
+    "tag": "VW Gol G3 / G4 · FuelTech WB02",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G3 / G4"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech WB02"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Difusor circular",
+          "Difusor circular",
+          "Round vent"
+        ]
+      ]
+    ],
+    "related": [
+      "g4-nano",
+      "g4-w4"
+    ],
+    "keywords": "VW Gol G3 / G4 FuelTech WB02 Difusor circular Difusor circular Round vent",
+    "images": {
+      "84-01-gol-g3-g4-wb02": [
+        "FuelTech WB02 montada en el aro",
+        "FuelTech WB02 instalada no aro",
+        "FuelTech WB02 fitted in the ring"
+      ],
+      "84-02-gol-g3-g4-wb02": [
+        "Frente del difusor circular vacío",
+        "Frente do difusor circular vazio",
+        "Front of the empty round vent"
+      ],
+      "84-03-gol-g3-g4-wb02": [
+        "Conector y tornillos vistos desde atrás",
+        "Conector e parafusos vistos por trás",
+        "Rear view of the connector and screws"
+      ],
+      "84-04-gol-g3-g4-wb02": [
+        "Perfil de la pantalla respecto del aro",
+        "Perfil da tela em relação ao aro",
+        "Side view showing how far the display projects"
+      ],
+      "84-05-gol-g3-g4-wb02": [
+        "Las dos rejillas centrales marcadas en rojo",
+        "Os dois difusores centrais destacados em vermelho",
+        "Both center vents highlighted in red"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/soporte-de-ventilacion-vw-gol-g3-g4-para-fueltech-wb02-wideband-air-vent-mount-joacogelos",
+      "gallerySha256": [
+        "89a5454cb0116c5baa4124089798b9172869b2dbd033b9de45cca3cd0e3d251a",
+        "6490a84decf2cd53f1bcc4a92734d3babfc3e8484f0ec28f5547d4416c6b6d22",
+        "b99368c731b41bc75ab14ff3dfaac0a9fea6b03c7d1f44747b6ac96b6287f1ab",
+        "9b6b16f4ea4e3b413fded62652157dbaf2ecf928e8d50b5c0e76c605c331450b",
+        "73214d1638f00a2c520e33756f969c390d8dbbfa188e9e00bfa3e08ba50666bc"
+      ],
+      "originalSha256": [
+        "a45c30283f4103ce9054124167e72dba5f532d55c7f12169868d11bc744d5ced",
+        "24d59bc1bbe6c629ff584bb5ba240bb36a940ba95714955c9daea5bd5c67e4f7",
+        "a8226ddb6f5a9b67b938cf23e645450619ef07e6e779a5919874cb35f7187245",
+        "57a45753917b5a4391a4dc5e331a03ef7ce0c47bf1b5a195ae44d191bb0fa06f",
+        "5e644ab552e0a6952eee1fa6fb5cc89487ba022778e03c552ba78a8ac9c67937"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "bmw-e34-1988-1995-center-vent-pod-for-fueltech-wb-o2-nano-v2-nano-pro-wideba-joacogelos-2",
+    "price": 9.0,
+    "files": 1,
+    "title": [
+      "Soporte de rejilla BMW E34 1988–1995 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "Suporte de difusor BMW E34 1988–1995 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "BMW E34 1988–1995 FuelTech WB-O2 Nano V2 / Nano Pro vent pod"
+    ],
+    "description": [
+      "La pieza aloja el display de la Nano V2 o Nano Pro en la rejilla central del BMW E34 1988–1995.",
+      "A peça acomoda o visor da Nano V2 ou Nano Pro no difusor central do BMW E34 1988–1995.",
+      "This pod fits the Nano V2 or Nano Pro display into the center air vent of the BMW E34 1988–1995."
+    ],
+    "assembly": [
+      "La moldura sigue el contorno de la rejilla original y mantiene el paso de aire alrededor de la wideband.",
+      "A moldura acompanha o contorno da grade original e mantém a circulação de ar ao redor da wideband.",
+      "The surround follows the factory grille profile and preserves airflow around the gauge."
+    ],
+    "contents": [
+      "1 STL del soporte.",
+      "1 STL do suporte.",
+      "1 STL file for the mount."
+    ],
+    "printing": [
+      "PETG / ABS. Relleno mínimo del 40 %. Imprimí con soportes.",
+      "PETG / ABS. Preenchimento mínimo de 40%. Imprima com suportes.",
+      "PETG / ABS. Minimum 40% infill. Print with supports."
+    ],
+    "slug": "e34-nano",
+    "paths": [
+      "soporte-de-rejilla-bmw-e34-1988-1995-para-fueltech-wb-o2-nano-v2-nano-pro",
+      "suporte-de-difusor-bmw-e34-1988-1995-para-fueltech-wb-o2-nano-v2-nano-pro",
+      "bmw-e34-1988-1995-fueltech-wb-o2-nano-v2-nano-pro-vent-pod"
+    ],
+    "short": [
+      "Soporte de rejilla BMW E34 1988–1995 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "Suporte de difusor BMW E34 1988–1995 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "BMW E34 1988–1995 FuelTech WB-O2 Nano V2 / Nano Pro vent pod"
+    ],
+    "seo": [
+      "Soporte de rejilla BMW E34 1988–1995 para FuelTech WB-O2 Nano V2 / Nano Pro · STL | JG3D Works",
+      "Suporte de difusor BMW E34 1988–1995 para FuelTech WB-O2 Nano V2 / Nano Pro · STL | JG3D Works",
+      "BMW E34 1988–1995 FuelTech WB-O2 Nano V2 / Nano Pro vent pod · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla central",
+      "Difusor central",
+      "Center vent"
+    ],
+    "tag": "BMW E34 1988–1995 · FuelTech WB-O2 Nano V2 / Nano Pro",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "BMW E34 1988–1995"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech WB-O2 Nano V2 / Nano Pro"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla central",
+          "Difusor central",
+          "Center vent"
+        ]
+      ]
+    ],
+    "related": [
+      "e30-nano",
+      "e36-nano-pro"
+    ],
+    "keywords": "BMW E34 1988–1995 FuelTech WB-O2 Nano V2 / Nano Pro Rejilla central Difusor central Center vent",
+    "images": {
+      "85-02-bmw-e34-nano": [
+        "Nano Pro en la rejilla central del E34",
+        "Nano Pro no difusor central do E34",
+        "Nano Pro in the E34 center vent"
+      ],
+      "85-01-bmw-e34-nano": [
+        "Marco vacío con extremo curvo",
+        "Moldura vazia com extremidade curva",
+        "Empty frame with curved end"
+      ],
+      "85-03-bmw-e34-nano": [
+        "Vista oblicua de la Nano con lectura roja",
+        "Vista oblíqua da Nano com leitura vermelha",
+        "Angled view of the Nano with red readout"
+      ],
+      "85-04-bmw-e34-nano": [
+        "Frente del indicador y ranuras de aire",
+        "Frente do indicador e saídas de ar",
+        "Front view of the gauge and air slots"
+      ],
+      "85-05-bmw-e34-nano": [
+        "Orificios de fijación traseros",
+        "Furos de fixação traseiros",
+        "Rear mounting holes"
+      ],
+      "85-06-bmw-e34-nano": [
+        "Recorte en el lateral curvo",
+        "Recorte na lateral curva",
+        "Cutout on the curved side"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/bmw-e34-1988-1995-center-vent-pod-for-fueltech-wb-o2-nano-v2-nano-pro-wideba-joacogelos-2",
+      "gallerySha256": [
+        "cd51d892551a508047fc8ce4086a689422012902881fb43e7ac6a417df3becc9",
+        "dd32535aeca3e2a5fcd9825e19c38f08247f688fded0b12016a29465ac21ae71",
+        "213e9465448d402e5be95defe292ff43e263750d34c0b082bbaa6bc67f7d5bdd",
+        "e5ead3b186ea93306360f1424fb928aa918e554b2b2ca9fca1163880673f0cad",
+        "5e70547c83dcf14c90a3559012072a055663ef1a17b7acc095af8c4bad1d57c2",
+        "c5731ddde6a09d4f0484d05e3b442e447e6f1d9eb64ed2351ef7c5a6b3c2aad5"
+      ],
+      "originalSha256": [
+        "cf38ee25e61759aee0dbe406222a81581bb0cf20775c1eeba3555c631a0a57ad",
+        "e1ad087ee8c258bcf195674a934e583d2fe0d72b3c65a6efc1bfc1208bb6d210",
+        "ac7b29af28c681f4bf043c2975d8b82b636bb3177fb188b6c7ad4f85c636a1a7",
+        "b0b4ec31a7b38f371472a955ec6f610b3fa08b85e3936f06fd729784bda1ad58",
+        "1ed870eaa44cfbc2d76820013a6fdd2be190726009d38dfb5f43bc9a98204420",
+        "6d02a63a034ceb328b6ff125500cd1e5362ce8801923a4309b97b045d28bd8e7"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "bmw-e30-vent-pod-fueltech-wb-o2-nano-v2-nano-pro-wideband-mount",
+    "price": 9.0,
+    "files": 1,
+    "title": [
+      "Soporte de rejilla BMW E30 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "Suporte de difusor BMW E30 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "BMW E30 FuelTech WB-O2 Nano V2 / Nano Pro vent pod"
+    ],
+    "description": [
+      "La pieza aloja el display de la Nano V2 o Nano Pro en la rejilla central del BMW E30.",
+      "A peça acomoda o visor da Nano V2 ou Nano Pro no difusor central do BMW E30.",
+      "This pod fits the Nano V2 or Nano Pro display into the center air vent of the BMW E30."
+    ],
+    "assembly": [
+      "El encastre conserva el acceso a los controles sin cambios permanentes en el tablero.",
+      "O encaixe mantém o acesso aos comandos sem alterações permanentes no painel.",
+      "The pod keeps the controls accessible without permanent changes to the dashboard."
+    ],
+    "contents": [
+      "1 STL del soporte.",
+      "1 STL do suporte.",
+      "1 STL file for the mount."
+    ],
+    "printing": [
+      "PETG / ABS / PLA. Relleno mínimo del 40 %. Imprimí sin soportes.",
+      "PETG / ABS / PLA. Preenchimento mínimo de 40%. Imprima sem suportes.",
+      "PETG / ABS / PLA. Minimum 40% infill. Print without supports."
+    ],
+    "slug": "e30-nano",
+    "paths": [
+      "soporte-de-rejilla-bmw-e30-para-fueltech-wb-o2-nano-v2-nano-pro",
+      "suporte-de-difusor-bmw-e30-para-fueltech-wb-o2-nano-v2-nano-pro",
+      "bmw-e30-fueltech-wb-o2-nano-v2-nano-pro-vent-pod"
+    ],
+    "short": [
+      "Soporte de rejilla BMW E30 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "Suporte de difusor BMW E30 para FuelTech WB-O2 Nano V2 / Nano Pro",
+      "BMW E30 FuelTech WB-O2 Nano V2 / Nano Pro vent pod"
+    ],
+    "seo": [
+      "Soporte de rejilla BMW E30 para FuelTech WB-O2 Nano V2 / Nano Pro · STL | JG3D Works",
+      "Suporte de difusor BMW E30 para FuelTech WB-O2 Nano V2 / Nano Pro · STL | JG3D Works",
+      "BMW E30 FuelTech WB-O2 Nano V2 / Nano Pro vent pod · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla central",
+      "Difusor central",
+      "Center vent"
+    ],
+    "tag": "BMW E30 · FuelTech WB-O2 Nano V2 / Nano Pro",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "BMW E30"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech WB-O2 Nano V2 / Nano Pro"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla central",
+          "Difusor central",
+          "Center vent"
+        ]
+      ]
+    ],
+    "related": [
+      "e34-nano",
+      "e36-nano-pro"
+    ],
+    "keywords": "BMW E30 FuelTech WB-O2 Nano V2 / Nano Pro Rejilla central Difusor central Center vent",
+    "images": {
+      "86-06-bmw-e30-nano": [
+        "Nano Pro en la rejilla central del E30",
+        "Nano Pro no difusor central do E30",
+        "Nano Pro in the E30 center vent"
+      ],
+      "86-01-bmw-e30-nano": [
+        "Vista animada del soporte para E30",
+        "Vista animada do suporte para E30",
+        "Animated view of the E30 mount"
+      ],
+      "86-02-bmw-e30-nano": [
+        "Nano Pro vista desde arriba",
+        "Nano Pro vista de cima",
+        "Nano Pro viewed from above"
+      ],
+      "86-03-bmw-e30-nano": [
+        "Perfil del indicador con lectura roja",
+        "Perfil do indicador com leitura vermelha",
+        "Side view of the gauge with red readout"
+      ],
+      "86-04-bmw-e30-nano": [
+        "Marco vacío en perspectiva",
+        "Moldura vazia em perspectiva",
+        "Angled view of the empty frame"
+      ],
+      "86-05-bmw-e30-nano": [
+        "Vista frontal de la Nano con dígitos rojos",
+        "Vista frontal da Nano com dígitos vermelhos",
+        "Front view of the Nano with red digits"
+      ],
+      "86-07-bmw-e30-nano": [
+        "Orificios del alojamiento y ranuras de aire",
+        "Furos do encaixe e saídas de ar",
+        "Housing holes and air slots"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/bmw-e30-vent-pod-fueltech-wb-o2-nano-v2-nano-pro-wideband-mount",
+      "gallerySha256": [
+        "dccd451846b36e709ed3648f9c88d51eff7808e6dd636c232679e3d26a033987",
+        "171dfc0f3aa8af9be6340422e2c4f7421f515374529edb9dcb0cfa02ec357992",
+        "540e09bce04c513004bd9d2faa639263bdc23d504d6ea71985b27ee9cb726776",
+        "6bc2f20cce66fa4d8b6c6dd118c1131691c8648cd1626b03ec426e47739334f5",
+        "ce967d629505bae1aaca912b9e9ddf7c76621598bb2d728fded788ba9da9f67a",
+        "6141c46cd211faecc5b16dd88c5bf662411bd0a8f402e1ef4f3cd8f2e0fa9d4a",
+        "be6e356f382a07adf9fdcfb8c124c0b457aff3d9e03c0f29d55dd7dc2e789a15"
+      ],
+      "originalSha256": [
+        "529aaef9d99d5db1c067c29311127646da73a5c54c8844970d1a3820b28deff8",
+        "07d3e70d573a3a7677e5e0e30072a533c843ba9b712b3156a1759b81b1de552f",
+        "70ab6f80860ca7b181d1afa1e0147bfde3ea473eec69be78d38b739ff4ab5538",
+        "ceac6d832dc9b1bdbbdf248e51752e5ca0927c8ebf8580912aa72d52f8df7aad",
+        "a73ec0b4861eb585183ebbc47d1e2c46dac0a75998bf1229af67e66669710b6a",
+        "cf3c6f7da2928a8cc0a905ccf91ca0b0833c54dc81fd547d39a68a3216d2e6d7",
+        "def7ae4c57ce6a6d9292384fa0aff20579cc0de2998f5286cf7d66e74ac4979b"
+      ],
+      "gifOriginals": [
+        "86-01-bmw-e30-nano"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "ecumaster-usb-to-can-module-holder-secure-mount-bracket",
+    "price": 4.0,
+    "files": 1,
+    "title": [
+      "Soporte para módulo ECUMaster USB a CAN",
+      "Suporte para módulo ECUMaster USB para CAN",
+      "ECUMaster USB to CAN interface mounting bracket"
+    ],
+    "description": [
+      "La pieza sujeta el módulo original ECUMaster USB a CAN para que quede fijo dentro del vehículo.",
+      "A peça mantém o módulo original ECUMaster USB para CAN fixo no veículo.",
+      "The bracket holds the original ECUMaster USB to CAN interface in place inside the vehicle."
+    ],
+    "assembly": [
+      "Usá dos tornillos M4. Elegí el largo según la superficie de montaje.",
+      "Use dois parafusos M4 de comprimento adequado à superfície de montagem.",
+      "Use two M4 screws of a suitable length for the mounting surface."
+    ],
+    "contents": [
+      "1 STL del soporte.",
+      "1 STL do suporte.",
+      "1 STL file for the mount."
+    ],
+    "printing": [
+      "PETG / ABS / PLA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG / ABS / PLA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG / ABS / PLA. Minimum 60% infill. Print with supports."
+    ],
+    "slug": "usb-can",
+    "paths": [
+      "soporte-para-modulo-ecumaster-usb-a-can",
+      "suporte-para-modulo-ecumaster-usb-para-can",
+      "ecumaster-usb-to-can-interface-mounting-bracket"
+    ],
+    "short": [
+      "Soporte para módulo ECUMaster USB a CAN",
+      "Suporte para módulo ECUMaster USB para CAN",
+      "ECUMaster USB to CAN interface mounting bracket"
+    ],
+    "seo": [
+      "Soporte para módulo ECUMaster USB a CAN · STL | JG3D Works",
+      "Suporte para módulo ECUMaster USB para CAN · STL | JG3D Works",
+      "ECUMaster USB to CAN interface mounting bracket · STL | JG3D Works"
+    ],
+    "category": [
+      "Bandeja",
+      "Bandeja",
+      "Tray"
+    ],
+    "tag": "ECUMaster · USB to CAN",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "ECUMaster"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "USB to CAN"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Bandeja",
+          "Bandeja",
+          "Tray"
+        ]
+      ]
+    ],
+    "related": [
+      "emu-old",
+      "adu7"
+    ],
+    "keywords": "ECUMaster USB to CAN Bandeja Bandeja Tray",
+    "images": {
+      "87-02-ecumaster-usb-can": [
+        "Módulo USB a CAN colocado en la bandeja",
+        "Módulo USB para CAN encaixado na bandeja",
+        "USB to CAN module seated in the tray"
+      ],
+      "87-01-ecumaster-usb-can": [
+        "Bandeja vacía y orificios de montaje",
+        "Bandeja vazia e furos de montagem",
+        "Empty tray and mounting holes"
+      ],
+      "87-03-ecumaster-usb-can": [
+        "Módulo a medio insertar",
+        "Módulo parcialmente inserido",
+        "Module partially inserted"
+      ],
+      "87-04-ecumaster-usb-can": [
+        "Acceso al puerto USB",
+        "Acesso à porta USB",
+        "Exposed USB port"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/ecumaster-usb-to-can-module-holder-secure-mount-bracket",
+      "gallerySha256": [
+        "8ad71e2d18c872f2f08ef03fb15545fe839d8182d4e68fe40f59ca2b4489003b",
+        "881ed493c9da7e4dfc568b3a681945ddd64c0d3292985221d413ae9633b6b201",
+        "369c73cd39cf7a4cea91dfa6cfbaf1e7f804e92391fac712fb66c5b0bfc1ea86",
+        "f58cbe87c9aec91754709ced72df72f453b64ace11264f2f9a4c2f6059e4b3e5"
+      ],
+      "originalSha256": [
+        "539d9d6fbad60c672decd245e6aeaa1f3dd9786d89ce902b303eba37d5a914cf",
+        "ac33919bf32676efcddb8e1101b6f23b8a0467b365d1166c7822f26538acead3",
+        "dd54a80e0ef8a8ff35c891269a63abc6c605a3342521bef383a4c63ad9e8e3bc",
+        "dfa81d3204e231ac288c704fdc24f15b3348dcd55214b7db4ffb2e7f282ff7af"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "bracket-fueltech-ft-250-350-400-500-bracket-wideband-wb-o2-nano",
+    "price": 7.0,
+    "files": 4,
+    "title": [
+      "Soporte articulado FuelTech FT250 FT350 FT400 FT500 y WB-O2 Nano",
+      "Suporte articulado FuelTech FT250 FT350 FT400 FT500 e WB-O2 Nano",
+      "FuelTech FT250 FT350 FT400 FT500 adjustable mount with WB-O2 Nano"
+    ],
+    "description": [
+      "El brazo permite orientar la ECU y montar la WB-O2 Nano al costado. También admite la FT500 Lite.",
+      "O braço permite ajustar o ângulo da ECU e instalar a WB-O2 Nano ao lado. Também aceita a FT500 Lite.",
+      "The arm adjusts the ECU viewing angle and places the WB-O2 Nano beside it. It also fits the FT500 Lite."
+    ],
+    "assembly": [
+      "La wideband lleva 4 M4×30. Su soporte usa 2 M4×14 y 2 tuercas. El brazo lleva otro M4×30 con tuerca.",
+      "A wideband usa 4 M4×30. O suporte dela usa 2 M4×14 e 2 porcas. O braço leva mais 1 M4×30 com porca.",
+      "Use 4 M4×30 screws for the gauge, 2 M4×14 bolts and nuts for its holder and another M4×30 bolt and nut for the arm."
+    ],
+    "contents": [
+      "4 STL. Cuerpo para la ECU, soporte de Nano y dos versiones del soporte principal.",
+      "4 STL. Corpo da ECU, suporte da Nano e duas versões do suporte principal.",
+      "4 STL files. ECU cradle, Nano holder and two versions of the main bracket."
+    ],
+    "printing": [
+      "PETG / ABS / PLA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG / ABS / PLA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG / ABS / PLA. Minimum 60% infill. Print with supports."
+    ],
+    "slug": "ft-nano-arm",
+    "paths": [
+      "soporte-articulado-fueltech-ft250-ft350-ft400-ft500-y-wb-o2-nano",
+      "suporte-articulado-fueltech-ft250-ft350-ft400-ft500-e-wb-o2-nano",
+      "fueltech-ft250-ft350-ft400-ft500-adjustable-mount-with-wb-o2-nano"
+    ],
+    "short": [
+      "Soporte articulado FuelTech FT250 FT350 FT400 FT500 y WB-O2 Nano",
+      "Suporte articulado FuelTech FT250 FT350 FT400 FT500 e WB-O2 Nano",
+      "FuelTech FT250 FT350 FT400 FT500 adjustable mount with WB-O2 Nano"
+    ],
+    "seo": [
+      "Soporte articulado FuelTech FT250 FT350 FT400 FT500 y WB-O2 Nano · STL | JG3D Works",
+      "Suporte articulado FuelTech FT250 FT350 FT400 FT500 e WB-O2 Nano · STL | JG3D Works",
+      "FuelTech FT250 FT350 FT400 FT500 adjustable mount with WB-O2 Nano · STL | JG3D Works"
+    ],
+    "category": [
+      "Base articulada",
+      "Base articulada",
+      "Pivoting base"
+    ],
+    "tag": "FuelTech · FT250 / FT350 / FT400 / FT500 / FT500 Lite + WB-O2 Nano",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "FuelTech"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FT250 / FT350 / FT400 / FT500 / FT500 Lite + WB-O2 Nano"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Base articulada",
+          "Base articulada",
+          "Pivoting base"
+        ]
+      ]
+    ],
+    "related": [
+      "nano-articulado",
+      "ft600-universal"
+    ],
+    "keywords": "FuelTech FT250 / FT350 / FT400 / FT500 / FT500 Lite + WB-O2 Nano Base articulada Base articulada Pivoting base",
+    "images": {
+      "88-02-ft250-ft500-nano": [
+        "FuelTech con la wideband a la derecha",
+        "FuelTech com a wideband à direita",
+        "FuelTech ECU with wideband on the right"
+      ],
+      "88-01-ft250-ft500-nano": [
+        "Despiece del soporte principal, marco lateral y tornillos",
+        "Vista explodida do suporte principal, moldura lateral e parafusos",
+        "Exploded view of main bracket, side frame and screws"
+      ],
+      "88-03-ft250-ft500-nano": [
+        "Vista trasera de ambos equipos y la articulación",
+        "Vista traseira dos dois equipamentos e da articulação",
+        "Rear view of both units and pivot"
+      ],
+      "88-04-ft250-ft500-nano": [
+        "Soporte vacío y tornillos de la wideband vistos desde atrás",
+        "Suporte vazio e parafusos da wideband vistos por trás",
+        "Rear view of empty bracket and wideband screws"
+      ],
+      "88-05-ft250-ft500-nano": [
+        "ECU instalada con el marco lateral vacío",
+        "ECU instalada com a moldura lateral vazia",
+        "ECU installed with empty side frame"
+      ],
+      "88-06-ft250-ft500-nano": [
+        "Brazo lateral y base articulada por separado",
+        "Braço lateral e base articulada separados",
+        "Side arm and pivoting base shown separately"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/bracket-fueltech-ft-250-350-400-500-bracket-wideband-wb-o2-nano",
+      "gallerySha256": [
+        "8dd2a78336053e4761f4ef49720bc7eea62c70e4d02748de45a46b377228f426",
+        "09e6905989b08394c9497ce562766b79e61d45ec46280720b68deb2a333c3b8f",
+        "12d410dc9156d73803a0ab27efff45ff747558704a0f9ca02061e9645bea72b5",
+        "05e46200a433ed752ead8d898bc2d6f03e88621dcac54d729da35416aaf17900",
+        "63524a209a95ca9b09cf5b96e6f9f019b5816c603e7a7efa1826520db43f393a",
+        "cecb62ae46562b6f8d1486763a763622e29ce022c2e57433b9354523d8ee8e49"
+      ],
+      "originalSha256": [
+        "c2d02657dfe13909ad54c354da166e4ee41d83c55cd68702fcac1f6f2d8f3a8b",
+        "82f0c9ab3f4b4947e8d3d995975953bc745fb93ba313d61e84761ee3cb072460",
+        "4651931c1f963a61d96d5ccfb7e107ac074b1d524b5741cf2989d4f7699be907",
+        "fa138387967d9d488419c385c422a93f682ea39e208731d054686877f4a0bb85",
+        "a009cd25a5abee5c6b658c585980e1cedae71ed4c8c3650f3311031a7f61df4d",
+        "4f0d8d9dec5f2f161e7e0d41cb40f3b55eea81f5756cce1623ce9eaa00524bcc"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "wideband-mini-injepro-mount-compact-racing-bracket-for-custom-installs-joacogelos",
+    "price": 5.0,
+    "files": 1,
+    "title": [
+      "Soporte compacto para Injepro Wideband Mini",
+      "Suporte compacto para Injepro Wideband Mini",
+      "Injepro Wideband Mini compact mounting bracket"
+    ],
+    "description": [
+      "El soporte de la WB Mini ofrece seis orificios para elegir los puntos de fijación según el espacio disponible.",
+      "O suporte da WB Mini oferece seis furos para escolher os pontos de fixação conforme o espaço disponível.",
+      "The WB Mini bracket has six holes so you can choose the mounting points that suit the available space."
+    ],
+    "assembly": [
+      "Usá dos tornillos M4 de cabeza avellanada para que queden al ras.",
+      "Use dois parafusos M4 de cabeça escareada para deixar as cabeças niveladas.",
+      "Use two countersunk M4 screws for a flush fit."
+    ],
+    "contents": [
+      "1 STL del soporte.",
+      "1 STL do suporte.",
+      "1 STL file for the mount."
+    ],
+    "printing": [
+      "PETG / ABS / PLA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG / ABS / PLA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG / ABS / PLA. Minimum 60% infill. Print with supports."
+    ],
+    "slug": "inj-mini",
+    "paths": [
+      "soporte-compacto-para-injepro-wideband-mini",
+      "suporte-compacto-para-injepro-wideband-mini",
+      "injepro-wideband-mini-compact-mounting-bracket"
+    ],
+    "short": [
+      "Soporte compacto para Injepro Wideband Mini",
+      "Suporte compacto para Injepro Wideband Mini",
+      "Injepro Wideband Mini compact mounting bracket"
+    ],
+    "seo": [
+      "Soporte compacto para Injepro Wideband Mini · STL | JG3D Works",
+      "Suporte compacto para Injepro Wideband Mini · STL | JG3D Works",
+      "Injepro Wideband Mini compact mounting bracket · STL | JG3D Works"
+    ],
+    "category": [
+      "Soporte compacto",
+      "Suporte compacto",
+      "Compact mount"
+    ],
+    "tag": "Injepro · Wideband Mini",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "Injepro"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Wideband Mini"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Soporte compacto",
+          "Suporte compacto",
+          "Compact mount"
+        ]
+      ]
+    ],
+    "related": [
+      "inj-arm",
+      "inj-fixed"
+    ],
+    "keywords": "Injepro Wideband Mini Soporte compacto Suporte compacto Compact mount",
+    "images": {
+      "89-01-injepro-wb-mini": [
+        "Injepro Wideband Mini en el soporte compacto",
+        "Injepro Wideband Mini no suporte compacto",
+        "Injepro Wideband Mini in the compact mount"
+      ],
+      "89-02-injepro-wb-mini": [
+        "Interior vacío con dos orificios al fondo",
+        "Interior vazio com dois furos ao fundo",
+        "Empty housing with two holes in the back wall"
+      ],
+      "89-03-injepro-wb-mini": [
+        "Vista exterior de los dos orificios traseros",
+        "Vista externa dos dois furos traseiros",
+        "Outside view of the two rear holes"
+      ],
+      "89-04-injepro-wb-mini": [
+        "Perfil y orificios superiores para tornillos",
+        "Perfil e furos superiores para parafusos",
+        "Side profile and upper screw holes"
+      ],
+      "89-05-injepro-wb-mini": [
+        "Dos tornillos debajo del marco",
+        "Dois parafusos sob a moldura",
+        "Two screws below the frame"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/wideband-mini-injepro-mount-compact-racing-bracket-for-custom-installs-joacogelos",
+      "gallerySha256": [
+        "f9fe692b3029d5fb05270fc1c88a5dc68a866e1c20db8db0d8d761197b717f49",
+        "adeb1671849fdac20652af2d816d3eb7dd8116797c073732979605585cd6986e",
+        "de286d605a432055d96d9649e376a800c43da8cc81d936465fcca65f3340befe",
+        "5a5da2b2e4ce8bd4327839517549c6683b72990feaee679e69654b62ccc23881",
+        "a665086f0c91ae46b7917be06cfd33dc72e609b880ec31134087ebc17cac231f"
+      ],
+      "originalSha256": [
+        "37be783111e6ac212a734dbea73897ba705124c1a64cd3240462d4620b6bf075",
+        "6dac9529dda64e0259452782c5bfdd505f042acfe980471f033c3aca005abd48",
+        "2a792b3497fe8fc25f3535c254a73082c7e0d859c9a6e6a251c7e6a116174aa6",
+        "52b46eb1facefaaa1aa6a79d33fcfe3d335c12c7f99fa30c7bdf8dfcec2f1d26",
+        "d42eb531f5efefe0904070e74492941cddeb94d033dc14ab42dcd388b8242b78"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "adjustable-mount-for-injepro-t3000-t4000-t5000-wideband-mini-race-car-ecu-ho",
+    "price": 8.0,
+    "files": 5,
+    "title": [
+      "Soporte articulado Injepro T3000 T4000 T5000 con Wideband Mini",
+      "Suporte articulado Injepro T3000 T4000 T5000 com Wideband Mini",
+      "Injepro T3000 T4000 T5000 adjustable ECU and Wideband Mini mount"
+    ],
+    "description": [
+      "La articulación permite orientar la pantalla de la ECU hacia el conductor. Elegí entre la base de dos puntos y la reforzada de cuatro.",
+      "A articulação permite orientar a tela da ECU para o motorista. Escolha a base de dois pontos ou a reforçada de quatro.",
+      "The pivot angles the ECU screen toward the driver. Choose the two-point base or the reinforced four-point version."
+    ],
+    "assembly": [
+      "Usá 2 M4×16 y 2 tuercas M4 para la WB Mini, 1 M4×40 con tuerca para el pivote y hasta 4 M5 del largo necesario según la base. Tornillería aparte.",
+      "Use 2 M4×16 e 2 porcas M4 para a WB Mini, 1 M4×40 com porca para a articulação e até 4 M5 de comprimento adequado à base. Ferragens à parte.",
+      "Use 2 M4×16 bolts and nuts for the WB Mini, 1 M4×40 bolt and nut for the pivot and up to 4 M5 screws of suitable length for the chosen base. Hardware not included."
+    ],
+    "contents": [
+      "5 STL. Soportes de ECU y WB Mini, dos bases alternativas y separador para imprimir cuatro veces.",
+      "5 STL. Suportes da ECU e da WB Mini, duas bases alternativas e espaçador para imprimir quatro vezes.",
+      "5 STL files. ECU and WB Mini brackets, two base options and a spacer to print four times."
+    ],
+    "printing": [
+      "PETG / ABS / PLA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG / ABS / PLA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG / ABS / PLA. Minimum 60% infill. Print with supports."
+    ],
+    "slug": "inj-arm",
+    "paths": [
+      "soporte-articulado-injepro-t3000-t4000-t5000-con-wideband-mini",
+      "suporte-articulado-injepro-t3000-t4000-t5000-com-wideband-mini",
+      "injepro-t3000-t4000-t5000-adjustable-ecu-and-wideband-mini-mount"
+    ],
+    "short": [
+      "Soporte articulado Injepro T3000 T4000 T5000 con Wideband Mini",
+      "Suporte articulado Injepro T3000 T4000 T5000 com Wideband Mini",
+      "Injepro T3000 T4000 T5000 adjustable ECU and Wideband Mini mount"
+    ],
+    "seo": [
+      "Soporte articulado Injepro T3000 T4000 T5000 con Wideband Mini · STL | JG3D Works",
+      "Suporte articulado Injepro T3000 T4000 T5000 com Wideband Mini · STL | JG3D Works",
+      "Injepro T3000 T4000 T5000 adjustable ECU and Wideband Mini mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Base articulada",
+      "Base articulada",
+      "Pivoting base"
+    ],
+    "tag": "Injepro · T3000 / T4000 / T5000 + Wideband Mini",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "Injepro"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "T3000 / T4000 / T5000 + Wideband Mini"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Base articulada",
+          "Base articulada",
+          "Pivoting base"
+        ]
+      ]
+    ],
+    "related": [
+      "inj-mini",
+      "inj-fixed"
+    ],
+    "keywords": "Injepro T3000 / T4000 / T5000 + Wideband Mini Base articulada Base articulada Pivoting base",
+    "images": {
+      "90-01-injepro-t3000-t5000-adjustable": [
+        "ECU Injepro con Wideband Mini a la derecha",
+        "ECU Injepro com Wideband Mini à direita",
+        "Injepro ECU with Wideband Mini on the right"
+      ],
+      "90-02-injepro-t3000-t5000-adjustable": [
+        "Ambos marcos sin equipos",
+        "As duas molduras vazias",
+        "Both frames empty"
+      ],
+      "90-03-injepro-t3000-t5000-adjustable": [
+        "Conector central en la parte trasera de la ECU",
+        "Conector central na traseira da ECU",
+        "Center socket on the back of the ECU"
+      ],
+      "90-04-injepro-t3000-t5000-adjustable": [
+        "Soporte vacío visto desde atrás con articulación roja",
+        "Suporte vazio visto por trás com articulação vermelha",
+        "Rear view of empty mount with red pivot"
+      ],
+      "90-05-injepro-t3000-t5000-adjustable": [
+        "Wideband instalada junto al marco vacío de la ECU",
+        "Wideband instalada ao lado da moldura vazia da ECU",
+        "Wideband fitted beside the empty ECU frame"
+      ],
+      "90-06-injepro-t3000-t5000-adjustable": [
+        "Detalle de la base roja por detrás",
+        "Detalhe da base vermelha por trás",
+        "Rear detail of the red base"
+      ],
+      "90-07-injepro-t3000-t5000-adjustable": [
+        "Vista trasera en ángulo con ambos equipos montados",
+        "Vista traseira em ângulo com os dois equipamentos instalados",
+        "Angled rear view with both units installed"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/adjustable-mount-for-injepro-t3000-t4000-t5000-wideband-mini-race-car-ecu-ho",
+      "gallerySha256": [
+        "e4b7741469081056102964f9f33bf8877660c58af7e048d3bd803e2a9ee4aab9",
+        "f39ffd68a322b46c00f8fa670f097f8ba279f209368969c225ddfa7fc8bbc6a7",
+        "8a3beea359faf73a6f3f1e5c11776a358575cd3af43d4d0c5fb68ec82ad37417",
+        "7cbe27d14ed636fa4f44bb4d546a0f7c0675f76d51698661d3911d7fc52ae667",
+        "da34b83842ab7fadfd508ab61f64630e0dd8f13b0dffc6a18040fce8cf2a44cf",
+        "27b572f6cdf3d8db6451e7fbb701147a59def3d13e30bf8ce633c2f58a59d37d",
+        "b62f3a17e749ae2a2bd46ebaca438dc1d0ca0d38b05283f820f5191433d36e1b"
+      ],
+      "originalSha256": [
+        "dae40503c7180242815784b1b329d51ac62676e4ca36b790912b8105f23932f6",
+        "37f1c01b364d6650ffa9823607b180de5d845a0ab6185dd6596e78786c0311db",
+        "87ba5cc2b87b654d5cbab6b4c9526ba72321705ef45874465d51be30d3384c2e",
+        "a48e1e51bab3dc1e5b4fa5596be145063ce19c176b4fc59d2da7a977d4716705",
+        "b1f734e1207001958c1b33a04167c2d2b81f08fd512fc2453479d3c67b67dcfd",
+        "b4586dcc0cc3c28c23d2af4be70f772a6001dfb4dad7bb63c2acb461d38e4669",
+        "c013098829eaa53900cca675f1c4e3df70f5e007ca70ee5799d07e5a006507c4"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "adaptador-starlink-mini-para-cano-directv-soporte-para-starlink-mini",
+    "price": 4.0,
+    "files": 3,
+    "title": [
+      "Adaptador Starlink Mini para caño DirecTV de 41, 42 o 43 mm",
+      "Adaptador Starlink Mini para tubo DirecTV de 41, 42 ou 43 mm",
+      "Starlink Mini adapter for 41, 42 or 43 mm DirecTV poles"
+    ],
+    "description": [
+      "El adaptador permite aprovechar el caño redondo de una instalación DirecTV para montar la antena Starlink Mini.",
+      "O adaptador permite reutilizar o tubo redondo de uma instalação DirecTV para montar a antena Starlink Mini.",
+      "The adapter lets you reuse a round DirecTV pole for a Starlink Mini dish."
+    ],
+    "assembly": [
+      "Medí el diámetro exterior del caño antes de elegir el STL. La fijación usa el tornillo del kit Starlink Mini.",
+      "Meça o diâmetro externo do tubo antes de escolher o STL. A fixação usa o parafuso do kit Starlink Mini.",
+      "Measure the outside diameter of the pole before choosing a file. The mount uses the screw supplied with the Starlink Mini kit."
+    ],
+    "contents": [
+      "3 STL, uno por diámetro exterior de caño.",
+      "3 STL, um para cada diâmetro externo do tubo.",
+      "3 STL files, one for each outside diameter."
+    ],
+    "printing": [
+      "PETG / ABS. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG / ABS. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG / ABS. Minimum 60% infill. Print with supports."
+    ],
+    "slug": "star-directv",
+    "paths": [
+      "adaptador-starlink-mini-para-cano-directv-de-41-42-o-43-mm",
+      "adaptador-starlink-mini-para-tubo-directv-de-41-42-ou-43-mm",
+      "starlink-mini-adapter-for-41-42-or-43-mm-directv-poles"
+    ],
+    "short": [
+      "Adaptador Starlink Mini para caño DirecTV de 41, 42 o 43 mm",
+      "Adaptador Starlink Mini para tubo DirecTV de 41, 42 ou 43 mm",
+      "Starlink Mini adapter for 41, 42 or 43 mm DirecTV poles"
+    ],
+    "seo": [
+      "Adaptador Starlink Mini para caño DirecTV de 41, 42 o 43 mm · STL | JG3D Works",
+      "Adaptador Starlink Mini para tubo DirecTV de 41, 42 ou 43 mm · STL | JG3D Works",
+      "Starlink Mini adapter for 41, 42 or 43 mm DirecTV poles · STL | JG3D Works"
+    ],
+    "category": [
+      "Caño de antena",
+      "Tubo de antena",
+      "Antenna pole"
+    ],
+    "tag": "DirecTV · Ø 41 / 42 / 43 mm · Starlink Mini",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "DirecTV · Ø 41 / 42 / 43 mm"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Starlink Mini"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Caño de antena",
+          "Tubo de antena",
+          "Antenna pole"
+        ]
+      ]
+    ],
+    "related": [
+      "star-roof",
+      "gopro38"
+    ],
+    "keywords": "DirecTV · Ø 41 / 42 / 43 mm Starlink Mini Caño de antena Tubo de antena Antenna pole",
+    "images": {
+      "91-07-starlink-mini-directv": [
+        "Starlink Mini instalada en el caño DirecTV",
+        "Starlink Mini instalada no tubo DirecTV",
+        "Starlink Mini installed on the DirecTV pole"
+      ],
+      "91-01-starlink-mini-directv": [
+        "Adaptador blanco en el caño visto desde abajo",
+        "Adaptador branco no tubo visto de baixo",
+        "White adapter on the pole viewed from below"
+      ],
+      "91-02-starlink-mini-directv": [
+        "Cableado de la antena instalada",
+        "Cabeamento da antena instalada",
+        "Cable routing on the installed dish"
+      ],
+      "91-03-starlink-mini-directv": [
+        "Detalle de la unión con el caño y su orificio",
+        "Detalhe da união com o tubo e do furo",
+        "Close-up of the pole joint and hole"
+      ],
+      "91-04-starlink-mini-directv": [
+        "Modelo 3D de la antena sobre el mástil curvo",
+        "Modelo 3D da antena no mastro curvo",
+        "3D view of the dish on the curved mast"
+      ],
+      "91-05-starlink-mini-directv": [
+        "Diámetros de caño de 41, 42 y 43 mm",
+        "Diâmetros de tubo de 41, 42 e 43 mm",
+        "Diagram of 41, 42 and 43 mm pole diameters"
+      ],
+      "91-06-starlink-mini-directv": [
+        "Manguito negro en el extremo del caño",
+        "Luva preta na ponta do tubo",
+        "Black sleeve at the top of the pole"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/adaptador-starlink-mini-para-cano-directv-soporte-para-starlink-mini",
+      "gallerySha256": [
+        "c5717486d32e1f119dbad9777474c644eb814a8610abab63053057a52fcbbe33",
+        "2a8eccff85cbcebcf4373eb6babee66576a4e79b34bb738c55ecdda4b31dd950",
+        "9cf664258b8f45d6afb55af812702d04c195b2dede3b2602304053360968666a",
+        "110a2fe4ac31660b35010513a7d2315a193f1f2e6caf089e27f5cfb63b119949",
+        "2564b8cd44e9fd168b17fe045a3da70ade2bb4133a9fbb67bf69167cc427db69",
+        "daca8e4c7d5df4f5f1c58aca502aee4b238341479bf843f325d628bebb5dab4c",
+        "7ccc49311153194bb71dab8e7ca2403b208d44736a78a98276bfa3f12712253b"
+      ],
+      "originalSha256": [
+        "419ccd5ab1e4a016f0961e1c7c17b150ebb0140ba985391789c0c3baa3daa15b",
+        "cb98c63ce9a8a36a9f1721890a7a6d109cb084fe1c342639e7c2624d9f61929f",
+        "9b66f215f239df854ec848421201dcb2332b27546c06e560d6c4f139a0679cfd",
+        "966eb940b28348a7924ed4c310bdb13c0359163b22ab00ae6b3689291835c61b",
+        "e0e3c9fe14ed8b897eded500ee56933d620360f33d5665559128120afbc7b2b8",
+        "7f3c5ad136a57a55a14c642a4d8570d5ea519ff62b496ec07a8e73b467af3e93",
+        "c42c8a06a9208176e4940e9b425fdd465117dd56fb64e2b608664b32acfb2497"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "articulated-gopro-mount-for-38mm-1-5-roll-cage-racing-track-use",
+    "price": 5.0,
+    "files": 3,
+    "title": [
+      "Soporte articulado GoPro para jaula de 38 mm",
+      "Suporte articulado GoPro para gaiola de 38 mm",
+      "GoPro adjustable roll cage mount for 38 mm tubing"
+    ],
+    "description": [
+      "La abrazadera se ajusta a caños de 38 mm (1,5″). El brazo permite regular el giro y la inclinación de la cámara.",
+      "A abraçadeira é para tubos de 38 mm (1,5″). O braço permite ajustar a rotação e a inclinação da câmera.",
+      "The clamp fits 38 mm (1.5″) cage tubing. The arm adjusts the camera rotation and tilt."
+    ],
+    "assembly": [
+      "Compatible con el anclaje estándar GoPro. La lista indica 1 M5×25, 2 M4×25, 2 tuercas M5 y 2 M4.",
+      "Compatível com o encaixe padrão GoPro. A lista indica 1 M5×25, 2 M4×25, 2 porcas M5 e 2 M4.",
+      "Fits the standard GoPro interface. The hardware list specifies 1 M5×25 bolt, 2 M4×25 bolts, 2 M5 nuts and 2 M4 nuts."
+    ],
+    "contents": [
+      "3 STL. Cuerpo, mitad de abrazadera y brazo GoPro.",
+      "3 STL. Corpo, meia abraçadeira e braço GoPro.",
+      "3 STL files. Main body, clamp half and GoPro arm."
+    ],
+    "printing": [
+      "PETG / ABS. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG / ABS. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG / ABS. Minimum 60% infill. Print with supports."
+    ],
+    "slug": "gopro38",
+    "paths": [
+      "soporte-articulado-gopro-para-jaula-de-38-mm",
+      "suporte-articulado-gopro-para-gaiola-de-38-mm",
+      "gopro-adjustable-roll-cage-mount-for-38-mm-tubing"
+    ],
+    "short": [
+      "Soporte articulado GoPro para jaula de 38 mm",
+      "Suporte articulado GoPro para gaiola de 38 mm",
+      "GoPro adjustable roll cage mount for 38 mm tubing"
+    ],
+    "seo": [
+      "Soporte articulado GoPro para jaula de 38 mm · STL | JG3D Works",
+      "Suporte articulado GoPro para gaiola de 38 mm · STL | JG3D Works",
+      "GoPro adjustable roll cage mount for 38 mm tubing · STL | JG3D Works"
+    ],
+    "category": [
+      "Jaula antivuelco",
+      "Santo Antônio",
+      "Roll cage"
+    ],
+    "tag": "Ø 38 mm · GoPro",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "Ø 38 mm"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "GoPro"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Jaula antivuelco",
+          "Santo Antônio",
+          "Roll cage"
+        ]
+      ]
+    ],
+    "related": [
+      "cage",
+      "motec-column"
+    ],
+    "keywords": "Ø 38 mm GoPro Jaula antivuelco Santo Antônio Roll cage",
+    "images": {
+      "92-03-gopro-38mm": [
+        "Soporte impreso en blanco y negro sobre madera",
+        "Suporte impresso em preto e branco sobre madeira",
+        "Black and white printed mount on wood"
+      ],
+      "92-01-gopro-38mm": [
+        "Esquema de tornillería del brazo articulado",
+        "Esquema dos parafusos do braço articulado",
+        "Pivot arm hardware diagram"
+      ],
+      "92-02-gopro-38mm": [
+        "Esquema de la abrazadera con dos tornillos",
+        "Esquema da abraçadeira com dois parafusos",
+        "Two-screw clamp diagram"
+      ],
+      "92-04-gopro-38mm": [
+        "Detalle del eslabón blanco",
+        "Detalhe do elo branco",
+        "Close-up of the white link"
+      ],
+      "92-05-gopro-38mm": [
+        "Apertura de la abrazadera y vista lateral",
+        "Abertura da abraçadeira e vista lateral",
+        "Clamp opening and side view"
+      ],
+      "92-06-gopro-38mm": [
+        "Aro de fijación sobre el brazo",
+        "Anel de fixação acima do braço",
+        "Mounting ring above the arm"
+      ],
+      "92-07-gopro-38mm": [
+        "Articulación vista desde el lado opuesto",
+        "Articulação vista do lado oposto",
+        "Opposite side of the pivot"
+      ],
+      "92-08-gopro-38mm": [
+        "GoPro suspendida del soporte vertical",
+        "GoPro suspensa no suporte vertical",
+        "GoPro hanging from the vertical mount"
+      ],
+      "92-09-gopro-38mm": [
+        "Vista trasera de la cámara montada",
+        "Vista traseira da câmera instalada",
+        "Rear view of the mounted camera"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/articulated-gopro-mount-for-38mm-1-5-roll-cage-racing-track-use",
+      "gallerySha256": [
+        "c61340f4542550b32a508925de4486aa949e74d71b9c421d33f6c1cfbdc34d05",
+        "9799684d38ab28fa432230b10fa1a9ebfad926ab06686c493019134640382a52",
+        "0abae96a80951df694b49a47025e699c6e598b781dd9548b4b6de0982e25c99f",
+        "d64d5d13e3362b8894b40fb4dfd4966d0533ecc93efcc7fde1fd3972c7527ecd",
+        "007fff4760f6602f0030df0118117968bd1c226d33aa98372bb870d7d1d5e981",
+        "3a6211e8a8dff71270fd3b72ac1c69cc82dbca995cdd26d1fd2049053551490e",
+        "9ac4186fc73189c04ae750b2b7ca4f8d43c6db9963b898cd20d0c378b7de5526",
+        "d7a57fb5647b8bb3f86605c43567e6061811a72332229e86753cfdf147eadc97",
+        "36d249bb9b35a1d01d3e2c4d859f66170fd4d44ded9fb4a1930b380a6aeadcac"
+      ],
+      "originalSha256": [
+        "f5e8af7770ce5fba71b9a43391afd3ebd9251598183c4d22110ac37579bf7fa7",
+        "4985079811aa24ae8ebf967da6b4cbe25f73a8cc08c56213e1465b7f91cba9d9",
+        "a601aae73d322e4a2bba0af34ab7f1d9fca94a50bfbbc314406fb3975e6664dc",
+        "24ba750204e99aaaeb349addb23c6df19d3eb7326d6a296a7dd408f976b637ee",
+        "f5781998de52ccd4a2b3e9b746773e75771407b0f7c5d9a3f7ecd27dac332a50",
+        "33d1f34640029a35c52612ad97186a01fc83635303a7fd3e91496d9f403bb4b2",
+        "0c837acbec107ab953e56e908f5a653a11eda4641d751971d2b5115034e903c0",
+        "3b6cff78ee9fc97a36437d636de0d58b56eaa76397b5a86c96a44b02f256fca2",
+        "f9c2957068165c6c2e42caadadaa06dfb2cc51a02886190c1a86634cfce56253"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "steering-column-mount-for-motec-c125-5-inch-display",
+    "price": 7.0,
+    "files": 3,
+    "title": [
+      "Soporte de columna MoTeC C125 y C185 de 5 pulgadas para 44,5 mm",
+      "Suporte de coluna 44,5 mm para MoTeC C125 e C185 de 5 polegadas",
+      "MoTeC C125 C185 5-inch display mount for 1.75-inch steering columns"
+    ],
+    "description": [
+      "La abrazadera rodea una columna de dirección de 44,5 mm (1,75″). Otros diámetros se hacen a pedido.",
+      "A abraçadeira envolve a coluna de direção de 44,5 mm (1,75″). Outros diâmetros sob encomenda.",
+      "The clamp fits a 44.5 mm (1.75″) steering column. Other diameters are available on request."
+    ],
+    "assembly": [
+      "La inclinación se regula con 1 M4×40 y tuerca M4. La abrazadera usa 2 M6×50 con tuercas M6.",
+      "Ajuste a inclinação com 1 M4×40 e porca M4. A abraçadeira usa 2 M6×50 com porcas M6.",
+      "Use 1 M4×40 bolt and M4 nut for tilt adjustment and 2 M6×50 bolts with M6 nuts for the clamp."
+    ],
+    "contents": [
+      "3 STL. Soporte de pantalla y mitades superior e inferior de la abrazadera.",
+      "3 STL. Suporte da tela e metades superior e inferior da abraçadeira.",
+      "3 STL files. Display bracket and upper and lower clamp halves."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG / ABS / ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG / ABS / ASA. Minimum 60% infill. Print with supports."
+    ],
+    "slug": "motec-column",
+    "paths": [
+      "soporte-de-columna-motec-c125-y-c185-de-5-pulgadas-para-44-5-mm",
+      "suporte-de-coluna-44-5-mm-para-motec-c125-e-c185-de-5-polegadas",
+      "motec-c125-c185-5-inch-display-mount-for-1-75-inch-steering-columns"
+    ],
+    "short": [
+      "Soporte de columna MoTeC C125 y C185 de 5 pulgadas para 44,5 mm",
+      "Suporte de coluna 44,5 mm para MoTeC C125 e C185 de 5 polegadas",
+      "MoTeC C125 C185 5-inch display mount for 1.75-inch steering columns"
+    ],
+    "seo": [
+      "Soporte de columna MoTeC C125 y C185 de 5 pulgadas para 44,5 mm · STL | JG3D Works",
+      "Suporte de coluna 44,5 mm para MoTeC C125 e C185 de 5 polegadas · STL | JG3D Works",
+      "MoTeC C125 C185 5-inch display mount for 1.75-inch steering columns · STL | JG3D Works"
+    ],
+    "category": [
+      "Columna de dirección",
+      "Coluna de direção",
+      "Steering column"
+    ],
+    "tag": "Ø 44,5 mm · MoTeC C125 / C185",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "Ø 44,5 mm"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "MoTeC C125 / C185"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Columna de dirección",
+          "Coluna de direção",
+          "Steering column"
+        ]
+      ]
+    ],
+    "related": [
+      "motec-arm",
+      "adu7"
+    ],
+    "keywords": "Ø 44,5 mm MoTeC C125 / C185 Columna de dirección Coluna de direção Steering column",
+    "images": {
+      "93-05-motec-c125-c185-column": [
+        "Display detrás del volante en el habitáculo",
+        "Display atrás do volante no habitáculo",
+        "Display behind the steering wheel in the cockpit"
+      ],
+      "93-01-motec-c125-c185-column": [
+        "Marco del display con abrazadera roja",
+        "Moldura do display com abraçadeira vermelha",
+        "Display bracket with red clamp"
+      ],
+      "93-02-motec-c125-c185-column": [
+        "Perfil lateral del conjunto",
+        "Perfil lateral do conjunto",
+        "Side profile of the assembly"
+      ],
+      "93-03-motec-c125-c185-column": [
+        "Detalle de la articulación junto al aro",
+        "Detalhe da articulação junto ao aro",
+        "Pivot next to the ring"
+      ],
+      "93-04-motec-c125-c185-column": [
+        "Mitad superior de la abrazadera separada del marco",
+        "Metade superior da abraçadeira separada da moldura",
+        "Upper clamp half separated from the bracket"
+      ],
+      "93-06-motec-c125-c185-column": [
+        "Vista frontal del display instalado",
+        "Vista frontal do display instalado",
+        "Front view of the installed display"
+      ],
+      "93-07-motec-c125-c185-column": [
+        "Detalle superior del marco verde",
+        "Detalhe superior da moldura verde",
+        "Green bezel viewed from above"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/steering-column-mount-for-motec-c125-5-inch-display",
+      "gallerySha256": [
+        "faba1fd1e7ad9751e3eff06db96fbbcb45f1dfa352fef5243826e701ca27ed6f",
+        "2e16aff91ae16c72f5fbe05fdb0e38e2a6d58e7ac8e9ba7559abad0f88696d63",
+        "156b8b5ff7b1c4663fbdfd94c5b438e0e7e36a6a7cc1896c88dba8bfecfaef2e",
+        "5e6d29731c39dc60ee4f423fdd342bea424be82af2af9e061fd9b46f0fb4a038",
+        "277f3ad0103d85dece84cbe06addc303ef09d54d5cb23f3eeabe8ad473692595",
+        "13e18f9dca85d2e5c95f04561a383efe56b87ce3be1beb535df4c54ea46d0e2a",
+        "fb092076f4fa0d15e98042c713fd8e132b756e11f643ad3190a031a72ab3f90a"
+      ],
+      "originalSha256": [
+        "571863d3e03a4bdcf068698bc9bcff6b5c5569ef1b0ae09170c562f8fef9dfb6",
+        "4c1ae22dbda920385c12212806d37992997923c70129b320ce97e1abf13fe67d",
+        "e2ed429f328b2ed35fcc3dbd2435462c768716f0e73c0607e83a4a9136227f5a",
+        "ad8babd285baf7ef3ec19b0195272c31be058eef3d81b505b0d918ca54e08093",
+        "d332619839890b4a4305f4d9725b177d173a2740caa7f3f807dd9b9dada53884",
+        "0ff3fce07aec0ee163827509dae41282bdebe586864429ea3985ea6f986ca5d9",
+        "c62ea18c6f6024ee93d0fcc01ac110198b460984a53a19cd87a1e3dd6114f9c7"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "articulated-mount-for-ecu-master-adu-7-7-inch-display-joacogelos",
+    "price": 8.0,
+    "files": 2,
+    "title": [
+      "Soporte articulado ECUMaster ADU 7 para display de 7 pulgadas",
+      "Suporte articulado ECUMaster ADU 7 para tela de 7 polegadas",
+      "ECUMaster ADU 7 adjustable 7-inch dash display mount"
+    ],
+    "description": [
+      "El soporte de la ADU 7 se une a la base mediante un pivote que permite ajustar el ángulo de lectura.",
+      "O suporte da ADU 7 se une à base por uma articulação que permite ajustar o ângulo de leitura.",
+      "A pivot connects the ADU 7 display bracket to its base so you can adjust the viewing angle."
+    ],
+    "assembly": [
+      "La pantalla lleva 4 M4×15 y la articulación 1 M6×50 con tuerca. Tornillería aparte.",
+      "Use 4 M4×15 na tela e 1 M6×50 com porca na articulação. Ferragens à parte.",
+      "Use 4 M4×15 screws for the display and 1 M6×50 bolt and nut for the pivot. Hardware not included."
+    ],
+    "contents": [
+      "2 STL. Soporte de la ADU 7 y base principal.",
+      "2 STL. Suporte da ADU 7 e base principal.",
+      "2 STL files for the ADU 7 bracket and main base."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Relleno mínimo del 60 %. Imprimí con soportes. Evitá el PLA por el calor.",
+      "PETG / ABS / ASA. Preenchimento mínimo de 60%. Imprima com suportes. Evite PLA devido ao calor.",
+      "PETG / ABS / ASA. Minimum 60% infill. Print with supports. Avoid PLA due to heat exposure."
+    ],
+    "slug": "adu7",
+    "paths": [
+      "soporte-articulado-ecumaster-adu-7-para-display-de-7-pulgadas",
+      "suporte-articulado-ecumaster-adu-7-para-tela-de-7-polegadas",
+      "ecumaster-adu-7-adjustable-7-inch-dash-display-mount"
+    ],
+    "short": [
+      "Soporte articulado ECUMaster ADU 7 para display de 7 pulgadas",
+      "Suporte articulado ECUMaster ADU 7 para tela de 7 polegadas",
+      "ECUMaster ADU 7 adjustable 7-inch dash display mount"
+    ],
+    "seo": [
+      "Soporte articulado ECUMaster ADU 7 para display de 7 pulgadas · STL | JG3D Works",
+      "Suporte articulado ECUMaster ADU 7 para tela de 7 polegadas · STL | JG3D Works",
+      "ECUMaster ADU 7 adjustable 7-inch dash display mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Base articulada",
+      "Base articulada",
+      "Pivoting base"
+    ],
+    "tag": "ECUMaster · ADU 7",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "ECUMaster"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "ADU 7"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Base articulada",
+          "Base articulada",
+          "Pivoting base"
+        ]
+      ]
+    ],
+    "related": [
+      "motec-arm",
+      "emu-old"
+    ],
+    "keywords": "ECUMaster ADU 7 Base articulada Base articulada Pivoting base",
+    "images": {
+      "94-03-ecumaster-adu7": [
+        "Vista frontal del ECUMaster ADU 7 montado",
+        "Vista frontal do ECUMaster ADU 7 instalado",
+        "Front view of the mounted ECUMaster ADU 7"
+      ],
+      "94-01-ecumaster-adu7": [
+        "Marco vacío con articulación roja",
+        "Moldura vazia com articulação vermelha",
+        "Empty frame with red pivot"
+      ],
+      "94-02-ecumaster-adu7": [
+        "Conector trasero del display",
+        "Conector traseiro do display",
+        "Rear display socket"
+      ],
+      "94-04-ecumaster-adu7": [
+        "Marco y base vistos en ángulo",
+        "Moldura e base vistas em ângulo",
+        "Angled view of the frame and base"
+      ],
+      "94-05-ecumaster-adu7": [
+        "Perfil de la articulación",
+        "Perfil da articulação",
+        "Side view of the pivot"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/articulated-mount-for-ecu-master-adu-7-7-inch-display-joacogelos",
+      "gallerySha256": [
+        "6712f84ca740aa4dddcd314b31b8f8cbdee33f4368bda2ccd4d69bdf0ca9fcdb",
+        "929982809474cc48e00fee0269348f0493c8ef2a30c9a88de1e487425154a96b",
+        "69e9d32967043dbb43b74ceaceb6c40d3386da85b8a0e96463e526e9b3a80aac",
+        "ae9b4a7be883eb23519de443667ce4bdcf725dfe756944e01f5bb8786f35ac0d",
+        "db4c4cf1da4ffbcc1293a93f60203b4142a7046cf397a53478c0581d9c19f8e8"
+      ],
+      "originalSha256": [
+        "93dff1b1972be754066eb9af7226f4189ce6d5f4d9227e714110b5a788bbeee8",
+        "66c9daf68fa87d7e1a8a284fb104ac9191b5d276ab274c22b480e8a68d9798ef",
+        "2b2c2fd0cda653d11b31d1a1d96acd148a2c72cd725f598f47ef093bdf2fe8c2",
+        "8aea278e013052e94f9cbde30341a8856e3c71e14e2013005671ead28b8087da",
+        "5b3de7b1d8a5ce9d71497c63aea30fda60b2cd49a59ff4035d9deca46f01ea13"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "mount-for-ecu-master-emu-black-stl-file-for-3d-printing",
+    "price": 7.0,
+    "files": 1,
+    "title": [
+      "Soporte ECUMaster EMU Black modelo antiguo",
+      "Suporte ECUMaster EMU Black modelo antigo",
+      "ECUMaster EMU Black mounting bracket for the older model"
+    ],
+    "description": [
+      "Base de cuatro puntos para la versión antigua de la ECU EMU Black. Verificá la carcasa antes de imprimir.",
+      "Base de quatro pontos para a versão antiga da ECU EMU Black. Confira a carcaça antes de imprimir.",
+      "Four-point base for the older EMU Black ECU. Check the casing before printing."
+    ],
+    "assembly": [
+      "Usá 4 M6 del largo que requiera la superficie y 1 M6×15 con tuerca para sujetar la ECU. Tornillería aparte.",
+      "Use 4 M6 de comprimento adequado à superfície e 1 M6×15 com porca para a ECU. Ferragens à parte.",
+      "Use 4 M6 screws sized for the surface and 1 M6×15 bolt and nut for the ECU. Hardware not included."
+    ],
+    "contents": [
+      "1 STL del soporte.",
+      "1 STL do suporte.",
+      "1 STL file for the mount."
+    ],
+    "printing": [
+      "PETG / ABS / ASA. Relleno mínimo del 60 %. Imprimí con soportes. Evitá el PLA por el calor.",
+      "PETG / ABS / ASA. Preenchimento mínimo de 60%. Imprima com suportes. Evite PLA devido ao calor.",
+      "PETG / ABS / ASA. Minimum 60% infill. Print with supports. Avoid PLA due to heat exposure."
+    ],
+    "slug": "emu-old",
+    "paths": [
+      "soporte-ecumaster-emu-black-modelo-antiguo",
+      "suporte-ecumaster-emu-black-modelo-antigo",
+      "ecumaster-emu-black-mounting-bracket-for-the-older-model"
+    ],
+    "short": [
+      "Soporte ECUMaster EMU Black modelo antiguo",
+      "Suporte ECUMaster EMU Black modelo antigo",
+      "ECUMaster EMU Black mounting bracket for the older model"
+    ],
+    "seo": [
+      "Soporte ECUMaster EMU Black modelo antiguo · STL | JG3D Works",
+      "Suporte ECUMaster EMU Black modelo antigo · STL | JG3D Works",
+      "ECUMaster EMU Black mounting bracket for the older model · STL | JG3D Works"
+    ],
+    "category": [
+      "Soporte de ECU",
+      "Suporte de ECU",
+      "ECU bracket"
+    ],
+    "tag": "ECUMaster · EMU Black",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "ECUMaster"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "EMU Black"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Soporte de ECU",
+          "Suporte de ECU",
+          "ECU bracket"
+        ]
+      ]
+    ],
+    "related": [
+      "usb-can",
+      "adu7"
+    ],
+    "keywords": "ECUMaster EMU Black Soporte de ECU Suporte de ECU ECU bracket",
+    "images": {
+      "95-02-ecumaster-emu-black-old": [
+        "EMU Black instalada con las aletas a la vista",
+        "EMU Black instalada com as aletas visíveis",
+        "EMU Black seated with fins visible"
+      ],
+      "95-01-ecumaster-emu-black-old": [
+        "Marco elevado sin la ECU",
+        "Moldura elevada sem a ECU",
+        "Raised frame without the ECU"
+      ],
+      "95-03-ecumaster-emu-black-old": [
+        "Extremo de la ECU con los conectores",
+        "Extremidade da ECU com os conectores",
+        "Connector end of the ECU"
+      ],
+      "95-04-ecumaster-emu-black-old": [
+        "Plano con las dimensiones del soporte",
+        "Desenho técnico com as dimensões do suporte",
+        "Dimensioned drawing of the bracket"
+      ],
+      "95-05-ecumaster-emu-black-old": [
+        "Vista superior de los conectores",
+        "Vista superior dos conectores",
+        "Top view of the connectors"
+      ],
+      "95-06-ecumaster-emu-black-old": [
+        "Perfil del extremo opuesto a los conectores",
+        "Perfil da extremidade oposta aos conectores",
+        "Profile of the end opposite the connectors"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/mount-for-ecu-master-emu-black-stl-file-for-3d-printing",
+      "gallerySha256": [
+        "5ef57ea350002ecfe4280c9d908020b9b09654455851b3025abca9ae964a784b",
+        "7b49bb5826b32004159e5deabced548d08a05c642878ab23dcc2c1c36fcff0ed",
+        "e6527d2d274b0b788005e9bdd1e1aef59e4190673c6ba3807383d9f6487ee9c6",
+        "21d230d5b16bb1964eb45591c0f071c4c4c6ed42b5b6f3a9912fa57db771dc28",
+        "30c060c1e7e687985b30cd27c1dfae3badbfbb46d0840b2b31db7714ad618649",
+        "8b8513a0ca8e371d2e259f43234d81f065395b707d2c8e8060676c19ca5b133f"
+      ],
+      "originalSha256": [
+        "07d905e093405f52a21217f81332e21dc8fabb556a59d69fb1d17923e1dc3190",
+        "56320daa399ba57b2e42ba954cc8de415a25c44484ede7cda1d8576fa52c9295",
+        "e206b6627af61828b47bf583f72b28e9192501ceb4b1dbe20557b5eb98046db0",
+        "f4731f647ae0ed170449db06b22c61baeed57bf7093a6132a17e536989643086",
+        "80b4f6f1c82a53ef026959bf57305a770b0f7dca19154b905ada871bb3739a85",
+        "24d5c45bd50c3062c0ed91c5f30a19176b0f32d375a842de8e06edbc595814e9"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "soporte-doble-din-para-fueltech-volkswagen-gol-g3-ft450-ft550",
+    "price": 8.0,
+    "files": 1,
+    "title": [
+      "Soporte doble DIN VW Gol G3 para FuelTech FT450 / FT550",
+      "Moldura 2 DIN VW Gol G3 para FuelTech FT450 / FT550",
+      "VW Gol G3 double DIN FuelTech FT450 / FT550 dash mount"
+    ],
+    "description": [
+      "La moldura coloca la pantalla de la FuelTech en el hueco de la radio original del VW Gol G3.",
+      "A moldura posiciona a tela da FuelTech no espaço do rádio original do VW Gol G3.",
+      "The panel positions the FuelTech display in the factory radio opening of the VW Gol G3."
+    ],
+    "assembly": [
+      "Comprobá que la consola tenga espacio doble DIN y que la ECU sea uno de estos modelos FT450 / FT550.",
+      "Confira o espaço 2 DIN no console e o modelo da ECU (FT450 / FT550).",
+      "Check the double DIN opening and confirm your ECU model (FT450 / FT550)."
+    ],
+    "contents": [
+      "1 STL de la moldura doble DIN.",
+      "1 STL da moldura 2 DIN.",
+      "1 STL file for the double DIN panel."
+    ],
+    "printing": [
+      "PETG / ABS / PLA. Relleno mínimo del 40 %. Usá soportes tipo árbol. Se recomienda ABS.",
+      "PETG / ABS / PLA. Preenchimento mínimo de 40%. Use suportes em árvore. Recomenda-se ABS.",
+      "PETG / ABS / PLA. Minimum 40% infill. Use tree supports. ABS recommended."
+    ],
+    "slug": "g3-din",
+    "paths": [
+      "soporte-doble-din-vw-gol-g3-para-fueltech-ft450-ft550",
+      "moldura-2-din-vw-gol-g3-para-fueltech-ft450-ft550",
+      "vw-gol-g3-double-din-fueltech-ft450-ft550-dash-mount"
+    ],
+    "short": [
+      "Soporte doble DIN VW Gol G3 para FuelTech FT450 / FT550",
+      "Moldura 2 DIN VW Gol G3 para FuelTech FT450 / FT550",
+      "VW Gol G3 double DIN FuelTech FT450 / FT550 dash mount"
+    ],
+    "seo": [
+      "Soporte doble DIN VW Gol G3 para FuelTech FT450 / FT550 · STL | JG3D Works",
+      "Moldura 2 DIN VW Gol G3 para FuelTech FT450 / FT550 · STL | JG3D Works",
+      "VW Gol G3 double DIN FuelTech FT450 / FT550 dash mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Doble DIN",
+      "Duplo DIN",
+      "Double DIN"
+    ],
+    "tag": "VW Gol G3 · FuelTech FT450 / FT550",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G3"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech FT450 / FT550"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Doble DIN",
+          "Duplo DIN",
+          "Double DIN"
+        ]
+      ]
+    ],
+    "related": [
+      "g3-450",
+      "g3-ft-clips"
+    ],
+    "keywords": "VW Gol G3 FuelTech FT450 / FT550 Doble DIN Duplo DIN Double DIN",
+    "images": {
+      "96-01-gol-g3-2din-ft450-ft550": [
+        "FuelTech en el espacio de la radio del Gol G3",
+        "FuelTech no espaço do rádio do Gol G3",
+        "FuelTech in the Gol G3 radio opening"
+      ],
+      "96-02-gol-g3-2din-ft450-ft550": [
+        "Detalle de la cavidad lateral",
+        "Detalhe da cavidade lateral",
+        "Side cavity detail"
+      ],
+      "96-03-gol-g3-2din-ft450-ft550": [
+        "Frente del marco doble DIN vacío",
+        "Frente da moldura duplo DIN vazia",
+        "Front of the empty double DIN frame"
+      ],
+      "96-04-gol-g3-2din-ft450-ft550": [
+        "Parte trasera de la ECU montada",
+        "Parte traseira da ECU instalada",
+        "Back of the installed ECU"
+      ],
+      "96-05-gol-g3-2din-ft450-ft550": [
+        "Perfil de la pantalla en la moldura",
+        "Perfil da tela na moldura",
+        "Side view of the display in the trim"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/soporte-doble-din-para-fueltech-volkswagen-gol-g3-ft450-ft550",
+      "gallerySha256": [
+        "35caf8dbbbcc13514df1cb45ef34dd080507287978ddceb688a76ef4db7f3fd7",
+        "985c610d70248bb9a5d18ff49b01f0682f5b7a35fddaf0d0d47fbfc5648fbdaa",
+        "a1e65e3a2c0b8e8bbdddcfd404e890a2974c6a04069bdf9585a5425906d17031",
+        "9060f8bfc1c1d2e9436b2a511cc2fec6bd1754bfa58aa489cf62b58348453473",
+        "a59f8c0b5310f610020abb40b74d68241b07c98d86803d16fd3bc8032244eac2"
+      ],
+      "originalSha256": [
+        "2b47bded1460131342b2199a25df98aa5bceebd6d2b04e461bd0e3226d49773c",
+        "d74f47daa69db9af0f1ac863b6977c7ad427887f29d01c4bcd568ceef540461a",
+        "9171b56d9766c17a1e92f2eb5b68b1c536963f3fc3e3333411ab0e819399f1fb",
+        "385b65f9ddcc913073b31ebeab4b76a297767a22ddd1a2b285d892eef9a3d86b",
+        "b1fc668cc43020a6fc1966208bca73d3c354e44ba6fce45233b2ad809522222a"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "racing-car-mount-motec-c125-c127-c185-c187",
+    "price": 8.0,
+    "files": 2,
+    "title": [
+      "Soporte de tablero articulado MoTeC C127 y C187",
+      "Suporte articulado de painel MoTeC C127 e C187",
+      "MoTeC C127 and C187 adjustable dashboard mount"
+    ],
+    "description": [
+      "La base atornillada permite montar el display en el tablero o una superficie plana. La versión para columna de dirección se hace a medida.",
+      "A base parafusada permite instalar o visor no painel ou em superfície plana. A versão para coluna de direção é feita sob medida.",
+      "The bolt-on base mounts the display to a dash or flat surface. A custom steering column version is available on request."
+    ],
+    "assembly": [
+      "Regulá la inclinación con 1 M4×40 y tuerca M4.",
+      "Ajuste a inclinação com 1 M4×40 e porca M4.",
+      "Use 1 M4×40 bolt and M4 nut to adjust the tilt."
+    ],
+    "contents": [
+      "2 STL. Soporte principal y base atornillable.",
+      "2 STL. Suporte principal e base parafusada.",
+      "2 STL files for the main bracket and bolt-on base."
+    ],
+    "printing": [
+      "PETG / ABS. Relleno mínimo del 60 %. Imprimí con soportes. Evitá el PLA por el calor.",
+      "PETG / ABS. Preenchimento mínimo de 60%. Imprima com suportes. Evite PLA devido ao calor.",
+      "PETG / ABS. Minimum 60% infill. Print with supports. Avoid PLA due to heat exposure."
+    ],
+    "slug": "motec-arm",
+    "paths": [
+      "soporte-de-tablero-articulado-motec-c127-y-c187",
+      "suporte-articulado-de-painel-motec-c127-e-c187",
+      "motec-c127-and-c187-adjustable-dashboard-mount"
+    ],
+    "short": [
+      "Soporte de tablero articulado MoTeC C127 y C187",
+      "Suporte articulado de painel MoTeC C127 e C187",
+      "MoTeC C127 and C187 adjustable dashboard mount"
+    ],
+    "seo": [
+      "Soporte de tablero articulado MoTeC C127 y C187 · STL | JG3D Works",
+      "Suporte articulado de painel MoTeC C127 e C187 · STL | JG3D Works",
+      "MoTeC C127 and C187 adjustable dashboard mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Base articulada",
+      "Base articulada",
+      "Pivoting base"
+    ],
+    "tag": "MoTeC · C127 / C187",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "MoTeC"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "C127 / C187"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Base articulada",
+          "Base articulada",
+          "Pivoting base"
+        ]
+      ]
+    ],
+    "related": [
+      "motec-column",
+      "adu7"
+    ],
+    "keywords": "MoTeC C127 / C187 Base articulada Base articulada Pivoting base",
+    "images": {
+      "97-01-motec-c127-c187": [
+        "Display MoTeC sobre el tablero",
+        "Display MoTeC sobre o painel",
+        "MoTeC display on the dashboard"
+      ],
+      "97-02-motec-c127-c187": [
+        "Marco vacío con tres orificios y paso de cables",
+        "Moldura vazia com três furos e passagem de cabos",
+        "Empty frame with three holes and cable opening"
+      ],
+      "97-03-motec-c127-c187": [
+        "Inclinación del display vista de lado",
+        "Inclinação do display vista de lado",
+        "Side view of the display tilt"
+      ],
+      "97-04-motec-c127-c187": [
+        "Parte trasera del soporte y la base",
+        "Parte traseira do suporte e da base",
+        "Rear view of the bracket and base"
+      ],
+      "97-05-motec-c127-c187": [
+        "Detalle del eje de giro",
+        "Detalhe do eixo de rotação",
+        "Close-up of the pivot"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/racing-car-mount-motec-c125-c127-c185-c187",
+      "gallerySha256": [
+        "ff65d1a42e42e9c938aa32bb839105d3a24227c9a384ef372495a444e934d4d8",
+        "b178f0ace6b0898946c82ab6b49e1e283655d7385366de19b5d1f846d40f7f08",
+        "66e44eaa8c93afc1b612e03bcac4308ae23e4a74daf7a44171e073695ae1c9e5",
+        "ab86cad7d59c12a4e6796d36a71a05e3628fc64c9a2817c785fa8a72e143b0b5",
+        "12322b885caa00e27fdccb043a5bd615edbbff685cd2432e5db1aac5b37f0239"
+      ],
+      "originalSha256": [
+        "6ca0e5140919bbce756ebd73741b825e666cc81263f7936f9be24d5c2382d4bf",
+        "5721843215864f249524e0a1ca14a19555108cb61e7f1a780ce2faa11a21140e",
+        "e18733c7205bd34cef50e7110fb914d45c63354834954c9e2b8a69c02d47d11a",
+        "c37c889ce399222baff9e75e16357c389b7f5f1711291c189a06fb621f97ede3",
+        "e5b04385a740d4afcef7b46dfb13749d4c8055057e895feff86e2845649ee453"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "double-din-mount-for-fueltech-ft450-400-550-nissan-300zx",
+    "price": 9.0,
+    "files": 1,
+    "title": [
+      "Soporte doble DIN Nissan 300ZX para FuelTech FT400 / FT450 / FT550",
+      "Moldura 2 DIN Nissan 300ZX para FuelTech FT400 / FT450 / FT550",
+      "Nissan 300ZX double DIN FuelTech FT400 / FT450 / FT550 dash mount"
+    ],
+    "description": [
+      "La moldura coloca la pantalla de la FuelTech en el hueco de la radio original del Nissan 300ZX.",
+      "A moldura posiciona a tela da FuelTech no espaço do rádio original do Nissan 300ZX.",
+      "The panel positions the FuelTech display in the factory radio opening of the Nissan 300ZX."
+    ],
+    "assembly": [
+      "Comprobá que la consola tenga espacio doble DIN y que la ECU sea uno de estos modelos FT400 / FT450 / FT550.",
+      "Confira o espaço 2 DIN no console e o modelo da ECU (FT400 / FT450 / FT550).",
+      "Check the double DIN opening and confirm your ECU model (FT400 / FT450 / FT550)."
+    ],
+    "contents": [
+      "1 STL de la moldura doble DIN.",
+      "1 STL da moldura 2 DIN.",
+      "1 STL file for the double DIN panel."
+    ],
+    "printing": [
+      "PETG / ABS / PLA. Relleno mínimo del 40 %. Imprimí con soportes. Se recomienda ABS.",
+      "PETG / ABS / PLA. Preenchimento mínimo de 40%. Imprima com suportes. Recomenda-se ABS.",
+      "PETG / ABS / PLA. Minimum 40% infill. Print with supports. ABS recommended."
+    ],
+    "slug": "300zx-din",
+    "paths": [
+      "soporte-doble-din-nissan-300zx-para-fueltech-ft400-ft450-ft550",
+      "moldura-2-din-nissan-300zx-para-fueltech-ft400-ft450-ft550",
+      "nissan-300zx-double-din-fueltech-ft400-ft450-ft550-dash-mount"
+    ],
+    "short": [
+      "Soporte doble DIN Nissan 300ZX para FuelTech FT400 / FT450 / FT550",
+      "Moldura 2 DIN Nissan 300ZX para FuelTech FT400 / FT450 / FT550",
+      "Nissan 300ZX double DIN FuelTech FT400 / FT450 / FT550 dash mount"
+    ],
+    "seo": [
+      "Soporte doble DIN Nissan 300ZX para FuelTech FT400 / FT450 / FT550 · STL | JG3D Works",
+      "Moldura 2 DIN Nissan 300ZX para FuelTech FT400 / FT450 / FT550 · STL | JG3D Works",
+      "Nissan 300ZX double DIN FuelTech FT400 / FT450 / FT550 dash mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Doble DIN",
+      "Duplo DIN",
+      "Double DIN"
+    ],
+    "tag": "Nissan 300ZX · FuelTech FT400 / FT450 / FT550",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Nissan 300ZX"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech FT400 / FT450 / FT550"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Doble DIN",
+          "Duplo DIN",
+          "Double DIN"
+        ]
+      ]
+    ],
+    "related": [
+      "g3-din",
+      "ft-nano-arm"
+    ],
+    "keywords": "Nissan 300ZX FuelTech FT400 / FT450 / FT550 Doble DIN Duplo DIN Double DIN",
+    "images": {
+      "98-02-nissan-300zx-fueltech": [
+        "FuelTech en la moldura doble DIN del 300ZX",
+        "FuelTech na moldura duplo DIN do 300ZX",
+        "FuelTech in the 300ZX double DIN trim"
+      ],
+      "98-01-nissan-300zx-fueltech": [
+        "Frente del marco con recorte lateral",
+        "Frente da moldura com recorte lateral",
+        "Front of the frame with side cutout"
+      ],
+      "98-03-nissan-300zx-fueltech": [
+        "Detalle del borde en perspectiva",
+        "Detalhe da borda em perspectiva",
+        "Angled view of the edge"
+      ],
+      "98-04-nissan-300zx-fueltech": [
+        "Profundidad del marco vista de lado",
+        "Profundidade da moldura vista de lado",
+        "Side view showing frame depth"
+      ],
+      "98-05-nissan-300zx-fueltech": [
+        "Parte trasera de la pantalla instalada",
+        "Parte traseira da tela instalada",
+        "Back of the installed display"
+      ],
+      "98-06-nissan-300zx-fueltech": [
+        "Marco vacío desde el ángulo opuesto",
+        "Moldura vazia vista do ângulo oposto",
+        "Empty frame from the opposite angle"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/double-din-mount-for-fueltech-ft450-400-550-nissan-300zx",
+      "gallerySha256": [
+        "0f40eba73ea425a2037ac684baa94f87a6be70f1a5fb839515b52835ab146dbd",
+        "e47f14e8bd61ce432c24021a60060996acb3f7437dd3ce31e72c93b93ab8112c",
+        "4b3637ae4bd68a436cb14b88f7e976683c279a64007c22797f6a02b2916b78d2",
+        "ec37d3a203913c7123ef559a8357dff136c3e2e0db72fefab2ba16364e2d1afb",
+        "aba9b346959ad3103484affa369804ef1295b04c49a864f467920953b524202f",
+        "87bdd45ee3277c5c17e0a013a68cc1cc42590b6c73eee3654bf1f277317ed5d0"
+      ],
+      "originalSha256": [
+        "e0b55a7531f5c6ba2bf539c4608e3bece91338bba56f0ef071834370073dea2c",
+        "bde38c88b94bff5d8ee503c9ee1dd2b21893e6222776f6ef5fe783a7d6d81d54",
+        "b2e73a9f61941cd6e34f3e4ddebf3320a79277956d42f80132fa340a982285c4",
+        "0500727a353ab42f913be249c1bd86ea9bf39b47cdc51e5911cc505f251d3445",
+        "47ec3f57f641d04ace94edab815b420ea49b2f621cdf6edabcc96fea131e2ced",
+        "1c65228189c5545d5ee0635e53c091a69bf5e9998a0130a9d0bf64863930c8d7"
+      ]
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "keychain-for-johnson-evinrude-outboard-motors-nautical-accessory",
+    "price": 1.25,
+    "files": 2,
+    "title": [
+      "Llaveros Johnson y Evinrude para motores fuera de borda",
+      "Chaveiros Johnson e Evinrude para motores de popa",
+      "Johnson and Evinrude outboard motor keychains"
+    ],
+    "description": [
+      "Dos diseños náuticos compactos para identificar las llaves de la embarcación.",
+      "Dois modelos náuticos compactos para identificar as chaves do barco.",
+      "Two compact nautical designs for identifying boat keys."
+    ],
+    "assembly": [
+      "Elegí el archivo según la marca del motor.",
+      "Escolha o arquivo conforme a marca do motor.",
+      "Choose the file that matches your outboard brand."
+    ],
+    "contents": [
+      "2 STL. Un llavero Johnson y uno Evinrude.",
+      "2 STL. Um chaveiro Johnson e outro Evinrude.",
+      "2 STL files. One Johnson and one Evinrude keychain."
+    ],
+    "printing": [
+      "PLA / ABS / PETG. Relleno mínimo del 20 %. Boquilla de 0,4 mm.",
+      "PLA / ABS / PETG. Preenchimento mínimo de 20%. Bico de 0,4 mm.",
+      "PLA / ABS / PETG. Minimum 20% infill. Use a 0.4 mm nozzle."
+    ],
+    "slug": "marine-keys",
+    "paths": [
+      "llaveros-johnson-y-evinrude-para-motores-fuera-de-borda",
+      "chaveiros-johnson-e-evinrude-para-motores-de-popa",
+      "johnson-and-evinrude-outboard-motor-keychains"
+    ],
+    "short": [
+      "Llaveros Johnson y Evinrude para motores fuera de borda",
+      "Chaveiros Johnson e Evinrude para motores de popa",
+      "Johnson and Evinrude outboard motor keychains"
+    ],
+    "seo": [
+      "Llaveros Johnson y Evinrude para motores fuera de borda · STL | JG3D Works",
+      "Chaveiros Johnson e Evinrude para motores de popa · STL | JG3D Works",
+      "Johnson and Evinrude outboard motor keychains · STL | JG3D Works"
+    ],
+    "category": [
+      "Llaveros",
+      "Chaveiros",
+      "Keychains"
+    ],
+    "tag": "Johnson / Evinrude",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "Johnson / Evinrude"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Llaveros",
+          "Chaveiros",
+          "Keychains"
+        ]
+      ]
+    ],
+    "related": [
+      "marine-cover",
+      "gopro38"
+    ],
+    "keywords": "Johnson / Evinrude Johnson / Evinrude Llaveros Chaveiros Keychains",
+    "images": {
+      "99-06-johnson-evinrude-keychain": [
+        "Llavero Evinrude arriba y Johnson abajo",
+        "Chaveiro Evinrude acima e Johnson abaixo",
+        "Evinrude keychain above Johnson"
+      ],
+      "99-01-johnson-evinrude-keychain": [
+        "Ambos llaveros en una anilla con cinta",
+        "Os dois chaveiros na argola com fita",
+        "Both keychains on a ring with a lanyard"
+      ],
+      "99-02-johnson-evinrude-keychain": [
+        "Llavero Johnson en la mano al aire libre",
+        "Chaveiro Johnson na mão ao ar livre",
+        "Johnson keychain held outdoors"
+      ],
+      "99-03-johnson-evinrude-keychain": [
+        "Tamaño de ambos llaveros en la palma de la mano",
+        "Tamanho dos dois chaveiros na palma da mão",
+        "Both keychains in the palm of a hand for scale"
+      ],
+      "99-04-johnson-evinrude-keychain": [
+        "Primer plano del logo Johnson impreso",
+        "Detalhe do logotipo Johnson impresso",
+        "Close-up of the printed Johnson logo"
+      ],
+      "99-05-johnson-evinrude-keychain": [
+        "Logos lado a lado sobre fondo blanco",
+        "Logotipos lado a lado sobre fundo branco",
+        "Logos side by side on a white background"
+      ],
+      "99-07-johnson-evinrude-keychain": [
+        "Vista en ángulo del espesor de las piezas",
+        "Vista em ângulo da espessura das peças",
+        "Angled view showing the thickness of both pieces"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/joyas/keychain-for-johnson-evinrude-outboard-motors-nautical-accessory",
+      "gallerySha256": [
+        "e6676000ceb51324506e28569badba8e7a82dddd1e7d215524d7488aa2410511",
+        "d853deca3e97b6a50b9c9b0cbcf6cdf1d02d65bb116885dad0b1a66e0febb220",
+        "e392657bfd68290744f18cbfd8a714c78f372ad00ecfc14a4a5c4cb6d22b1ad0",
+        "68d305ada6252eb7ecf30eb480c099a2bda2a3d77cbc5649fd58843adff6266b",
+        "796118f32fd712f30560795c91b26f621a5e35257ffa587e91453f96c885198b",
+        "8dca334e5a13ce9c9ba40c899111139c9db31549f785d4bda96d330d5817c95d",
+        "0d5a28f8dea5a87367bd681b06fb1fdeba914458b7fa2e21e029b22b8e35d376"
+      ],
+      "originalSha256": [
+        "073461486429c716096f0a3b687c940546ad0a172da8a6c829e915f696d55ef5",
+        "dac40042212dcf2815db5d31827cf58ffd4940f13b8267c3d300a22529dd8d58",
+        "b1afcb4784aa77f6786b36b6c74b481303377f46ac5a96d6af9cc37c8f777efb",
+        "02d8ef5393400887b5d3e499e3fa62a48efd3837f7fdf058676f9805aeb249d2",
+        "ffe6394907a9d072e98f5612deb9493d61fb4fffc84563f23b88034a001cb498",
+        "6205b25fb99abf164387c7780001f3824aa556976336c562b37b08b244664fff",
+        "2a81536e0225200e72a177926fcab09b9f7789a486e3e0de72a4d7a30c96f7df"
+      ],
+      "jpegSizes": {
+        "99-06-johnson-evinrude-keychain": [
+          1920,
+          1080
+        ],
+        "99-02-johnson-evinrude-keychain": [
+          3024,
+          4032
+        ],
+        "99-03-johnson-evinrude-keychain": [
+          3024,
+          4032
+        ],
+        "99-04-johnson-evinrude-keychain": [
+          3024,
+          4032
+        ],
+        "99-05-johnson-evinrude-keychain": [
+          1920,
+          1080
+        ],
+        "99-07-johnson-evinrude-keychain": [
+          1920,
+          1080
+        ]
+      }
+    }
+  },
+  {
+    "batch": 8,
+    "catalog": "johnson-evinrude-323797-0323797-control-box-shift-throttle-lever-cover-1979-81",
+    "price": 14.0,
+    "files": 2,
+    "title": [
+      "Tapa de palanca Johnson Evinrude 323797 / 0323797 de 1979 a 1981",
+      "Tampa da alavanca Johnson Evinrude 323797 / 0323797 de 1979 a 1981",
+      "Johnson Evinrude 323797 0323797 shift and throttle lever cover 1979–1981"
+    ],
+    "description": [
+      "Tapa de repuesto para la palanca de cambios y acelerador de la caja de mando Johnson o Evinrude de 1979 a 1981.",
+      "Tampa de reposição da alavanca de marcha e aceleração da caixa de comando Johnson ou Evinrude de 1979 a 1981.",
+      "Replacement shift and throttle lever cover for 1979–1981 Johnson or Evinrude control boxes."
+    ],
+    "assembly": [
+      "Podés imprimir el logo 3D o pedir el vector de la calcomanía frontal por separado.",
+      "Você pode imprimir o logo 3D ou solicitar o vetor do adesivo frontal à parte.",
+      "Print the 3D logo or request the front decal vector separately."
+    ],
+    "contents": [
+      "2 STL. Tapa y logo 3D opcional.",
+      "2 STL. Tampa e logo 3D opcional.",
+      "2 STL files. Lever cover and optional 3D logo."
+    ],
+    "printing": [
+      "PETG / ABS / PLA+. Relleno mínimo del 80 %. Imprimí con soportes. Se recomienda ABS.",
+      "PETG / ABS / PLA+. Preenchimento mínimo de 80%. Imprima com suportes. Recomenda-se ABS.",
+      "PETG / ABS / PLA+. Minimum 80% infill. Print with supports. ABS recommended."
+    ],
+    "slug": "marine-cover",
+    "paths": [
+      "tapa-de-palanca-johnson-evinrude-323797-0323797-de-1979-a-1981",
+      "tampa-da-alavanca-johnson-evinrude-323797-0323797-de-1979-a-1981",
+      "johnson-evinrude-323797-0323797-shift-and-throttle-lever-cover-1979-1981"
+    ],
+    "short": [
+      "Tapa de palanca Johnson Evinrude 323797 / 0323797 de 1979 a 1981",
+      "Tampa da alavanca Johnson Evinrude 323797 / 0323797 de 1979 a 1981",
+      "Johnson Evinrude 323797 0323797 shift and throttle lever cover 1979–1981"
+    ],
+    "seo": [
+      "Tapa de palanca Johnson Evinrude 323797 / 0323797 de 1979 a 1981 · STL | JG3D Works",
+      "Tampa da alavanca Johnson Evinrude 323797 / 0323797 de 1979 a 1981 · STL | JG3D Works",
+      "Johnson Evinrude 323797 0323797 shift and throttle lever cover 1979–1981 · STL | JG3D Works"
+    ],
+    "category": [
+      "Palanca de mando",
+      "Alavanca de comando",
+      "Control lever"
+    ],
+    "tag": "Johnson / Evinrude 1979–1981 · 323797 / 0323797",
+    "specs": [
+      [
+        [
+          "Aplicación",
+          "Aplicação",
+          "Application"
+        ],
+        "Johnson / Evinrude 1979–1981"
+      ],
+      [
+        [
+          "Referencia",
+          "Referência",
+          "Part number"
+        ],
+        "323797 / 0323797"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Palanca de mando",
+          "Alavanca de comando",
+          "Control lever"
+        ]
+      ]
+    ],
+    "related": [
+      "marine-keys",
+      "gopro38"
+    ],
+    "keywords": "Johnson / Evinrude 1979–1981 323797 / 0323797 Palanca de mando Alavanca de comando Control lever",
+    "images": {
+      "100-10-johnson-evinrude-323797": [
+        "Tapa instalada en la palanca de la embarcación",
+        "Tampa instalada na alavanca da embarcação",
+        "Cover fitted to the boat’s control lever"
+      ],
+      "100-01-johnson-evinrude-323797": [
+        "Frente de la tapa de palanca",
+        "Frente da tampa da alavanca",
+        "Front of the control lever cover"
+      ],
+      "100-02-johnson-evinrude-323797": [
+        "Perfil delgado de la tapa",
+        "Perfil fino da tampa",
+        "Thin side profile of the cover"
+      ],
+      "100-03-johnson-evinrude-323797": [
+        "Orificios de montaje en el reverso",
+        "Furos de montagem no verso",
+        "Mounting holes on the back"
+      ],
+      "100-04-johnson-evinrude-323797": [
+        "Las dos tapas con sus emblemas",
+        "As duas tampas com seus emblemas",
+        "Both covers with their respective emblems"
+      ],
+      "100-05-johnson-evinrude-323797": [
+        "Detalle del rebaje y del gráfico del extremo",
+        "Detalhe do rebaixo e da ilustração na ponta",
+        "Detail of the recess and end graphic"
+      ],
+      "100-06-johnson-evinrude-323797": [
+        "Frente de la primera variante en perspectiva",
+        "Frente da primeira versão em perspectiva",
+        "Angled front view of the first version"
+      ],
+      "100-07-johnson-evinrude-323797": [
+        "Vista oblicua de la segunda variante",
+        "Vista oblíqua da segunda versão",
+        "Angled view of the second version"
+      ],
+      "100-08-johnson-evinrude-323797": [
+        "Curvatura superior vista de lado",
+        "Curvatura superior vista de lado",
+        "Side view of the upper bend"
+      ],
+      "100-09-johnson-evinrude-323797": [
+        "Reverso de ambas tapas",
+        "Verso das duas tampas",
+        "Backs of both covers"
+      ],
+      "100-11-johnson-evinrude-323797": [
+        "Palanca y caja de mando completas",
+        "Alavanca e caixa de comando completas",
+        "Full view of the lever and control box"
+      ],
+      "100-12-johnson-evinrude-323797": [
+        "Ubicación del mando junto a los asientos",
+        "Posição do comando ao lado dos bancos",
+        "Control position next to the seats"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/johnson-evinrude-323797-0323797-control-box-shift-throttle-lever-cover-1979-81",
+      "gallerySha256": [
+        "fff6425287d132aa67097c710e81ae6ee5b0a49a66bd860f475404663d582151",
+        "9456bef846d5699a4397326c290d3f184891b87735d3650411b14b9062b83a32",
+        "83c0d05c85685842a47899c6a4e5e163c6ca6b7ac3c76f9fb33c863107ff368b",
+        "668979775f051283a84865baacdc4027a278b09e5399e5763cd40a1c7df3f8a0",
+        "520d3acb39b7ce015e267ec2d20cd622a0dab32e210cd3d257420410135f991f",
+        "5c01940052e7af95e3ff3ddc536aaee5c9d606aedb791b89e215fa77079305c2",
+        "1d1730343c95e161494cb07d6916014a2faa568d0d8a3e2340f465b76a453eb6",
+        "1d1730343c95e161494cb07d6916014a2faa568d0d8a3e2340f465b76a453eb6",
+        "e0d8f430314881da8397d92e7fc28ac8c4c5a911b7eaf2a67c3495dfa838ec11",
+        "661d54ca207c1749974230dc37b0fc2de3394b65b2f2fe09026ffdaf6db58b74",
+        "c7c36c4f23addc225a0daff0ae02966cfbedfcce5a204d7c05e358efa0f78bb7",
+        "3af36e00a364748b790a99a156260c3f2f3a4d314079b7a0a715616a84b27138"
+      ],
+      "originalSha256": [
+        "1fa46478f2210c9660c64731cabe3fd6ff4a220cdcd78e4cb056c005393ba154",
+        "b49abd00a07a97d15c08e62913c551f86aae7349c90f47f150a5226a1c346f98",
+        "b2f2cc10de99951206248adeff3a5807917d58b89d402f83c47def4dd346a623",
+        "3454d95b67b1b568690f7cace020d5e57402c730508af55d06a2e2d219d814a8",
+        "014eefff017364d806b28bdd94765d013168d82b598924826ead969e70d0bc16",
+        "81cf71be9ad80d126df939b19edfa6325e3dd6c8f2b34a33c4295b8c463bb09b",
+        "f4a94ab97164ebdff034ce93d4cbd42bfb7f1d5a5fb464ed3ac7b1126d189334",
+        "f4a94ab97164ebdff034ce93d4cbd42bfb7f1d5a5fb464ed3ac7b1126d189334",
+        "bd3e62c808e8f865c37d14dc8fadfcc7b4bc98e29b84419727f11678354f12d6",
+        "442ef778c536130c0780349d0c6840a3eb470bb8ec546f65c36325178062229c",
+        "3e16128067b955f2decb0989dd4d59cb701c49c982b01e2e2204c92096ef894f",
+        "0ec249295656fe82aee1eca13bfaea57aa7b9681f4fbbe319aae81d836d418f8"
+      ],
+      "jpegSizes": {
+        "100-10-johnson-evinrude-323797": [
+          3024,
+          4032
+        ],
+        "100-11-johnson-evinrude-323797": [
+          3024,
+          4032
+        ],
+        "100-12-johnson-evinrude-323797": [
+          3024,
+          4032
+        ]
+      }
+    }
   }
 ]
