@@ -1189,5 +1189,405 @@ const FEATURED = {
       "title": "Chevette 1982–1993 FuelTech FT300 FT350 FT400 FT500 and Gear Controller dash panel",
       "path": "products/chevette-1982-1993-fueltech-ft300-ft350-ft400-ft500-and-gear-controller-dash-panel.html"
     }
+  },
+  "wideband-compact-w4-o2-support-ashtray-mount-gol-g1-satellite-panel": {
+    "img": "catalog/fichas/img/61-05-gol-g1-octtane-w4.webp",
+    "batch": 7,
+    "price": 8.0,
+    "count": 7,
+    "tag": "VW Gol G1 / Gol Quadrado · Octtane Compact W4 O2",
+    "keywords": "VW Gol G1 / Gol Quadrado Octtane Compact W4 O2 Cenicero Cinzeiro Ashtray",
+    "es": {
+      "title": "Soporte Octtane W4 O2 para cenicero Gol G1 con tablero satélite",
+      "path": "es/productos/soporte-octtane-w4-o2-para-cenicero-gol-g1-con-tablero-satelite.html"
+    },
+    "pt": {
+      "title": "Suporte Octtane W4 O2 no cinzeiro Gol Quadrado painel satélite",
+      "path": "pt/produtos/suporte-octtane-w4-o2-no-cinzeiro-gol-quadrado-painel-satelite.html"
+    },
+    "en": {
+      "title": "VW Gol G1 satellite dash ashtray mount for Octtane W4 O2",
+      "path": "products/vw-gol-g1-satellite-dash-ashtray-mount-for-octtane-w4-o2.html"
+    }
+  },
+  "suporte-fueltech-difusor-de-ar-retangular-chevette-ft450-ft550-ft-600-wide": {
+    "img": "catalog/fichas/img/62-07-chevette-ft450-550-600-nano.webp",
+    "batch": 7,
+    "price": 10.0,
+    "count": 11,
+    "tag": "Chevette 1982–1993 · FT450 / FT550 / FT600 + Nano Pro / V2",
+    "keywords": "Chevette 1982–1993 FT450 / FT550 / FT600 + Nano Pro / V2 Rejilla central Difusor central Center vent",
+    "es": {
+      "title": "Soporte Chevette 1982–1993 para FT450 FT550 FT600 y Nano Pro o V2 en rejilla rectangular",
+      "path": "es/productos/soporte-chevette-1982-1993-para-ft450-ft550-ft600-y-nano-pro-o-v2-en-rejilla-rectangular.html"
+    },
+    "pt": {
+      "title": "Suporte no difusor Chevette 1982–1993 FT450 FT550 FT600 e Nano Pro ou V2",
+      "path": "pt/produtos/suporte-no-difusor-chevette-1982-1993-ft450-ft550-ft600-e-nano-pro-ou-v2.html"
+    },
+    "en": {
+      "title": "Chevette 1982–1993 rectangular vent mount for FT450 FT550 FT600 and Nano Pro or V2",
+      "path": "products/chevette-1982-1993-rectangular-vent-mount-for-ft450-ft550-ft600-and-nano-pro-or-v2.html"
+    }
+  },
+  "suporte-wideband-injepro-wb-mini-cinzeiro-chevette-tubarao-1973-a-1982": {
+    "img": "catalog/fichas/img/63-01-chevette-injepro-wb-mini.webp",
+    "batch": 7,
+    "price": 8.0,
+    "count": 6,
+    "tag": "Chevette Tubarão 1973–1982 · Injepro WB Mini",
+    "keywords": "Chevette Tubarão 1973–1982 Injepro WB Mini Cenicero Cinzeiro Ashtray",
+    "es": {
+      "title": "Soporte Injepro WB Mini para cenicero Chevette Tubarão 1973–1982",
+      "path": "es/productos/soporte-injepro-wb-mini-para-cenicero-chevette-tubarao-1973-1982.html"
+    },
+    "pt": {
+      "title": "Suporte Injepro WB Mini no cinzeiro do Chevette Tubarão 1973–1982",
+      "path": "pt/produtos/suporte-injepro-wb-mini-no-cinzeiro-do-chevette-tubarao-1973-1982.html"
+    },
+    "en": {
+      "title": "Chevette Tubarão 1973–1982 Injepro WB Mini ashtray mount",
+      "path": "products/chevette-tubarao-1973-1982-injepro-wb-mini-ashtray-mount.html"
+    }
+  },
+  "suporte-fueltech-wideband-wb-02-nano-chevette-1982-1993": {
+    "img": "catalog/fichas/img/64-01-chevette-nano-wb02.webp",
+    "batch": 7,
+    "price": 8.0,
+    "count": 6,
+    "tag": "Chevette 1982–1993 · FuelTech Nano WB-02",
+    "keywords": "Chevette 1982–1993 FuelTech Nano WB-02 Tablero Painel Dashboard",
+    "es": {
+      "title": "Soporte de tablero Chevette 1982–1993 para FuelTech WB-02 Nano clásica",
+      "path": "es/productos/soporte-de-tablero-chevette-1982-1993-para-fueltech-wb-02-nano-clasica.html"
+    },
+    "pt": {
+      "title": "Suporte de painel Chevette 1982–1993 para FuelTech WB-02 Nano antiga",
+      "path": "pt/produtos/suporte-de-painel-chevette-1982-1993-para-fueltech-wb-02-nano-antiga.html"
+    },
+    "en": {
+      "title": "Chevette 1982–1993 dashboard mount for original FuelTech WB-02 Nano",
+      "path": "products/chevette-1982-1993-dashboard-mount-for-original-fueltech-wb-02-nano.html"
+    }
+  },
+  "suporte-fueltech-ft450-ft550-ft600-cinzeiro-gol-quadrado-wideband-nano-pro-n": {
+    "img": "catalog/fichas/img/65-01-gol-g1-ft450-550-600-nano.webp",
+    "batch": 7,
+    "price": 10.0,
+    "count": 10,
+    "tag": "VW Gol G1 / Gol Quadrado · FT450 / FT550 / FT600 + Nano Pro / V2",
+    "keywords": "VW Gol G1 / Gol Quadrado FT450 / FT550 / FT600 + Nano Pro / V2 Cenicero Cinzeiro Ashtray",
+    "es": {
+      "title": "Soporte de cenicero Gol G1 para FT450 FT550 FT600 y Nano Pro o V2",
+      "path": "es/productos/soporte-de-cenicero-gol-g1-para-ft450-ft550-ft600-y-nano-pro-o-v2.html"
+    },
+    "pt": {
+      "title": "Suporte de cinzeiro Gol Quadrado FT450 FT550 FT600 e Nano Pro ou V2",
+      "path": "pt/produtos/suporte-de-cinzeiro-gol-quadrado-ft450-ft550-ft600-e-nano-pro-ou-v2.html"
+    },
+    "en": {
+      "title": "VW Gol G1 ashtray mount for FT450 FT550 FT600 and Nano Pro or V2",
+      "path": "products/vw-gol-g1-ashtray-mount-for-ft450-ft550-ft600-and-nano-pro-or-v2.html"
+    }
+  },
+  "suporte-fueltech-wideband-nano-pro-wb-02-nano-v2-chevette-tubarao-1973-a-1982": {
+    "img": "catalog/fichas/img/66-08-chevette-nano-v2-pro.webp",
+    "batch": 7,
+    "price": 8.0,
+    "count": 8,
+    "tag": "Chevette Tubarão 1973–1982 · FuelTech Nano Pro / WB-O2 Nano V2",
+    "keywords": "Chevette Tubarão 1973–1982 FuelTech Nano Pro / WB-O2 Nano V2 Tablero Painel Dashboard",
+    "es": {
+      "title": "Soporte FuelTech Nano Pro y WB-02 Nano V2 para Chevette Tubarão 1973–1982",
+      "path": "es/productos/soporte-fueltech-nano-pro-y-wb-02-nano-v2-para-chevette-tubarao-1973-1982.html"
+    },
+    "pt": {
+      "title": "Suporte FuelTech Nano Pro e WB-02 Nano V2 Chevette Tubarão 1973–1982",
+      "path": "pt/produtos/suporte-fueltech-nano-pro-e-wb-02-nano-v2-chevette-tubarao-1973-1982.html"
+    },
+    "en": {
+      "title": "Chevette Tubarão 1973–1982 FuelTech Nano Pro and WB-02 Nano V2 mount",
+      "path": "products/chevette-tubarao-1973-1982-fueltech-nano-pro-and-wb-02-nano-v2-mount.html"
+    }
+  },
+  "suporte-wideband-nano-wb-02-cinzeiro-gol-g1-painel-satelite": {
+    "img": "catalog/fichas/img/67-01-gol-g1-nano-wb02.webp",
+    "batch": 7,
+    "price": 8.0,
+    "count": 6,
+    "tag": "VW Gol G1 / Gol Quadrado · FuelTech Nano WB-02",
+    "keywords": "VW Gol G1 / Gol Quadrado FuelTech Nano WB-02 Cenicero Cinzeiro Ashtray",
+    "es": {
+      "title": "Soporte FuelTech Nano WB-02 para cenicero Gol G1 con tablero satélite",
+      "path": "es/productos/soporte-fueltech-nano-wb-02-para-cenicero-gol-g1-con-tablero-satelite.html"
+    },
+    "pt": {
+      "title": "Suporte FuelTech Nano WB-02 no cinzeiro Gol Quadrado painel satélite",
+      "path": "pt/produtos/suporte-fueltech-nano-wb-02-no-cinzeiro-gol-quadrado-painel-satelite.html"
+    },
+    "en": {
+      "title": "VW Gol G1 satellite dashboard ashtray mount for FuelTech Nano WB-02",
+      "path": "products/vw-gol-g1-satellite-dashboard-ashtray-mount-for-fueltech-nano-wb-02.html"
+    }
+  },
+  "superseal-1-0-26-and-34-pin-connector-backshell-boot-wire-protection-cover": {
+    "img": "catalog/fichas/img/68-05-superseal-26-34.webp",
+    "batch": 7,
+    "price": 20.0,
+    "count": 6,
+    "tag": "Superseal 1.0 · 26 / 34 pin · Ø 15 mm",
+    "keywords": "Superseal 1.0 26 / 34 pin · Ø 15 mm Ramales Chicotes Wiring harnesses",
+    "es": {
+      "title": "Cubiertas Superseal 1.0 de 26 y 34 pines con salida de 15 mm",
+      "path": "es/productos/cubiertas-superseal-1-0-de-26-y-34-pines-con-salida-de-15-mm.html"
+    },
+    "pt": {
+      "title": "Capas Superseal 1.0 de 26 e 34 vias com saída de 15 mm",
+      "path": "pt/produtos/capas-superseal-1-0-de-26-e-34-vias-com-saida-de-15-mm.html"
+    },
+    "en": {
+      "title": "Superseal 1.0 26 and 34 pin backshells with 15 mm cable outlet",
+      "path": "products/superseal-1-0-26-and-34-pin-backshells-with-15-mm-cable-outlet.html"
+    }
+  },
+  "suporte-wideband-nanopro-nano-wb02-cinzeiro-gol-g1-painel-satelite": {
+    "img": "catalog/fichas/img/69-01-gol-g1-nano-pro.webp",
+    "batch": 7,
+    "price": 8.0,
+    "count": 7,
+    "tag": "VW Gol G1 / Gol Quadrado · FuelTech Nano Pro",
+    "keywords": "VW Gol G1 / Gol Quadrado FuelTech Nano Pro Cenicero Cinzeiro Ashtray",
+    "es": {
+      "title": "Soporte FuelTech Nano Pro para cenicero Gol G1 con tablero satélite",
+      "path": "es/productos/soporte-fueltech-nano-pro-para-cenicero-gol-g1-con-tablero-satelite.html"
+    },
+    "pt": {
+      "title": "Suporte FuelTech Nano Pro no cinzeiro Gol Quadrado painel satélite",
+      "path": "pt/produtos/suporte-fueltech-nano-pro-no-cinzeiro-gol-quadrado-painel-satelite.html"
+    },
+    "en": {
+      "title": "VW Gol G1 satellite dash ashtray mount for FuelTech Nano Pro",
+      "path": "products/vw-gol-g1-satellite-dash-ashtray-mount-for-fueltech-nano-pro.html"
+    }
+  },
+  "suporte-injepro-t20k-wideband-mini-com-display": {
+    "img": "catalog/fichas/img/70-04-injepro-t20k-wideband.webp",
+    "batch": 7,
+    "price": 10.0,
+    "count": 7,
+    "tag": "Universal · Injepro T20K + WB Mini Display",
+    "keywords": "Universal Injepro T20K + WB Mini Display Soporte articulado Suporte articulado Adjustable mount",
+    "es": {
+      "title": "Soporte articulado Injepro T20K con una o dos Wideband Mini Display",
+      "path": "es/productos/soporte-articulado-injepro-t20k-con-una-o-dos-wideband-mini-display.html"
+    },
+    "pt": {
+      "title": "Suporte articulado Injepro T20K com uma ou duas Wideband Mini Display",
+      "path": "pt/produtos/suporte-articulado-injepro-t20k-com-uma-ou-duas-wideband-mini-display.html"
+    },
+    "en": {
+      "title": "Injepro T20K adjustable mount for single or dual Wideband Mini displays",
+      "path": "products/injepro-t20k-adjustable-mount-for-single-or-dual-wideband-mini-displays.html"
+    }
+  },
+  "suporte-fueltech-difusor-de-ar-retangular-chevette-ft250-ft300-ft350-ft4": {
+    "img": "catalog/fichas/img/71-05-chevette-ft250-ft550.webp",
+    "batch": 7,
+    "price": 8.0,
+    "count": 11,
+    "tag": "Chevette 1987–1994 · FT250 / FT300 / FT350 / FT400 / FT450 / FT500 / FT550",
+    "keywords": "Chevette 1987–1994 FT250 / FT300 / FT350 / FT400 / FT450 / FT500 / FT550 Rejilla central Difusor central Center vent",
+    "es": {
+      "title": "Soporte FuelTech FT250 a FT550 para difusor rectangular Chevette 1987–1994",
+      "path": "es/productos/soporte-fueltech-ft250-a-ft550-para-difusor-rectangular-chevette-1987-1994.html"
+    },
+    "pt": {
+      "title": "Suporte FuelTech FT250 a FT550 no difusor retangular Chevette 1987–1994",
+      "path": "pt/produtos/suporte-fueltech-ft250-a-ft550-no-difusor-retangular-chevette-1987-1994.html"
+    },
+    "en": {
+      "title": "Chevette 1987–1994 rectangular vent mount for FuelTech FT250 to FT550",
+      "path": "products/chevette-1987-1994-rectangular-vent-mount-for-fueltech-ft250-to-ft550.html"
+    }
+  },
+  "adaptador-de-bobina-vw-para-motor-ford-zetec-rocam-tapa-de-valvulas": {
+    "img": "catalog/fichas/img/72-03-zetec-rocam-bobina-vw.webp",
+    "batch": 7,
+    "price": 6.25,
+    "count": 5,
+    "tag": "Ford Zetec Rocam · VW 1.6 8V",
+    "keywords": "Ford Zetec Rocam VW 1.6 8V Tapa de válvulas Tampa de válvulas Valve cover",
+    "es": {
+      "title": "Adaptador de bobina VW 1.6 8V para tapa de válvulas Ford Zetec Rocam",
+      "path": "es/productos/adaptador-de-bobina-vw-1-6-8v-para-tapa-de-valvulas-ford-zetec-rocam.html"
+    },
+    "pt": {
+      "title": "Adaptador de bobina VW 1.6 8V na tampa de válvulas Ford Zetec Rocam",
+      "path": "pt/produtos/adaptador-de-bobina-vw-1-6-8v-na-tampa-de-valvulas-ford-zetec-rocam.html"
+    },
+    "en": {
+      "title": "Ford Zetec Rocam valve cover adapter for VW 1.6 8V ignition coil",
+      "path": "products/ford-zetec-rocam-valve-cover-adapter-for-vw-1-6-8v-ignition-coil.html"
+    }
+  },
+  "vent-pod-mount-for-fueltech-wb-o2-nano-v2-nano-pro-bmw-e46-1997-2006": {
+    "img": "catalog/fichas/img/73-02-bmw-e46-nano.webp",
+    "batch": 7,
+    "price": 8.0,
+    "count": 8,
+    "tag": "BMW E46 1997–2006 · FuelTech Nano Pro / WB-O2 Nano V2",
+    "keywords": "BMW E46 1997–2006 FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
+    "es": {
+      "title": "Soporte de rejilla BMW E46 1997–2006 para FuelTech Nano Pro y WB-O2 Nano V2",
+      "path": "es/productos/soporte-de-rejilla-bmw-e46-1997-2006-para-fueltech-nano-pro-y-wb-o2-nano-v2.html"
+    },
+    "pt": {
+      "title": "Suporte no difusor BMW E46 1997–2006 para FuelTech Nano Pro e WB-O2 Nano V2",
+      "path": "pt/produtos/suporte-no-difusor-bmw-e46-1997-2006-para-fueltech-nano-pro-e-wb-o2-nano-v2.html"
+    },
+    "en": {
+      "title": "BMW E46 1997–2006 FuelTech Nano Pro and WB-O2 Nano V2 vent pod",
+      "path": "products/bmw-e46-1997-2006-fueltech-nano-pro-and-wb-o2-nano-v2-vent-pod.html"
+    }
+  },
+  "vent-pod-wideband-octtane-w4-vw-golf-mk4-bora-volkswagen": {
+    "img": "catalog/fichas/img/74-02-golf-mk4-bora-w4.webp",
+    "batch": 7,
+    "price": 8.0,
+    "count": 4,
+    "tag": "VW Golf MK4 / Bora · Octtane W4",
+    "keywords": "VW Golf MK4 / Bora Octtane W4 Rejilla de aire Difusor de ar Air vent",
+    "es": {
+      "title": "Soporte de rejilla Octtane W4 para VW Golf MK4 y Bora",
+      "path": "es/productos/soporte-de-rejilla-octtane-w4-para-vw-golf-mk4-y-bora.html"
+    },
+    "pt": {
+      "title": "Suporte Octtane W4 no difusor do VW Golf MK4 e Bora",
+      "path": "pt/produtos/suporte-octtane-w4-no-difusor-do-vw-golf-mk4-e-bora.html"
+    },
+    "en": {
+      "title": "VW Golf MK4 and Bora Octtane W4 wideband vent pod",
+      "path": "products/vw-golf-mk4-and-bora-octtane-w4-wideband-vent-pod.html"
+    }
+  },
+  "soporte-de-ventilacion-para-wideband-octtane-w4-vw-gol-g4-volkswagen": {
+    "img": "catalog/fichas/img/75-05-gol-g4-octtane-w4.webp",
+    "batch": 7,
+    "price": 8.0,
+    "count": 5,
+    "tag": "VW Gol G4 · Octtane W4",
+    "keywords": "VW Gol G4 Octtane W4 Rejilla de aire Difusor de ar Air vent",
+    "es": {
+      "title": "Soporte de ventilación VW Gol G4 para wideband Octtane W4",
+      "path": "es/productos/soporte-de-ventilacion-vw-gol-g4-para-wideband-octtane-w4.html"
+    },
+    "pt": {
+      "title": "Suporte de wideband Octtane W4 no difusor do Gol G4",
+      "path": "pt/produtos/suporte-de-wideband-octtane-w4-no-difusor-do-gol-g4.html"
+    },
+    "en": {
+      "title": "VW Gol G4 Octtane W4 wideband air vent mount",
+      "path": "products/vw-gol-g4-octtane-w4-wideband-air-vent-mount.html"
+    }
+  },
+  "suporte-para-wideband-w4-octtane-montagem-fixa-joacogelos": {
+    "img": "catalog/fichas/img/76-02-octtane-w4-fixed.webp",
+    "batch": 7,
+    "price": 6.0,
+    "count": 5,
+    "tag": "Universal · Octtane W4",
+    "keywords": "Universal Octtane W4 Base fija Base fixa Fixed mount",
+    "es": {
+      "title": "Soporte fijo de tablero para Octtane Wideband Compact W4",
+      "path": "es/productos/soporte-fijo-de-tablero-para-octtane-wideband-compact-w4.html"
+    },
+    "pt": {
+      "title": "Suporte fixo de painel para Octtane Wideband Compact W4",
+      "path": "pt/produtos/suporte-fixo-de-painel-para-octtane-wideband-compact-w4.html"
+    },
+    "en": {
+      "title": "Octtane Wideband Compact W4 fixed dashboard mount",
+      "path": "products/octtane-wideband-compact-w4-fixed-dashboard-mount.html"
+    }
+  },
+  "adjustable-mount-with-sunshade-for-fueltech-ft200-ft250-ft300-ft350": {
+    "img": "catalog/fichas/img/77-02-fueltech-ft200-ft350.webp",
+    "batch": 7,
+    "price": 8.0,
+    "count": 6,
+    "tag": "Universal · FT200 / FT250 / FT300 / FT350",
+    "keywords": "Universal FT200 / FT250 / FT300 / FT350 Soporte articulado Suporte articulado Adjustable mount",
+    "es": {
+      "title": "Soporte regulable con parasol FuelTech FT200 FT250 FT300 FT350",
+      "path": "es/productos/soporte-regulable-con-parasol-fueltech-ft200-ft250-ft300-ft350.html"
+    },
+    "pt": {
+      "title": "Suporte regulável com quebra-sol FuelTech FT200 FT250 FT300 FT350",
+      "path": "pt/produtos/suporte-regulavel-com-quebra-sol-fueltech-ft200-ft250-ft300-ft350.html"
+    },
+    "en": {
+      "title": "FuelTech FT200 FT250 FT300 FT350 adjustable dashboard mount with sun visor",
+      "path": "products/fueltech-ft200-ft250-ft300-ft350-adjustable-dashboard-mount-with-sun-visor.html"
+    }
+  },
+  "soporte-universal-para-injepro-t3000-t4000-t5000-wideband-mini": {
+    "img": "catalog/fichas/img/78-03-injepro-t3000-wb-mini.webp",
+    "batch": 7,
+    "price": 8.0,
+    "count": 4,
+    "tag": "Universal · Injepro T3000 / T4000 / T5000 + WB Mini",
+    "keywords": "Universal Injepro T3000 / T4000 / T5000 + WB Mini Base fija Base fixa Fixed mount",
+    "es": {
+      "title": "Soporte universal fijo Injepro T3000 T4000 T5000 con Wideband Mini",
+      "path": "es/productos/soporte-universal-fijo-injepro-t3000-t4000-t5000-con-wideband-mini.html"
+    },
+    "pt": {
+      "title": "Suporte universal fixo Injepro T3000 T4000 T5000 com Wideband Mini",
+      "path": "pt/produtos/suporte-universal-fixo-injepro-t3000-t4000-t5000-com-wideband-mini.html"
+    },
+    "en": {
+      "title": "Injepro T3000 T4000 T5000 fixed universal mount with Wideband Mini",
+      "path": "products/injepro-t3000-t4000-t5000-fixed-universal-mount-with-wideband-mini.html"
+    }
+  },
+  "soporte-de-ventilacion-vw-gol-g4-para-fueltech-wb-o2-nano-v2-y-nano-pro": {
+    "img": "catalog/fichas/img/79-04-gol-g4-nano-v2-pro.webp",
+    "batch": 7,
+    "price": 8.0,
+    "count": 8,
+    "tag": "VW Gol G4 · FuelTech Nano Pro / WB-O2 Nano V2",
+    "keywords": "VW Gol G4 FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
+    "es": {
+      "title": "Soporte de rejilla Gol G4 para FuelTech WB-O2 Nano V2 y Nano Pro",
+      "path": "es/productos/soporte-de-rejilla-gol-g4-para-fueltech-wb-o2-nano-v2-y-nano-pro.html"
+    },
+    "pt": {
+      "title": "Suporte no difusor Gol G4 para FuelTech WB-O2 Nano V2 e Nano Pro",
+      "path": "pt/produtos/suporte-no-difusor-gol-g4-para-fueltech-wb-o2-nano-v2-e-nano-pro.html"
+    },
+    "en": {
+      "title": "VW Gol G4 FuelTech WB-O2 Nano V2 and Nano Pro vent pod",
+      "path": "products/vw-gol-g4-fueltech-wb-o2-nano-v2-and-nano-pro-vent-pod.html"
+    }
+  },
+  "soporte-de-volante-para-autos-de-competicion-para-canos-de-38-mm-1-5-y-44-m": {
+    "img": "catalog/fichas/img/80-05-roll-cage-steering-wheel-holder.webp",
+    "batch": 7,
+    "price": 4.8,
+    "count": 6,
+    "tag": "Ø 38 / 44 mm · 1.5″ / 1.75″",
+    "keywords": "Ø 38 / 44 mm 1.5″ / 1.75″ Jaula antivuelco Gaiola de proteção Roll cage",
+    "es": {
+      "title": "Soporte de volante desmontable para jaula de 38 o 44 mm",
+      "path": "es/productos/soporte-de-volante-desmontable-para-jaula-de-38-o-44-mm.html"
+    },
+    "pt": {
+      "title": "Porta-volante removível para gaiola de 38 ou 44 mm",
+      "path": "pt/produtos/porta-volante-removivel-para-gaiola-de-38-ou-44-mm.html"
+    },
+    "en": {
+      "title": "Removable steering wheel holder for 38 mm or 44 mm roll cage tubing",
+      "path": "products/removable-steering-wheel-holder-for-38-mm-or-44-mm-roll-cage-tubing.html"
+    }
   }
 };

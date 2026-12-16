@@ -8201,5 +8201,2931 @@
         "9cd2d45189c7a326e8495d96eed9890c7f6c137fd21140c126be950c54b36143"
       ]
     }
+  },
+  {
+    "batch": 7,
+    "catalog": "wideband-compact-w4-o2-support-ashtray-mount-gol-g1-satellite-panel",
+    "files": 1,
+    "title": [
+      "Soporte Octtane W4 O2 para cenicero Gol G1 con tablero satélite",
+      "Suporte Octtane W4 O2 no cinzeiro Gol Quadrado painel satélite",
+      "VW Gol G1 satellite dash ashtray mount for Octtane W4 O2"
+    ],
+    "description": [
+      "El soporte coloca el display Octtane WideBand Compact W4 O2 en el espacio del cenicero del tablero satélite.",
+      "O suporte acomoda o visor Octtane WideBand Compact W4 O2 no lugar do cinzeiro do painel satélite.",
+      "The bracket holds the Octtane WideBand Compact W4 O2 display in the satellite dashboard ashtray recess."
+    ],
+    "assembly": [
+      "Fijá el display al soporte con 2 tornillos M3×10 mm.",
+      "Fixe o visor ao suporte com 2 parafusos M3×10 mm.",
+      "Secure the display to the bracket with 2 M3×10 mm screws."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print with supports."
+    ],
+    "contents": [
+      "1 STL del soporte. El display se compra aparte.",
+      "1 STL do suporte. O visor é vendido separadamente.",
+      "1 STL file for the mount. Display sold separately."
+    ],
+    "price": 8.0,
+    "slug": "ash-w4",
+    "paths": [
+      "soporte-octtane-w4-o2-para-cenicero-gol-g1-con-tablero-satelite",
+      "suporte-octtane-w4-o2-no-cinzeiro-gol-quadrado-painel-satelite",
+      "vw-gol-g1-satellite-dash-ashtray-mount-for-octtane-w4-o2"
+    ],
+    "short": [
+      "Soporte Octtane W4 O2 para cenicero Gol G1 con tablero satélite",
+      "Suporte Octtane W4 O2 no cinzeiro Gol Quadrado painel satélite",
+      "VW Gol G1 satellite dash ashtray mount for Octtane W4 O2"
+    ],
+    "seo": [
+      "Soporte Octtane W4 O2 para cenicero Gol G1 con tablero satélite · STL | JG3D Works",
+      "Suporte Octtane W4 O2 no cinzeiro Gol Quadrado painel satélite · STL | JG3D Works",
+      "VW Gol G1 satellite dash ashtray mount for Octtane W4 O2 · STL | JG3D Works"
+    ],
+    "category": [
+      "Cenicero",
+      "Cinzeiro",
+      "Ashtray"
+    ],
+    "tag": "VW Gol G1 / Gol Quadrado · Octtane Compact W4 O2",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G1 / Gol Quadrado"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Octtane Compact W4 O2"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Cenicero",
+          "Cinzeiro",
+          "Ashtray"
+        ]
+      ]
+    ],
+    "related": [
+      "ash-nano",
+      "ash-pro"
+    ],
+    "keywords": "VW Gol G1 / Gol Quadrado Octtane Compact W4 O2 Cenicero Cinzeiro Ashtray",
+    "images": {
+      "61-05-gol-g1-octtane-w4": [
+        "Vista frontal de la Octtane W4",
+        "Vista frontal da Octtane W4",
+        "Front view of the Octtane W4"
+      ],
+      "61-01-gol-g1-octtane-w4": [
+        "La flecha señala el cenicero delante de la palanca",
+        "A seta indica o cinzeiro à frente da alavanca",
+        "Arrow marking the ashtray ahead of the shifter"
+      ],
+      "61-02-gol-g1-octtane-w4": [
+        "Moldura vacía con alojamiento inclinado",
+        "Moldura vazia com encaixe inclinado",
+        "Empty trim with angled recess"
+      ],
+      "61-03-gol-g1-octtane-w4": [
+        "Perfil elevado del display W4",
+        "Perfil elevado do visor W4",
+        "Raised profile of the W4 display"
+      ],
+      "61-04-gol-g1-octtane-w4": [
+        "Abertura y dos orificios de fijación",
+        "Abertura e dois furos de fixação",
+        "Opening and two mounting holes"
+      ],
+      "61-06-gol-g1-octtane-w4": [
+        "Inclinación de la pantalla sobre la moldura",
+        "Inclinação da tela sobre a moldura",
+        "Display angle above the trim"
+      ],
+      "61-07-gol-g1-octtane-w4": [
+        "Paso trasero del conector y trabas laterales",
+        "Passagem traseira do conector e travas laterais",
+        "Rear connector opening and side clips"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/wideband-compact-w4-o2-support-ashtray-mount-gol-g1-satellite-panel",
+      "gallerySha256": [
+        "82545004962371d7e8444246935215b588a744b15c6b37a70cdaef4bfc776d71",
+        "0da71c602cd7f1ebe2df11cb2ff58140061eab59ca84ead281bcec3246813bbd",
+        "f1e08087375f296739d1f6915dbba6885571518655710302ce74b91f90e6b8ef",
+        "a1c18d365be2de50661cd425774bec4a98dc58324ed60d8b4e596e990a40d963",
+        "0dc3a81cde2f8ff7c795aaaecce4619cd6f350e7f1fa2e37a47cf89889e9036b",
+        "8f5b0dd7e0ce19ea81ab63c18b09bbd4a29d19ac4a8919a66f9422c0d3968043",
+        "b84ef1c39eca6425a96510d5b7b737402cdc805f4fa4d65ac0e9d69a2240e684"
+      ],
+      "originalSha256": [
+        "b2702a2f75814c30503bf31a188a6b266546b5475f9089553287e5d7c40b6fd4",
+        "35b038896fb491e69c7bcebac144ce214200f3416dd5edd175eddf092f45ac1e",
+        "8b28317b2653b0596de5b0640fd814703ddcc3235f15026cf26eaac419a4e486",
+        "253d994e9b8b7a198a068197d51fee7c6f12bc36c887fb5eee95614273d6ff5d",
+        "b1d305459279776e96f77b47f39e887f9be5cb58290a27edf65492aa4dad2c9a",
+        "2dee44c856ea0c515a606c4cb1214fc6bcce810abfa365a0ce99b96ee0d4217a",
+        "f21fb97fe27aef2524da8b7785bfab896d09fecfe77d1a1e27b269b57d5a4160"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "suporte-fueltech-difusor-de-ar-retangular-chevette-ft450-ft550-ft-600-wide",
+    "files": 4,
+    "title": [
+      "Soporte Chevette 1982–1993 para FT450 FT550 FT600 y Nano Pro o V2 en rejilla rectangular",
+      "Suporte no difusor Chevette 1982–1993 FT450 FT550 FT600 e Nano Pro ou V2",
+      "Chevette 1982–1993 rectangular vent mount for FT450 FT550 FT600 and Nano Pro or V2"
+    ],
+    "description": [
+      "La ECU y la wideband comparten el difusor rectangular del Chevette Serie III y IV. Elegí la base según la FuelTech que uses.",
+      "A ECU e a wideband ocupam o difusor retangular do Chevette Série III e IV. Escolha a base conforme a sua FuelTech.",
+      "The ECU and wideband share the rectangular vent on Series III and IV Chevettes. Choose the base for your FuelTech model."
+    ],
+    "assembly": [
+      "Para la base usá 3 M5×30 con 3 tuercas. Para el soporte de la Nano, 2 M4×25 con 2 tuercas. Para el display, 4 M4×40. Podés reforzar la rejilla con 4 tornillos punta aguja 8×½″.",
+      "Use 3 M5×30 com 3 porcas na base, 2 M4×25 com 2 porcas no suporte da Nano e 4 M4×40 no visor. Para reforçar a grade, use opcionalmente 4 parafusos ponta agulha 8×½″.",
+      "Use 3 M5×30 bolts and 3 nuts for the base, 2 M4×25 bolts and 2 nuts for the Nano bracket and 4 M4×40 screws for the display. Four optional #8 × ½″ sharp-point screws reinforce the grille."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print with supports."
+    ],
+    "contents": [
+      "4 STL. Soporte principal, base FT450/550, base FT600 y soporte para Nano Pro/V2.",
+      "4 STL. Suporte principal, base FT450/550, base FT600 e suporte da Nano Pro/V2.",
+      "4 STL files. Main bracket, FT450/550 base, FT600 base and Nano Pro/V2 holder."
+    ],
+    "price": 10.0,
+    "slug": "cv-ft-wide",
+    "paths": [
+      "soporte-chevette-1982-1993-para-ft450-ft550-ft600-y-nano-pro-o-v2-en-rejilla-rectangular",
+      "suporte-no-difusor-chevette-1982-1993-ft450-ft550-ft600-e-nano-pro-ou-v2",
+      "chevette-1982-1993-rectangular-vent-mount-for-ft450-ft550-ft600-and-nano-pro-or-v2"
+    ],
+    "short": [
+      "Soporte Chevette 1982–1993 para FT450 FT550 FT600 y Nano Pro o V2 en rejilla rectangular",
+      "Suporte no difusor Chevette 1982–1993 FT450 FT550 FT600 e Nano Pro ou V2",
+      "Chevette 1982–1993 rectangular vent mount for FT450 FT550 FT600 and Nano Pro or V2"
+    ],
+    "seo": [
+      "Soporte Chevette 1982–1993 para FT450 FT550 FT600 y Nano Pro o V2 en rejilla rectangular · STL | JG3D Works",
+      "Suporte no difusor Chevette 1982–1993 FT450 FT550 FT600 e Nano Pro ou V2 · STL | JG3D Works",
+      "Chevette 1982–1993 rectangular vent mount for FT450 FT550 FT600 and Nano Pro or V2 · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla central",
+      "Difusor central",
+      "Center vent"
+    ],
+    "tag": "Chevette 1982–1993 · FT450 / FT550 / FT600 + Nano Pro / V2",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Chevette 1982–1993"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FT450 / FT550 / FT600 + Nano Pro / V2"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla central",
+          "Difusor central",
+          "Center vent"
+        ]
+      ]
+    ],
+    "related": [
+      "cv-ft",
+      "cv-old"
+    ],
+    "keywords": "Chevette 1982–1993 FT450 / FT550 / FT600 + Nano Pro / V2 Rejilla central Difusor central Center vent",
+    "images": {
+      "62-07-chevette-ft450-550-600-nano": [
+        "Pantalla de la ECU junto a la Nano Pro",
+        "Tela da ECU ao lado da Nano Pro",
+        "ECU display beside the Nano Pro"
+      ],
+      "62-01-chevette-ft450-550-600-nano": [
+        "Vista superior de los dos equipos sobre las bases rojas",
+        "Vista superior dos dois equipamentos nas bases vermelhas",
+        "Top view of both units on red brackets"
+      ],
+      "62-02-chevette-ft450-550-600-nano": [
+        "Unión de las bases rojas con el marco negro",
+        "União das bases vermelhas com a moldura preta",
+        "Red brackets joined to the black frame"
+      ],
+      "62-03-chevette-ft450-550-600-nano": [
+        "Perfil de la extensión para la wideband",
+        "Perfil da extensão para a wideband",
+        "Side view of the wideband extension"
+      ],
+      "62-04-chevette-ft450-550-600-nano": [
+        "Puntos traseros de fijación de ambos soportes",
+        "Pontos traseiros de fixação dos dois suportes",
+        "Rear mounting points on both brackets"
+      ],
+      "62-05-chevette-ft450-550-600-nano": [
+        "Marco principal del difusor rectangular",
+        "Moldura principal do difusor retangular",
+        "Main rectangular vent frame"
+      ],
+      "62-06-chevette-ft450-550-600-nano": [
+        "FuelTech con la Nano de lectura roja a la derecha",
+        "FuelTech com a Nano de leitura vermelha à direita",
+        "FuelTech with red-readout Nano on the right"
+      ],
+      "62-08-chevette-ft450-550-600-nano": [
+        "Conjunto negro visto desde arriba",
+        "Conjunto preto visto de cima",
+        "Black assembly viewed from above"
+      ],
+      "62-09-chevette-ft450-550-600-nano": [
+        "Soporte negro sin los equipos instalados",
+        "Suporte preto sem os equipamentos",
+        "Black mount without the instruments"
+      ],
+      "62-10-chevette-ft450-550-600-nano": [
+        "FuelTech instalada sobre los dos instrumentos redondos",
+        "FuelTech instalada acima dos dois instrumentos redondos",
+        "FuelTech installed above the two round gauges"
+      ],
+      "62-11-chevette-ft450-550-600-nano": [
+        "Separación entre la ECU y el marco del difusor",
+        "Distância entre a ECU e a moldura do difusor",
+        "Clearance between ECU and vent frame"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/suporte-fueltech-difusor-de-ar-retangular-chevette-ft450-ft550-ft-600-wide",
+      "gallerySha256": [
+        "1d987f70afa0167c6d87b07623d95ed98e7314a4af77749bb4f019c8c9620855",
+        "1c63977eb74e042f39b797f8cc33a9f6d2a8ef00759707852d55b6111aad72be",
+        "8bb18ee3a22f141860c37995dd3de4adfe21e8d1dd6e358f33b83c1fa086c082",
+        "5ae62f8aa10cf6955bc065ca76f209edb657c8a699023e37610d9f676b0c3bfa",
+        "77b2230875da0b479852b8fb310aebb4339a85b19689ae7af08b045b6e5cc865",
+        "21f63c0fa0fad69929a3fd4de6f3d6fcad274c101250f73eb2a9f5f3fb23521f",
+        "b0bb79d2d24b38acf9d92fe4c42c958d7e53eda6955e1873719f8fa3618ed6e7",
+        "2b5a36638d293787aab785508768e444a70f531e4e7279c147a2eab787445daf",
+        "032fe6fbca52636f103d153706c7e499d0a8271a7901a8d89af899e3dc1f0186",
+        "630dd56bbc3cfe2e3889d53e33f6435c490a66fd06260c841398b43d60b061c1",
+        "11df8976824ed102ebfbdc5b53b9576904efd0e91d04ac0bf97a4705536ad0d1"
+      ],
+      "originalSha256": [
+        "258c9ec7fb40416a69cac8022e2c8eff9aa9e1b63787f2c9bb8e9e198c984429",
+        "0fa9a9fb3789d0e4bc35f70f77fabd909b3860489e316f6726910c318640d97c",
+        "4bf6bcd783031ce2cc4db1589bac73c7e0ccbf11d80a3f00b43caf88cf2b9382",
+        "9304900934ddc65a4b9f65b31d07f76c7848eb33c63ab280b37faa60f83563c8",
+        "d37f401dad7058b9f34904000032cbf222472673f0c7be8967d3270978cec840",
+        "53d8e525cd12d92aa6b3eda76a3772a8e858c384aac443dd4ca9180a8f908431",
+        "53f1c6592597c10a94b37b4b177435ca610412373eabedb7668a0fef1fd8f535",
+        "c57f1c64cab6214754d3de13ff6244550a1082bc147820d403f77c992045b170",
+        "dd6802658d1040f945c17bb9ac76ae9e82df08e42fe8247f591a7f7b08d81f17",
+        "bd9ec252f6eb32b34d5b3e7fef81da91a295d763b590d4c4dacab0627bfb96e9",
+        "35b5d1c2f66e8783e1575866b3d249ed46a457d1b2dbdb5421212077d7582a58"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "suporte-wideband-injepro-wb-mini-cinzeiro-chevette-tubarao-1973-a-1982",
+    "files": 1,
+    "title": [
+      "Soporte Injepro WB Mini para cenicero Chevette Tubarão 1973–1982",
+      "Suporte Injepro WB Mini no cinzeiro do Chevette Tubarão 1973–1982",
+      "Chevette Tubarão 1973–1982 Injepro WB Mini ashtray mount"
+    ],
+    "description": [
+      "El alojamiento de la wideband ocupa el lugar del cenicero en el Chevette Serie I (1973–1978) y Serie II (1979–1982).",
+      "O alojamento da wideband substitui o cinzeiro no Chevette Série I (1973–1978) e Série II (1979–1982).",
+      "The wideband holder replaces the ashtray on Series I (1973–1978) and Series II (1979–1982) Chevettes."
+    ],
+    "assembly": [
+      "La WB Mini encastra en el soporte sin tornillos.",
+      "A WB Mini encaixa no suporte sem parafusos.",
+      "The WB Mini fits into the holder without screws."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print with supports."
+    ],
+    "contents": [
+      "1 STL del soporte. El display se compra aparte.",
+      "1 STL do suporte. O visor é vendido separadamente.",
+      "1 STL file for the mount. Display sold separately."
+    ],
+    "price": 8.0,
+    "slug": "ch-mini",
+    "paths": [
+      "soporte-injepro-wb-mini-para-cenicero-chevette-tubarao-1973-1982",
+      "suporte-injepro-wb-mini-no-cinzeiro-do-chevette-tubarao-1973-1982",
+      "chevette-tubarao-1973-1982-injepro-wb-mini-ashtray-mount"
+    ],
+    "short": [
+      "Soporte Injepro WB Mini para cenicero Chevette Tubarão 1973–1982",
+      "Suporte Injepro WB Mini no cinzeiro do Chevette Tubarão 1973–1982",
+      "Chevette Tubarão 1973–1982 Injepro WB Mini ashtray mount"
+    ],
+    "seo": [
+      "Soporte Injepro WB Mini para cenicero Chevette Tubarão 1973–1982 · STL | JG3D Works",
+      "Suporte Injepro WB Mini no cinzeiro do Chevette Tubarão 1973–1982 · STL | JG3D Works",
+      "Chevette Tubarão 1973–1982 Injepro WB Mini ashtray mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Cenicero",
+      "Cinzeiro",
+      "Ashtray"
+    ],
+    "tag": "Chevette Tubarão 1973–1982 · Injepro WB Mini",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Chevette Tubarão 1973–1982"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Injepro WB Mini"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Cenicero",
+          "Cinzeiro",
+          "Ashtray"
+        ]
+      ]
+    ],
+    "related": [
+      "ch-nano",
+      "chevette-injepro-wb"
+    ],
+    "keywords": "Chevette Tubarão 1973–1982 Injepro WB Mini Cenicero Cinzeiro Ashtray",
+    "images": {
+      "63-01-chevette-injepro-wb-mini": [
+        "WB Mini encastrada en la pieza negra",
+        "WB Mini encaixada na peça preta",
+        "WB Mini seated in the black holder"
+      ],
+      "63-02-chevette-injepro-wb-mini": [
+        "Ubicación del cenicero en el tablero del Chevette",
+        "Posição do cinzeiro no painel do Chevette",
+        "Ashtray position on the Chevette dashboard"
+      ],
+      "63-03-chevette-injepro-wb-mini": [
+        "Guías traseras del soporte vacío",
+        "Guias traseiras do suporte vazio",
+        "Rear guides on the empty bracket"
+      ],
+      "63-04-chevette-injepro-wb-mini": [
+        "Frente del display y pestañas laterales",
+        "Frente do visor e abas laterais",
+        "Display face and side tabs"
+      ],
+      "63-05-chevette-injepro-wb-mini": [
+        "Conector de la WB Mini visto de costado",
+        "Conector da WB Mini visto de lado",
+        "Side view of the WB Mini connector"
+      ],
+      "63-06-chevette-injepro-wb-mini": [
+        "Hueco frontal para la wideband",
+        "Abertura frontal para a wideband",
+        "Front recess for the wideband"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/suporte-wideband-injepro-wb-mini-cinzeiro-chevette-tubarao-1973-a-1982",
+      "gallerySha256": [
+        "3fdf78ce88e7b8bdfc1f96aceb1c55928f6fc33322d7c808982123e8900b817d",
+        "eb989811bd5d6bd5381e79da87fc5fe9ac09764549c88fc70258bdb1244370e0",
+        "5fe384262368cda96e47efee628580cf4467b88256ce342badd889fcaf7b779c",
+        "2515ffbca34636ab13c769a8eb01a8d3a8ec9784fd8a35930873a55de8a99b84",
+        "bbb09d79b21af8c9270d77146fe1fada6b9d15b3190c01b0ebacaef5eb3ed226",
+        "2295477b9e7d0d89d3e1ade4dd45e5f0c32c44e1d453d99fc84b968d2e870151"
+      ],
+      "originalSha256": [
+        "83e33d3d7074d708b08a15772a3fb1641f860d29c7a8563bfa99572f03470324",
+        "245b260e29e89172291ba7c7322cd6e95b7d05c6336a1684517c746e12c13c1f",
+        "e2d464d42753d3460ef3a8ba7d8770ad6c7fcb3b6a0e2d54de5e592e76356cfe",
+        "f162f0e52efe32d17334809a2c50cace5b5f34540e32440731b5afee800d0f38",
+        "b266cdacb6a74b30ea371d358f1879df9cb92c62bee210614dbbea74f02c0461",
+        "8e3bc3f6c956f622876ff1653defdd26596c2b4a8aa2dad683d1ab16d45a9489"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "suporte-fueltech-wideband-wb-02-nano-chevette-1982-1993",
+    "files": 1,
+    "title": [
+      "Soporte de tablero Chevette 1982–1993 para FuelTech WB-02 Nano clásica",
+      "Suporte de painel Chevette 1982–1993 para FuelTech WB-02 Nano antiga",
+      "Chevette 1982–1993 dashboard mount for original FuelTech WB-02 Nano"
+    ],
+    "description": [
+      "El soporte integra la Nano de primera generación en el tablero del Chevette Serie III (1982–1987) y Serie IV (1987–1993).",
+      "O suporte integra a Nano de primeira geração ao painel do Chevette Série III (1982–1987) e Série IV (1987–1993).",
+      "The bracket fits the first-generation Nano into the dashboard of Series III (1982–1987) and Series IV (1987–1993) Chevettes."
+    ],
+    "assembly": [
+      "Fijá la Nano con 4 tornillos M3×10 mm.",
+      "Fixe a Nano com 4 parafusos M3×10 mm.",
+      "Fasten the Nano using 4 M3×10 mm screws."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print with supports."
+    ],
+    "contents": [
+      "1 STL del soporte. El display se compra aparte.",
+      "1 STL do suporte. O visor é vendido separadamente.",
+      "1 STL file for the mount. Display sold separately."
+    ],
+    "price": 8.0,
+    "slug": "cv-old",
+    "paths": [
+      "soporte-de-tablero-chevette-1982-1993-para-fueltech-wb-02-nano-clasica",
+      "suporte-de-painel-chevette-1982-1993-para-fueltech-wb-02-nano-antiga",
+      "chevette-1982-1993-dashboard-mount-for-original-fueltech-wb-02-nano"
+    ],
+    "short": [
+      "Soporte de tablero Chevette 1982–1993 para FuelTech WB-02 Nano clásica",
+      "Suporte de painel Chevette 1982–1993 para FuelTech WB-02 Nano antiga",
+      "Chevette 1982–1993 dashboard mount for original FuelTech WB-02 Nano"
+    ],
+    "seo": [
+      "Soporte de tablero Chevette 1982–1993 para FuelTech WB-02 Nano clásica · STL | JG3D Works",
+      "Suporte de painel Chevette 1982–1993 para FuelTech WB-02 Nano antiga · STL | JG3D Works",
+      "Chevette 1982–1993 dashboard mount for original FuelTech WB-02 Nano · STL | JG3D Works"
+    ],
+    "category": [
+      "Tablero",
+      "Painel",
+      "Dashboard"
+    ],
+    "tag": "Chevette 1982–1993 · FuelTech Nano WB-02",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Chevette 1982–1993"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano WB-02"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Tablero",
+          "Painel",
+          "Dashboard"
+        ]
+      ]
+    ],
+    "related": [
+      "chev82-nano",
+      "cv-ft-wide"
+    ],
+    "keywords": "Chevette 1982–1993 FuelTech Nano WB-02 Tablero Painel Dashboard",
+    "images": {
+      "64-01-chevette-nano-wb02": [
+        "Nano instalada sobre la caja de fusibles",
+        "Nano instalada acima da caixa de fusíveis",
+        "Nano mounted above the fuse box"
+      ],
+      "64-02-chevette-nano-wb02": [
+        "Frente de la WB-02 Nano clásica",
+        "Frente da WB-02 Nano antiga",
+        "Original WB-02 Nano display face"
+      ],
+      "64-03-chevette-nano-wb02": [
+        "Cuatro orificios alrededor del paso del conector",
+        "Quatro furos ao redor da passagem do conector",
+        "Four holes around the connector opening"
+      ],
+      "64-04-chevette-nano-wb02": [
+        "Profundidad del alojamiento vacío",
+        "Profundidade do encaixe vazio",
+        "Depth of the empty recess"
+      ],
+      "64-05-chevette-nano-wb02": [
+        "Marco visto desde el lado de la pestaña",
+        "Moldura vista pelo lado da aba",
+        "Frame viewed from the tab side"
+      ],
+      "64-06-chevette-nano-wb02": [
+        "Conector trasero de la Nano en la moldura",
+        "Conector traseiro da Nano na moldura",
+        "Rear Nano connector in the trim"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/suporte-fueltech-wideband-wb-02-nano-chevette-1982-1993",
+      "gallerySha256": [
+        "c18a9df73f2c9ffd8ba8a287fa40f3fa8f646fd53e0aed6add1513687746ecad",
+        "638665c50b17ee04d69d3f9ac569b7077e0876a39caf549d37046af9e172ffdf",
+        "3a1988711b3d49106edc701dbc194ae313389871902bd4b58698cc2f90b38a0f",
+        "510194ea448e6a1b9778e985f0600c2b88c66527c8876522ce036dd3dfe883ad",
+        "57a30f66b2ec46202a0142b52d37b1ca53e4bb73f828926d1c510ef82df82f4d",
+        "c9ca598a334b181f01c1e95570233a40468207a0a329c71d26fb5a507953052a"
+      ],
+      "originalSha256": [
+        "171c37ec06e24ba9b5c3e871fe937f79006f22e7fbd0f17371b8fccf483a463a",
+        "29441bf827baac988093acbfd179894fbe3159adc87f9e82cec3233e08d940c4",
+        "85b81eca9347ebf6b407d847b38f7054e0739b1b3ef3485e942c6ed25e867fb0",
+        "9945d74e0fb5ea1936c79aa1e9433369f033b31ceb5f9cf811e818a25246f20d",
+        "f43057c3646557c1362ef102c90751e67ed29238ca1f2336f0c516e002068c05",
+        "876633027cdbf13516c38b1f0a8a84501dc8f13420d79d65a200edc5dea2b017"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "suporte-fueltech-ft450-ft550-ft600-cinzeiro-gol-quadrado-wideband-nano-pro-n",
+    "files": 4,
+    "title": [
+      "Soporte de cenicero Gol G1 para FT450 FT550 FT600 y Nano Pro o V2",
+      "Suporte de cinzeiro Gol Quadrado FT450 FT550 FT600 e Nano Pro ou V2",
+      "VW Gol G1 ashtray mount for FT450 FT550 FT600 and Nano Pro or V2"
+    ],
+    "description": [
+      "El conjunto ocupa el cenicero de la consola central. Si usás el acople rápido original de la FT450 o FT550, no se puede instalar el soporte de la wideband.",
+      "O conjunto ocupa o cinzeiro do console central. O engate rápido original da FT450 ou FT550 impede a instalação do suporte da wideband.",
+      "The assembly replaces the center console ashtray. The original FT450 or FT550 quick release prevents installation of the wideband bracket."
+    ],
+    "assembly": [
+      "Usá 3 M5×35 para unir la base a la moldura, 2 M4×25 para el soporte de la wideband y 4 M4×30 para la Nano Pro.",
+      "Use 3 M5×35 para unir a base à moldura, 2 M4×25 para o suporte da wideband e 4 M4×30 para a Nano Pro.",
+      "Use 3 M5×35 screws for the base, 2 M4×25 for the wideband bracket and 4 M4×30 for the Nano Pro."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print with supports."
+    ],
+    "contents": [
+      "4 STL. Moldura del cenicero, adaptador FT450/550, adaptador FT600 y soporte Nano Pro/V2.",
+      "4 STL. Moldura do cinzeiro, adaptador FT450/550, adaptador FT600 e suporte Nano Pro/V2.",
+      "4 STL files. Ashtray trim, FT450/550 adapter, FT600 adapter and Nano Pro/V2 holder."
+    ],
+    "price": 10.0,
+    "slug": "ash-ecu",
+    "paths": [
+      "soporte-de-cenicero-gol-g1-para-ft450-ft550-ft600-y-nano-pro-o-v2",
+      "suporte-de-cinzeiro-gol-quadrado-ft450-ft550-ft600-e-nano-pro-ou-v2",
+      "vw-gol-g1-ashtray-mount-for-ft450-ft550-ft600-and-nano-pro-or-v2"
+    ],
+    "short": [
+      "Soporte de cenicero Gol G1 para FT450 FT550 FT600 y Nano Pro o V2",
+      "Suporte de cinzeiro Gol Quadrado FT450 FT550 FT600 e Nano Pro ou V2",
+      "VW Gol G1 ashtray mount for FT450 FT550 FT600 and Nano Pro or V2"
+    ],
+    "seo": [
+      "Soporte de cenicero Gol G1 para FT450 FT550 FT600 y Nano Pro o V2 · STL | JG3D Works",
+      "Suporte de cinzeiro Gol Quadrado FT450 FT550 FT600 e Nano Pro ou V2 · STL | JG3D Works",
+      "VW Gol G1 ashtray mount for FT450 FT550 FT600 and Nano Pro or V2 · STL | JG3D Works"
+    ],
+    "category": [
+      "Cenicero",
+      "Cinzeiro",
+      "Ashtray"
+    ],
+    "tag": "VW Gol G1 / Gol Quadrado · FT450 / FT550 / FT600 + Nano Pro / V2",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G1 / Gol Quadrado"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FT450 / FT550 / FT600 + Nano Pro / V2"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Cenicero",
+          "Cinzeiro",
+          "Ashtray"
+        ]
+      ]
+    ],
+    "related": [
+      "gol-ash-ft",
+      "ash-pro"
+    ],
+    "keywords": "VW Gol G1 / Gol Quadrado FT450 / FT550 / FT600 + Nano Pro / V2 Cenicero Cinzeiro Ashtray",
+    "images": {
+      "65-01-gol-g1-ft450-550-600-nano": [
+        "ECU con Nano Pro en el soporte lateral",
+        "ECU com Nano Pro no suporte lateral",
+        "ECU with Nano Pro in the side bracket"
+      ],
+      "65-02-gol-g1-ft450-550-600-nano": [
+        "Base y marco para wideband sin pantallas",
+        "Base e moldura da wideband sem telas",
+        "Base and wideband frame without displays"
+      ],
+      "65-03-gol-g1-ft450-550-600-nano": [
+        "Brazos de apoyo para la FuelTech",
+        "Braços de apoio da FuelTech",
+        "FuelTech support arms"
+      ],
+      "65-04-gol-g1-ft450-550-600-nano": [
+        "Prueba de montaje en la consola del Gol G1",
+        "Teste de montagem no console do Gol G1",
+        "Test fit in the Gol G1 console"
+      ],
+      "65-05-gol-g1-ft450-550-600-nano": [
+        "Vista de los anclajes desde abajo",
+        "Vista das fixações por baixo",
+        "Underside of the mounting points"
+      ],
+      "65-06-gol-g1-ft450-550-600-nano": [
+        "Vista frontal de la ECU sin wideband",
+        "Vista frontal da ECU sem wideband",
+        "Front view of the ECU alone"
+      ],
+      "65-07-gol-g1-ft450-550-600-nano": [
+        "Inclinación de la ECU sobre la base",
+        "Inclinação da ECU sobre a base",
+        "ECU angle on the base"
+      ],
+      "65-08-gol-g1-ft450-550-600-nano": [
+        "Extensión lateral y puntos de unión",
+        "Extensão lateral e pontos de união",
+        "Side extension and attachment points"
+      ],
+      "65-09-gol-g1-ft450-550-600-nano": [
+        "Perfil de la ECU con el soporte de la Nano",
+        "Perfil da ECU com o suporte da Nano",
+        "ECU profile with the Nano bracket"
+      ],
+      "65-10-gol-g1-ft450-550-600-nano": [
+        "Moldura del cenicero sin adaptadores",
+        "Moldura do cinzeiro sem adaptadores",
+        "Ashtray trim without adapters"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/suporte-fueltech-ft450-ft550-ft600-cinzeiro-gol-quadrado-wideband-nano-pro-n",
+      "gallerySha256": [
+        "820d00b91ec5c74e037892b83c4aab68e40d3634d65a0e9286950440e230e3f2",
+        "d123c28e51ab1b4d64f6f731f7688b28150cae02597e89a0c9d9eb8ca4cb2bd6",
+        "6ab98a1c84407c9b9deca3b68434910a944c06465c873e3c8a768a3a45974c69",
+        "2db966e53ac6f68d8e20dc4ef6d2d9b54e6ff0b051d5e9ecd74e6d1bdc7ba8a5",
+        "78edb0b58e3595fe240c7302426760ff4186b0f25de603f73138b357921a46de",
+        "1e725575235168bf71adddf862ece2bf79a699a956be10997af442b4d93507a9",
+        "90bbbf8c9a4fd68709c8bf67000fa55b45f3a0f0cd6e3aec2f2c959b543956fa",
+        "68291a63414a965f6e50f37880354aac3e6f4890752cd8a664f4ad2031337d97",
+        "97a9876cde05eae60e8e01f285613620f633d05b7c8364532ac8db9376e9ae9e",
+        "4baf773cf2c01cafab2d5971a9dc06c04c912cc35882f233233a9fc4f2b4ab08"
+      ],
+      "originalSha256": [
+        "1c9c55327bdb522198ffcfc90c62e5ae1e7d3af46b90fa79835df4dd024acc0e",
+        "70204ed0e57b71dd9b3376ab7c4c774585b6d0d9c64d926cf0527fa42b3ee4f5",
+        "20891edeeb20e98366e5ff2614611c5d81efb9cae22f1244c9442d41a9b838b2",
+        "ad814a5c1d96fd48b29adf4585f8ed9cafdffb161d71cc656c381a22db87521a",
+        "3cd0cb1a03c0d0803df2ac8aa4f130f2ea68e3e508748c29e9ba537d375e8770",
+        "2c73e8e783522b44f71430ae957a9ce5081fa0cee1b080cb2518fb434f03f390",
+        "d7987e749d0359d4bde03f246c2e1d6186eee72e9b4ea186defdb25941903488",
+        "423f2f1007a9cecfc0e4fbbdbb6d52754525c7c0058e897d10475d52259bca99",
+        "a11bb90e66548db75047d18b60f3f8104d30a91ce803e009af28a15b5e02804f",
+        "c5492f86402fb645f59bd6d451bfbebe80b701674f23f2eb42d44a5411fc08d9"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "suporte-fueltech-wideband-nano-pro-wb-02-nano-v2-chevette-tubarao-1973-a-1982",
+    "files": 1,
+    "title": [
+      "Soporte FuelTech Nano Pro y WB-02 Nano V2 para Chevette Tubarão 1973–1982",
+      "Suporte FuelTech Nano Pro e WB-02 Nano V2 Chevette Tubarão 1973–1982",
+      "Chevette Tubarão 1973–1982 FuelTech Nano Pro and WB-02 Nano V2 mount"
+    ],
+    "description": [
+      "La pieza adapta el tablero del Chevette Serie I y II a la pantalla de la Nano Pro o la WB-02 Nano V2.",
+      "A peça adapta o painel do Chevette Série I e II ao visor da Nano Pro ou da WB-02 Nano V2.",
+      "The bracket fits the Nano Pro or WB-02 Nano V2 display into the Series I and II Chevette dashboard."
+    ],
+    "assembly": [
+      "Fijá la pantalla con 4 tornillos M4×10 mm.",
+      "Fixe o visor com 4 parafusos M4×10 mm.",
+      "Use 4 M4×10 mm screws to secure the display."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print with supports."
+    ],
+    "contents": [
+      "1 STL del soporte. El display se compra aparte.",
+      "1 STL do suporte. O visor é vendido separadamente.",
+      "1 STL file for the mount. Display sold separately."
+    ],
+    "price": 8.0,
+    "slug": "ch-nano",
+    "paths": [
+      "soporte-fueltech-nano-pro-y-wb-02-nano-v2-para-chevette-tubarao-1973-1982",
+      "suporte-fueltech-nano-pro-e-wb-02-nano-v2-chevette-tubarao-1973-1982",
+      "chevette-tubarao-1973-1982-fueltech-nano-pro-and-wb-02-nano-v2-mount"
+    ],
+    "short": [
+      "Soporte FuelTech Nano Pro y WB-02 Nano V2 para Chevette Tubarão 1973–1982",
+      "Suporte FuelTech Nano Pro e WB-02 Nano V2 Chevette Tubarão 1973–1982",
+      "Chevette Tubarão 1973–1982 FuelTech Nano Pro and WB-02 Nano V2 mount"
+    ],
+    "seo": [
+      "Soporte FuelTech Nano Pro y WB-02 Nano V2 para Chevette Tubarão 1973–1982 · STL | JG3D Works",
+      "Suporte FuelTech Nano Pro e WB-02 Nano V2 Chevette Tubarão 1973–1982 · STL | JG3D Works",
+      "Chevette Tubarão 1973–1982 FuelTech Nano Pro and WB-02 Nano V2 mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Tablero",
+      "Painel",
+      "Dashboard"
+    ],
+    "tag": "Chevette Tubarão 1973–1982 · FuelTech Nano Pro / WB-O2 Nano V2",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Chevette Tubarão 1973–1982"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Tablero",
+          "Painel",
+          "Dashboard"
+        ]
+      ]
+    ],
+    "related": [
+      "ch-mini",
+      "chev82-nano"
+    ],
+    "keywords": "Chevette Tubarão 1973–1982 FuelTech Nano Pro / WB-O2 Nano V2 Tablero Painel Dashboard",
+    "images": {
+      "66-08-chevette-nano-v2-pro": [
+        "Nano Pro montada en la moldura",
+        "Nano Pro instalada na moldura",
+        "Nano Pro seated in the trim"
+      ],
+      "66-01-chevette-nano-v2-pro": [
+        "Parte posterior con las dos extensiones laterales",
+        "Parte traseira com as duas extensões laterais",
+        "Rear view with both side extensions"
+      ],
+      "66-02-chevette-nano-v2-pro": [
+        "WB-02 Nano de lectura roja en el marco",
+        "WB-02 Nano de leitura vermelha na moldura",
+        "Red-readout WB-02 Nano in the frame"
+      ],
+      "66-03-chevette-nano-v2-pro": [
+        "Alojamiento visto desde el lateral izquierdo",
+        "Encaixe visto pelo lado esquerdo",
+        "Left-side view of the recess"
+      ],
+      "66-04-chevette-nano-v2-pro": [
+        "Paso central para el conector de la Nano",
+        "Passagem central para o conector da Nano",
+        "Center opening for the Nano connector"
+      ],
+      "66-05-chevette-nano-v2-pro": [
+        "Ubicación en el tablero del Chevette Tubarão",
+        "Posição no painel do Chevette Tubarão",
+        "Mounting position in the Chevette Tubarão"
+      ],
+      "66-06-chevette-nano-v2-pro": [
+        "Vista oblicua del marco vacío desde la derecha",
+        "Vista oblíqua da moldura vazia pela direita",
+        "Empty frame viewed from the right"
+      ],
+      "66-07-chevette-nano-v2-pro": [
+        "Pieza impresa sobre el banco de trabajo",
+        "Peça impressa na bancada",
+        "Printed part on the workbench"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/suporte-fueltech-wideband-nano-pro-wb-02-nano-v2-chevette-tubarao-1973-a-1982",
+      "gallerySha256": [
+        "81823889130f0f25546ac302df5bd63a248c8d8250d2ffc9c5a99b97c9b0d48b",
+        "ad2360af2a010a3704392928ca6714ab2659f993b270cb5d93cf2c1922655e69",
+        "46a5abf268c36231805890418432a0ad1bf8a93c0f4f3eafc20b8b10af6793e0",
+        "05d5eb18fcbdc1c2e68bc1a955823696b5878b89594b8c03b42e6ed7b6ef7a3f",
+        "efbe882ea230a26638fffb1ba1e03dceee704009b6cb2958408f70d7d3544627",
+        "12d9b0abfa70bd6cb73f1639d82ecd4c87301d8e30863d0fe60afcaf19907eef",
+        "ce1994115db258f2e377148f0b7140f6406b31b05a7b62adcc4ed3a69951fc30",
+        "fe025c2bd12fb944faad92f5ef02c6d6c566c67f124a6319afdac589d39c1ec1"
+      ],
+      "originalSha256": [
+        "d382a1cb02a2d9cf0089f61f783db1582921b2c34b4679c83309742d40ee7b11",
+        "04c9ad42e438010efc0f7796f2f30b032ac5df1a8d98d2071155cb4a429c2bfb",
+        "e01ff04e66853204b621373d77e4e0f2dd52298611e40b35d60d4afa34b5c51e",
+        "86b477e20e808a3205a226374fe47c4e07b717bffceb225db1998ce7f55161cb",
+        "2056301b752e2b8fd725df14425e47ca97e5c9308dfa55f642f47a401b5c0c9b",
+        "a95a03a726a8519b7b4fa5885a0f2d694eb4c32980d42897c053dbc9484d738a",
+        "7568b1ce459596ed12cdd31519e2889c456a2a5be74e5484a99e9906b76d9087",
+        "d181e2963901adfd97b283523a0d6b287ba90dc090e48bdd50383b091a0e1da4"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "suporte-wideband-nano-wb-02-cinzeiro-gol-g1-painel-satelite",
+    "files": 1,
+    "title": [
+      "Soporte FuelTech Nano WB-02 para cenicero Gol G1 con tablero satélite",
+      "Suporte FuelTech Nano WB-02 no cinzeiro Gol Quadrado painel satélite",
+      "VW Gol G1 satellite dashboard ashtray mount for FuelTech Nano WB-02"
+    ],
+    "description": [
+      "La Nano WB-02 ocupa el hueco del cenicero original del Gol G1 con tablero satélite.",
+      "A Nano WB-02 ocupa o espaço do cinzeiro original do Gol G1 com painel satélite.",
+      "The Nano WB-02 sits in the factory ashtray opening on the Gol G1 satellite dashboard."
+    ],
+    "assembly": [
+      "Fijá la Nano con 4 M3×10 mm. El soporte encastra sin modificar el tablero.",
+      "Fixe a Nano com 4 M3×10 mm. O suporte encaixa sem alterar o painel.",
+      "Secure the Nano with 4 M3×10 mm screws. The holder fits without dashboard modifications."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print with supports."
+    ],
+    "contents": [
+      "1 STL del soporte. El display se compra aparte.",
+      "1 STL do suporte. O visor é vendido separadamente.",
+      "1 STL file for the mount. Display sold separately."
+    ],
+    "price": 8.0,
+    "slug": "ash-nano",
+    "paths": [
+      "soporte-fueltech-nano-wb-02-para-cenicero-gol-g1-con-tablero-satelite",
+      "suporte-fueltech-nano-wb-02-no-cinzeiro-gol-quadrado-painel-satelite",
+      "vw-gol-g1-satellite-dashboard-ashtray-mount-for-fueltech-nano-wb-02"
+    ],
+    "short": [
+      "Soporte FuelTech Nano WB-02 para cenicero Gol G1 con tablero satélite",
+      "Suporte FuelTech Nano WB-02 no cinzeiro Gol Quadrado painel satélite",
+      "VW Gol G1 satellite dashboard ashtray mount for FuelTech Nano WB-02"
+    ],
+    "seo": [
+      "Soporte FuelTech Nano WB-02 para cenicero Gol G1 con tablero satélite · STL | JG3D Works",
+      "Suporte FuelTech Nano WB-02 no cinzeiro Gol Quadrado painel satélite · STL | JG3D Works",
+      "VW Gol G1 satellite dashboard ashtray mount for FuelTech Nano WB-02 · STL | JG3D Works"
+    ],
+    "category": [
+      "Cenicero",
+      "Cinzeiro",
+      "Ashtray"
+    ],
+    "tag": "VW Gol G1 / Gol Quadrado · FuelTech Nano WB-02",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G1 / Gol Quadrado"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano WB-02"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Cenicero",
+          "Cinzeiro",
+          "Ashtray"
+        ]
+      ]
+    ],
+    "related": [
+      "ash-pro",
+      "ash-w4"
+    ],
+    "keywords": "VW Gol G1 / Gol Quadrado FuelTech Nano WB-02 Cenicero Cinzeiro Ashtray",
+    "images": {
+      "67-01-gol-g1-nano-wb02": [
+        "WB-02 Nano en el marco del cenicero",
+        "WB-02 Nano na moldura do cinzeiro",
+        "WB-02 Nano in the ashtray trim"
+      ],
+      "67-02-gol-g1-nano-wb02": [
+        "Alojamiento inclinado sin el display",
+        "Encaixe inclinado sem o visor",
+        "Angled recess without the display"
+      ],
+      "67-03-gol-g1-nano-wb02": [
+        "Ángulo de lectura de la Nano",
+        "Ângulo de leitura da Nano",
+        "Nano viewing angle"
+      ],
+      "67-04-gol-g1-nano-wb02": [
+        "Conector trasero y trabas de la moldura",
+        "Conector traseiro e travas da moldura",
+        "Rear connector and trim clips"
+      ],
+      "67-05-gol-g1-nano-wb02": [
+        "Silueta lateral de la placa y el alojamiento",
+        "Silhueta lateral da placa e do encaixe",
+        "Side silhouette of the plate and recess"
+      ],
+      "67-06-gol-g1-nano-wb02": [
+        "Altura de la pantalla sobre la placa",
+        "Altura da tela acima da placa",
+        "Display height above the plate"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/suporte-wideband-nano-wb-02-cinzeiro-gol-g1-painel-satelite",
+      "gallerySha256": [
+        "7f327685116051ba9acbc553da146de2ae4f350812f227a9e993fd005e316450",
+        "943f889e2451f708a402f9867c93df478ddf58154e5b09af5064a1a786f5afbc",
+        "b76336d90f7b3ac5b5e3fb7b0144a7546038551072577e7212277ee66e3fe8f3",
+        "83c88876303be6a19b49f17c497a130f860ad9b774b968157d53013a1279479a",
+        "142545727563fa783f2403f58e681a65431747dce96a8cd68cfba0f7befdfbf1",
+        "d5975a27a01105f7b61a8c550e560889bce7d6deb3137f786381fed5c16ae846"
+      ],
+      "originalSha256": [
+        "3448472164532bd406ef3762cbdb8acd564122ba501f5c0ef20fcef74c9c8ac6",
+        "0949e4318a0c53dd5384ed9677835c7b9366ab5223805dc6602a3e4b2f695eb1",
+        "835d85e56116d221252e4962fe70189e980e485fd0b6714d717c7892b02eb2a6",
+        "ed18055b61b48999e7bd4a569cd6a734f91dc520f13bd8f9174aa8bb8a30420a",
+        "5669c2fa1657f2c3c008f0ec5f3fbd5c126f298ebb026e2a65c7189e4cdb72d1",
+        "a56f32b92304848b513edad48038e01102b75acf4ce812e00898ea4129d37e24"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "superseal-1-0-26-and-34-pin-connector-backshell-boot-wire-protection-cover",
+    "files": 14,
+    "title": [
+      "Cubiertas Superseal 1.0 de 26 y 34 pines con salida de 15 mm",
+      "Capas Superseal 1.0 de 26 e 34 vias com saída de 15 mm",
+      "Superseal 1.0 26 and 34 pin backshells with 15 mm cable outlet"
+    ],
+    "description": [
+      "Cada tamaño de conector tiene siete orientaciones para guiar el ramal. La salida de 15 mm admite tubo termocontraíble.",
+      "Cada tamanho de conector tem sete orientações para guiar o chicote. A saída de 15 mm permite usar tubo termorretrátil.",
+      "Each connector size has seven routing options. The 15 mm outlet accommodates heat-shrink tubing."
+    ],
+    "assembly": [
+      "Elegí 26 o 34 pines y la salida según el espacio detrás de la ECU. Verificá el conector de tu ramal antes de imprimir.",
+      "Escolha 26 ou 34 vias e a saída conforme o espaço atrás da ECU. Confira o conector do chicote antes de imprimir.",
+      "Check the harness connector, then select the pin count and exit direction for the space behind the ECU."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 40 %. Usá soportes tipo árbol. Evitá el PLA.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 40%. Use suportes em árvore. Evite PLA.",
+      "PETG, ABS or ASA. Minimum 40% infill. Use tree supports. Avoid PLA."
+    ],
+    "contents": [
+      "14 STL y un RAR. Para cada tamaño hay salida recta, a 45° izquierda o derecha y a 90° arriba, abajo, izquierda o derecha.",
+      "14 STL e um RAR. Para cada tamanho há saída reta, a 45° à esquerda ou direita e a 90° para cima, baixo, esquerda ou direita.",
+      "14 STL files and a RAR archive. Each size includes straight, 45° left and right, and 90° up, down, left and right exits."
+    ],
+    "price": 20.0,
+    "slug": "ss-15",
+    "paths": [
+      "cubiertas-superseal-1-0-de-26-y-34-pines-con-salida-de-15-mm",
+      "capas-superseal-1-0-de-26-e-34-vias-com-saida-de-15-mm",
+      "superseal-1-0-26-and-34-pin-backshells-with-15-mm-cable-outlet"
+    ],
+    "short": [
+      "Cubiertas Superseal 1.0 de 26 y 34 pines con salida de 15 mm",
+      "Capas Superseal 1.0 de 26 e 34 vias com saída de 15 mm",
+      "Superseal 1.0 26 and 34 pin backshells with 15 mm cable outlet"
+    ],
+    "seo": [
+      "Cubiertas Superseal 1.0 de 26 y 34 pines con salida de 15 mm · STL | JG3D Works",
+      "Capas Superseal 1.0 de 26 e 34 vias com saída de 15 mm · STL | JG3D Works",
+      "Superseal 1.0 26 and 34 pin backshells with 15 mm cable outlet · STL | JG3D Works"
+    ],
+    "category": [
+      "Ramales",
+      "Chicotes",
+      "Wiring harnesses"
+    ],
+    "tag": "Superseal 1.0 · 26 / 34 pin · Ø 15 mm",
+    "specs": [
+      [
+        [
+          "Conector",
+          "Conector",
+          "Connector"
+        ],
+        "Superseal 1.0"
+      ],
+      [
+        [
+          "Versión",
+          "Versão",
+          "Version"
+        ],
+        "26 / 34 pin · Ø 15 mm"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Ramales",
+          "Chicotes",
+          "Wiring harnesses"
+        ]
+      ]
+    ],
+    "related": [
+      "amp-kit",
+      "jig-ft"
+    ],
+    "keywords": "Superseal 1.0 26 / 34 pin · Ø 15 mm Ramales Chicotes Wiring harnesses",
+    "images": {
+      "68-05-superseal-26-34": [
+        "Cubierta colocada detrás del conector",
+        "Capa montada atrás do conector",
+        "Backshell fitted behind the connector"
+      ],
+      "68-01-superseal-26-34": [
+        "Siete salidas para Superseal de 26 pines",
+        "Sete saídas para Superseal de 26 vias",
+        "Seven exits for the 26-pin Superseal"
+      ],
+      "68-02-superseal-26-34": [
+        "Comparación de las dos familias de cubiertas",
+        "Comparação das duas famílias de capas",
+        "Both sets of backshells compared"
+      ],
+      "68-03-superseal-26-34": [
+        "Siete salidas para Superseal de 34 pines",
+        "Sete saídas para Superseal de 34 vias",
+        "Seven exits for the 34-pin Superseal"
+      ],
+      "68-04-superseal-26-34": [
+        "Cubiertas impresas recta y curva en la mano",
+        "Capas impressas reta e curva na mão",
+        "Straight and curved printed covers in hand"
+      ],
+      "68-06-superseal-26-34": [
+        "Ejemplo de salida del ramal armado",
+        "Exemplo de saída do chicote montado",
+        "Cable exit on an assembled harness"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/superseal-1-0-26-and-34-pin-connector-backshell-boot-wire-protection-cover",
+      "gallerySha256": [
+        "b929ecc78a36b2782f6fc1272a68e362b282c8a0e4cbe46eb3722d717ee1b75f",
+        "164c9eaa56cd5a6ed63a1a124a4fcf2b281f7b67faad0be3c271d3979cb29108",
+        "f6ef2611b240d42bba93e1462e85edb08e725a8e72566b1aece41866aa34f840",
+        "66e924fee8b5686333f74ae8c45977438d44769a675adc47e863280d569febeb",
+        "f77d45aff7214b1385c20a9038fa3d287bd95edda3d5abc763a18341d2996249",
+        "4f3143ef40986102af46619bbb238eec9e23ee13c02856748ea922947dcbd475"
+      ],
+      "originalSha256": [
+        "674ea0517342087df4b272b0c9bb3ceae094b9aaef9c066969bbb64162e6facd",
+        "525378e89097fec491223a38de5702225536ab508e4930208913e7004e5c6c55",
+        "e16a4509c03170e4c8d989b67d91c907bdab4d1b29954b7c0f5d6f9d20a96f24",
+        "d1edb2e4e96d58c0f32fe1603e9d5a1f0e789d921a4416e9ceb7b28ec2f98c03",
+        "7daf69518691b6768481ff67f0aa41a43c58b45438fb9aedd9b31c6c911a21fc",
+        "ebef5329dbfc914b365619dc9ad71e617a90de4cb0bbd9c4974036a23ccbeaf8"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "suporte-wideband-nanopro-nano-wb02-cinzeiro-gol-g1-painel-satelite",
+    "files": 1,
+    "title": [
+      "Soporte FuelTech Nano Pro para cenicero Gol G1 con tablero satélite",
+      "Suporte FuelTech Nano Pro no cinzeiro Gol Quadrado painel satélite",
+      "VW Gol G1 satellite dash ashtray mount for FuelTech Nano Pro"
+    ],
+    "description": [
+      "El soporte reemplaza el cenicero del tablero satélite para alojar el display de la Nano Pro.",
+      "O suporte substitui o cinzeiro do painel satélite para receber o visor da Nano Pro.",
+      "This holder replaces the satellite dashboard ashtray to accommodate the Nano Pro display."
+    ],
+    "assembly": [
+      "Usá 4 tornillos M4×10 mm para fijar la Nano Pro. El tablero conserva su abertura original.",
+      "Use 4 parafusos M4×10 mm para fixar a Nano Pro. A abertura original do painel é mantida.",
+      "Use 4 M4×10 mm screws to mount the Nano Pro in the existing dash opening."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print with supports."
+    ],
+    "contents": [
+      "1 STL del soporte. El display se compra aparte.",
+      "1 STL do suporte. O visor é vendido separadamente.",
+      "1 STL file for the mount. Display sold separately."
+    ],
+    "price": 8.0,
+    "slug": "ash-pro",
+    "paths": [
+      "soporte-fueltech-nano-pro-para-cenicero-gol-g1-con-tablero-satelite",
+      "suporte-fueltech-nano-pro-no-cinzeiro-gol-quadrado-painel-satelite",
+      "vw-gol-g1-satellite-dash-ashtray-mount-for-fueltech-nano-pro"
+    ],
+    "short": [
+      "Soporte FuelTech Nano Pro para cenicero Gol G1 con tablero satélite",
+      "Suporte FuelTech Nano Pro no cinzeiro Gol Quadrado painel satélite",
+      "VW Gol G1 satellite dash ashtray mount for FuelTech Nano Pro"
+    ],
+    "seo": [
+      "Soporte FuelTech Nano Pro para cenicero Gol G1 con tablero satélite · STL | JG3D Works",
+      "Suporte FuelTech Nano Pro no cinzeiro Gol Quadrado painel satélite · STL | JG3D Works",
+      "VW Gol G1 satellite dash ashtray mount for FuelTech Nano Pro · STL | JG3D Works"
+    ],
+    "category": [
+      "Cenicero",
+      "Cinzeiro",
+      "Ashtray"
+    ],
+    "tag": "VW Gol G1 / Gol Quadrado · FuelTech Nano Pro",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G1 / Gol Quadrado"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano Pro"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Cenicero",
+          "Cinzeiro",
+          "Ashtray"
+        ]
+      ]
+    ],
+    "related": [
+      "ash-nano",
+      "ash-ecu"
+    ],
+    "keywords": "VW Gol G1 / Gol Quadrado FuelTech Nano Pro Cenicero Cinzeiro Ashtray",
+    "images": {
+      "69-01-gol-g1-nano-pro": [
+        "Nano Pro inclinada hacia el conductor",
+        "Nano Pro inclinada para o motorista",
+        "Nano Pro angled toward the driver"
+      ],
+      "69-02-gol-g1-nano-pro": [
+        "Marco del cenicero con la cavidad vacía",
+        "Moldura do cinzeiro com a cavidade vazia",
+        "Ashtray surround with empty recess"
+      ],
+      "69-03-gol-g1-nano-pro": [
+        "Cuatro puntos de fijación alrededor de la abertura",
+        "Quatro pontos de fixação ao redor da abertura",
+        "Four mounting points around the opening"
+      ],
+      "69-04-gol-g1-nano-pro": [
+        "Frente con display de lectura roja",
+        "Frente com visor de leitura vermelha",
+        "Front view with red display"
+      ],
+      "69-05-gol-g1-nano-pro": [
+        "Perfil inferior de la moldura",
+        "Perfil inferior da moldura",
+        "Lower profile of the surround"
+      ],
+      "69-06-gol-g1-nano-pro": [
+        "Inclinación del alojamiento sin pantalla",
+        "Inclinação do encaixe sem tela",
+        "Angle of the empty display holder"
+      ],
+      "69-07-gol-g1-nano-pro": [
+        "La flecha identifica el cenicero del tablero satélite",
+        "A seta identifica o cinzeiro do painel satélite",
+        "Arrow identifying the satellite dashboard ashtray"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/suporte-wideband-nanopro-nano-wb02-cinzeiro-gol-g1-painel-satelite",
+      "gallerySha256": [
+        "e40a3e37d2fbfbc5110826adbfaf385944713df83e8311049429f67dfe39337c",
+        "8721e104073c2d1de13c9d6031fd7409f4f8eec76d45494ae7170fa89bd51ac6",
+        "bf47ebe9b64add5c9e681be4690357ba33eed42f01b680d0c4812e856d79ecbd",
+        "9a8f754babcf9b2a67479c8d6a8b577b8c5a88d0356edcc20fb9ce2d93250ece",
+        "bf4b4bf0bf86fac4e124cfac7ba75a109a0c1468c21cc0a66e4d8d53cdda990f",
+        "2cdf266f739e0f7212542fa4455d525eb8b8c35626c3ed831d5a8eecba80efab",
+        "0da71c602cd7f1ebe2df11cb2ff58140061eab59ca84ead281bcec3246813bbd"
+      ],
+      "originalSha256": [
+        "aaabd0d6dde5844753e9cd8f7beca6011d342c8a36d8243f0ea5ed309c576d77",
+        "3a5d7ee99b42b9f58c13d816100d2c4a744cb1388a9441eb6058a51c778b9fca",
+        "cf5e5bee817e9733c315094c67704741835e51c59b3e6e28c8589c948e2e385f",
+        "d3e60bfbfe15696a0bbfcd680e734ac7d81f45151585c4cf74ee1b4d346bea19",
+        "7219fd0d3914ec4d6df3041241c8e6f6dc730578c15ca81cc4441b0302a85919",
+        "c97833b53873e0eba34178f1906fd7e42740e50c5b7d34a9a5601fc3a06f1143",
+        "35b038896fb491e69c7bcebac144ce214200f3416dd5edd175eddf092f45ac1e"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "suporte-injepro-t20k-wideband-mini-com-display",
+    "files": 3,
+    "title": [
+      "Soporte articulado Injepro T20K con una o dos Wideband Mini Display",
+      "Suporte articulado Injepro T20K com uma ou duas Wideband Mini Display",
+      "Injepro T20K adjustable mount for single or dual Wideband Mini displays"
+    ],
+    "description": [
+      "La base articulada permite orientar la T20K en el tablero y montar una o dos widebands con pantalla.",
+      "A base articulada permite orientar a T20K no painel e instalar uma ou duas widebands com visor.",
+      "The pivoting base adjusts the T20K viewing angle on the dash and accommodates one or two wideband displays."
+    ],
+    "assembly": [
+      "Cada soporte de wideband lleva 2 M4×20 y 2 tuercas. Para dos, usá 4 de cada uno. La articulación lleva 1 M4×50 y tuerca.",
+      "Cada suporte de wideband usa 2 M4×20 e 2 porcas. Para dois, use 4 de cada. A articulação usa 1 M4×50 com porca.",
+      "Use 2 M4×20 bolts and 2 nuts per wideband bracket, or 4 of each for dual displays. The pivot takes 1 M4×50 bolt and nut."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print with supports."
+    ],
+    "contents": [
+      "3 STL para el conjunto articulado T20K y la Wideband Mini.",
+      "3 STL para o conjunto articulado T20K e a Wideband Mini.",
+      "3 STL files for the T20K pivot mount and Wideband Mini."
+    ],
+    "price": 10.0,
+    "slug": "t20k",
+    "paths": [
+      "soporte-articulado-injepro-t20k-con-una-o-dos-wideband-mini-display",
+      "suporte-articulado-injepro-t20k-com-uma-ou-duas-wideband-mini-display",
+      "injepro-t20k-adjustable-mount-for-single-or-dual-wideband-mini-displays"
+    ],
+    "short": [
+      "Soporte articulado Injepro T20K con una o dos Wideband Mini Display",
+      "Suporte articulado Injepro T20K com uma ou duas Wideband Mini Display",
+      "Injepro T20K adjustable mount for single or dual Wideband Mini displays"
+    ],
+    "seo": [
+      "Soporte articulado Injepro T20K con una o dos Wideband Mini Display · STL | JG3D Works",
+      "Suporte articulado Injepro T20K com uma ou duas Wideband Mini Display · STL | JG3D Works",
+      "Injepro T20K adjustable mount for single or dual Wideband Mini displays · STL | JG3D Works"
+    ],
+    "category": [
+      "Soporte articulado",
+      "Suporte articulado",
+      "Adjustable mount"
+    ],
+    "tag": "Universal · Injepro T20K + WB Mini Display",
+    "specs": [
+      [
+        [
+          "Montaje",
+          "Montagem",
+          "Fitment"
+        ],
+        "Universal"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Injepro T20K + WB Mini Display"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Soporte articulado",
+          "Suporte articulado",
+          "Adjustable mount"
+        ]
+      ]
+    ],
+    "related": [
+      "inj-fixed",
+      "injepro-wide"
+    ],
+    "keywords": "Universal Injepro T20K + WB Mini Display Soporte articulado Suporte articulado Adjustable mount",
+    "images": {
+      "70-04-injepro-t20k-wideband": [
+        "Vista frontal del conjunto doble",
+        "Vista frontal do conjunto duplo",
+        "Front view of the dual setup"
+      ],
+      "70-01-injepro-t20k-wideband": [
+        "Marco de la T20K con dos alojamientos laterales",
+        "Moldura da T20K com dois encaixes laterais",
+        "T20K frame with two side holders"
+      ],
+      "70-02-injepro-t20k-wideband": [
+        "T20K y dos displays WB Mini en ángulo",
+        "T20K e dois visores WB Mini em ângulo",
+        "Angled view of the T20K and dual WB Mini displays"
+      ],
+      "70-03-injepro-t20k-wideband": [
+        "Base articulada y marco principal sin widebands",
+        "Base articulada e moldura principal sem widebands",
+        "Hinged base and main frame without widebands"
+      ],
+      "70-05-injepro-t20k-wideband": [
+        "Vista superior de la base y el brazo lateral",
+        "Vista superior da base e do braço lateral",
+        "Top view of base and side arm"
+      ],
+      "70-06-injepro-t20k-wideband": [
+        "Profundidad de las dos widebands respecto de la ECU",
+        "Profundidade das duas widebands em relação à ECU",
+        "Depth of the two widebands relative to the ECU"
+      ],
+      "70-07-injepro-t20k-wideband": [
+        "Acceso posterior a los conectores de la T20K",
+        "Acesso traseiro aos conectores da T20K",
+        "Rear access to the T20K connectors"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/suporte-injepro-t20k-wideband-mini-com-display",
+      "gallerySha256": [
+        "c343a44357365747945bf995b8b7d6a6d49a36acd58f083e250a3520d5eeace0",
+        "43be29a1a1e71b5a39e6f144f14d6956dd80957852788a357016a919dd6f6cef",
+        "bc3a3e6089382650c310ae483ae524fe22df6ef51eb1febb96f1c3d137ad843d",
+        "a33296c3c9e2995d2997c8b2b126584ea4bfe1fdb72bf93f534d2808b664b6c5",
+        "7a9beb5ffd9578509f80fd6a97fde9caa91a485b04beda14729450f557d94222",
+        "734ca069ab529de2283cd8a1beef297d9dbda3992a55c9027028ff916e383107",
+        "1e7a359e125f19e8c0940ca1a85f93a8577a76da601642118daaf15608b797b5"
+      ],
+      "originalSha256": [
+        "b0df7e15cd9286439aaa35b4d9dbabd87b0aded18f66cb3765261b188d29ea51",
+        "ef729fdd49271b515584db71f16452e675ec83c49db5c69ebf9b17add241db03",
+        "64868062623cfd36046677a592b68a235383556d5f8acf1ad3c9a74957cccbe9",
+        "4c2ffc2baa9402698ff41e1d16a64756059e6c69dd52af745b4bce9e2815998c",
+        "e4efbd8794d39ea7ada9acd49bc9d9b43d0af823c78e61f7ca73f27f0c431e4b",
+        "d9ceb76284f57a73690f1680b5c0d9af4a7dcb863dc6d749b6ad10d7e0cb245b",
+        "fe48b81e1d05858bf3df686d052388b30d5962fbdc78b88b99a920a05ac5b3ba"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "suporte-fueltech-difusor-de-ar-retangular-chevette-ft250-ft300-ft350-ft4",
+    "files": 2,
+    "title": [
+      "Soporte FuelTech FT250 a FT550 para difusor rectangular Chevette 1987–1994",
+      "Suporte FuelTech FT250 a FT550 no difusor retangular Chevette 1987–1994",
+      "Chevette 1987–1994 rectangular vent mount for FuelTech FT250 to FT550"
+    ],
+    "description": [
+      "El soporte ajustable encastra en la rejilla rectangular y admite FT250, FT300, FT350, FT400, FT450, FT500 y FT550.",
+      "O suporte ajustável encaixa no difusor retangular e aceita FT250, FT300, FT350, FT400, FT450, FT500 e FT550.",
+      "The adjustable rectangular vent bracket accepts the FT250, FT300, FT350, FT400, FT450, FT500 and FT550."
+    ],
+    "assembly": [
+      "Fijá la rejilla con 4 tornillos punta aguja 8×½″. Las FT450 y FT550 requieren el soporte original FuelTech, 2 M4×20, 1 M4×15 y 3 tuercas M4. La imagen indica M4×20 también en el centro. La descripción de Cults indica M4×15 en ese punto.",
+      "Fixe a grade com 4 parafusos ponta agulha 8×½″. Para FT450 e FT550 use o suporte original FuelTech, 2 M4×20, 1 M4×15 e 3 porcas M4. A imagem também indica M4×20 no centro. A descrição do Cults indica M4×15 nesse ponto.",
+      "Secure the grille with 4 #8 × ½″ sharp-point screws. The FT450 and FT550 require the original FuelTech bracket, 2 M4×20 bolts, 1 M4×15 bolt and 3 M4 nuts. The diagram also shows M4×20 at the center. The Cults description lists M4×15 there."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print with supports."
+    ],
+    "contents": [
+      "2 STL para el montaje en el difusor rectangular.",
+      "2 STL para montagem no difusor retangular.",
+      "2 STL files for the rectangular vent mount."
+    ],
+    "price": 8.0,
+    "slug": "cv-ft",
+    "paths": [
+      "soporte-fueltech-ft250-a-ft550-para-difusor-rectangular-chevette-1987-1994",
+      "suporte-fueltech-ft250-a-ft550-no-difusor-retangular-chevette-1987-1994",
+      "chevette-1987-1994-rectangular-vent-mount-for-fueltech-ft250-to-ft550"
+    ],
+    "short": [
+      "Soporte FuelTech FT250 a FT550 para difusor rectangular Chevette 1987–1994",
+      "Suporte FuelTech FT250 a FT550 no difusor retangular Chevette 1987–1994",
+      "Chevette 1987–1994 rectangular vent mount for FuelTech FT250 to FT550"
+    ],
+    "seo": [
+      "Soporte FuelTech FT250 a FT550 para difusor rectangular Chevette 1987–1994 · STL | JG3D Works",
+      "Suporte FuelTech FT250 a FT550 no difusor retangular Chevette 1987–1994 · STL | JG3D Works",
+      "Chevette 1987–1994 rectangular vent mount for FuelTech FT250 to FT550 · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla central",
+      "Difusor central",
+      "Center vent"
+    ],
+    "tag": "Chevette 1987–1994 · FT250 / FT300 / FT350 / FT400 / FT450 / FT500 / FT550",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Chevette 1987–1994"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FT250 / FT300 / FT350 / FT400 / FT450 / FT500 / FT550"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla central",
+          "Difusor central",
+          "Center vent"
+        ]
+      ]
+    ],
+    "related": [
+      "cv-ft-wide",
+      "chev-inj-vent"
+    ],
+    "keywords": "Chevette 1987–1994 FT250 / FT300 / FT350 / FT400 / FT450 / FT500 / FT550 Rejilla central Difusor central Center vent",
+    "images": {
+      "71-05-chevette-ft250-ft550": [
+        "Pantalla a color sobre la rejilla rectangular",
+        "Tela colorida sobre o difusor retangular",
+        "Color display on the rectangular vent mount"
+      ],
+      "71-01-chevette-ft250-ft550": [
+        "FuelTech instalada delante del marco del difusor",
+        "FuelTech instalada à frente da moldura do difusor",
+        "FuelTech mounted in front of the vent frame"
+      ],
+      "71-02-chevette-ft250-ft550": [
+        "Adaptador rojo sobre el marco negro",
+        "Adaptador vermelho na moldura preta",
+        "Red adapter on the black frame"
+      ],
+      "71-03-chevette-ft250-ft550": [
+        "Frente de la ECU con el marco visible arriba",
+        "Frente da ECU com a moldura visível acima",
+        "ECU face with the frame visible above"
+      ],
+      "71-04-chevette-ft250-ft550": [
+        "Brazos de fijación en la base del soporte",
+        "Braços de fixação na base do suporte",
+        "Mounting arms at the base"
+      ],
+      "71-06-chevette-ft250-ft550": [
+        "Perfil del adaptador y sus apoyos",
+        "Perfil do adaptador e seus apoios",
+        "Side profile of the adapter and supports"
+      ],
+      "71-07-chevette-ft250-ft550": [
+        "Marco del difusor sin el adaptador",
+        "Moldura do difusor sem o adaptador",
+        "Vent frame without the adapter"
+      ],
+      "71-08-chevette-ft250-ft550": [
+        "Parte trasera de la unión entre marco y adaptador",
+        "Parte traseira da união entre moldura e adaptador",
+        "Rear view of the frame and adapter joint"
+      ],
+      "71-09-chevette-ft250-ft550": [
+        "Las flechas señalan los tres puntos de fijación",
+        "As setas indicam os três pontos de fixação",
+        "Arrows mark the three mounting points"
+      ],
+      "71-10-chevette-ft250-ft550": [
+        "Vista frontal de los brazos impresos",
+        "Vista frontal dos braços impressos",
+        "Front view of the printed arms"
+      ],
+      "71-11-chevette-ft250-ft550": [
+        "Vista lateral de la pieza impresa",
+        "Vista lateral da peça impressa",
+        "Side view of the printed part"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/suporte-fueltech-difusor-de-ar-retangular-chevette-ft250-ft300-ft350-ft4",
+      "gallerySha256": [
+        "4b2e860cdf563a2540ec9594340a31a8314b2a82594caf27896c6c20ed8405de",
+        "a3e075077c5ff6cab8b7b01783bbe5ffc218af093acceb77b0ac18a92342c1b0",
+        "fa66cf85936a71540a63c51d125ab08748437ba58f6b0db5ec1f8621675a5179",
+        "3e381902ab509cb6d993c6db3ae005c8cc5aa8f9bd3b6b8b0c65961f643384d6",
+        "17ecabe5165f75e0d5dfa9fc48bdc1d46d4c8dd5ff9ed90b6ad6eec5ae95c0da",
+        "d24f9374359c232dcecc3bc885d330f0f56e3fc4ae3b783cfed919fcb5deec98",
+        "b470cadab08dd30f76f14190ff670751f07acae8496c5e38bc2781d36c6626f5",
+        "55e1ebafe2b5ef974bb6803162ec17dd598e2eaacc2a740cd7e47ce8bb1e5508",
+        "33f6c5eca3a01cea3d128e1e4c094975ffed4fdcf3997fe1b820099c237826a4",
+        "04da437f06318b1b30ba622f79b62c060726dd4b34ca6e951fe2a243d04c82b6",
+        "56e92f9a72db0c55649da729613473369dfb134e797cd753604b44cd48418018"
+      ],
+      "originalSha256": [
+        "257754364e4086857e3abf3d2225847540777d725b242cee9daad6ecc5f79e86",
+        "a94dd46ba5e8a3205c507e186b1a026fab2c9e6074f32f78a39da3841667d04c",
+        "3846e03530de5f77c12ac15d79779118c8cf822f271f013147f8a162340493db",
+        "07b417591ecd455ac575dc6984d7930c66fb39045f2263bb83eb67ddb125331f",
+        "b8b127fe906bcb60805769a2ed668af101a8a9f6cb794b2807912fd9b4cf211c",
+        "7e0619a70ec0f26ffe8fe70a503f98764ecb4d6ee93157c99db9423191838977",
+        "ee3afdd23be4b515521f4fad9324ed5910a7a72e2c299d253f209e2eba325ac4",
+        "b57e5c00f1821b7f5045019deff2bfe9b5b66425362a25fd0871a1c06d570cea",
+        "3a294539e4f0298c6582bff6ab52aaa6cafee29a958a68942f8e8119fece4d38",
+        "623d2afdd940d11ac2eee9d5ce543634517cbfee657d79df3a10f1fba72c8917",
+        "c3d213b2e0c494e5113c38246427a40e9edc9cd7451228a1be7ef9bf5251a20a"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "adaptador-de-bobina-vw-para-motor-ford-zetec-rocam-tapa-de-valvulas",
+    "files": 1,
+    "title": [
+      "Adaptador de bobina VW 1.6 8V para tapa de válvulas Ford Zetec Rocam",
+      "Adaptador de bobina VW 1.6 8V na tampa de válvulas Ford Zetec Rocam",
+      "Ford Zetec Rocam valve cover adapter for VW 1.6 8V ignition coil"
+    ],
+    "description": [
+      "Permite montar la bobina VW de Fox, Suran, Gol Trend o Voyage 1.6 8V sobre la tapa de válvulas del motor Ford Zetec Rocam.",
+      "Permite instalar a bobina VW do Fox, Suran, Gol Trend ou Voyage 1.6 8V na tampa de válvulas do motor Ford Zetec Rocam.",
+      "This adapter mounts a VW Fox, Suran, Gol Trend or Voyage 1.6 8V ignition coil on the Ford Zetec Rocam valve cover."
+    ],
+    "assembly": [
+      "Pausá la impresión para insertar las tuercas M6. Usá 4 M5×10 mm para la tapa y 3 M6×60 mm para la bobina.",
+      "Pause a impressão para inserir as porcas M6. Use 4 M5×10 mm na tampa e 3 M6×60 mm na bobina.",
+      "Pause printing to embed the M6 nuts. Use 4 M5×10 mm screws for the valve cover and 3 M6×60 mm bolts for the coil."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí sin soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima sem suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print without supports."
+    ],
+    "contents": [
+      "1 STL del adaptador de bobina.",
+      "1 STL do adaptador de bobina.",
+      "1 STL file for the ignition coil adapter."
+    ],
+    "price": 6.25,
+    "slug": "rocam",
+    "paths": [
+      "adaptador-de-bobina-vw-1-6-8v-para-tapa-de-valvulas-ford-zetec-rocam",
+      "adaptador-de-bobina-vw-1-6-8v-na-tampa-de-valvulas-ford-zetec-rocam",
+      "ford-zetec-rocam-valve-cover-adapter-for-vw-1-6-8v-ignition-coil"
+    ],
+    "short": [
+      "Adaptador de bobina VW 1.6 8V para tapa de válvulas Ford Zetec Rocam",
+      "Adaptador de bobina VW 1.6 8V na tampa de válvulas Ford Zetec Rocam",
+      "Ford Zetec Rocam valve cover adapter for VW 1.6 8V ignition coil"
+    ],
+    "seo": [
+      "Adaptador de bobina VW 1.6 8V para tapa de válvulas Ford Zetec Rocam · STL | JG3D Works",
+      "Adaptador de bobina VW 1.6 8V na tampa de válvulas Ford Zetec Rocam · STL | JG3D Works",
+      "Ford Zetec Rocam valve cover adapter for VW 1.6 8V ignition coil · STL | JG3D Works"
+    ],
+    "category": [
+      "Tapa de válvulas",
+      "Tampa de válvulas",
+      "Valve cover"
+    ],
+    "tag": "Ford Zetec Rocam · VW 1.6 8V",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Ford Zetec Rocam"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "VW 1.6 8V"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Tapa de válvulas",
+          "Tampa de válvulas",
+          "Valve cover"
+        ]
+      ]
+    ],
+    "related": [
+      "sicma24",
+      "amp-kit"
+    ],
+    "keywords": "Ford Zetec Rocam VW 1.6 8V Tapa de válvulas Tampa de válvulas Valve cover",
+    "images": {
+      "72-03-zetec-rocam-bobina-vw": [
+        "Bobina VW instalada sobre la placa",
+        "Bobina VW instalada sobre a placa",
+        "VW coil fitted to the plate"
+      ],
+      "72-01-zetec-rocam-bobina-vw": [
+        "Adaptador montado sobre la tapa de válvulas",
+        "Adaptador montado na tampa de válvulas",
+        "Adapter fitted to the valve cover"
+      ],
+      "72-02-zetec-rocam-bobina-vw": [
+        "Placa impresa y puntos de fijación",
+        "Placa impressa e pontos de fixação",
+        "Printed plate and mounting points"
+      ],
+      "72-04-zetec-rocam-bobina-vw": [
+        "Vista superior de la posición de la bobina",
+        "Vista superior da posição da bobina",
+        "Coil position viewed from above"
+      ],
+      "72-05-zetec-rocam-bobina-vw": [
+        "Perfil de la bobina y el adaptador en el motor",
+        "Perfil da bobina e do adaptador no motor",
+        "Side view of the coil and adapter on the engine"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/adaptador-de-bobina-vw-para-motor-ford-zetec-rocam-tapa-de-valvulas",
+      "gallerySha256": [
+        "6f0b2ee29255043877d87362876a522ebf48ca1a2f66a77a20bf0e5b3ed0edda",
+        "ad70c021080bc3359ec40f9539e9b6319f79ebdc01209f337293b4615fd2aac5",
+        "ba48c82be8b2699ad30ed3ec5f5a01fd70cb94ff6d13a27f7f47f96d86d0e192",
+        "b639e098536b8b15ec65c3d9a82149715dbcfcffb2a0d1adb25d68da59830d0c",
+        "6e65e940d4d25b32e6e477a9cc5a92212bc7ee5c4e49c183b194ed6bf88187de"
+      ],
+      "originalSha256": [
+        "2bf468dd031a45c445078226010df6f93e0f9fd509bc5b49174b9d363c6afdbe",
+        "c3916992a56ffa78ef565a9a4741d414cb7ea15cfc70a0fc4741bd166ca9dcef",
+        "44183dd9ca5f40b6961abe6b9bb5702e3132c822ed3f74037e73a723892a4a8f",
+        "0c4a474caaf89a645e2cc0c8c2d6a7369063923e8924e0f7a16f2459616bfb9b",
+        "f305cbf703ca17d10d4993d2d541c857231ac06b294f46224b49feae629f70f8"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "vent-pod-mount-for-fueltech-wb-o2-nano-v2-nano-pro-bmw-e46-1997-2006",
+    "files": 1,
+    "title": [
+      "Soporte de rejilla BMW E46 1997–2006 para FuelTech Nano Pro y WB-O2 Nano V2",
+      "Suporte no difusor BMW E46 1997–2006 para FuelTech Nano Pro e WB-O2 Nano V2",
+      "BMW E46 1997–2006 FuelTech Nano Pro and WB-O2 Nano V2 vent pod"
+    ],
+    "description": [
+      "El soporte integra el display de la wideband en la salida de aire original del BMW E46.",
+      "O suporte acomoda o visor da wideband na saída de ar original do BMW E46.",
+      "The pod positions the wideband display in the BMW E46 factory air vent."
+    ],
+    "assembly": [
+      "El montaje lleva 2 tornillos M4×10 mm.",
+      "A montagem usa 2 parafusos M4×10 mm.",
+      "Use 2 M4×10 mm mounting screws."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print with supports."
+    ],
+    "contents": [
+      "1 STL del soporte. El display se compra aparte.",
+      "1 STL do suporte. O visor é vendido separadamente.",
+      "1 STL file for the mount. Display sold separately."
+    ],
+    "price": 8.0,
+    "slug": "e46",
+    "paths": [
+      "soporte-de-rejilla-bmw-e46-1997-2006-para-fueltech-nano-pro-y-wb-o2-nano-v2",
+      "suporte-no-difusor-bmw-e46-1997-2006-para-fueltech-nano-pro-e-wb-o2-nano-v2",
+      "bmw-e46-1997-2006-fueltech-nano-pro-and-wb-o2-nano-v2-vent-pod"
+    ],
+    "short": [
+      "Soporte de rejilla BMW E46 1997–2006 para FuelTech Nano Pro y WB-O2 Nano V2",
+      "Suporte no difusor BMW E46 1997–2006 para FuelTech Nano Pro e WB-O2 Nano V2",
+      "BMW E46 1997–2006 FuelTech Nano Pro and WB-O2 Nano V2 vent pod"
+    ],
+    "seo": [
+      "Soporte de rejilla BMW E46 1997–2006 para FuelTech Nano Pro y WB-O2 Nano V2 · STL | JG3D Works",
+      "Suporte no difusor BMW E46 1997–2006 para FuelTech Nano Pro e WB-O2 Nano V2 · STL | JG3D Works",
+      "BMW E46 1997–2006 FuelTech Nano Pro and WB-O2 Nano V2 vent pod · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "tag": "BMW E46 1997–2006 · FuelTech Nano Pro / WB-O2 Nano V2",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "BMW E46 1997–2006"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla de aire",
+          "Difusor de ar",
+          "Air vent"
+        ]
+      ]
+    ],
+    "related": [
+      "e36-nano-pro",
+      "nano-columna"
+    ],
+    "keywords": "BMW E46 1997–2006 FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
+    "images": {
+      "73-02-bmw-e46-nano": [
+        "Nano Pro encastrada en la rejilla",
+        "Nano Pro encaixada no difusor",
+        "Nano Pro seated in the vent pod"
+      ],
+      "73-01-bmw-e46-nano": [
+        "Marco vacío con aletas a ambos lados",
+        "Moldura vazia com aletas dos dois lados",
+        "Empty surround with fins on either side"
+      ],
+      "73-03-bmw-e46-nano": [
+        "Vista oblicua de la cavidad y las aletas",
+        "Vista oblíqua da cavidade e das aletas",
+        "Angled view of the recess and fins"
+      ],
+      "73-04-bmw-e46-nano": [
+        "Abertura central y orificios de montaje",
+        "Abertura central e furos de montagem",
+        "Center opening and mounting holes"
+      ],
+      "73-05-bmw-e46-nano": [
+        "WB-O2 Nano de lectura roja vista de costado",
+        "WB-O2 Nano de leitura vermelha vista de lado",
+        "Side view with red-readout WB-O2 Nano"
+      ],
+      "73-06-bmw-e46-nano": [
+        "Prueba de encastre junto al parante del E46",
+        "Teste de encaixe junto à coluna do E46",
+        "Test fit beside the E46 pillar"
+      ],
+      "73-07-bmw-e46-nano": [
+        "Ubicación junto al cuadro de instrumentos",
+        "Posição ao lado do quadro de instrumentos",
+        "Position beside the instrument cluster"
+      ],
+      "73-08-bmw-e46-nano": [
+        "Detalle del marco sobre el mando de luces",
+        "Detalhe da moldura acima do comando de luzes",
+        "Close-up of the frame above the light switch"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/vent-pod-mount-for-fueltech-wb-o2-nano-v2-nano-pro-bmw-e46-1997-2006",
+      "gallerySha256": [
+        "310468e06da0947186b3de874adea12a0dcef710bd5c1e76d95f4c95a0b3a5e4",
+        "33e57fadae39ca9107a875f03e38eff89b6aab22509b67abf96b3e2de07e7a59",
+        "c4f33a1b0e93ce2abe22a866b0323dba694a3553165f48fe14dffb7f2b1f532d",
+        "752f654422cfd0a57c6c785cc457f301791892137603f60bffd4a995fbc4f466",
+        "7c8997a75a33c0bed9c5e9a89d7a606f81f556e6afb1cba2da8a3017cc3242e5",
+        "4fbac08742b15f3ae19cf1a5b45577a20480ff4fedb3bd209a0728c76cf644ac",
+        "88d923c762d282b9692e2af5eef775c70c72d794ec87d2fbd5fca4805d11f636",
+        "6a1f1686a65482d82b3c24861b07022206d91b94da4e0e2ee554b1439da69756"
+      ],
+      "originalSha256": [
+        "bd3245410c366ea40bd25983059845ab446e6639e0a040c987701f47106ce109",
+        "87bb5c75797cf34a5b97fbd55c45e72044a38e00418d1d5b14e720e40cf0a08b",
+        "025c0da910f018c013e82fab4457f64a99ee018ac2b3e2ace109398be57e4853",
+        "474a57b4e6cec94c82d14ea254d4460ea2c685797cbf0a4c48718acb12ca30ed",
+        "ef3b71b7233061e09dbf3e47b75fa276a0a1757633ea7c7d584f65de86f68418",
+        "ea08af065224641e8c76ec30a69f8d739b407c365b1908205febbfc12ec0295c",
+        "98edb32461f9782c042eba4d13b69bd3600738657b63e21628573120aee56bd1",
+        "68e5b93fcf0e88f8006954fd0a28dfb72bb24becb87a25d1225a463cec360ec9"
+      ],
+      "jpegSizes": {
+        "73-06-bmw-e46-nano": [
+          1200,
+          1600
+        ],
+        "73-07-bmw-e46-nano": [
+          1200,
+          1600
+        ],
+        "73-08-bmw-e46-nano": [
+          1200,
+          1600
+        ]
+      }
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "vent-pod-wideband-octtane-w4-vw-golf-mk4-bora-volkswagen",
+    "files": 1,
+    "title": [
+      "Soporte de rejilla Octtane W4 para VW Golf MK4 y Bora",
+      "Suporte Octtane W4 no difusor do VW Golf MK4 e Bora",
+      "VW Golf MK4 and Bora Octtane W4 wideband vent pod"
+    ],
+    "description": [
+      "El alojamiento de la W4 encastra en la salida de aire del Golf MK4 o Bora y mantiene el paso de aire.",
+      "O suporte da W4 encaixa na saída de ar do Golf MK4 ou Bora e mantém a passagem de ar.",
+      "The W4 pod fits the Golf MK4 or Bora vent while retaining airflow."
+    ],
+    "assembly": [
+      "Usá 2 tornillos M3×10 mm. No hace falta modificar el tablero.",
+      "Use 2 parafusos M3×10 mm. Não é preciso modificar o painel.",
+      "Use 2 M3×10 mm screws. No dashboard modifications are required."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí sin soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima sem suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print without supports."
+    ],
+    "contents": [
+      "1 STL del soporte. El display se compra aparte.",
+      "1 STL do suporte. O visor é vendido separadamente.",
+      "1 STL file for the mount. Display sold separately."
+    ],
+    "price": 8.0,
+    "slug": "golf-w4",
+    "paths": [
+      "soporte-de-rejilla-octtane-w4-para-vw-golf-mk4-y-bora",
+      "suporte-octtane-w4-no-difusor-do-vw-golf-mk4-e-bora",
+      "vw-golf-mk4-and-bora-octtane-w4-wideband-vent-pod"
+    ],
+    "short": [
+      "Soporte de rejilla Octtane W4 para VW Golf MK4 y Bora",
+      "Suporte Octtane W4 no difusor do VW Golf MK4 e Bora",
+      "VW Golf MK4 and Bora Octtane W4 wideband vent pod"
+    ],
+    "seo": [
+      "Soporte de rejilla Octtane W4 para VW Golf MK4 y Bora · STL | JG3D Works",
+      "Suporte Octtane W4 no difusor do VW Golf MK4 e Bora · STL | JG3D Works",
+      "VW Golf MK4 and Bora Octtane W4 wideband vent pod · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "tag": "VW Golf MK4 / Bora · Octtane W4",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Golf MK4 / Bora"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Octtane W4"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla de aire",
+          "Difusor de ar",
+          "Air vent"
+        ]
+      ]
+    ],
+    "related": [
+      "golf",
+      "g4-w4"
+    ],
+    "keywords": "VW Golf MK4 / Bora Octtane W4 Rejilla de aire Difusor de ar Air vent",
+    "images": {
+      "74-02-golf-mk4-bora-w4": [
+        "Frente de la W4 montada en la rejilla",
+        "Frente da W4 montada no difusor",
+        "Front view of the W4 in the vent"
+      ],
+      "74-01-golf-mk4-bora-w4": [
+        "Marco rectangular con pasos de aire laterales",
+        "Moldura retangular com passagens de ar laterais",
+        "Rectangular frame with side air passages"
+      ],
+      "74-03-golf-mk4-bora-w4": [
+        "Profundidad del soporte con el display colocado",
+        "Profundidade do suporte com o visor instalado",
+        "Pod depth with the display fitted"
+      ],
+      "74-04-golf-mk4-bora-w4": [
+        "Dos tornillos visibles desde atrás",
+        "Dois parafusos vistos por trás",
+        "Two screws visible from the rear"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/vent-pod-wideband-octtane-w4-vw-golf-mk4-bora-volkswagen",
+      "gallerySha256": [
+        "10337f9ca9cd7613a71aa0deb01d6ab08146f69ec01a1b6150747df537ef15d1",
+        "e55e74bb55f1b5c2d06314f8fbade6115d043350312984d5917a48e27ba735af",
+        "e17166f057a12b3adc14ca5b1bc0b13e36044383303327dabea936dce3236af5",
+        "f4e39b123ee1ccd5e8f093f5ebfdcce9112628485420d4c43837c1da95b49b09"
+      ],
+      "originalSha256": [
+        "6a38b8a494d4d5328bf8143802beddfcafd870c3750b77d1591cb371b1fb5674",
+        "c12b7b93aef348ba83df47ff71356a5c2f6964af99e6e1c685a5abd6bfa7b32e",
+        "be87dd087852bf8785e19291d61493493f09111aba4deb19f13a5c6cf14f272e",
+        "a0b04b154a0195712dd0435f9e3a3835729825c6b5e1bec39497bb15fb769be1"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "soporte-de-ventilacion-para-wideband-octtane-w4-vw-gol-g4-volkswagen",
+    "files": 1,
+    "title": [
+      "Soporte de ventilación VW Gol G4 para wideband Octtane W4",
+      "Suporte de wideband Octtane W4 no difusor do Gol G4",
+      "VW Gol G4 Octtane W4 wideband air vent mount"
+    ],
+    "description": [
+      "La pieza coloca la Octtane W4 en el difusor original del Gol G4 y permite que siga circulando aire.",
+      "A peça acomoda a Octtane W4 no difusor original do Gol G4 e mantém a circulação de ar.",
+      "This mount integrates the Octtane W4 into the original Gol G4 air outlet while keeping the vent functional."
+    ],
+    "assembly": [
+      "Encastrá el soporte sin modificar el tablero y fijalo con 2 M3×10 mm.",
+      "Encaixe o suporte sem alterar o painel e fixe com 2 M3×10 mm.",
+      "Fit the bracket without altering the dash and secure it with 2 M3×10 mm screws."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print with supports."
+    ],
+    "contents": [
+      "1 STL del soporte. El display se compra aparte.",
+      "1 STL do suporte. O visor é vendido separadamente.",
+      "1 STL file for the mount. Display sold separately."
+    ],
+    "price": 8.0,
+    "slug": "g4-w4",
+    "paths": [
+      "soporte-de-ventilacion-vw-gol-g4-para-wideband-octtane-w4",
+      "suporte-de-wideband-octtane-w4-no-difusor-do-gol-g4",
+      "vw-gol-g4-octtane-w4-wideband-air-vent-mount"
+    ],
+    "short": [
+      "Soporte de ventilación VW Gol G4 para wideband Octtane W4",
+      "Suporte de wideband Octtane W4 no difusor do Gol G4",
+      "VW Gol G4 Octtane W4 wideband air vent mount"
+    ],
+    "seo": [
+      "Soporte de ventilación VW Gol G4 para wideband Octtane W4 · STL | JG3D Works",
+      "Suporte de wideband Octtane W4 no difusor do Gol G4 · STL | JG3D Works",
+      "VW Gol G4 Octtane W4 wideband air vent mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "tag": "VW Gol G4 · Octtane W4",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G4"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Octtane W4"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla de aire",
+          "Difusor de ar",
+          "Air vent"
+        ]
+      ]
+    ],
+    "related": [
+      "g4-nano",
+      "golf-w4"
+    ],
+    "keywords": "VW Gol G4 Octtane W4 Rejilla de aire Difusor de ar Air vent",
+    "images": {
+      "75-05-gol-g4-octtane-w4": [
+        "Octtane W4 centrada en el aro",
+        "Octtane W4 centralizada no aro",
+        "Octtane W4 centered in the ring"
+      ],
+      "75-01-gol-g4-octtane-w4": [
+        "Alojamiento de la W4 en la rejilla circular",
+        "Encaixe da W4 no difusor circular",
+        "W4 recess in the round air vent"
+      ],
+      "75-02-gol-g4-octtane-w4": [
+        "Parte trasera con dos puntos de fijación",
+        "Parte traseira com dois pontos de fixação",
+        "Rear view with two mounting points"
+      ],
+      "75-03-gol-g4-octtane-w4": [
+        "Perfil del display sobre el aro del Gol G4",
+        "Perfil do visor no aro do Gol G4",
+        "Display profile on the Gol G4 vent ring"
+      ],
+      "75-04-gol-g4-octtane-w4": [
+        "Aberturas de ventilación arriba y abajo del marco",
+        "Passagens de ar acima e abaixo da moldura",
+        "Air passages above and below the frame"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/soporte-de-ventilacion-para-wideband-octtane-w4-vw-gol-g4-volkswagen",
+      "gallerySha256": [
+        "263e2929394c9631faf81759d8f8842a6042ee78d7b51e018b2d4a18b41b73e2",
+        "bd14d66a755dea10ceea41b3bc7a878eeadaf7240e890264f35c168b7b853033",
+        "1753c51e730a503bd9a2cdb096c38ae6d7c6da782138c56e61df2426ff72602b",
+        "ba9e067bbd67578fb968fe4d49442941b7a5cb05693bca13d15ea73521892290",
+        "708366ec8a0c1fa641cbd36c1d1cdc7d1faa700565c069b07acf8276f37b776d"
+      ],
+      "originalSha256": [
+        "eb9a83c985d7950709f592b196581bc593bfeeecb79cc02154deb0066c364596",
+        "01f3bece88cd583adc33238e2e3701cc540dab3fcf434f215ce1e065f102d18a",
+        "5ea0d8432f53a147fa4c7a303bd14d118ee82a26195400c86f6d5641128ee616",
+        "485663235268e32e82c502c5226d4c662b233527c0e2315bcb9e0232c84fe55c",
+        "7a9ed098721574b0f9b1946a70589643c09f29ec5b2fc43028a23d449393d9e8"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "suporte-para-wideband-w4-octtane-montagem-fixa-joacogelos",
+    "files": 1,
+    "title": [
+      "Soporte fijo de tablero para Octtane Wideband Compact W4",
+      "Suporte fixo de painel para Octtane Wideband Compact W4",
+      "Octtane Wideband Compact W4 fixed dashboard mount"
+    ],
+    "description": [
+      "El soporte mantiene el display W4 en una posición fija sobre el tablero u otra superficie plana.",
+      "O suporte mantém o visor W4 em posição fixa sobre o painel ou outra superfície plana.",
+      "The mount holds the W4 display in a fixed position on the dashboard or another flat surface."
+    ],
+    "assembly": [
+      "Elegí una posición donde puedas leer el AFR. Usá 3 tornillos M3 del largo adecuado para la superficie.",
+      "Escolha uma posição que facilite a leitura do AFR. Use 3 parafusos M3 de comprimento adequado à superfície.",
+      "Choose a position with a clear view of the AFR reading. Use 3 M3 screws sized for the mounting surface."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí sin soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima sem suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print without supports."
+    ],
+    "contents": [
+      "1 STL del soporte. El display se compra aparte.",
+      "1 STL do suporte. O visor é vendido separadamente.",
+      "1 STL file for the mount. Display sold separately."
+    ],
+    "price": 6.0,
+    "slug": "fixed-w4",
+    "paths": [
+      "soporte-fijo-de-tablero-para-octtane-wideband-compact-w4",
+      "suporte-fixo-de-painel-para-octtane-wideband-compact-w4",
+      "octtane-wideband-compact-w4-fixed-dashboard-mount"
+    ],
+    "short": [
+      "Soporte fijo de tablero para Octtane Wideband Compact W4",
+      "Suporte fixo de painel para Octtane Wideband Compact W4",
+      "Octtane Wideband Compact W4 fixed dashboard mount"
+    ],
+    "seo": [
+      "Soporte fijo de tablero para Octtane Wideband Compact W4 · STL | JG3D Works",
+      "Suporte fixo de painel para Octtane Wideband Compact W4 · STL | JG3D Works",
+      "Octtane Wideband Compact W4 fixed dashboard mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Base fija",
+      "Base fixa",
+      "Fixed mount"
+    ],
+    "tag": "Universal · Octtane W4",
+    "specs": [
+      [
+        [
+          "Montaje",
+          "Montagem",
+          "Fitment"
+        ],
+        "Universal"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Octtane W4"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Base fija",
+          "Base fixa",
+          "Fixed mount"
+        ]
+      ]
+    ],
+    "related": [
+      "w4-articulado",
+      "w4-columna"
+    ],
+    "keywords": "Universal Octtane W4 Base fija Base fixa Fixed mount",
+    "images": {
+      "76-02-octtane-w4-fixed": [
+        "Vista frontal de la W4 en la base fija",
+        "Vista frontal da W4 na base fixa",
+        "Front view of the W4 in the fixed mount"
+      ],
+      "76-01-octtane-w4-fixed": [
+        "Marco rojo sin la Octtane W4",
+        "Moldura vermelha sem a Octtane W4",
+        "Red frame without the Octtane W4"
+      ],
+      "76-03-octtane-w4-fixed": [
+        "Conector y tornillos traseros del display",
+        "Conector e parafusos traseiros do visor",
+        "Rear display connector and screws"
+      ],
+      "76-04-octtane-w4-fixed": [
+        "Perfil del soporte con la pantalla instalada",
+        "Perfil do suporte com a tela instalada",
+        "Side view with the display installed"
+      ],
+      "76-05-octtane-w4-fixed": [
+        "Interior del soporte y orificios de la base",
+        "Interior do suporte e furos da base",
+        "Inside the holder and base mounting holes"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/suporte-para-wideband-w4-octtane-montagem-fixa-joacogelos",
+      "gallerySha256": [
+        "daccdeb1ce145931cce9d9d6b9ee2e84d02a20f784788fe89defbd2b14985bd0",
+        "183d6269c966ee590d87999d3adcfdf6e14f6e9d76126481d07d022c4e45534c",
+        "ae7c0b3225f65970693bbf7e8012b79bd1dae4795b68c1eace046d71f64f2eb5",
+        "f7dd2634c28428e4ea4fde7979718b9b407e65240022c64d4ce55c851fc93ef0",
+        "43861585b698b7a9415f52b85b68b0f403d50d7aa98f6d62abbf4a5a65fd12fb"
+      ],
+      "originalSha256": [
+        "73a46857a41b7ad298f08a40db497a604647f393e7bec15e7cde3e77fbe7c94b",
+        "a30b8685ef8a8a12b9ceb2a8b69afd3270916c0d2bab1f0ef5224e20c036afea",
+        "d8d841b22786f9da23dd6d850470cd19802a39b1fa05a2aaeaae46c33ebc8416",
+        "8abdf925d55f74b849ea342bcc99c62c4a5fcfd53d2a938a96d57c1eec745aad",
+        "61171ddb2bdd2e268bc36fbf5f76a0bb1b945c9030fb751d8248a2a82d462d73"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "adjustable-mount-with-sunshade-for-fueltech-ft200-ft250-ft300-ft350",
+    "files": 4,
+    "title": [
+      "Soporte regulable con parasol FuelTech FT200 FT250 FT300 FT350",
+      "Suporte regulável com quebra-sol FuelTech FT200 FT250 FT300 FT350",
+      "FuelTech FT200 FT250 FT300 FT350 adjustable dashboard mount with sun visor"
+    ],
+    "description": [
+      "La base articulada permite inclinar la ECU y el parasol integrado reduce los reflejos sobre la pantalla.",
+      "A base articulada permite inclinar a ECU e o quebra-sol integrado reduz os reflexos na tela.",
+      "The pivoting base adjusts the ECU angle and the built-in visor reduces screen glare."
+    ],
+    "assembly": [
+      "Uní el soporte a la carcasa con 3 M5×25 y 3 tuercas hexagonales. Fijá la base con 3 M5 del largo necesario y 3 tuercas. La articulación lleva 1 Allen M4×50 y tuerca.",
+      "Una o suporte à carcaça com 3 M5×25 e 3 porcas sextavadas. Fixe a base com 3 M5 de comprimento adequado e 3 porcas. A articulação usa 1 Allen M4×50 e porca.",
+      "Attach the holder to the housing with 3 M5×25 bolts and 3 hex nuts. Secure the base with 3 M5 bolts of suitable length and 3 nuts. Use 1 M4×50 socket head bolt and nut for the pivot."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print with supports."
+    ],
+    "contents": [
+      "4 STL. Carcasa con parasol, soporte de ECU, base de tablero y pieza de articulación.",
+      "4 STL. Carcaça com quebra-sol, suporte da ECU, base do painel e peça de articulação.",
+      "4 STL files. Visor housing, ECU holder, dashboard base and pivot bracket."
+    ],
+    "price": 8.0,
+    "slug": "ft200-visor",
+    "paths": [
+      "soporte-regulable-con-parasol-fueltech-ft200-ft250-ft300-ft350",
+      "suporte-regulavel-com-quebra-sol-fueltech-ft200-ft250-ft300-ft350",
+      "fueltech-ft200-ft250-ft300-ft350-adjustable-dashboard-mount-with-sun-visor"
+    ],
+    "short": [
+      "Soporte regulable con parasol FuelTech FT200 FT250 FT300 FT350",
+      "Suporte regulável com quebra-sol FuelTech FT200 FT250 FT300 FT350",
+      "FuelTech FT200 FT250 FT300 FT350 adjustable dashboard mount with sun visor"
+    ],
+    "seo": [
+      "Soporte regulable con parasol FuelTech FT200 FT250 FT300 FT350 · STL | JG3D Works",
+      "Suporte regulável com quebra-sol FuelTech FT200 FT250 FT300 FT350 · STL | JG3D Works",
+      "FuelTech FT200 FT250 FT300 FT350 adjustable dashboard mount with sun visor · STL | JG3D Works"
+    ],
+    "category": [
+      "Soporte articulado",
+      "Suporte articulado",
+      "Adjustable mount"
+    ],
+    "tag": "Universal · FT200 / FT250 / FT300 / FT350",
+    "specs": [
+      [
+        [
+          "Montaje",
+          "Montagem",
+          "Fitment"
+        ],
+        "Universal"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FT200 / FT250 / FT300 / FT350"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Soporte articulado",
+          "Suporte articulado",
+          "Adjustable mount"
+        ]
+      ]
+    ],
+    "related": [
+      "ft600-universal",
+      "race-visors"
+    ],
+    "keywords": "Universal FT200 / FT250 / FT300 / FT350 Soporte articulado Suporte articulado Adjustable mount",
+    "images": {
+      "77-02-fueltech-ft200-ft350": [
+        "Pantalla protegida por la visera superior",
+        "Tela protegida pela aba superior",
+        "Display beneath the sun visor"
+      ],
+      "77-01-fueltech-ft200-ft350": [
+        "Vista lateral del parasol y el pivote rojo",
+        "Vista lateral do quebra-sol e do pivô vermelho",
+        "Side view of the visor and red pivot"
+      ],
+      "77-03-fueltech-ft200-ft350": [
+        "Perfil del mecanismo de inclinación",
+        "Perfil do mecanismo de inclinação",
+        "Side profile of the tilt mechanism"
+      ],
+      "77-04-fueltech-ft200-ft350": [
+        "Carcasa sin ECU con el soporte rojo a la vista",
+        "Carcaça sem ECU com o suporte vermelho à vista",
+        "Empty housing showing the red bracket"
+      ],
+      "77-05-fueltech-ft200-ft350": [
+        "Vista frontal de la FuelTech bajo el parasol",
+        "Vista frontal da FuelTech sob o quebra-sol",
+        "Front view of the FuelTech under the visor"
+      ],
+      "77-06-fueltech-ft200-ft350": [
+        "Despiece de la base articulada y sus anclajes",
+        "Vista explodida da base articulada e suas fixações",
+        "Exploded view of the pivot base and fasteners"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/adjustable-mount-with-sunshade-for-fueltech-ft200-ft250-ft300-ft350",
+      "gallerySha256": [
+        "8323280a38b95a34903784839fd30f1682b3c18aae06100745fb9e26e8e79d61",
+        "339f9baba221f8caf57d051ab8ae7f8d5b5593c7a011ecc47820975adca6f199",
+        "f5a433762ba9f6dd28770c67c1245e4da476c214c8cf3b1669e32de887b65b44",
+        "58b6575f139459e58f5967896c871d698df7aab1026a4142ee060ad075a7be8e",
+        "550a0ba96ef592c648b890a4ca5981f4fcdeb9ed1c87fd2dcb2dedc94f7a6e57",
+        "68cb2d8d2175b5222f920dbda910ca40c2ae23c71d184f98c1e28a793fa97f6b"
+      ],
+      "originalSha256": [
+        "fe0e4eb3f1fdacf4c6daa20cae31b7c36fbd838b9853c3dc2803ada701e75b03",
+        "dff5a6f2de41c4f3d7ea4ae83e4d65300dc716a0c3fafcb25a554beda5f2c65b",
+        "e6b800206b583d45a8b99915852a8cef54dd08402a700cfcee395ebf92cc0094",
+        "4f7d54b880132df2fad1cf4523eb2a282894afeee1b8b10829f65ded320388de",
+        "1b7cbebe126e451d9a463be1bfcc6e841014eae544091d55c879f82fcdcb5dec",
+        "03fcac0e51d284a0e8b0e095d4d8806f07ba65200adb48244df46d82a8f0709e"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "soporte-universal-para-injepro-t3000-t4000-t5000-wideband-mini",
+    "files": 3,
+    "title": [
+      "Soporte universal fijo Injepro T3000 T4000 T5000 con Wideband Mini",
+      "Suporte universal fixo Injepro T3000 T4000 T5000 com Wideband Mini",
+      "Injepro T3000 T4000 T5000 fixed universal mount with Wideband Mini"
+    ],
+    "description": [
+      "La base reúne la ECU Injepro y la Wideband Mini en una superficie plana sin modificar la computadora.",
+      "A base reúne a ECU Injepro e a Wideband Mini em uma superfície plana sem modificar a central.",
+      "The fixed base holds the Injepro ECU and Wideband Mini together on a flat surface without modifying the ECU."
+    ],
+    "assembly": [
+      "Fijá la base con 2 M6 o cinta doble faz automotriz. Uní el soporte de wideband al principal con 2 M4×14 y 2 tuercas.",
+      "Fixe a base com 2 M6 ou fita dupla face automotiva. Prenda o suporte da wideband ao principal com 2 M4×14 e 2 porcas.",
+      "Use 2 M6 screws or automotive double-sided tape for the base. Attach the wideband holder to the main bracket with 2 M4×14 bolts and 2 nuts."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print with supports."
+    ],
+    "contents": [
+      "3 STL para el conjunto fijo de ECU y Wideband Mini.",
+      "3 STL para o conjunto fixo da ECU e Wideband Mini.",
+      "3 STL files for the fixed ECU and Wideband Mini assembly."
+    ],
+    "price": 8.0,
+    "slug": "inj-fixed",
+    "paths": [
+      "soporte-universal-fijo-injepro-t3000-t4000-t5000-con-wideband-mini",
+      "suporte-universal-fixo-injepro-t3000-t4000-t5000-com-wideband-mini",
+      "injepro-t3000-t4000-t5000-fixed-universal-mount-with-wideband-mini"
+    ],
+    "short": [
+      "Soporte universal fijo Injepro T3000 T4000 T5000 con Wideband Mini",
+      "Suporte universal fixo Injepro T3000 T4000 T5000 com Wideband Mini",
+      "Injepro T3000 T4000 T5000 fixed universal mount with Wideband Mini"
+    ],
+    "seo": [
+      "Soporte universal fijo Injepro T3000 T4000 T5000 con Wideband Mini · STL | JG3D Works",
+      "Suporte universal fixo Injepro T3000 T4000 T5000 com Wideband Mini · STL | JG3D Works",
+      "Injepro T3000 T4000 T5000 fixed universal mount with Wideband Mini · STL | JG3D Works"
+    ],
+    "category": [
+      "Base fija",
+      "Base fixa",
+      "Fixed mount"
+    ],
+    "tag": "Universal · Injepro T3000 / T4000 / T5000 + WB Mini",
+    "specs": [
+      [
+        [
+          "Montaje",
+          "Montagem",
+          "Fitment"
+        ],
+        "Universal"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Injepro T3000 / T4000 / T5000 + WB Mini"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Base fija",
+          "Base fixa",
+          "Fixed mount"
+        ]
+      ]
+    ],
+    "related": [
+      "t20k",
+      "injepro-wide"
+    ],
+    "keywords": "Universal Injepro T3000 / T4000 / T5000 + WB Mini Base fija Base fixa Fixed mount",
+    "images": {
+      "78-03-injepro-t3000-wb-mini": [
+        "Injepro con la Wideband Mini a la derecha",
+        "Injepro com a Wideband Mini à direita",
+        "Injepro with the Wideband Mini on the right"
+      ],
+      "78-01-injepro-t3000-wb-mini": [
+        "Marco principal y alojamiento lateral de la WB Mini",
+        "Moldura principal e encaixe lateral da WB Mini",
+        "Main frame and side holder for the WB Mini"
+      ],
+      "78-02-injepro-t3000-wb-mini": [
+        "Vista posterior de la base fija",
+        "Vista traseira da base fixa",
+        "Rear view of the fixed base"
+      ],
+      "78-04-injepro-t3000-wb-mini": [
+        "Unión del soporte lateral al marco de la ECU",
+        "União do suporte lateral à moldura da ECU",
+        "Joint between the side bracket and ECU frame"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/soporte-universal-para-injepro-t3000-t4000-t5000-wideband-mini",
+      "gallerySha256": [
+        "bb92beff604af4db655f79fdd4d67f4213e2b36370cbd77c08631e9fc7cc9897",
+        "5a900da35020a3efec1823dddf78e3948d8137291dae16986f3091a89df2de43",
+        "64a787829709a9af11e7d180456e0cffcfda707daf5182fa920aa28fdeddf629",
+        "7fbbb71d0847a716e9cf68db1d3cfb9aa81ddbce5992669c0964edd98256782e"
+      ],
+      "originalSha256": [
+        "7fd1ef2c119e153eba036661134425109aafa5a1edfd0cab54f224809c677ae2",
+        "ef7c9c96503bfed27fb966d74b6bc2e990aaebbe267b71cb9fd018db6af4dcdd",
+        "222a99dba908fba1c60cdfc7b0a7f0bec032af20466254501764ca2838450fcd",
+        "83a2dfa468861476c87bf8d75e513e46682bd0a00894157a1a5ae1e5daf3ef9b"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "soporte-de-ventilacion-vw-gol-g4-para-fueltech-wb-o2-nano-v2-y-nano-pro",
+    "files": 1,
+    "title": [
+      "Soporte de rejilla Gol G4 para FuelTech WB-O2 Nano V2 y Nano Pro",
+      "Suporte no difusor Gol G4 para FuelTech WB-O2 Nano V2 e Nano Pro",
+      "VW Gol G4 FuelTech WB-O2 Nano V2 and Nano Pro vent pod"
+    ],
+    "description": [
+      "La pieza aloja la Nano V2 o la Nano Pro en la rejilla del VW Gol G4 y conserva el paso de aire.",
+      "A peça acomoda a Nano V2 ou a Nano Pro no difusor do VW Gol G4 e mantém a passagem de ar.",
+      "The pod houses the Nano V2 or Nano Pro in the VW Gol G4 vent while allowing air to flow."
+    ],
+    "assembly": [
+      "Encastre directo en la salida original sin modificar la rejilla ni el tablero.",
+      "Encaixe direto na saída original sem alterar o difusor ou o painel.",
+      "Fits directly into the original outlet without modifying the vent or dashboard."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 60 %. Imprimí sin soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 60%. Imprima sem suportes.",
+      "PETG, ABS or ASA. Minimum 60% infill. Print without supports."
+    ],
+    "contents": [
+      "1 STL del soporte. El display se compra aparte.",
+      "1 STL do suporte. O visor é vendido separadamente.",
+      "1 STL file for the mount. Display sold separately."
+    ],
+    "price": 8.0,
+    "slug": "g4-nano",
+    "paths": [
+      "soporte-de-rejilla-gol-g4-para-fueltech-wb-o2-nano-v2-y-nano-pro",
+      "suporte-no-difusor-gol-g4-para-fueltech-wb-o2-nano-v2-e-nano-pro",
+      "vw-gol-g4-fueltech-wb-o2-nano-v2-and-nano-pro-vent-pod"
+    ],
+    "short": [
+      "Soporte de rejilla Gol G4 para FuelTech WB-O2 Nano V2 y Nano Pro",
+      "Suporte no difusor Gol G4 para FuelTech WB-O2 Nano V2 e Nano Pro",
+      "VW Gol G4 FuelTech WB-O2 Nano V2 and Nano Pro vent pod"
+    ],
+    "seo": [
+      "Soporte de rejilla Gol G4 para FuelTech WB-O2 Nano V2 y Nano Pro · STL | JG3D Works",
+      "Suporte no difusor Gol G4 para FuelTech WB-O2 Nano V2 e Nano Pro · STL | JG3D Works",
+      "VW Gol G4 FuelTech WB-O2 Nano V2 and Nano Pro vent pod · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "tag": "VW Gol G4 · FuelTech Nano Pro / WB-O2 Nano V2",
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G4"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla de aire",
+          "Difusor de ar",
+          "Air vent"
+        ]
+      ]
+    ],
+    "related": [
+      "g4-w4",
+      "up-amarok"
+    ],
+    "keywords": "VW Gol G4 FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
+    "images": {
+      "79-04-gol-g4-nano-v2-pro": [
+        "Detalle del frente de la Nano Pro",
+        "Detalhe da frente da Nano Pro",
+        "Close-up of the Nano Pro display face"
+      ],
+      "79-01-gol-g4-nano-v2-pro": [
+        "WB-O2 Nano con lectura roja en el aro del Gol G4",
+        "WB-O2 Nano com leitura vermelha no aro do Gol G4",
+        "Red-readout WB-O2 Nano in the Gol G4 ring"
+      ],
+      "79-02-gol-g4-nano-v2-pro": [
+        "Nano Pro con aberturas de aire arriba y abajo",
+        "Nano Pro com passagens de ar acima e abaixo",
+        "Nano Pro with upper and lower air passages"
+      ],
+      "79-03-gol-g4-nano-v2-pro": [
+        "Vista oblicua del marco vacío y sus trabas",
+        "Vista oblíqua da moldura vazia e suas travas",
+        "Angled view of the empty frame and clips"
+      ],
+      "79-05-gol-g4-nano-v2-pro": [
+        "Cavidad para el display vista de frente",
+        "Cavidade do visor vista de frente",
+        "Front view of the display recess"
+      ],
+      "79-06-gol-g4-nano-v2-pro": [
+        "Abertura trasera y orificios alrededor del conector",
+        "Abertura traseira e furos ao redor do conector",
+        "Rear opening and holes around the connector"
+      ],
+      "79-07-gol-g4-nano-v2-pro": [
+        "Soporte vacío en el tablero del Gol G4",
+        "Suporte vazio no painel do Gol G4",
+        "Empty bracket in the Gol G4 dashboard"
+      ],
+      "79-08-gol-g4-nano-v2-pro": [
+        "Display instalado dentro del aro original",
+        "Visor instalado no aro original",
+        "Display installed in the factory ring"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/soporte-de-ventilacion-vw-gol-g4-para-fueltech-wb-o2-nano-v2-y-nano-pro",
+      "gallerySha256": [
+        "e8ea3f695560259035acade51b365f2faf95e6ae1e8f8f901ef068db68e53bec",
+        "8936f0ae263932e219f8f13e7100a17d466d2d706cd3d90ef54d1959ba4419e1",
+        "3781ed25bf17952717a7b86fe3549f8f278a4a254177026daee23a09ade4ec88",
+        "4311102431848570713a551e7b3516639c80a29a0b905bd51444c4333fc482c9",
+        "38929e69626adcc328816388aba470d4ef3f363393d00b1765ff160f92fcf545",
+        "347623e162b312aa057b99fdeee7fd740c908be86d45aa1ba3da86cd1b27c155",
+        "7c991889644d54c5ce1bfa13c93aec3c523b6eca8019c821307388390977b5d5",
+        "25935f0ceb9ddb8104d640e4ede95cb305de371c8ccc1f4d711ea561a944c31f"
+      ],
+      "originalSha256": [
+        "ed02dcd95bcddb750ad56a4ccf103ff3550ec6b3602d63fb0b1d9f0ab2d98870",
+        "b77629129a900aa3aa7be3d970d9c57f0090cfcd2bb59e3ea35bb34c6c8d55f9",
+        "05b6331f2fb90fe49e3efb76e93bc91ff0dfaf2052e47a2ea6232fa3953f3562",
+        "bb6cf6ad27b04e5320583fec3df14a330e7830d145a1bbec252bd19e8eea25b2",
+        "80faeccb484a2a5f42f49dba7ad3226425f63cf047ad7b26aa627d0fdd1072ac",
+        "51c9793cd35d80b67d5c9ec1a27527e2a1ea6ceaebffed76860eb91d8bb52133",
+        "cf18b8830616cbb64cb7c954d92cc182f4123b0b5b3b2c81af3bdbf92e6c8d89",
+        "11cca15dd6a5773be990fdf54f87329428931064d8d052b19bce304d865e5403"
+      ]
+    }
+  },
+  {
+    "batch": 7,
+    "catalog": "soporte-de-volante-para-autos-de-competicion-para-canos-de-38-mm-1-5-y-44-m",
+    "files": 4,
+    "title": [
+      "Soporte de volante desmontable para jaula de 38 o 44 mm",
+      "Porta-volante removível para gaiola de 38 ou 44 mm",
+      "Removable steering wheel holder for 38 mm or 44 mm roll cage tubing"
+    ],
+    "description": [
+      "Permite colgar el volante retirado dentro del auto de competición y dejar libre el acceso al habitáculo.",
+      "Permite pendurar o volante retirado dentro do carro de competição e manter livre o acesso ao habitáculo.",
+      "Stores the detached steering wheel inside a race car while keeping the cockpit entrance clear."
+    ],
+    "assembly": [
+      "Elegí la versión para el diámetro del caño y usá 2 tornillos Allen M4×20 mm con 2 tuercas M4.",
+      "Escolha a versão conforme o diâmetro do tubo e use 2 parafusos Allen M4×20 mm com 2 porcas M4.",
+      "Select the version for your tube diameter and use 2 M4×20 mm socket head screws with 2 M4 nuts."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno mínimo del 40 %. Imprimí con soportes.",
+      "PETG, ABS ou ASA. Preenchimento mínimo de 40%. Imprima com suportes.",
+      "PETG, ABS or ASA. Minimum 40% infill. Print with supports."
+    ],
+    "contents": [
+      "4 STL para las versiones de 38 mm (1,5″) y 44 mm (1,75″).",
+      "4 STL para as versões de 38 mm (1,5″) e 44 mm (1,75″).",
+      "4 STL files covering the 38 mm (1.5″) and 44 mm (1.75″) versions."
+    ],
+    "price": 4.8,
+    "slug": "cage",
+    "paths": [
+      "soporte-de-volante-desmontable-para-jaula-de-38-o-44-mm",
+      "porta-volante-removivel-para-gaiola-de-38-ou-44-mm",
+      "removable-steering-wheel-holder-for-38-mm-or-44-mm-roll-cage-tubing"
+    ],
+    "short": [
+      "Soporte de volante desmontable para jaula de 38 o 44 mm",
+      "Porta-volante removível para gaiola de 38 ou 44 mm",
+      "Removable steering wheel holder for 38 mm or 44 mm roll cage tubing"
+    ],
+    "seo": [
+      "Soporte de volante desmontable para jaula de 38 o 44 mm · STL | JG3D Works",
+      "Porta-volante removível para gaiola de 38 ou 44 mm · STL | JG3D Works",
+      "Removable steering wheel holder for 38 mm or 44 mm roll cage tubing · STL | JG3D Works"
+    ],
+    "category": [
+      "Jaula antivuelco",
+      "Gaiola de proteção",
+      "Roll cage"
+    ],
+    "tag": "Ø 38 / 44 mm · 1.5″ / 1.75″",
+    "specs": [
+      [
+        [
+          "Caño",
+          "Tubo",
+          "Tube"
+        ],
+        "Ø 38 / 44 mm"
+      ],
+      [
+        [
+          "Diámetro",
+          "Diâmetro",
+          "Diameter"
+        ],
+        "1.5″ / 1.75″"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Jaula antivuelco",
+          "Gaiola de proteção",
+          "Roll cage"
+        ]
+      ]
+    ],
+    "related": [
+      "ft-switch",
+      "race-visors"
+    ],
+    "keywords": "Ø 38 / 44 mm 1.5″ / 1.75″ Jaula antivuelco Gaiola de proteção Roll cage",
+    "images": {
+      "80-05-roll-cage-steering-wheel-holder": [
+        "Volante colgado del caño superior de la jaula",
+        "Volante pendurado no tubo superior da gaiola",
+        "Steering wheel hanging from the upper cage tube"
+      ],
+      "80-01-roll-cage-steering-wheel-holder": [
+        "Gancho con la abrazadera abierta",
+        "Gancho com a abraçadeira aberta",
+        "Hook with the clamp open"
+      ],
+      "80-02-roll-cage-steering-wheel-holder": [
+        "Abrazadera cerrada alrededor del paso del caño",
+        "Abraçadeira fechada em torno da passagem do tubo",
+        "Closed clamp showing the tube opening"
+      ],
+      "80-03-roll-cage-steering-wheel-holder": [
+        "Perfil del gancho y el refuerzo diagonal",
+        "Perfil do gancho e do reforço diagonal",
+        "Hook profile and diagonal brace"
+      ],
+      "80-04-roll-cage-steering-wheel-holder": [
+        "Vista superior de los dos puntos de cierre",
+        "Vista superior dos dois pontos de fechamento",
+        "Top view of both clamping points"
+      ],
+      "80-06-roll-cage-steering-wheel-holder": [
+        "Ubicación del volante dentro del habitáculo",
+        "Posição do volante dentro do habitáculo",
+        "Steering wheel storage position inside the cockpit"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/soporte-de-volante-para-autos-de-competicion-para-canos-de-38-mm-1-5-y-44-m",
+      "gallerySha256": [
+        "b84fcfaba9a1c4bbe9d92eecdbe2a9de6cb85d06bef5d40aaf4f9b6625e1f920",
+        "312c5221d8841493dc584ecf28775ca96134b5f2c186905a78016f8f254e3043",
+        "8784385ebcfa7da6681aa878d4d5ea6ed252357088947c0ce55444358b754bb4",
+        "ca374d16a550c266c514fe4678d872b4b4f1f64d01fdfb7b8210aa9d05c1e858",
+        "53b608f1def20ca536f6ae0ac05e45870d1fe9493760f4c2e2d5860175bd7423",
+        "6d9cc88d50245e7763c9ccd2587fa7a6327a2296df6e9608608b5f64b7c7a52d"
+      ],
+      "originalSha256": [
+        "be44736f62e800178fc4b2e591e52f372acc04ff88a93b57727eebb78cb6f270",
+        "5d0e073ab4fce4c0b63668139b1da8c93310dddca1880f412a2aac6c2cb8cdc3",
+        "a11c314f9913cee56ebf95c1e9c5a5a5a5777a56487ac08c56b6367e0963c445",
+        "522a3ee351e3204bc8f8e6cdb010d5cb3dc576d7f1f3963e3153c73fdeb7118f",
+        "3405a11e9c9d421bd701a47d2e0ee2cbcb21fb7178ff7c37f7ee376cbe706be4",
+        "7cd91b9dc1e3ec8a7d4be47c6a57f8a4953c8a3ef5f5b99c47ef46e755d05210"
+      ]
+    }
   }
 ]
