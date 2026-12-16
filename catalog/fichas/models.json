@@ -4157,5 +4157,1288 @@
     },
     "showCaption": true,
     "fitting": true
+  },
+  {
+    "files": 1,
+    "slug": "mk3-pro",
+    "paths": [
+      "soporte-de-rejilla-golf-mk3-gti-para-fueltech-nano-pro",
+      "suporte-nano-pro-no-difusor-central-do-golf-mk3-gti",
+      "vw-golf-mk3-gti-fueltech-nano-pro-center-vent-pod"
+    ],
+    "title": [
+      "Soporte de rejilla Golf Mk3 GTI para FuelTech Nano Pro",
+      "Suporte Nano Pro no difusor central do Golf Mk3 GTI",
+      "VW Golf Mk3 GTI FuelTech Nano Pro center vent pod"
+    ],
+    "short": [
+      "Soporte de rejilla Golf Mk3 GTI para FuelTech Nano Pro",
+      "Suporte Nano Pro no difusor central do Golf Mk3 GTI",
+      "VW Golf Mk3 GTI FuelTech Nano Pro center vent pod"
+    ],
+    "seo": [
+      "Soporte de rejilla Golf Mk3 GTI para FuelTech Nano Pro · STL | JG3D Works",
+      "Suporte Nano Pro no difusor central do Golf Mk3 GTI · STL | JG3D Works",
+      "VW Golf Mk3 GTI FuelTech Nano Pro center vent pod · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla del tablero",
+      "Difusor do painel",
+      "Dashboard air vent"
+    ],
+    "tag": "Golf Mk3 / GTI · 1991–1999",
+    "description": [
+      "El soporte coloca la FuelTech Nano Pro en la rejilla central del Golf Mk3 y GTI de 1991 a 1999, sobre los mandos de climatización.",
+      "O suporte posiciona a FuelTech Nano Pro no difusor central do Golf Mk3 e GTI de 1991 a 1999, acima dos comandos do ar.",
+      "This pod places a FuelTech Nano Pro in the center air vent of the 1991–1999 Golf Mk3 and GTI, above the climate controls."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Golf Mk3 / Mk3 GTI 1991–1999"
+      ],
+      [
+        "Wideband",
+        "FuelTech Nano Pro"
+      ]
+    ],
+    "contents": [
+      "1 STL del adaptador de rejilla para FuelTech Nano Pro.",
+      "1 arquivo STL do adaptador do difusor para FuelTech Nano Pro.",
+      "1 STL file for the FuelTech Nano Pro air vent mount."
+    ],
+    "assembly": [
+      "Las imágenes con dígitos rojos ilustran la posición del marco. El archivo publicado corresponde a la Nano Pro. Verificá la versión de tu pantalla antes de comprar.",
+      "As imagens com dígitos vermelhos ilustram a posição da moldura. O arquivo anunciado é para a Nano Pro. Confira a versão da sua tela antes da compra.",
+      "The red-digit display illustrates the frame position. The listed file is for the Nano Pro. Check your display version before buying."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 40–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "golf-mk3-w4",
+      "g1-pro"
+    ],
+    "fitting": true,
+    "keywords": "rejilla salida aire difusor saida ar air vent pod central center",
+    "batch": 4,
+    "price": 8,
+    "catalog": "fueltech-wideband-nano-pro-vent-pod-golf-mk3-gti-air-vent-mount-1991-1999",
+    "images": {
+      "31-01-fueltech-wideband-nano-pro-golf-mk3-gti-vent-pod": [
+        "Ubicación en la rejilla central del Golf Mk3, vista desde el volante.",
+        "Posição no difusor central do Golf Mk3, vista do motorista.",
+        "Driver’s view of the center vent location in the Golf Mk3."
+      ],
+      "31-02-w-golf-mk3-air-vent-wideband-mount": [
+        "Tablero del Golf con las salidas de aire sobre los mandos de climatización.",
+        "Painel do Golf com os difusores acima dos comandos do ar.",
+        "Golf dashboard with the air vents above the climate controls."
+      ],
+      "31-03-vw-golf-mk3-gti-afr-display-vent-mount": [
+        "Vista de referencia del marco con un display de dígitos rojos.",
+        "Vista de referência da moldura com um visor de dígitos vermelhos.",
+        "Reference view of the frame with a red-digit display."
+      ],
+      "31-04-golf-gti-mk3-fueltech-nano-pro-air-diffuser": [
+        "Ubicación de la pantalla entre las aletas de la rejilla.",
+        "Posição da tela entre as aletas do difusor.",
+        "Display position between the vent slats."
+      ],
+      "31-05-fueltech-wideband-vent-pod-volkswagen-golf-1991-1999": [
+        "Marco vacío con los cuatro puntos de fijación alrededor de la abertura.",
+        "Moldura vazia com os quatro pontos de fixação ao redor da abertura.",
+        "Empty frame with four mounting points around the cutout."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4833862",
+      "listing": "https://cults3d.com/en/3d-model/tool/fueltech-wideband-nano-pro-vent-pod-golf-mk3-gti-air-vent-mount-1991-1999",
+      "gallerySha256": [
+        "d997e074426d564663de2157f58a9edafc24cd1c12f922c18b83fd2b667f5220",
+        "a7d3af8e5ec6ee4723d19d3aeab2fc3d22be911eca3573701ed6b61faf7ff469",
+        "2c40a32fd9521391647118a87d1a5c2f1ce9944748456a0d408721a849f6caff",
+        "fc05056a5291101f8045fae4263587d9501c508c6dfea99ac5c46a30cb211038",
+        "c0954e5e8c951e09e7d400197dc05b8ad79ffa61264cd81fc6f211597a4e6a1d"
+      ],
+      "originalSha256": [
+        "2877a05509bf1afee53a110cd4633ef14f5d69d78b34e7c084979e52fad74014",
+        "94a6b183339073a31ca9b23faef71e45b28ac0a83490085209514f42710b6c48",
+        "216a89be73c3b94995ad304d3c07d347e207d6831b81628338e62af2f479feea",
+        "39a34c9725148af10997e0ec9e9e3afdb9b82ff9b433c0b63222904ccf7ce576",
+        "b2de298df317ad94cd7149292be0103143aa2e76745803bb34a2e3a239a8db0c"
+      ]
+    }
+  },
+  {
+    "files": 1,
+    "slug": "g1-w4",
+    "paths": [
+      "soporte-octtane-w4-para-rejilla-del-vw-gol-g1",
+      "suporte-octtane-w4-no-difusor-do-gol-quadrado-g1",
+      "vw-gol-g1-octtane-w4-o2-wideband-vent-pod"
+    ],
+    "title": [
+      "Soporte Octtane W4 para rejilla del VW Gol G1",
+      "Suporte Octtane W4 no difusor do Gol Quadrado G1",
+      "VW Gol G1 Octtane W4 O2 wideband vent pod"
+    ],
+    "short": [
+      "Soporte Octtane W4 para rejilla del VW Gol G1",
+      "Suporte Octtane W4 no difusor do Gol Quadrado G1",
+      "VW Gol G1 Octtane W4 O2 wideband vent pod"
+    ],
+    "seo": [
+      "Soporte Octtane W4 para rejilla del VW Gol G1 · STL | JG3D Works",
+      "Suporte Octtane W4 no difusor do Gol Quadrado G1 · STL | JG3D Works",
+      "VW Gol G1 Octtane W4 O2 wideband vent pod · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla del tablero",
+      "Difusor do painel",
+      "Dashboard air vent"
+    ],
+    "tag": "VW Gol G1 · Octtane W4 O2",
+    "description": [
+      "La Octtane W4 O2 ocupa la salida de aire original del tablero del Gol G1. El marco rodea el display y deja la lectura de la mezcla a la vista.",
+      "A Octtane W4 O2 ocupa a saída de ar original do painel do Gol Quadrado. A moldura envolve o visor e mantém a leitura da mistura à vista.",
+      "The Octtane W4 O2 fits in the original dashboard vent of the VW Gol G1. The frame surrounds the display and keeps the mixture reading in view."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G1 / Gol Quadrado"
+      ],
+      [
+        "Wideband",
+        "Octtane W4 O2 Meter"
+      ]
+    ],
+    "contents": [
+      "1 STL del adaptador de rejilla para Octtane W4 O2.",
+      "1 arquivo STL do adaptador do difusor para Octtane W4 O2.",
+      "1 STL file for the Octtane W4 O2 air vent mount."
+    ],
+    "assembly": [
+      "El STL corresponde a un solo alojamiento para la W4. Las fotos del tablero muestran ejemplos de instalación con otros instrumentos.",
+      "O STL é de um único encaixe para a W4. As fotos do painel mostram exemplos de instalação com outros instrumentos.",
+      "The file contains one W4 mount. Dashboard photos show example installations alongside other instruments."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 40–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "g1-pro",
+      "w4-articulado"
+    ],
+    "fitting": true,
+    "keywords": "rejilla salida aire difusor saida ar air vent pod quadrado",
+    "batch": 4,
+    "price": 8,
+    "catalog": "octtane-w4-o2-wideband-vent-pod-vw-gol-g1-gol-quadrado-air-vent-mount",
+    "images": {
+      "32-01-jg3d-works-gol-g1": [
+        "Soporte amarillo instalado en la salida de aire del Gol G1.",
+        "Suporte amarelo instalado na saída de ar do Gol Quadrado.",
+        "Yellow mount fitted in the Gol G1 dashboard vent."
+      ],
+      "32-02-suporte-gol-g1-cuadrado-octtane-wideband-t4-jg3d-works-suporte": [
+        "Vista frontal de la instalación sobre los mandos del tablero.",
+        "Vista frontal da instalação acima dos comandos do painel.",
+        "Front view of the installation above the dashboard controls."
+      ],
+      "32-03-suporte-gol-g1-cuadrado-octtane-wideband-t4-2": [
+        "Vista en ángulo de los dos alojamientos en el tablero.",
+        "Vista em ângulo dos dois encaixes no painel.",
+        "Angled view of both openings in the dashboard."
+      ],
+      "32-04-octtane-wideband-vw-gol-g1-air-vent": [
+        "Octtane W4 en el marco, vista de frente.",
+        "Octtane W4 na moldura, vista de frente.",
+        "Front view of the Octtane W4 in the frame."
+      ],
+      "32-05-gol-g1-wideband-w4-o2-vent-pod": [
+        "Perfil del soporte con la W4 instalada.",
+        "Perfil do suporte com a W4 instalada.",
+        "Side profile with the W4 fitted."
+      ],
+      "32-06-octtane-w4-o2-wideband-vent-pod-vw-gol-g1": [
+        "Cara trasera del adaptador y aberturas laterales.",
+        "Parte traseira do adaptador e aberturas laterais.",
+        "Back of the adapter and side openings."
+      ],
+      "32-07-vw-gol-quadrado-octtane-w4-air-vent-mount": [
+        "Frente del soporte vacío con el paso para el conector.",
+        "Frente do suporte vazio com a passagem do conector.",
+        "Empty mount showing the connector opening."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4832186",
+      "listing": "https://cults3d.com/en/3d-model/tool/octtane-w4-o2-wideband-vent-pod-vw-gol-g1-gol-quadrado-air-vent-mount",
+      "gallerySha256": [
+        "326eea4e1e086ea79e650addd7290b54c56c2aa3f8580469e422928507e6d93f",
+        "8c2718085840e296bbf81a767e4a2f77a5237192c191dcec6c3034fc7c89ef69",
+        "49e8ff50e02f87f939520549242b4f9d3f456b3c9af9e448d70be3a6f390d57c",
+        "878cf400e50f18febb85c6da6c2476b3935fa55de55b27dfa53ec344fcd03a43",
+        "455d0ccaaf42fa459423e59b240f75bc65f4585fdc9559eb893330d6cace551d",
+        "51eae2dd8ead449c7510cd68644743bc82cd8cc415cb45799e45b4190b78fde4",
+        "2d9a803013efd6adde6a7d2227483a771425189ae7d203d1a974de6dad532645"
+      ],
+      "originalSha256": [
+        "c0c171bf7503de7a226c9e7243b5bafa9f48ca6d8132e7c6cf82d6e7782a4288",
+        "0be00cf441650463f83abf1bfa86ca3a1b826308c97d9084503df9e81f399178",
+        "f2e32b6df4b12fbd433d1f79bae0eeec54ec93d2b926669a83a723edcd1d50a1",
+        "286ba5e31357fb468a6907e847857376a2e4087076b6fd6acea82142ffea7d21",
+        "7420a526ac1089ba4060552292f8d8d5d067481098b11f559eac23e700e8abac",
+        "66f02635e2be0f4867d8e2fb028e940720550bebc96a32bd8722bac26230bd30",
+        "4d8e5c402c5ff3ef19d0b260c3ec38095b3511a584fbcd2a91d8f6360fdb173a"
+      ]
+    }
+  },
+  {
+    "files": 1,
+    "slug": "g1-old",
+    "paths": [
+      "rejilla-gol-g1-para-fueltech-wb-o2-nano-clasica",
+      "difusor-gol-quadrado-g1-para-fueltech-wb-o2-nano-antiga",
+      "vw-gol-g1-original-fueltech-wb-o2-nano-vent-pod"
+    ],
+    "title": [
+      "Rejilla Gol G1 para FuelTech WB-O2 Nano clásica",
+      "Difusor Gol Quadrado G1 para FuelTech WB-O2 Nano antiga",
+      "VW Gol G1 original FuelTech WB-O2 Nano vent pod"
+    ],
+    "short": [
+      "Rejilla Gol G1 para FuelTech WB-O2 Nano clásica",
+      "Difusor Gol Quadrado G1 para FuelTech WB-O2 Nano antiga",
+      "VW Gol G1 original FuelTech WB-O2 Nano vent pod"
+    ],
+    "seo": [
+      "Rejilla Gol G1 para FuelTech WB-O2 Nano clásica · STL | JG3D Works",
+      "Difusor Gol Quadrado G1 para FuelTech WB-O2 Nano antiga · STL | JG3D Works",
+      "VW Gol G1 original FuelTech WB-O2 Nano vent pod · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla del tablero",
+      "Difusor do painel",
+      "Dashboard air vent"
+    ],
+    "tag": "VW Gol G1 · WB-O2 Nano",
+    "description": [
+      "La WB-O2 Nano de primera generación se instala en el lugar de la rejilla original del Gol G1. El montaje es reversible y conserva el tablero intacto.",
+      "A WB-O2 Nano de primeira geração ocupa o lugar do difusor original do Gol Quadrado. A instalação é reversível e preserva o painel.",
+      "The first-generation FuelTech WB-O2 Nano fits in the factory air vent of the Gol G1. The installation is reversible and preserves the dashboard."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G1 / Gol Quadrado"
+      ],
+      [
+        "Wideband",
+        [
+          "FuelTech WB-O2 Nano clásica",
+          "FuelTech WB-O2 Nano antiga",
+          "Original FuelTech WB-O2 Nano"
+        ]
+      ]
+    ],
+    "contents": [
+      "1 STL del adaptador de rejilla para FuelTech WB-O2 Nano.",
+      "1 arquivo STL do adaptador do difusor para FuelTech WB-O2 Nano.",
+      "1 STL file for the FuelTech WB-O2 Nano air vent mount."
+    ],
+    "assembly": [
+      "El adaptador encastra como la rejilla original, sin cortar ni perforar el tablero. Para la Nano Pro o V2 elegí la otra versión de rejilla del Gol G1.",
+      "O adaptador encaixa como o difusor original, sem cortar nem furar o painel. Para Nano Pro ou V2, escolha a outra versão do difusor do Gol G1.",
+      "The adapter fits like the original vent without cutting or drilling. For the Nano Pro or V2, select the other Gol G1 vent mount."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 40–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "g1-pro",
+      "g1-console-old"
+    ],
+    "fitting": true,
+    "keywords": "rejilla salida aire difusor saida ar air vent pod vieja antigo old wb02",
+    "batch": 4,
+    "price": 8,
+    "catalog": "fueltech-wideband-nano-wb-o2-vent-pod-vw-gol-g1-gol-quadrado",
+    "images": {
+      "33-01-vw-gol-quadrado-wideband-wbo2-air-vent-pod": [
+        "WB-O2 Nano clásica en el soporte de rejilla del Gol G1.",
+        "WB-O2 Nano antiga no suporte do difusor do Gol G1.",
+        "Original WB-O2 Nano in the Gol G1 vent mount."
+      ],
+      "33-02-gol-g1-air-vent-pod-fueltech-wbo2-old-model": [
+        "Abertura y puntos de fijación de la Nano clásica.",
+        "Abertura e pontos de fixação da Nano antiga.",
+        "Opening and mounting points for the original Nano."
+      ],
+      "33-03-fueltech-wideband-vent-mount-vw-gol-g1": [
+        "Perfil del encastre lateral en la rejilla.",
+        "Perfil do encaixe lateral no difusor.",
+        "Side view of the tab that fits the vent."
+      ],
+      "33-04-gol-quadrado-wideband-display-vent-pod-old-version": [
+        "Vista en ángulo de la cavidad sin la wideband.",
+        "Vista em ângulo do alojamento sem a wideband.",
+        "Angled view of the empty wideband recess."
+      ],
+      "33-05-fueltech-wideband-wbo2-old-version-vent-pod-vw-gol-g1": [
+        "Pantalla de dígitos rojos y profundidad del marco.",
+        "Tela de dígitos vermelhos e profundidade da moldura.",
+        "Red-digit display and depth of the frame."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4827540",
+      "listing": "https://cults3d.com/en/3d-model/tool/fueltech-wideband-nano-wb-o2-vent-pod-vw-gol-g1-gol-quadrado",
+      "gallerySha256": [
+        "0a8e321a9e07e09b72531496593217f43c0c50d2076f7dd9d5dcdf7657c96fcb",
+        "ec80aa465f8c78cbb25d3333b9d07322d3e8e6a7ef6e0d1bfc898220b3206312",
+        "aabe3c3f427fbf839bcfdaff4976366aa511e478115fce7e13f25fe21c513bd0",
+        "d00208a8e24227c5b69917ce27535f8b952c06e9ca88621cb9a62095c1a1aedb",
+        "8bf6e43d127eaedfa3be2698b50a02b97d44ad2c60cd6997ddd2b7eb3b9b57ca"
+      ],
+      "originalSha256": [
+        "4a87d13dc0507f61f4c20ce630bd49b952ef561a7bed91be3b34e51e914eab6e",
+        "a09b5f2c8104100766432efc6cbdfa46bdfa7e1a08e6e93abcf975221e85c0c0",
+        "8ca7dc7b72a4554599f3976a8438946bf5d491740662ec064e24430bc9226bff",
+        "1f36359e9aa2a8b7e1ebb32055235cff192fe9025f51a2a21b84685a8edc62bc",
+        "6415eaad197b79224e8dfd9f9fae87d187ad36992f4b46c0de7e21f283776fc9"
+      ]
+    }
+  },
+  {
+    "files": 1,
+    "slug": "g1-pro",
+    "paths": [
+      "rejilla-gol-g1-para-fueltech-nano-pro-y-nano-v2",
+      "difusor-gol-quadrado-g1-para-fueltech-nano-pro-e-v2",
+      "vw-gol-g1-fueltech-nano-pro-and-nano-v2-vent-pod"
+    ],
+    "title": [
+      "Rejilla Gol G1 para FuelTech Nano Pro y Nano V2",
+      "Difusor Gol Quadrado G1 para FuelTech Nano Pro e V2",
+      "VW Gol G1 FuelTech Nano Pro and Nano V2 vent pod"
+    ],
+    "short": [
+      "Rejilla Gol G1 para FuelTech Nano Pro y Nano V2",
+      "Difusor Gol Quadrado G1 para FuelTech Nano Pro e V2",
+      "VW Gol G1 FuelTech Nano Pro and Nano V2 vent pod"
+    ],
+    "seo": [
+      "Rejilla Gol G1 para FuelTech Nano Pro y Nano V2 · STL | JG3D Works",
+      "Difusor Gol Quadrado G1 para FuelTech Nano Pro e V2 · STL | JG3D Works",
+      "VW Gol G1 FuelTech Nano Pro and Nano V2 vent pod · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla del tablero",
+      "Difusor do painel",
+      "Dashboard air vent"
+    ],
+    "tag": "VW Gol G1 · Nano Pro / Nano V2",
+    "description": [
+      "Soporte para integrar la FuelTech Nano Pro o WB-O2 Nano V2 en la salida de aire del Gol G1. Un mismo marco sirve para ambas pantallas.",
+      "Suporte para instalar a FuelTech Nano Pro ou WB-O2 Nano V2 no difusor do Gol Quadrado. A mesma moldura atende às duas telas.",
+      "Fit a FuelTech Nano Pro or WB-O2 Nano V2 in the Gol G1 dashboard air vent. Both displays use the same frame."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G1 / Gol Quadrado"
+      ],
+      [
+        "Wideband",
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ]
+    ],
+    "contents": [
+      "1 STL del adaptador de rejilla para Nano Pro / WB-O2 Nano V2.",
+      "1 arquivo STL do adaptador do difusor para Nano Pro / WB-O2 Nano V2.",
+      "1 STL file for the Nano Pro / WB-O2 Nano V2 air vent mount."
+    ],
+    "assembly": [
+      "La pieza ocupa la posición de la rejilla del tablero. Si tu Nano es de primera generación, elegí el soporte específico para la clásica.",
+      "A peça ocupa o lugar do difusor do painel. Se a sua Nano for de primeira geração, escolha o suporte para o modelo antigo.",
+      "This insert takes the place of the dashboard vent. The first-generation Nano requires its own vent mount."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 40–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "g1-old",
+      "g1-console-pro"
+    ],
+    "fitting": true,
+    "keywords": "rejilla salida aire difusor saida ar air vent pod wb02",
+    "batch": 4,
+    "price": 8,
+    "catalog": "fueltech-wideband-nano-pro-vent-pod-vw-gol-g1-compatible-with-wb-o2-nano-v2",
+    "images": {
+      "34-01-fueltech-nano-pro-vent-pod-vw-gol-g1": [
+        "Nano instalada en la salida de aire del Gol G1 con el marco verde.",
+        "Nano instalada na saída de ar do Gol G1 com a moldura verde.",
+        "Nano fitted in the Gol G1 vent with a green frame."
+      ],
+      "34-05-vw-gol-quadrado-wideband-wbo2-nano-v2-vent-pod": [
+        "Alojamiento verde instalado antes de colocar la pantalla.",
+        "Encaixe verde instalado antes de colocar a tela.",
+        "Green insert fitted before installing the display."
+      ],
+      "34-06-vw-gol-g1-nano-pro-air-vent-gauge-pod": [
+        "Nano Pro montada en el marco de la rejilla.",
+        "Nano Pro montada na moldura do difusor.",
+        "Nano Pro in the vent frame."
+      ],
+      "34-07-fueltech-wbo2-nano-v2-vw-gol-vent-pod": [
+        "Abertura central y fijaciones del soporte sin pantalla.",
+        "Abertura central e fixações do suporte sem tela.",
+        "Center opening and mounting points without the display."
+      ],
+      "34-08-gol-g1-air-vent-pod-fueltech-wideband": [
+        "Vista lateral del rebaje para la Nano Pro o Nano V2.",
+        "Vista lateral do rebaixo para Nano Pro ou Nano V2.",
+        "Side view of the recess for the Nano Pro or Nano V2."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4812646",
+      "listing": "https://cults3d.com/en/3d-model/tool/fueltech-wideband-nano-pro-vent-pod-vw-gol-g1-compatible-with-wb-o2-nano-v2",
+      "gallerySha256": [
+        "cf870db9d7b4fe8a3ae21ca5d34234e8b8b2d309529d1560e1d9e58b599b3d4b",
+        "5db94d3a5ede5e5c41896d6e28952ee492db58593da959a81adb417faa571f61",
+        "31d367cf3a8ef198ca123d8128bec0192ecd5680ee020847b6d780db43e1ea74",
+        "4fc1ee1712dd44d365c3b25f415cb08258792c7d27fce41ca18b6e95318841a3",
+        "f41e8b40e4ea2e11e5b39513f87378dc8c18bcfc4d1893c8cb61660f04ceacc9"
+      ],
+      "originalSha256": [
+        "be40f5a5dafb07af56acddfc2e2a24cb573d2bc8747711313ff78f43be676ea5",
+        "63dc9d4f9ef349ed7a6a11a001f49cfbe13da3caf934913b4ea7884879423093",
+        "f850bcf9f06203e9b546ae2ed9bf5a68669ef8d0124f0a59945714d80a5b71ab",
+        "b263d61942db7cf9a56f1babf8faeecbdc9093c36dae6e0b1acf65048bcd2731",
+        "8001b0390762eb67fe342aa473021d2f81faad2f170f470a3ee3a535f770120e"
+      ]
+    }
+  },
+  {
+    "files": 1,
+    "slug": "g1-console-old",
+    "paths": [
+      "soporte-de-consola-gol-g1-para-wb-o2-nano-clasica",
+      "suporte-wb-o2-nano-antiga-no-console-do-gol-quadrado-g1",
+      "vw-gol-g1-original-wb-o2-nano-center-console-mount"
+    ],
+    "title": [
+      "Soporte de consola Gol G1 para WB-O2 Nano clásica",
+      "Suporte WB-O2 Nano antiga no console do Gol Quadrado G1",
+      "VW Gol G1 original WB-O2 Nano center console mount"
+    ],
+    "short": [
+      "Soporte de consola Gol G1 para WB-O2 Nano clásica",
+      "Suporte WB-O2 Nano antiga no console do Gol Quadrado G1",
+      "VW Gol G1 original WB-O2 Nano center console mount"
+    ],
+    "seo": [
+      "Soporte de consola Gol G1 para WB-O2 Nano clásica · STL | JG3D Works",
+      "Suporte WB-O2 Nano antiga no console do Gol Quadrado G1 · STL | JG3D Works",
+      "VW Gol G1 original WB-O2 Nano center console mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "tag": "VW G1 · 1988–1995 · FuelTech WB-O2 Nano",
+    "description": [
+      "La FuelTech WB-O2 Nano queda centrada en la consola del Gol, Parati, Voyage y Saveiro G1 de 1988 a 1995, encima del portaobjetos.",
+      "A FuelTech WB-O2 Nano fica centralizada no console do Gol, Parati, Voyage e Saveiro G1 de 1988 a 1995, acima do porta-objetos.",
+      "Center the FuelTech WB-O2 Nano above the storage cubby in the original console of a 1988–1995 VW Gol, Parati, Voyage or Saveiro G1."
+    ],
+    "specs": [
+      [
+        "VW G1",
+        "Gol / Parati / Voyage / Saveiro"
+      ],
+      [
+        [
+          "Años",
+          "Anos",
+          "Years"
+        ],
+        "1988–1995"
+      ],
+      [
+        "Wideband",
+        [
+          "FuelTech WB-O2 Nano clásica",
+          "FuelTech WB-O2 Nano antiga",
+          "Original FuelTech WB-O2 Nano"
+        ]
+      ]
+    ],
+    "contents": [
+      "1 STL de la placa de consola con abertura para la FuelTech WB-O2 Nano.",
+      "1 STL da placa do console com encaixe para a FuelTech WB-O2 Nano.",
+      "1 STL file for the console insert with a cutout for the FuelTech WB-O2 Nano."
+    ],
+    "assembly": [
+      "La placa va en la consola central original. El hueco corresponde a la Nano de primera generación con dígitos rojos.",
+      "A placa vai no console central original. O encaixe é para a Nano de primeira geração com dígitos vermelhos.",
+      "The plate fits in the original center console. Its cutout matches the first-generation Nano with red digits."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 40–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "g1-console-pro",
+      "g1-old"
+    ],
+    "fitting": true,
+    "keywords": "parati voyage saveiro gol quadrado consola central console center vieja antigo wb02",
+    "batch": 4,
+    "price": 10,
+    "catalog": "suporte-wideband-nano-wb-o2-fueltech-console-gol-g1-quadrado",
+    "images": {
+      "35-01-gol-g1-console-central-suporte-wideband-antiga": [
+        "WB-O2 Nano clásica debajo del estéreo, instalada en la consola.",
+        "WB-O2 Nano antiga instalada no console abaixo do rádio.",
+        "Original WB-O2 Nano installed below the stereo."
+      ],
+      "35-02-gol-quadrado-wideband-wbo2-console-central": [
+        "Vista de frente de la consola con la wideband sobre el portaobjetos.",
+        "Vista frontal do console com a wideband acima do porta-objetos.",
+        "Front view of the console with the wideband above the storage cubby."
+      ],
+      "35-03-suporte-fueltech-wbo2-vw-gol-g1-console": [
+        "Placa sin el equipo y abertura para la Nano clásica.",
+        "Placa sem o aparelho e abertura para a Nano antiga.",
+        "Empty plate with the original Nano cutout."
+      ],
+      "35-04-fueltech-wbo2-gol-quadrado-projeto-turbo": [
+        "Detalle en ángulo del alojamiento central vacío.",
+        "Detalhe em ângulo do encaixe central vazio.",
+        "Angled view of the empty center recess."
+      ],
+      "35-05-vw-gol-ap-turbo-wideband-antiga-suporte": [
+        "Moldura con la pantalla de dígitos rojos, vista en perspectiva.",
+        "Moldura com a tela de dígitos vermelhos em perspectiva.",
+        "Angled view of the panel with the red-digit display."
+      ],
+      "35-06-suporte-wideband-wbo2-fueltech-gol-g1-quadrado": [
+        "Posición centrada de la WB-O2 Nano en la placa.",
+        "Posição central da WB-O2 Nano na placa.",
+        "WB-O2 Nano centered on the faceplate."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4807160",
+      "listing": "https://cults3d.com/pt/modelo-3d/ferramentas/suporte-wideband-nano-wb-o2-fueltech-console-gol-g1-quadrado",
+      "gallerySha256": [
+        "fd9e947eb8d56fe7b35ea6298d467fa55f614f86b88a23cde9847e87ba01b66f",
+        "e6adac793cd5b7143b626caf197bb54cd62622f90ed059d7c853557e892adf90",
+        "4e877b9e01ba4497b188ae88e475a01cc398fcfcca40e289b4816b74edc2ffe7",
+        "6fc2423182f897626dda1dbfc3810f539d09c013ff0d54ec1a8dac8df1828729",
+        "6a96732b88f4f215e77c21245d71dd1fb45520a527edfcce5b904669b006a6f3",
+        "e8b859281a3a0dba3a28a87a2686445cd63289ced10113ec9f2a9f6f15c742a2"
+      ],
+      "originalSha256": [
+        "e4e2565e1711150c967d3e8ba2d6eacf07440581a858fba9cd88a367e1256a4a",
+        "ff9a64151aa7290adc32680b2c7c541481afe881519fd12e6fe9a4df168acd9a",
+        "6d561c8adc503b695b0ed301c4bddc852c57804fd2fddb89ebda0569a974e982",
+        "43ed84e2c4eb9634addc5628f9f1cc4966a7209aa92be1b7a1bd602960980051",
+        "73d948fd8e80e5d8aae4eab3da6698363714363683fc86fb00ce78e79b586a87",
+        "67e0e8d55d19289d4f487f35bd9efc13bb8e695e207d7ee6a9a2d3f514781065"
+      ]
+    }
+  },
+  {
+    "files": 4,
+    "slug": "g3-clip",
+    "paths": [
+      "consola-gol-g3-para-fueltech-ft300-a-ft500-lite-con-clip",
+      "console-gol-g3-para-fueltech-ft300-a-ft500-lite-com-engate-rapido",
+      "vw-gol-g3-fueltech-ft300-to-ft500-lite-quick-release-console-mount"
+    ],
+    "title": [
+      "Consola Gol G3 para FuelTech FT300 a FT500 Lite con clip",
+      "Console Gol G3 para FuelTech FT300 a FT500 Lite com engate rápido",
+      "VW Gol G3 FuelTech FT300 to FT500 Lite quick-release console mount"
+    ],
+    "short": [
+      "Consola Gol G3 para FuelTech FT300 a FT500 Lite con clip",
+      "Console Gol G3 para FuelTech FT300 a FT500 Lite com engate rápido",
+      "VW Gol G3 FuelTech FT300 to FT500 Lite quick-release console mount"
+    ],
+    "seo": [
+      "Consola Gol G3 para FuelTech FT300 a FT500 Lite con clip · STL | JG3D Works",
+      "Console Gol G3 para FuelTech FT300 a FT500 Lite com engate rápido · STL | JG3D Works",
+      "VW Gol G3 FuelTech FT300 to FT500 Lite quick-release console mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "tag": "FT300 / FT350 / FT400 / FT500 / FT500 Lite",
+    "description": [
+      "La ECU se fija con el enganche rápido FuelTech en la consola central del Gol G3. Podés imprimir el soporte entero o dividirlo para usar menos material de soporte.",
+      "A ECU usa o engate rápido FuelTech no console central do Gol G3. Imprima a peça inteira ou dividida para reduzir o material de suporte.",
+      "A FuelTech quick-release clip holds the ECU in the Gol G3 center console. Print the mount in one piece or split it to reduce support material."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G3"
+      ],
+      [
+        "FuelTech",
+        "FT300 / FT350 / FT400 / FT500 / FT500 Lite"
+      ]
+    ],
+    "contents": [
+      "4 STL. Soporte completo, parte superior, parte inferior y clip de repuesto para imprimir si te falta el original.",
+      "4 arquivos STL. Suporte inteiro, parte superior, parte inferior e engate rápido para imprimir caso não tenha o original.",
+      "4 STL files include the complete mount, upper and lower sections and a printable replacement for the factory clip."
+    ],
+    "assembly": [
+      "Si imprimís las dos partes, pegalas con cianoacrilato. Montá primero el clip, encastrá la ECU y ubicá el conjunto en el soporte principal. Ajustá las tuercas desde atrás. Se recomiendan tornillos M3×15 mm de cabeza avellanada.",
+      "Se imprimir em duas partes, cole-as com cianoacrilato. Instale o engate rápido, encaixe a ECU e posicione o conjunto no suporte principal. Aperte as porcas por trás. Recomendamos parafusos M3×15 mm de cabeça escareada.",
+      "Bond the split sections with cyanoacrylate. Install the clip first, snap the ECU into it and position the assembly in the main mount. Tighten the nuts from behind. M3×15 mm countersunk screws are recommended."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 50 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 50 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 50–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "gol-g3-ft300",
+      "g3-usb"
+    ],
+    "fitting": false,
+    "keywords": "smart clip enganche rapido console central",
+    "batch": 4,
+    "price": 15,
+    "catalog": "suporte-fueltech-ft300-ft350-ft400-ft500-ft500-lite-console-central-vw-gol-g3",
+    "images": {
+      "36-01-suporte-ft500-lite-gol-g3-impressao-3d": [
+        "FuelTech instalada delante de la palanca de cambios del Gol G3.",
+        "FuelTech instalada à frente da alavanca de câmbio do Gol G3.",
+        "FuelTech installed ahead of the Gol G3 gear lever."
+      ],
+      "36-02-suporte-fueltech-ft300-ft350-ft400-ft500-gol-g3": [
+        "Posición del clip en la consola sin la ECU.",
+        "Posição do engate rápido no console sem a ECU.",
+        "Clip position in the console without the ECU."
+      ],
+      "36-03-suporte-ecu-fueltech-gol-g3-console-central": [
+        "Las flechas señalan la parte superior y la inferior de la versión dividida.",
+        "As setas indicam a parte superior e a inferior da versão dividida.",
+        "Arrows identify the upper and lower parts of the split version."
+      ],
+      "36-04-gol-g3-fueltech-ft300-ft500-projeto-turbo": [
+        "Vista desde arriba de la ECU colocada en la moldura.",
+        "Vista de cima da ECU instalada na moldura.",
+        "Top view of the ECU fitted in the trim."
+      ],
+      "36-05-vw-gol-g3-ap-turbo-console-fueltech-racing": [
+        "Inclinación de la pantalla con respecto a la base.",
+        "Inclinação da tela em relação à base.",
+        "Display angle relative to the base."
+      ],
+      "36-06-suporte-fueltech-gol-g3-injecao-programavel": [
+        "Frente del soporte con el enganche rápido en el centro.",
+        "Frente do suporte com o engate rápido no centro.",
+        "Front view with the quick-release clip in the center."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4803965",
+      "listing": "https://cults3d.com/pt/modelo-3d/ferramentas/suporte-fueltech-ft300-ft350-ft400-ft500-ft500-lite-console-central-vw-gol-g3",
+      "gallerySha256": [
+        "3df733392be4fff52ab9e84923eec834c13baa7564c58c07269e3c04cc68e4a0",
+        "2c4a55370282753b6fe46159ba1fb0372f0a4375bbc2526a2d509fd21df31335",
+        "2c3a255f1796adc36d23b2b74dac69283b77b1412a95dbd02fc8a8bc9bc3e411",
+        "0366e574186282a482209e0f7b74fc5b502d46d1e7761642411ff29c1a0bebc4",
+        "129e2ef1fe7cead21182c1d907a02dbad0327608205a1a66a2d471490e37dd91",
+        "27926d67eae49ed5c3a7caa7aa43a8066d0c22b49c91f497d6c731a94e433157"
+      ],
+      "originalSha256": [
+        "13745207c04ce1b39744f67c0369e1a7f67ecdba45e7851a6367b0d5262da096",
+        "23be6ed7b957750d65446b4e2164e844c49b69f337f9d6e5fc9ad7acd6897a10",
+        "71e60b09f21db9cc5589b9a1e88e5c118bd2d9bd9934e0d2c3c1608a23fc989d",
+        "cc7d723aa52f535e29cafdde0d8d707e9932ba2a2af2711d8de9157d142c7f68",
+        "8da514a91157b8a62206b52d5691326564e12523dc17e9d591870bea3c6fa618",
+        "27f5e44a85fd55aa0fba2a427097cebbd3551a5f607862059495da5060fbaa64"
+      ]
+    }
+  },
+  {
+    "files": 1,
+    "slug": "g1-console-pro",
+    "paths": [
+      "soporte-de-consola-gol-g1-para-fueltech-nano-pro",
+      "suporte-nano-pro-no-console-do-gol-quadrado-g1",
+      "vw-gol-g1-fueltech-nano-pro-console-insert"
+    ],
+    "title": [
+      "Soporte de consola Gol G1 para FuelTech Nano Pro",
+      "Suporte Nano Pro no console do Gol Quadrado G1",
+      "VW Gol G1 FuelTech Nano Pro console insert"
+    ],
+    "short": [
+      "Soporte de consola Gol G1 para FuelTech Nano Pro",
+      "Suporte Nano Pro no console do Gol Quadrado G1",
+      "VW Gol G1 FuelTech Nano Pro console insert"
+    ],
+    "seo": [
+      "Soporte de consola Gol G1 para FuelTech Nano Pro · STL | JG3D Works",
+      "Suporte Nano Pro no console do Gol Quadrado G1 · STL | JG3D Works",
+      "VW Gol G1 FuelTech Nano Pro console insert · STL | JG3D Works"
+    ],
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "tag": "VW G1 · 1988–1995 · FuelTech Nano Pro",
+    "description": [
+      "La FuelTech Nano Pro queda centrada en la consola del Gol, Parati, Voyage y Saveiro G1 de 1988 a 1995, encima del portaobjetos.",
+      "A FuelTech Nano Pro fica centralizada no console do Gol, Parati, Voyage e Saveiro G1 de 1988 a 1995, acima do porta-objetos.",
+      "Center the FuelTech Nano Pro above the storage cubby in the original console of a 1988–1995 VW Gol, Parati, Voyage or Saveiro G1."
+    ],
+    "specs": [
+      [
+        "VW G1",
+        "Gol / Parati / Voyage / Saveiro"
+      ],
+      [
+        [
+          "Años",
+          "Anos",
+          "Years"
+        ],
+        "1988–1995"
+      ],
+      [
+        "Wideband",
+        "FuelTech Nano Pro"
+      ]
+    ],
+    "contents": [
+      "1 STL de la placa de consola con abertura para la FuelTech Nano Pro.",
+      "1 STL da placa do console com encaixe para a FuelTech Nano Pro.",
+      "1 STL file for the console insert with a cutout for the FuelTech Nano Pro."
+    ],
+    "assembly": [
+      "Instalá la placa en la consola central original. El rebaje delantero recibe la Nano Pro y la abertura trasera da acceso al conector.",
+      "Instale a placa no console central original. O rebaixo frontal recebe a Nano Pro e a abertura traseira dá acesso ao conector.",
+      "Fit the plate in the original center console. The front recess holds the Nano Pro and the rear opening gives access to its connector."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 40–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "g1-console-old",
+      "g1-pro"
+    ],
+    "fitting": true,
+    "keywords": "parati voyage saveiro gol quadrado consola central console center nanopro",
+    "batch": 4,
+    "price": 10,
+    "catalog": "suporte-wideband-nano-pro-fueltech-console-gol-g1-quadrado",
+    "images": {
+      "37-01-suporte-wideband-nano-pro-fueltech-gol-g1-quadrado": [
+        "Ubicación de la Nano Pro en la consola del Gol G1.",
+        "Posição da Nano Pro no console do Gol Quadrado.",
+        "Nano Pro location in the Gol G1 console."
+      ],
+      "37-02-suporte-fueltech-nanopro-vw-gol-g1-console": [
+        "Vista frontal del soporte con la Nano Pro encendida.",
+        "Vista frontal do suporte com a Nano Pro ligada.",
+        "Front view of the plate with the Nano Pro powered on."
+      ],
+      "37-03-suporte-wideband-gol-parati-saveiro-voyage-g1": [
+        "Rebaje para la pantalla y abertura de la placa.",
+        "Rebaixo da tela e abertura da placa.",
+        "Display recess and faceplate opening."
+      ],
+      "37-04-gol-quadrado-wideband-nano-pro-console-central": [
+        "Alojamiento de la Nano Pro visto desde atrás.",
+        "Encaixe da Nano Pro visto por trás.",
+        "Rear view of the Nano Pro housing."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4794702",
+      "listing": "https://cults3d.com/pt/modelo-3d/ferramentas/suporte-wideband-nano-pro-fueltech-console-gol-g1-quadrado",
+      "gallerySha256": [
+        "b95acf4e271c2f490d5566c5d52f154b05c5230bb536e203b8f3a912d705647c",
+        "5410d9e6513cb7f8b697d26b24c41d29375d6db5b169b1000450d6e364139bef",
+        "5711c1bad1ee21674d0b834f1b2efcd67df0ec4ae1b84c6c6fd74e4181b5d43e",
+        "a28a3ca8f3b284fa959713176d34c03fbb07d75d17441ef7c64a69c39b2b70eb"
+      ],
+      "originalSha256": [
+        "269605f1ce73254f5d4c2c84265a690a3aa6eba0f6cc15f7a5e8bfdfdfbc33c3",
+        "11919e9c2346ed9e30344206e0becf8e1392066cfbea8f88a326446507fa43b0",
+        "fbb98657f059ee27da332036b1c7989b03c8f19910d0cff27ffc66c5ea8c1647",
+        "99cfa0bff8fb8e5a938026f68dc7b2ce22e0f0d4cf670da9f3105483c7c79acd"
+      ]
+    }
+  },
+  {
+    "files": 5,
+    "slug": "chev-ft-pro",
+    "paths": [
+      "panel-chevette-1973-1993-para-fueltech-ft450-o-ft550-y-nano",
+      "painel-chevette-1973-1993-fueltech-ft450-ou-ft550-e-nano",
+      "chevette-1973-1993-fueltech-ft450-or-ft550-and-nano-dash-panel"
+    ],
+    "title": [
+      "Panel Chevette 1973–1993 para FuelTech FT450 o FT550 y Nano",
+      "Painel Chevette 1973–1993 FuelTech FT450 ou FT550 e Nano",
+      "Chevette 1973–1993 FuelTech FT450 or FT550 and Nano dash panel"
+    ],
+    "short": [
+      "Panel Chevette 1973–1993 para FuelTech FT450 o FT550 y Nano",
+      "Painel Chevette 1973–1993 FuelTech FT450 ou FT550 e Nano",
+      "Chevette 1973–1993 FuelTech FT450 or FT550 and Nano dash panel"
+    ],
+    "seo": [
+      "Panel Chevette 1973–1993 para FuelTech FT450 o FT550 y Nano · STL | JG3D Works",
+      "Painel Chevette 1973–1993 FuelTech FT450 ou FT550 e Nano · STL | JG3D Works",
+      "Chevette 1973–1993 FuelTech FT450 or FT550 and Nano dash panel · STL | JG3D Works"
+    ],
+    "category": [
+      "Panel de instrumentos",
+      "Painel de instrumentos",
+      "Instrument panel"
+    ],
+    "tag": "Chevette · FT450 / FT550 · Nano Pro / V2",
+    "description": [
+      "El panel del Chevrolet Chevette combina una FuelTech FT450 o FT550 con una Nano Pro o Nano V2. Cada equipo tiene su propio soporte detrás del frente.",
+      "O painel do Chevrolet Chevette combina uma FuelTech FT450 ou FT550 com uma Nano Pro ou Nano V2. Cada equipamento tem seu próprio suporte atrás da moldura.",
+      "The Chevrolet Chevette panel pairs a FuelTech FT450 or FT550 with a Nano Pro or Nano V2. Each unit has its own bracket behind the faceplate."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Chevrolet Chevette 1973–1993"
+      ],
+      [
+        "ECU",
+        "FuelTech FT450 / FT550"
+      ],
+      [
+        "Wideband",
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ]
+    ],
+    "contents": [
+      "5 STL. Frente completo, dos mitades alternativas para camas chicas, soporte de la ECU y soporte de la wideband.",
+      "5 STL. Frente inteira, duas metades alternativas para mesas menores, suporte da ECU e suporte da wideband.",
+      "5 STL files include the full faceplate, two alternative halves for smaller beds, the ECU bracket and the wideband bracket."
+    ],
+    "assembly": [
+      "Imprimí el frente entero o las dos mitades. Si lo dividís, encastrá las mitades, verificá la alineación y pegalas con cianoacrilato. Encastrá los dos soportes en el panel y fijá todas las uniones con el mismo adhesivo.",
+      "Imprima a frente inteira ou as duas metades. Na versão dividida, encaixe as metades, confira o alinhamento e cole com cianoacrilato. Encaixe os dois suportes no painel e fixe todas as uniões com a mesma cola.",
+      "Print the whole panel or both halves. For the split version, fit the halves together, check alignment and bond with cyanoacrylate. Seat both brackets in the panel and secure all joints with the same adhesive."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 50 al 70 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 50 a 70%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 50–70% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "chevette-nano-air",
+      "chevette-injepro-wb"
+    ],
+    "fitting": false,
+    "keywords": "chevrolet tablero instrumentos painel instrumento dashboard wideband",
+    "batch": 4,
+    "price": 40,
+    "catalog": "painel-fueltech-ft450-ft550-wideband-nano-pro-nano-v2-chevette-1973-a-1993",
+    "images": {
+      "38-01-painel-fueltech-chevette-nanopro-projeto-turbo": [
+        "Panel instalado en el tablero del Chevette con la FuelTech en posición.",
+        "Painel instalado no Chevette com a FuelTech em posição.",
+        "Chevette instrument panel with the FuelTech in place."
+      ],
+      "38-04-painel-chevette-dividido-impressao-3d-fueltech": [
+        "Vista lateral del panel instalado en el tablero.",
+        "Vista lateral do painel instalado no carro.",
+        "Side view of the panel in the dashboard."
+      ],
+      "38-05-chevette-turbo-painel-fueltech-ft450-ft550": [
+        "Nano Pro a la izquierda y FuelTech a la derecha, vistas de frente.",
+        "Nano Pro à esquerda e FuelTech à direita, vistas de frente.",
+        "Front view with the Nano Pro on the left and FuelTech on the right."
+      ],
+      "38-06-suporte-ft450-ft550-wideband-chevette-racing": [
+        "Parte 1, panel principal. Parte 2, soporte FT450/550. Parte 3, soporte de la Nano.",
+        "Parte 1, painel principal. Parte 2, suporte FT450/550. Parte 3, suporte da Nano.",
+        "Part 1 is the panel, part 2 the FT450/550 bracket and part 3 the Nano bracket."
+      ],
+      "38-07-painel-fueltech-ft450-ft550-chevette-1973-1993": [
+        "Vista en ángulo de ambos equipos montados.",
+        "Vista em ângulo dos dois aparelhos instalados.",
+        "Angled view of both displays installed."
+      ],
+      "38-08-chevette-1973-1993-painel-injecao-programavel": [
+        "Aberturas de los dos equipos vistas desde el frente.",
+        "Aberturas dos dois aparelhos vistas de frente.",
+        "Front view of the two display cutouts."
+      ],
+      "38-09-painel-chevette-wideband-nano-pro-nano-v2": [
+        "Vista trasera del panel sin los equipos.",
+        "Vista traseira do painel sem os aparelhos.",
+        "Rear view of the panel without the displays."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4787939",
+      "listing": "https://cults3d.com/pt/modelo-3d/ferramentas/painel-fueltech-ft450-ft550-wideband-nano-pro-nano-v2-chevette-1973-a-1993",
+      "gallerySha256": [
+        "e2110b812333af89bb9e8431cc235517643b3853ca57b9c81e0d3df5c812949a",
+        "c14e92fdf58a8111eef71c9b6114863eb0858e47a027d112ceddcff2ac811160",
+        "1aed6b05da8239d98cfe57a0cc9b374270c45a0cae72da92d85ef03f628ca64a",
+        "7fd6710e93b5e73b51bad2b65dc9705d1fc4fd3d995082a4df4b0cad3779fef9",
+        "fa2dca8c48ca09883467065f6596e7cf4288be0422dea8a84aeff4062df2d06e",
+        "2c5a8982fff2568f0c28ffe18d92578fd013e6b58eb60adc3d3bcb82dd7df136",
+        "baff0bd14b0830a4c8f83715970a00874b3627bcabc0b2f1ed792d5e47f176a3"
+      ],
+      "originalSha256": [
+        "0d8a1dfc8b076f450ab4f8af01cc5758bdca656cc6cdc70ba492519546cea629",
+        "65bdd4cb6aa69a28b1eeb4b094eff8ab857ed7bdea0781f5b6e08c50b3beaf4a",
+        "64e1c051f91a2839ff0df0673fa80330dd9fb9e11062bff330b1135895a6d65e",
+        "0f539c1935276d9c6414c828ede434abac3847b5b12f525093fbe9990fcf4be6",
+        "f144a2e0449657be08c7d5d592a3427eb9c87ad027dbee422a33737c55c6cd21",
+        "a368877706fbcbc4ddced708e81b313141325b20fdec6284f9e21380ab338183",
+        "b73a6857ab2bae5382d0b25b8f4cc12fe74dfd1798203c2d26ed8e33722ff18b"
+      ]
+    }
+  },
+  {
+    "files": 3,
+    "slug": "g3-usb",
+    "paths": [
+      "consola-gol-g3-para-injepro-t3000-t4000-y-t5000-con-micro-usb-opcional",
+      "console-gol-g3-injepro-t3000-t4000-t5000-com-micro-usb-opcional",
+      "vw-gol-g3-injepro-t3000-t4000-t5000-console-mount-with-optional-micro-usb"
+    ],
+    "title": [
+      "Consola Gol G3 para Injepro T3000, T4000 y T5000 con micro USB opcional",
+      "Console Gol G3 Injepro T3000 T4000 T5000 com micro USB opcional",
+      "VW Gol G3 Injepro T3000 T4000 T5000 console mount with optional Micro USB"
+    ],
+    "short": [
+      "Consola Gol G3 para Injepro T3000, T4000 y T5000 con micro USB opcional",
+      "Console Gol G3 Injepro T3000 T4000 T5000 com micro USB opcional",
+      "VW Gol G3 Injepro T3000 T4000 T5000 console mount with optional Micro USB"
+    ],
+    "seo": [
+      "Consola Gol G3 para Injepro T3000, T4000 y T5000 con micro USB opcional · STL | JG3D Works",
+      "Console Gol G3 Injepro T3000 T4000 T5000 com micro USB opcional · STL | JG3D Works",
+      "VW Gol G3 Injepro T3000 T4000 T5000 console mount with optional Micro USB · STL | JG3D Works"
+    ],
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "tag": "VW Gol G3 · Injepro T3000 / T4000 / T5000",
+    "description": [
+      "Consola lisa para Injepro en el Gol G3. Elegí el frente cerrado o el que tiene abertura para una extensión micro USB y conectá la computadora desde el frente.",
+      "Console liso para Injepro no Gol G3. Escolha a frente fechada ou a versão com recorte para uma extensão micro USB que permite conectar o computador pela frente.",
+      "Smooth Injepro console mount for the Gol G3. Choose a solid faceplate or a Micro USB cutout for front access to a panel extension."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G3"
+      ],
+      [
+        "Injepro",
+        "T3000 / T4000 / T5000"
+      ]
+    ],
+    "contents": [
+      "3 STL. Dos partes superiores alternativas, con o sin abertura micro USB, y una parte inferior común. Para armar una consola imprimí solo dos piezas.",
+      "3 STL. Duas partes superiores alternativas, com ou sem recorte micro USB, e uma parte inferior comum. Imprima apenas duas peças por console.",
+      "3 STL files include two alternative tops, with or without a Micro USB opening, and one shared lower section. Print just two parts per console."
+    ],
+    "assembly": [
+      "Encastrá las piezas, comprobá la alineación y pegalas con cianoacrilato. Podés lijar y pintar la superficie lisa. Las versiones más nuevas de la ECU deben conservar las mismas medidas de fijación.",
+      "Encaixe as peças, confira o alinhamento e cole com cianoacrilato. A superfície lisa pode ser lixada e pintada. Versões mais recentes da ECU precisam ter as mesmas medidas de fixação.",
+      "Fit the parts together, check alignment and bond with cyanoacrylate. The smooth surface can be sanded and painted. Newer ECUs must share the same mounting dimensions."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Relleno del 50 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 50 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 50–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
+    ],
+    "related": [
+      "g3-clip",
+      "gol-g3-octtane"
+    ],
+    "fitting": false,
+    "keywords": "console central lisa liso smooth micro usb microusb",
+    "batch": 4,
+    "price": 15,
+    "catalog": "injepro-t3000-t4000-t5000-center-console-mount-vw-gol-g3-with-optional-micro-usb",
+    "images": {
+      "39-01-injepro-t3000-t4000-t5000-vw-gol-g3-center-console": [
+        "Injepro en la consola central del Gol G3, debajo de la climatización.",
+        "Injepro no console central do Gol G3, abaixo dos comandos do ar.",
+        "Injepro in the Gol G3 console below the climate controls."
+      ],
+      "39-02-injepro-t5000-gol-g3-dashboard-console-support": [
+        "Frente liso sin abertura para micro USB.",
+        "Frente lisa sem recorte para micro USB.",
+        "Smooth front panel without the Micro USB opening."
+      ],
+      "39-03-vw-gol-g3-injepro-ecu-center-console-mount": [
+        "La flecha señala la abertura para el conector micro USB.",
+        "A seta indica o recorte para o conector micro USB.",
+        "Arrow showing the cutout for the Micro USB connector."
+      ],
+      "39-04-vw-gol-g3-injepro-micro-usb-ecu-mount": [
+        "Pantalla Injepro montada en el frente de la consola.",
+        "Tela Injepro instalada na frente do console.",
+        "Injepro display fitted to the console face."
+      ],
+      "39-05-gol-g3-turbo-injepro-ecu-racing-interior": [
+        "Parte 1, sección superior a elección. Parte 2, base común.",
+        "Parte 1, seção superior à escolha. Parte 2, base comum.",
+        "Part 1 is the chosen upper section. Part 2 is the shared base."
+      ],
+      "39-06-injepro-t3000-t4000-console-mount-3d-print": [
+        "Vista en ángulo de la consola con la Injepro colocada.",
+        "Vista em ângulo do console com a Injepro instalada.",
+        "Angled view of the assembled console and Injepro."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4787345",
+      "listing": "https://cults3d.com/en/3d-model/tool/injepro-t3000-t4000-t5000-center-console-mount-vw-gol-g3-with-optional-micro-usb",
+      "gallerySha256": [
+        "5ea0e77297c1e3d357ff6dd2dac1d72f189505db50da0478a9d2823e35f5646f",
+        "106dac4a525d40956891b1770673d3744f8e890744fac08ad00ff1ce7f423de9",
+        "888099e43acc610c3456011114ce21e62368b78b60e52632944ebfdadb53facd",
+        "9afbf5d2ad78861f224ef6a5ef1b036a5756903461e0c653fa6f49627b4cc733",
+        "27072e8f37553d4c830f3fc4b63a1215945acc1a76690e9b58424e9d92dd510b",
+        "758333b4291962f635ed4fcf7452025bb27ad0e580358468d65f6da5e9a595a1"
+      ],
+      "originalSha256": [
+        "36f2959dd0f02446645a26d82d7d5552c786a59337248e1fb4dcae4d4f8599ea",
+        "79bb4f6a53c35b4f75ceed76ed9f4cf78db840998cbf2035ce0be733971788ce",
+        "3ed79e1f97645a6a29363f454f9388964241df3fd510621f2f4b5a54cc8fee80",
+        "6a4ab716a78ca744b8ef2e12ff59f9206a252fa533d4695a043301e5c6a16067",
+        "11443fda097da5874a20f5dd2e4038e1f6a3506b029a3ea4e6513824753b673d",
+        "6d630ddb2a109682816c8968789e6ed7edd240ff24ee1ec60297784c13bf737a"
+      ]
+    }
+  },
+  {
+    "files": 3,
+    "slug": "jig-ft",
+    "paths": [
+      "plantilla-para-armar-ramales-fueltech-ft450-ft550-ft600-superseal",
+      "gabarito-para-chicote-fueltech-ft450-ft550-ft600-superseal",
+      "fueltech-ft450-ft550-ft600-superseal-wiring-harness-jig"
+    ],
+    "title": [
+      "Plantilla para armar ramales FuelTech FT450 FT550 FT600 Superseal",
+      "Gabarito para chicote FuelTech FT450 FT550 FT600 Superseal",
+      "FuelTech FT450 FT550 FT600 Superseal wiring harness jig"
+    ],
+    "short": [
+      "Plantilla para armar ramales FuelTech FT450 FT550 FT600 Superseal",
+      "Gabarito para chicote FuelTech FT450 FT550 FT600 Superseal",
+      "FuelTech FT450 FT550 FT600 Superseal wiring harness jig"
+    ],
+    "seo": [
+      "Plantilla para armar ramales FuelTech FT450 FT550 FT600 Superseal · STL | JG3D Works",
+      "Gabarito para chicote FuelTech FT450 FT550 FT600 Superseal · STL | JG3D Works",
+      "FuelTech FT450 FT550 FT600 Superseal wiring harness jig · STL | JG3D Works"
+    ],
+    "category": [
+      "Ramales y conectores",
+      "Chicotes e conectores",
+      "Harnesses and connectors"
+    ],
+    "tag": "Superseal · 26 / 34",
+    "description": [
+      "Las plantillas mantienen los conectores Superseal en la posición de la ECU para medir y ordenar los cables del ramal sin llevar la FuelTech al banco de trabajo.",
+      "Os gabaritos mantêm os conectores Superseal na posição da ECU para medir e organizar os fios do chicote sem levar a FuelTech à bancada.",
+      "These jigs hold the Superseal connectors in their ECU positions so you can measure and route the harness without putting the FuelTech ECU on the bench."
+    ],
+    "specs": [
+      [
+        "FT450",
+        "Superseal 26 · A"
+      ],
+      [
+        "FT550",
+        "Superseal 26 · A + B"
+      ],
+      [
+        "FT600",
+        "Superseal 34 · A + B"
+      ]
+    ],
+    "contents": [
+      "3 STL, una plantilla por ECU. La FT450 usa 26 vías tipo A, la FT550 usa 26 vías A y B y la FT600 usa 34 vías A y B. Se descargan solo las plantillas, sin ECU, conectores, terminales, cables ni tornillos.",
+      "3 STL, um gabarito por ECU. A FT450 usa 26 vias tipo A, a FT550 usa 26 vias A e B e a FT600 usa 34 vias A e B. Apenas os gabaritos digitais estão incluídos, sem ECU, conectores, terminais, fios ou parafusos.",
+      "3 STL files, one jig per ECU. The FT450 uses a 26-pin A connector, the FT550 uses 26-pin A and B connectors and the FT600 uses 34-pin A and B connectors. ECU, connectors, terminals, wiring and screws are excluded."
+    ],
+    "assembly": [
+      "Imprimí la plantilla de tu modelo, colocá los conectores y sujetá el conjunto al banco o en una morsa chica. Ordená y terminá el cableado antes de retirar el ramal.",
+      "Imprima o gabarito do seu modelo, encaixe os conectores e fixe o conjunto na bancada ou em uma morsa pequena. Organize e termine os fios antes de retirar o chicote.",
+      "Print the jig for your ECU, fit the connectors and secure it to a bench or small vise. Route and finish the wires before removing the harness."
+    ],
+    "printing": [
+      "PETG, ABS, ASA o PLA+. Usá soportes y 25–40 % de relleno. Para uso frecuente en taller se recomienda PETG, ABS o ASA.",
+      "PETG, ABS, ASA ou PLA+. Use suportes e 25–40% de preenchimento. Para uso frequente na oficina, prefira PETG, ABS ou ASA.",
+      "Use PETG, ABS, ASA or PLA+ with supports and 25–40% infill. For regular workshop use, choose PETG, ABS or ASA."
+    ],
+    "related": [
+      "ft470-44",
+      "ft600-universal"
+    ],
+    "fitting": false,
+    "keywords": "ramal mazo cables 26 34 pines vias pin chicote bancada conectores",
+    "batch": 4,
+    "price": 15,
+    "catalog": "gabarito-montagem-chicote-fueltech-ft450-ft550-ft600-superseal-26-34-vias",
+    "images": {
+      "40-01-gabarito-montagem-chicote-fueltech-ft450-ft550-ft600": [
+        "Plantilla FT450 con el conector A y el ramal en el banco de trabajo.",
+        "Gabarito FT450 com o conector A e o chicote na bancada.",
+        "FT450 jig with connector A and wiring harness on the bench."
+      ],
+      "40-02-montagem-chicote-injecao-programavel-fueltech": [
+        "Plantilla FT600 impresa con las posiciones A y B identificadas.",
+        "Gabarito FT600 impresso com as posições A e B identificadas.",
+        "Printed FT600 jig with positions A and B marked."
+      ],
+      "40-03-ferramenta-eletrica-automotiva-chicote-racing": [
+        "Vista lateral de la traba del conector en la plantilla FT450.",
+        "Vista lateral da trava do conector no gabarito FT450.",
+        "Side view of the connector latch on the FT450 jig."
+      ],
+      "40-04-ferramenta-eletrica-automotiva-chicote": [
+        "Salida de los cables del conector A en la plantilla FT450.",
+        "Saída dos fios do conector A no gabarito FT450.",
+        "Wire exit from connector A on the FT450 jig."
+      ],
+      "40-05-gabarito-conector-ft600-superseal-34-vias": [
+        "Las tres plantillas para FT450, FT550 y FT600.",
+        "Os três gabaritos para FT450, FT550 e FT600.",
+        "The three jigs for FT450, FT550 and FT600."
+      ],
+      "40-06-gabarito-conector-fueltech-ft450-ft550-superseal": [
+        "FT600 con dos alojamientos Superseal de 34 vías, A y B.",
+        "FT600 com dois encaixes Superseal de 34 vias, A e B.",
+        "FT600 jig with two 34-pin Superseal sockets, A and B."
+      ],
+      "40-07-ferramenta-montagem-chicote-fueltech-bancada": [
+        "FT550 con dos alojamientos Superseal de 26 vías, A y B.",
+        "FT550 com dois encaixes Superseal de 26 vias, A e B.",
+        "FT550 jig with two 26-pin Superseal sockets, A and B."
+      ],
+      "40-08-gabarito-chicote-fueltech-superseal-26-34-vias": [
+        "FT450 con un alojamiento Superseal de 26 vías tipo A.",
+        "FT450 com um encaixe Superseal de 26 vias tipo A.",
+        "FT450 jig with one type A 26-pin Superseal socket."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "4768047",
+      "listing": "https://cults3d.com/pt/modelo-3d/ferramentas/gabarito-montagem-chicote-fueltech-ft450-ft550-ft600-superseal-26-34-vias",
+      "gallerySha256": [
+        "c851db395f0271cf0c7715fe6646b7de775543b0fb84d14381cb89f3166614ca",
+        "fdc170ccc7677d441cf3cde94fdda2cac75da51aba5758f80fa4f853df65de0f",
+        "d97f5bbda24f1e9fbc4be05326136a92bea69ae7db041c0004ccd4a847d4a13a",
+        "041db87eca6062706c670657afe66911adeb972240b88a6d81ca5d2650ac0275",
+        "85d501dd012b53bdfebc8b37feabab1aa22463d1ad8da4464a7fe0e2b32e8acd",
+        "acbdf2d077a19006c41d05f39e6585d8a4b6af70b121e48be0841f5a0c1493ad",
+        "e14432d12b1bbe42548f687d1725286ec1d26ce1d2562f22f464d4622c2ab3d1",
+        "151948fa34a9f932cdea9fd14286e6c0e9cd1f00634c5a2408990a9237a42b87"
+      ],
+      "originalSha256": [
+        "5d0020c5cedfdab30acd283edb6f66c1fd444bba32a5ab87d54e2e96ce883c12",
+        "e887c9d6bd80c8b339c9099fafbcc05ad3b988143a8cb06a0a5b00e0bd698d53",
+        "f7f9d72f4af3c4c2e15495c0ce841bdce0f2fe37dcccad2b16ed0c5ce7d8e09e",
+        "85dacacf35f96d7c47bf21645fbfc2f783136df90a8fc17bbd1409d9edc89369",
+        "210adaa0f81815b40543eec40bd1f9a287ed4032adde1d248f3dacdab118997f",
+        "12d054d4b0202dab4cf71c2ba8899734ac625f9e827cadb1416f6f998b5eecda",
+        "05205e4719b709c4cdc3bcd189bfedd90cbc557083de35db22938b520475e498",
+        "f69a302caa5184052b37bd61b2fc51ef2e1498e071e2fa2a997977b0ef71b645"
+      ],
+      "webpOriginals": [
+        "40-01-gabarito-montagem-chicote-fueltech-ft450-ft550-ft600",
+        "40-02-montagem-chicote-injecao-programavel-fueltech",
+        "40-03-ferramenta-eletrica-automotiva-chicote-racing",
+        "40-04-ferramenta-eletrica-automotiva-chicote",
+        "40-05-gabarito-conector-ft600-superseal-34-vias",
+        "40-06-gabarito-conector-fueltech-ft450-ft550-superseal",
+        "40-07-ferramenta-montagem-chicote-fueltech-bancada",
+        "40-08-gabarito-chicote-fueltech-superseal-26-34-vias"
+      ]
+    }
   }
 ]

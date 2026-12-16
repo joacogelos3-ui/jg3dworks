@@ -68,14 +68,17 @@ def img_path(model, key):
 def photo_path(model, key):
     # Thumbnails stay lightweight. Use the exact upload for the stage and viewer.
     if "originalSha256" in model["source"]:
-        return "catalog/fichas/originals/" + key + ".png"
+        ext = ".webp" if key in model["source"].get("webpOriginals", []) else ".png"
+        return "catalog/fichas/originals/" + key + ext
     return img_path(model, key)
 
 def dimensions(model, key):
     if "originalSha256" not in model["source"]:
         return 516, 516
     with (ROOT / photo_path(model, key)).open("rb") as png:
-        header = png.read(24)
+        header = png.read(30)
+    if header[:4] == b"RIFF" and header[8:16] == b"WEBPVP8X":
+        return tuple(1 + int.from_bytes(header[i:i+3], "little") for i in (24, 27))
     assert header.startswith(b"\x89PNG\r\n\x1a\n") and header[12:16] == b"IHDR"
     return struct.unpack(">II", header[16:24])
 

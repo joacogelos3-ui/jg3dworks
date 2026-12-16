@@ -589,5 +589,205 @@ const FEATURED = {
       "title": "Octtane W4 air-vent mount for Golf MK3 and GTI",
       "path": "products/golf-mk3-gti-octtane-w4-air-vent-mount.html"
     }
+  },
+  "fueltech-wideband-nano-pro-vent-pod-golf-mk3-gti-air-vent-mount-1991-1999": {
+    "img": "catalog/fichas/img/31-01-fueltech-wideband-nano-pro-golf-mk3-gti-vent-pod.webp",
+    "batch": 4,
+    "price": 8,
+    "count": 5,
+    "tag": "Golf Mk3 / GTI · 1991–1999",
+    "keywords": "rejilla salida aire difusor saida ar air vent pod central center",
+    "es": {
+      "title": "Soporte de rejilla Golf Mk3 GTI para FuelTech Nano Pro",
+      "path": "es/productos/soporte-de-rejilla-golf-mk3-gti-para-fueltech-nano-pro.html"
+    },
+    "pt": {
+      "title": "Suporte Nano Pro no difusor central do Golf Mk3 GTI",
+      "path": "pt/produtos/suporte-nano-pro-no-difusor-central-do-golf-mk3-gti.html"
+    },
+    "en": {
+      "title": "VW Golf Mk3 GTI FuelTech Nano Pro center vent pod",
+      "path": "products/vw-golf-mk3-gti-fueltech-nano-pro-center-vent-pod.html"
+    }
+  },
+  "octtane-w4-o2-wideband-vent-pod-vw-gol-g1-gol-quadrado-air-vent-mount": {
+    "img": "catalog/fichas/img/32-01-jg3d-works-gol-g1.webp",
+    "batch": 4,
+    "price": 8,
+    "count": 7,
+    "tag": "VW Gol G1 · Octtane W4 O2",
+    "keywords": "rejilla salida aire difusor saida ar air vent pod quadrado",
+    "es": {
+      "title": "Soporte Octtane W4 para rejilla del VW Gol G1",
+      "path": "es/productos/soporte-octtane-w4-para-rejilla-del-vw-gol-g1.html"
+    },
+    "pt": {
+      "title": "Suporte Octtane W4 no difusor do Gol Quadrado G1",
+      "path": "pt/produtos/suporte-octtane-w4-no-difusor-do-gol-quadrado-g1.html"
+    },
+    "en": {
+      "title": "VW Gol G1 Octtane W4 O2 wideband vent pod",
+      "path": "products/vw-gol-g1-octtane-w4-o2-wideband-vent-pod.html"
+    }
+  },
+  "fueltech-wideband-nano-wb-o2-vent-pod-vw-gol-g1-gol-quadrado": {
+    "img": "catalog/fichas/img/33-01-vw-gol-quadrado-wideband-wbo2-air-vent-pod.webp",
+    "batch": 4,
+    "price": 8,
+    "count": 5,
+    "tag": "VW Gol G1 · WB-O2 Nano",
+    "keywords": "rejilla salida aire difusor saida ar air vent pod vieja antigo old wb02",
+    "es": {
+      "title": "Rejilla Gol G1 para FuelTech WB-O2 Nano clásica",
+      "path": "es/productos/rejilla-gol-g1-para-fueltech-wb-o2-nano-clasica.html"
+    },
+    "pt": {
+      "title": "Difusor Gol Quadrado G1 para FuelTech WB-O2 Nano antiga",
+      "path": "pt/produtos/difusor-gol-quadrado-g1-para-fueltech-wb-o2-nano-antiga.html"
+    },
+    "en": {
+      "title": "VW Gol G1 original FuelTech WB-O2 Nano vent pod",
+      "path": "products/vw-gol-g1-original-fueltech-wb-o2-nano-vent-pod.html"
+    }
+  },
+  "fueltech-wideband-nano-pro-vent-pod-vw-gol-g1-compatible-with-wb-o2-nano-v2": {
+    "img": "catalog/fichas/img/34-01-fueltech-nano-pro-vent-pod-vw-gol-g1.webp",
+    "batch": 4,
+    "price": 8,
+    "count": 5,
+    "tag": "VW Gol G1 · Nano Pro / Nano V2",
+    "keywords": "rejilla salida aire difusor saida ar air vent pod wb02",
+    "es": {
+      "title": "Rejilla Gol G1 para FuelTech Nano Pro y Nano V2",
+      "path": "es/productos/rejilla-gol-g1-para-fueltech-nano-pro-y-nano-v2.html"
+    },
+    "pt": {
+      "title": "Difusor Gol Quadrado G1 para FuelTech Nano Pro e V2",
+      "path": "pt/produtos/difusor-gol-quadrado-g1-para-fueltech-nano-pro-e-v2.html"
+    },
+    "en": {
+      "title": "VW Gol G1 FuelTech Nano Pro and Nano V2 vent pod",
+      "path": "products/vw-gol-g1-fueltech-nano-pro-and-nano-v2-vent-pod.html"
+    }
+  },
+  "suporte-wideband-nano-wb-o2-fueltech-console-gol-g1-quadrado": {
+    "img": "catalog/fichas/img/35-01-gol-g1-console-central-suporte-wideband-antiga.webp",
+    "batch": 4,
+    "price": 10,
+    "count": 6,
+    "tag": "VW G1 · 1988–1995 · FuelTech WB-O2 Nano",
+    "keywords": "parati voyage saveiro gol quadrado consola central console center vieja antigo wb02",
+    "es": {
+      "title": "Soporte de consola Gol G1 para WB-O2 Nano clásica",
+      "path": "es/productos/soporte-de-consola-gol-g1-para-wb-o2-nano-clasica.html"
+    },
+    "pt": {
+      "title": "Suporte WB-O2 Nano antiga no console do Gol Quadrado G1",
+      "path": "pt/produtos/suporte-wb-o2-nano-antiga-no-console-do-gol-quadrado-g1.html"
+    },
+    "en": {
+      "title": "VW Gol G1 original WB-O2 Nano center console mount",
+      "path": "products/vw-gol-g1-original-wb-o2-nano-center-console-mount.html"
+    }
+  },
+  "suporte-fueltech-ft300-ft350-ft400-ft500-ft500-lite-console-central-vw-gol-g3": {
+    "img": "catalog/fichas/img/36-01-suporte-ft500-lite-gol-g3-impressao-3d.webp",
+    "batch": 4,
+    "price": 15,
+    "count": 6,
+    "tag": "FT300 / FT350 / FT400 / FT500 / FT500 Lite",
+    "keywords": "smart clip enganche rapido console central",
+    "es": {
+      "title": "Consola Gol G3 para FuelTech FT300 a FT500 Lite con clip",
+      "path": "es/productos/consola-gol-g3-para-fueltech-ft300-a-ft500-lite-con-clip.html"
+    },
+    "pt": {
+      "title": "Console Gol G3 para FuelTech FT300 a FT500 Lite com engate rápido",
+      "path": "pt/produtos/console-gol-g3-para-fueltech-ft300-a-ft500-lite-com-engate-rapido.html"
+    },
+    "en": {
+      "title": "VW Gol G3 FuelTech FT300 to FT500 Lite quick-release console mount",
+      "path": "products/vw-gol-g3-fueltech-ft300-to-ft500-lite-quick-release-console-mount.html"
+    }
+  },
+  "suporte-wideband-nano-pro-fueltech-console-gol-g1-quadrado": {
+    "img": "catalog/fichas/img/37-01-suporte-wideband-nano-pro-fueltech-gol-g1-quadrado.webp",
+    "batch": 4,
+    "price": 10,
+    "count": 4,
+    "tag": "VW G1 · 1988–1995 · FuelTech Nano Pro",
+    "keywords": "parati voyage saveiro gol quadrado consola central console center nanopro",
+    "es": {
+      "title": "Soporte de consola Gol G1 para FuelTech Nano Pro",
+      "path": "es/productos/soporte-de-consola-gol-g1-para-fueltech-nano-pro.html"
+    },
+    "pt": {
+      "title": "Suporte Nano Pro no console do Gol Quadrado G1",
+      "path": "pt/produtos/suporte-nano-pro-no-console-do-gol-quadrado-g1.html"
+    },
+    "en": {
+      "title": "VW Gol G1 FuelTech Nano Pro console insert",
+      "path": "products/vw-gol-g1-fueltech-nano-pro-console-insert.html"
+    }
+  },
+  "painel-fueltech-ft450-ft550-wideband-nano-pro-nano-v2-chevette-1973-a-1993": {
+    "img": "catalog/fichas/img/38-01-painel-fueltech-chevette-nanopro-projeto-turbo.webp",
+    "batch": 4,
+    "price": 40,
+    "count": 7,
+    "tag": "Chevette · FT450 / FT550 · Nano Pro / V2",
+    "keywords": "chevrolet tablero instrumentos painel instrumento dashboard wideband",
+    "es": {
+      "title": "Panel Chevette 1973–1993 para FuelTech FT450 o FT550 y Nano",
+      "path": "es/productos/panel-chevette-1973-1993-para-fueltech-ft450-o-ft550-y-nano.html"
+    },
+    "pt": {
+      "title": "Painel Chevette 1973–1993 FuelTech FT450 ou FT550 e Nano",
+      "path": "pt/produtos/painel-chevette-1973-1993-fueltech-ft450-ou-ft550-e-nano.html"
+    },
+    "en": {
+      "title": "Chevette 1973–1993 FuelTech FT450 or FT550 and Nano dash panel",
+      "path": "products/chevette-1973-1993-fueltech-ft450-or-ft550-and-nano-dash-panel.html"
+    }
+  },
+  "injepro-t3000-t4000-t5000-center-console-mount-vw-gol-g3-with-optional-micro-usb": {
+    "img": "catalog/fichas/img/39-01-injepro-t3000-t4000-t5000-vw-gol-g3-center-console.webp",
+    "batch": 4,
+    "price": 15,
+    "count": 6,
+    "tag": "VW Gol G3 · Injepro T3000 / T4000 / T5000",
+    "keywords": "console central lisa liso smooth micro usb microusb",
+    "es": {
+      "title": "Consola Gol G3 para Injepro T3000, T4000 y T5000 con micro USB opcional",
+      "path": "es/productos/consola-gol-g3-para-injepro-t3000-t4000-y-t5000-con-micro-usb-opcional.html"
+    },
+    "pt": {
+      "title": "Console Gol G3 Injepro T3000 T4000 T5000 com micro USB opcional",
+      "path": "pt/produtos/console-gol-g3-injepro-t3000-t4000-t5000-com-micro-usb-opcional.html"
+    },
+    "en": {
+      "title": "VW Gol G3 Injepro T3000 T4000 T5000 console mount with optional Micro USB",
+      "path": "products/vw-gol-g3-injepro-t3000-t4000-t5000-console-mount-with-optional-micro-usb.html"
+    }
+  },
+  "gabarito-montagem-chicote-fueltech-ft450-ft550-ft600-superseal-26-34-vias": {
+    "img": "catalog/fichas/img/40-01-gabarito-montagem-chicote-fueltech-ft450-ft550-ft600.webp",
+    "batch": 4,
+    "price": 15,
+    "count": 8,
+    "tag": "Superseal · 26 / 34",
+    "keywords": "ramal mazo cables 26 34 pines vias pin chicote bancada conectores",
+    "es": {
+      "title": "Plantilla para armar ramales FuelTech FT450 FT550 FT600 Superseal",
+      "path": "es/productos/plantilla-para-armar-ramales-fueltech-ft450-ft550-ft600-superseal.html"
+    },
+    "pt": {
+      "title": "Gabarito para chicote FuelTech FT450 FT550 FT600 Superseal",
+      "path": "pt/produtos/gabarito-para-chicote-fueltech-ft450-ft550-ft600-superseal.html"
+    },
+    "en": {
+      "title": "FuelTech FT450 FT550 FT600 Superseal wiring harness jig",
+      "path": "products/fueltech-ft450-ft550-ft600-superseal-wiring-harness-jig.html"
+    }
   }
 };
