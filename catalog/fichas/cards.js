@@ -396,7 +396,7 @@ const FEATURED = {
     "price": 10,
     "count": 8,
     "tag": "FT300 / FT350 / FT400 / FT450 / FT500 / FT500 Lite / FT550 / FT600",
-    "keywords": "suporte regulavel soporte ajustable adjustable mount nano antigo nano viejo wb02 nano pro nano v2 parasol viseira",
+    "keywords": "suporte regulavel soporte ajustable adjustable mount nano antigo nano viejo wb02 nano pro nano v2 parasol viseira smart clip engate rapido quick release visera quebra sol",
     "es": {
       "title": "Soporte articulado FuelTech FT300 a FT600 + Wideband",
       "path": "es/productos/soporte-articulado-universal-fueltech-ft300-ft600-nano.html"
@@ -418,15 +418,15 @@ const FEATURED = {
     "tag": "Chevette 1991–1994 · T3K / T4K / T5K · ECU",
     "keywords": "painel tablero salpicadero instrument cluster dash chevrolet",
     "es": {
-      "title": "Panel Injepro solo ECU para Chevette 1991–1994",
+      "title": "Panel Injepro para Chevette 1991–1994, solo ECU",
       "path": "es/productos/panel-injepro-chevette-1991-1994-solo-ecu.html"
     },
     "pt": {
-      "title": "Painel Injepro só para a ECU do Chevette 1991–1994",
+      "title": "Painel Injepro para Chevette 1991–1994, só ECU",
       "path": "pt/produtos/painel-injepro-chevette-1991-1994-so-ecu.html"
     },
     "en": {
-      "title": "Injepro ECU-only dashboard for Chevette 1991–1994",
+      "title": "Chevette 1991–1994 Injepro ECU-only dash panel",
       "path": "products/injepro-chevette-1991-1994-ecu-only-dashboard.html"
     }
   },
@@ -456,7 +456,7 @@ const FEATURED = {
     "price": 8,
     "count": 4,
     "tag": "Octtane W4",
-    "keywords": "octtane w4 o2 suporte regulavel soporte ajustable adjustable mount viseira visor solar parasol sun visor",
+    "keywords": "octtane w4 o2 suporte regulavel soporte ajustable adjustable mount viseira visor solar parasol sun visor quebra sol visera",
     "es": {
       "title": "Soporte articulado Octtane W4 con visera",
       "path": "es/productos/soporte-articulado-octtane-w4-con-visera.html"
@@ -475,18 +475,18 @@ const FEATURED = {
     "batch": 3,
     "price": 8,
     "count": 10,
-    "tag": "FuelTech Nano Pro / WB-O2 Nano",
-    "keywords": "nano antigo nano viejo old nano wb02 suporte regulavel adjustable mount visor solar parasol",
+    "tag": "FuelTech Nano Pro / WB-O2 Nano V2 / WB-O2 Nano",
+    "keywords": "nano antigo nano viejo old nano wb02 suporte regulavel adjustable mount visor solar parasol nano v2 visera quebra sol regulavel",
     "es": {
-      "title": "Soporte articulado FuelTech Nano Pro y WB-O2",
+      "title": "Soporte articulado FuelTech Nano Pro, Nano V2 y WB-O2 clásica",
       "path": "es/productos/soporte-articulado-fueltech-nano-pro-wb-o2.html"
     },
     "pt": {
-      "title": "Suporte articulado FuelTech Nano Pro e WB-O2",
+      "title": "Suporte articulado FuelTech Nano Pro, Nano V2 e WB-O2 antiga",
       "path": "pt/produtos/suporte-articulado-fueltech-nano-pro-wb-o2.html"
     },
     "en": {
-      "title": "Adjustable FuelTech Nano Pro and WB-O2 mount",
+      "title": "Adjustable FuelTech Nano Pro, Nano V2 and original WB-O2 mount",
       "path": "products/adjustable-fueltech-nano-pro-wb-o2-mount.html"
     }
   },
@@ -496,7 +496,7 @@ const FEATURED = {
     "price": 8,
     "count": 4,
     "tag": "BMW E36 · WB-O2 Nano",
-    "keywords": "porta objetos reloj relogio clock storage wb02 nano antigo nano viejo original old",
+    "keywords": "porta objetos reloj relogio clock storage wb02 nano antigo nano viejo original old vieja antigua clasica antiga primeira geracao primera generacion first generation",
     "es": {
       "title": "Soporte BMW E36 para WB-O2 Nano clásica",
       "path": "es/productos/soporte-reloj-bmw-e36-nano-wb-o2-clasica.html"
@@ -555,18 +555,18 @@ const FEATURED = {
     "batch": 3,
     "price": 13,
     "count": 7,
-    "tag": "Gol G1 · 2 × 52 mm · Nano Pro / Nano V2",
-    "keywords": "console central consola central center console gol quadrado two gauges manometros 52mm",
+    "tag": "VW G1 · 1988–1995 · 2 × 52 mm · Nano Pro / Nano V2",
+    "keywords": "console central consola central center console gol quadrado two gauges manometros 52mm parati voyage saveiro g1 1988 1989 1990 1991 1992 1993 1994 1995",
     "es": {
-      "title": "Consola Gol G1 para 2 manómetros de 52 mm y Nano",
+      "title": "Soporte Gol G1 para 2 manómetros de 52 mm y Nano Pro o V2",
       "path": "es/productos/consola-gol-g1-dos-manometros-52mm-nano-pro-v2.html"
     },
     "pt": {
-      "title": "Console Gol G1 para 2 manômetros de 52 mm e Nano",
+      "title": "Suporte Gol Quadrado para 2 manômetros de 52 mm e Nano Pro ou V2",
       "path": "pt/produtos/console-gol-g1-dois-manometros-52mm-nano-pro-v2.html"
     },
     "en": {
-      "title": "Gol G1 console mount for two 52 mm gauges and Nano",
+      "title": "Gol G1 console mount for two 52 mm gauges and Nano Pro or V2",
       "path": "products/gol-g1-console-two-52mm-gauges-nano-pro-v2.html"
     }
   },

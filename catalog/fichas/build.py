@@ -138,6 +138,9 @@ def render(m,lang):
     alts = '\n  '.join(f'<link rel="alternate" hreflang="{LANG[l]}" href="{SITE}{path(m,l)}">' for l in FOLDERS)
     gallery = list(m['images'])
     first = gallery[0]
+    caption = ''
+    if m.get('showCaption'):
+        caption = f'\n        <p class="p-caption" aria-live="polite">{tr(m["images"][first])}</p>'
     width, height = dimensions(m, first)
     thumbs = []
     for i,k in enumerate(gallery):
@@ -183,9 +186,9 @@ def render(m,lang):
   <script type="application/ld+json">{schema}</script>
   <link rel="icon" href="{prefix}favicon.png">
   <link rel="stylesheet" href="{prefix}styles.css">
-  <link rel="stylesheet" href="{prefix}catalog/fichas/detail.css?v=4">
+  <link rel="stylesheet" href="{prefix}catalog/fichas/detail.css?v={5 if caption else 4}">
   <script defer src="{prefix}script.js"></script>
-  <script defer src="{prefix}catalog/fichas/detail.js?v=5"></script>
+  <script defer src="{prefix}catalog/fichas/detail.js?v={6 if caption else 5}"></script>
 </head>
 <body>
   {nav}
@@ -204,7 +207,7 @@ def render(m,lang):
           {arrows}
           <span class="p-number" aria-live="polite">01 / {len(gallery):02}</span>
         </div>
-        <div class="p-thumbs" style="--photos:{len(gallery)}">{''.join(thumbs)}</div>
+        <div class="p-thumbs" style="--photos:{len(gallery)}">{''.join(thumbs)}</div>{caption}
       </section>
       <div class="p-info">
         <div class="eyebrow"><i></i>{value('category')}</div>
@@ -246,6 +249,10 @@ def build():
         item = BY_SLUG[m["catalog"]]
         assert m["price"] == item["p"], (m["slug"], "Review the Cults price")
         assert m["images"] and all(len(alt)==3 and all(alt) for alt in m["images"].values())
+        if m.get('showCaption'):
+            for captions in zip(*m['images'].values()):
+                assert len(set(captions)) == len(captions), (m["slug"], "Repeated gallery caption")
+                assert not any(re.search(r'\b(?:foto|photo)\s+\d+\s*$', c, re.I) for c in captions), (m["slug"], "Placeholder caption")
         assert len(m["images"]) == item["g"] == len(m["source"]["gallerySha256"])
         for image_key, expected in zip(m["images"],m["source"]["gallerySha256"]):
             assert hashlib.sha256((ROOT / img_path(m,image_key)).read_bytes()).hexdigest() == expected

@@ -15,6 +15,7 @@
   const $ = selector => document.querySelector(selector);
   const thumbs = [...document.querySelectorAll('.p-thumbs button')];
   const zoom = $('.p-view');
+  const caption = $('.p-caption');
   const pictures = document.querySelectorAll('.p-current');
   const pad = number => String(number).padStart(2, '0');
   let active = 0;
@@ -47,6 +48,7 @@
     }
     $('.p-number').textContent = pad(active + 1) + ' / ' + pad(thumbs.length);
     $('figcaption').textContent = alt;
+    if (caption) caption.textContent = alt;
   }
 
   thumbs.forEach((button, i) => button.addEventListener('click', () => show(i)));

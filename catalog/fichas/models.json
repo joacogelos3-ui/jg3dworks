@@ -2861,95 +2861,95 @@
       "Articulated FuelTech FT300–FT600 and wideband mount · STL | JG3D Works"
     ],
     "description": [
-      "Soporte ajustable para la ECU y soporte separado para la wideband. Admite Nano WB-O2 clásica, Nano Pro y Nano V2.",
-      "Suporte ajustável para a ECU e suporte separado para a wideband. Aceita Nano WB-O2 antiga, Nano Pro e Nano V2.",
-      "An adjustable ECU mount and a separate wideband bracket for the original WB-O2 Nano, Nano Pro and Nano V2."
+      "Montá la ECU FuelTech y la wideband Nano en una base articulada. El soporte lateral de la Nano es independiente y podés elegir las viseras para cada equipo.",
+      "Monte a ECU FuelTech e a wideband Nano em uma base articulada. O suporte lateral da Nano é independente e cada aparelho tem sua opção de quebra-sol.",
+      "Mount a FuelTech ECU and Nano wideband on one adjustable base. The Nano has a separate side bracket, and you can print a sun visor for each display."
     ],
     "specs": [
       [
-        [
-          "Equipo",
-          "Equipamento",
-          "Device"
-        ],
+        "FuelTech ECU",
         "FT300 / FT350 / FT400 / FT450 / FT500 / FT500 Lite / FT550 / FT600"
       ],
       [
+        "Wideband",
         [
-          "Ubicación",
-          "Local",
-          "Location"
-        ],
+          "Nano Pro / WB-O2 Nano V2 / WB-O2 Nano clásica",
+          "Nano Pro / WB-O2 Nano V2 / WB-O2 Nano antiga",
+          "Nano Pro / WB-O2 Nano V2 / Original WB-O2 Nano"
+        ]
+      ],
+      [
+        "Base",
         [
-          "Base universal de tres puntos",
-          "Base universal de três pontos",
-          "Universal three-point base"
+          "3 puntos de fijación M5",
+          "3 pontos de fixação M5",
+          "3 mounting holes for M5 screws"
         ]
       ]
     ],
     "contents": [
-      "Ocho STL con la base articulada, el montaje de la ECU, el soporte de la wideband y las viseras opcionales según el módulo.",
-      "Oito STL com a base articulada, a montagem da ECU, o suporte da wideband e os visores opcionais conforme o módulo.",
-      "Eight STL files cover the articulated base, ECU mount, wideband bracket and optional visors for the applicable modules."
+      "8 STL. Base articulada, marco para la ECU, soporte de la wideband y Smart Clip. Las cuatro viseras opcionales son para FT450/FT550, FT600, Nano Pro/Nano V2 y WB-O2 Nano clásica.",
+      "8 arquivos STL. Base articulada, moldura da ECU, suporte da wideband e Smart Clip. Os quatro quebra-sóis opcionais são para FT450/FT550, FT600, Nano Pro/Nano V2 e WB-O2 Nano antiga.",
+      "8 STL files include the pivoting base, ECU frame, wideband bracket and Smart Clip. The four optional visors fit the FT450/FT550, FT600, Nano Pro/Nano V2 and original WB-O2 Nano respectively."
     ],
     "printing": [
-      "PETG, ABS, ASA o PA6-CF. Relleno del 50 al 70 %. Imprimí con soportes.",
-      "PETG, ABS, ASA ou PA6-CF. Preenchimento de 50 a 70%. Imprima com suportes.",
-      "PETG, ABS, ASA or PA6-CF. Use 50–70% infill and print with supports."
+      "PETG, ABS, ASA o PA6-CF. Relleno del 50 al 70 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza. Para PA6-CF, secá el filamento antes de imprimir y usá una boquilla resistente al desgaste.",
+      "PETG, ABS, ASA ou PA6-CF. Preenchimento de 50 a 70%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça. Para PA6-CF, seque o filamento antes da impressão e use um bico resistente à abrasão.",
+      "PETG, ABS, ASA or PA6-CF. Use 50–70% infill and print with supports. Avoid PLA because it can warp in a hot car. Dry PA6-CF filament before printing and use a wear-resistant nozzle."
     ],
     "assembly": [
-      "La base lleva 3 tornillos M5. El ángulo se regula con 1 tornillo M5×60 y 1 tuerca M5. Para el soporte de la wideband se usan tornillos M4×15 y M4×25, según el montaje.",
-      "A base usa 3 parafusos M5. O ângulo é ajustado com 1 parafuso M5×60 e 1 porca M5. O suporte da wideband usa parafusos M4×15 e M4×25, conforme a montagem.",
-      "The base takes three M5 screws. Use one M5×60 screw and one M5 nut for the pivot. The wideband bracket uses M4×15 and M4×25 screws, depending on the assembly."
+      "Fijá la base con 3 tornillos M5 del largo adecuado para la superficie. Para regular la inclinación usá 1 tornillo M5×60 y 1 tuerca M5. El soporte de la wideband usa ambas medidas de tornillos, M4×15 y M4×25, con 2 tuercas M4. Para FT300, FT350, FT400, FT500 y FT500 Lite podés usar el Smart Clip original o imprimir el incluido. La tornillería se compra por separado.",
+      "Fixe a base com 3 parafusos M5 de comprimento adequado à superfície. Para ajustar a inclinação, use 1 parafuso M5×60 e 1 porca M5. O suporte da wideband usa parafusos dos dois comprimentos, M4×15 e M4×25, com 2 porcas M4. Para FT300, FT350, FT400, FT500 e FT500 Lite, use o Smart Clip original ou imprima o modelo incluído. Os parafusos e as porcas são vendidos separadamente.",
+      "Secure the base with 3 M5 screws sized for the mounting surface. Use 1 M5×60 bolt and 1 M5 nut to adjust the tilt. The wideband bracket uses both M4×15 and M4×25 screws with 2 M4 nuts. For the FT300, FT350, FT400, FT500 and FT500 Lite, use the factory Smart Clip or print the included clip. Mounting hardware is not included."
     ],
     "related": [
       "nano-articulado",
       "injepro-wide"
     ],
     "batch": 3,
-    "keywords": "suporte regulavel soporte ajustable adjustable mount nano antigo nano viejo wb02 nano pro nano v2 parasol viseira",
+    "keywords": "suporte regulavel soporte ajustable adjustable mount nano antigo nano viejo wb02 nano pro nano v2 parasol viseira smart clip engate rapido quick release visera quebra sol",
     "catalog": "universal-adjustable-fueltech-ecu-wideband-mount-ft300-ft350-ft400-ft450-ft500-f",
     "price": 10,
     "images": {
       "21-01-fueltech-nano-pro-nano-v2-wideband-adjustable-mount-jg3d-works": [
-        "Soporte articulado FuelTech FT300 a FT600 + Wideband · foto 1",
-        "Suporte articulado FuelTech FT300 a FT600 + wideband · foto 1",
-        "Articulated FuelTech FT300–FT600 and wideband mount · photo 1"
+        "Fijaciones para FT600, FT450/550 y equipos con clip. A la derecha, los dos formatos de Nano.",
+        "Fixações para FT600, FT450/550 e módulos com clip. À direita, os dois formatos da Nano.",
+        "Mounting points for FT600, FT450/550 and clip-on units. Both Nano patterns are on the right."
       ],
       "21-02-universal-fueltech-ft300-ft400-ft500-ft550-ft600-mount-jg3d-works": [
-        "Soporte articulado FuelTech FT300 a FT600 + Wideband · foto 2",
-        "Suporte articulado FuelTech FT300 a FT600 + wideband · foto 2",
-        "Articulated FuelTech FT300–FT600 and wideband mount · photo 2"
+        "FT600 y WB-O2 Nano clásica, cada una con su propia visera.",
+        "FT600 e WB-O2 Nano antiga, cada uma com seu próprio quebra-sol.",
+        "FT600 and original WB-O2 Nano, each with its own sun visor."
       ],
       "21-03-fueltech-quick-release-clip-ft300-ft350-ft400-ft500-jg3d-works": [
-        "Soporte articulado FuelTech FT300 a FT600 + Wideband · foto 3",
-        "Suporte articulado FuelTech FT300 a FT600 + wideband · foto 3",
-        "Articulated FuelTech FT300–FT600 and wideband mount · photo 3"
+        "FT600 con Nano Pro a la derecha y base articulada debajo.",
+        "FT600 com a Nano Pro à direita e a base articulada embaixo.",
+        "FT600 with the Nano Pro on the right and the pivoting base below."
       ],
       "21-04-fueltech-nano-wbo2-universal-wideband-support-jg3d-works": [
-        "Soporte articulado FuelTech FT300 a FT600 + Wideband · foto 4",
-        "Suporte articulado FuelTech FT300 a FT600 + wideband · foto 4",
-        "Articulated FuelTech FT300–FT600 and wideband mount · photo 4"
+        "FT500 con la WB-O2 Nano clásica en el soporte lateral.",
+        "FT500 com a WB-O2 Nano antiga no suporte lateral.",
+        "FT500 with the original WB-O2 Nano on the side bracket."
       ],
       "21-05-fueltech-ft600-adjustable-racing-dashboard-mount-jg3d-works": [
-        "Soporte articulado FuelTech FT300 a FT600 + Wideband · foto 5",
-        "Suporte articulado FuelTech FT300 a FT600 + wideband · foto 5",
-        "Articulated FuelTech FT300–FT600 and wideband mount · photo 5"
+        "La flecha señala el Smart Clip en el centro del soporte de la ECU.",
+        "A seta indica o Smart Clip no centro do suporte da ECU.",
+        "The arrow points to the Smart Clip in the center of the ECU bracket."
       ],
       "21-06-fueltech-ft450-ft550-articulated-mount-sun-visor-jg3d-works": [
-        "Soporte articulado FuelTech FT300 a FT600 + Wideband · foto 6",
-        "Suporte articulado FuelTech FT300 a FT600 + wideband · foto 6",
-        "Articulated FuelTech FT300–FT600 and wideband mount · photo 6"
+        "Visera para FT450 o FT550 a la izquierda y para Nano Pro o Nano V2 a la derecha.",
+        "Quebra-sol da FT450 ou FT550 à esquerda e da Nano Pro ou Nano V2 à direita.",
+        "FT450 or FT550 visor on the left and Nano Pro or Nano V2 visor on the right."
       ],
       "21-07-fueltech-universal-adjustable-ecu-wideband-mount-jg3d-works": [
-        "Soporte articulado FuelTech FT300 a FT600 + Wideband · foto 7",
-        "Suporte articulado FuelTech FT300 a FT600 + wideband · foto 7",
-        "Articulated FuelTech FT300–FT600 and wideband mount · photo 7"
+        "Vista trasera del marco vacío, con el soporte lateral para la wideband.",
+        "Vista traseira da moldura vazia com o suporte lateral da wideband.",
+        "Rear view of the empty frame and side bracket for the wideband."
       ],
       "21-08-fueltech-universal-mount-pa6-cf-carbon-fiber-jg3d-works": [
-        "Soporte articulado FuelTech FT300 a FT600 + Wideband · foto 8",
-        "Suporte articulado FuelTech FT300 a FT600 + wideband · foto 8",
-        "Articulated FuelTech FT300–FT600 and wideband mount · photo 8"
+        "Vista trasera con los dos equipos montados y acceso a los conectores.",
+        "Vista traseira com os dois aparelhos instalados e acesso aos conectores.",
+        "Rear view of both units installed, showing access to the connectors."
       ]
     },
     "source": {
@@ -2974,7 +2974,8 @@
         "e22d72acb1839bf79d356dd5aa2727da2656d44a491b56c32fba7f9571d6dd0c",
         "54ea890d340a89bc94d7de417d470c349c0ec5fd3830b38b1cf9931e0374929b"
       ]
-    }
+    },
+    "showCaption": true
   },
   {
     "slug": "chevette-injepro-ecu",
@@ -2984,14 +2985,14 @@
       "injepro-chevette-1991-1994-ecu-only-dashboard"
     ],
     "title": [
-      "Panel Injepro solo ECU para Chevette 1991–1994",
-      "Painel Injepro só para a ECU do Chevette 1991–1994",
-      "Injepro ECU-only dashboard for Chevette 1991–1994"
+      "Panel Injepro para Chevette 1991–1994, solo ECU",
+      "Painel Injepro para Chevette 1991–1994, só ECU",
+      "Chevette 1991–1994 Injepro ECU-only dash panel"
     ],
     "short": [
-      "Panel Injepro solo ECU para Chevette 1991–1994",
-      "Painel Injepro só para a ECU do Chevette 1991–1994",
-      "Injepro ECU-only dashboard for Chevette 1991–1994"
+      "Panel Injepro para Chevette 1991–1994, solo ECU",
+      "Painel Injepro para Chevette 1991–1994, só ECU",
+      "Chevette 1991–1994 Injepro ECU-only dash panel"
     ],
     "tag": "Chevette 1991–1994 · T3K / T4K / T5K · ECU",
     "category": [
@@ -3001,51 +3002,55 @@
     ],
     "files": 4,
     "seo": [
-      "Panel Injepro solo ECU para Chevette 1991–1994 · STL | JG3D Works",
-      "Painel Injepro só para a ECU do Chevette 1991–1994 · STL | JG3D Works",
-      "Injepro ECU-only dashboard for Chevette 1991–1994 · STL | JG3D Works"
+      "Panel Injepro para Chevette 1991–1994, solo ECU · STL | JG3D Works",
+      "Painel Injepro para Chevette 1991–1994, só ECU · STL | JG3D Works",
+      "Chevette 1991–1994 Injepro ECU-only dash panel · STL | JG3D Works"
     ],
     "description": [
-      "Panel para una pantalla Injepro. Esta versión no tiene abertura para wideband.",
-      "Painel para a tela Injepro. Esta versão não tem abertura para wideband.",
-      "A panel for the Injepro display. This version has no wideband opening."
+      "Panel de instrumentos para Chevette 1991–1994 con una única abertura central para la Injepro. Los dos laterales quedan cerrados, sin alojamiento para wideband.",
+      "Painel de instrumentos para Chevette 1991–1994 com uma única abertura central para a Injepro. As duas laterais são fechadas, sem recorte para wideband.",
+      "Instrument panel for the 1991–1994 Chevette with one central opening for the Injepro. Both sides are solid, with no wideband cutout."
     ],
     "specs": [
       [
         [
-          "Equipo",
-          "Equipamento",
-          "Device"
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
         ],
-        "Injepro T3K / T4K / T5K / T3000 / T4000 / T5000"
+        "Chevrolet Chevette 1991–1994"
+      ],
+      [
+        "Injepro",
+        "T3K / T4K / T5K / T3000 / T4000 / T5000"
       ],
       [
         [
-          "Ubicación",
-          "Local",
-          "Location"
+          "Versión",
+          "Versão",
+          "Version"
         ],
         [
-          "Tablero Chevrolet Chevette 1991–1994",
-          "Painel Chevrolet Chevette 1991–1994",
-          "Chevrolet Chevette dashboard, 1991–1994"
+          "Solo ECU",
+          "Somente ECU",
+          "ECU only"
         ]
       ]
     ],
     "contents": [
-      "Panel entero, dos mitades y un soporte trasero para la ECU.",
-      "Painel inteiro, duas metades e um suporte traseiro para a ECU.",
-      "Full panel, two panel halves and one rear ECU bracket."
+      "4 STL. Panel completo, mitad 1, mitad 2 y soporte trasero para la Injepro. Elegí entre el panel entero y las dos mitades.",
+      "4 arquivos STL. Painel inteiro, metade 1, metade 2 e suporte traseiro da Injepro. Escolha o painel inteiro ou as duas metades.",
+      "4 STL files include the complete panel, two separate halves and the rear Injepro bracket. Print either the complete panel or both halves."
     ],
     "printing": [
-      "PETG, ABS, ASA o PA6-CF. Relleno del 50 al 70 %. Imprimí con soportes.",
-      "PETG, ABS, ASA ou PA6-CF. Preenchimento de 50 a 70%. Imprima com suportes.",
-      "PETG, ABS, ASA or PA6-CF. Use 50–70% infill and print with supports."
+      "PETG, ABS, ASA o PA6-CF. Relleno del 50 al 70 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS, ASA ou PA6-CF. Preenchimento de 50 a 70%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS, ASA or PA6-CF. Use 50–70% infill and print with supports. Avoid PLA because it can warp in a hot car."
     ],
     "assembly": [
-      "El panel se puede imprimir entero si disponés de unos 330 mm de largo útil, o imprimir en dos mitades y unirlas. Montá los soportes traseros por separado.",
-      "O painel pode ser impresso inteiro com uma área útil de cerca de 330 mm, ou em duas metades para unir depois. Instale os suportes traseiros separadamente.",
-      "Print the panel in one piece if your build area has about 330 mm available, or print and join the two halves. Fit the rear brackets separately."
+      "Para imprimir el panel entero necesitás unos 330 mm de largo útil de cama. Si lo imprimís en dos partes, uní las mitades con adhesivo instantáneo de cianoacrilato. Usá el mismo adhesivo para pegar el soporte de la Injepro por detrás del panel.",
+      "Para imprimir o painel inteiro, a mesa precisa de cerca de 330 mm de comprimento útil. Se imprimir em duas partes, una as metades com cola instantânea de cianoacrilato. Use a mesma cola para fixar o suporte da Injepro atrás do painel.",
+      "Printing the whole panel requires about 330 mm of usable bed length. For the split version, join the halves with cyanoacrylate glue. Use the same glue to attach the Injepro bracket to the back of the panel."
     ],
     "related": [
       "chevette-injepro-wb",
@@ -3057,24 +3062,24 @@
     "price": 40,
     "images": {
       "22-01-painel-chevette-wideband-injepro-1991-1994-jg3d-works": [
-        "Panel Injepro solo ECU para Chevette 1991–1994 · foto 1",
-        "Painel Injepro só para a ECU do Chevette 1991–1994 · foto 1",
-        "Injepro ECU-only dashboard for Chevette 1991–1994 · photo 1"
+        "Panel del Chevette con la Injepro centrada y ambos laterales cerrados.",
+        "Painel do Chevette com a Injepro centralizada e as duas laterais fechadas.",
+        "Chevette panel with the Injepro centered between two solid side sections."
       ],
       "22-02-painel-injepro-chevette-1991-1994-t3k-t4k-t5k-jg3d-works": [
-        "Panel Injepro solo ECU para Chevette 1991–1994 · foto 2",
-        "Painel Injepro só para a ECU do Chevette 1991–1994 · foto 2",
-        "Injepro ECU-only dashboard for Chevette 1991–1994 · photo 2"
+        "Vista en ángulo del borde del panel y de la pantalla Injepro instalada.",
+        "Vista em ângulo da borda do painel e da tela Injepro instalada.",
+        "Angled view of the panel rim and fitted Injepro display."
       ],
       "22-03-chevette-painel-instrumentos-injepro-racing-jg3d-works": [
-        "Panel Injepro solo ECU para Chevette 1991–1994 · foto 3",
-        "Painel Injepro só para a ECU do Chevette 1991–1994 · foto 3",
-        "Injepro ECU-only dashboard for Chevette 1991–1994 · photo 3"
+        "Parte 1, panel principal. Parte 2, soporte trasero de la Injepro.",
+        "Parte 1, painel principal. Parte 2, suporte traseiro da Injepro.",
+        "Part 1 is the main panel. Part 2 is the rear Injepro bracket."
       ],
       "22-04-painel-injepro-t3000-t4000-t5000-chevette-jg3d-works": [
-        "Panel Injepro solo ECU para Chevette 1991–1994 · foto 4",
-        "Painel Injepro só para a ECU do Chevette 1991–1994 · foto 4",
-        "Injepro ECU-only dashboard for Chevette 1991–1994 · photo 4"
+        "Frente del panel sin el equipo, con una sola abertura central.",
+        "Frente do painel sem o aparelho, com uma única abertura central.",
+        "Empty panel with a single opening in the center for the Injepro."
       ]
     },
     "source": {
@@ -3091,7 +3096,8 @@
         "787eab2ef1a5018f608028122aee0f0e0bb3c138656332dc8633131c106e4724",
         "61104fe2a897aa32f6c0a2075048825efe621a0e88d2a81a70ca104037b8d001"
       ]
-    }
+    },
+    "showCaption": true
   },
   {
     "slug": "chevette-injepro-wb",
@@ -3123,46 +3129,42 @@
       "Injepro and wideband dashboard for Chevette 1991–1994 · STL | JG3D Works"
     ],
     "description": [
-      "Panel para la pantalla Injepro con alojamiento separado para la wideband Injepro.",
-      "Painel para a tela Injepro com abertura separada para a wideband Injepro.",
-      "A panel for the Injepro display with a separate opening for the Injepro wideband."
+      "El panel del Chevette 1991–1994 ubica la Injepro en el centro y la wideband Injepro a la derecha. Cada pantalla lleva su propio soporte trasero.",
+      "O painel do Chevette 1991–1994 posiciona a Injepro no centro e a wideband Injepro à direita. Cada tela tem seu próprio suporte traseiro.",
+      "This 1991–1994 Chevette dash panel puts the Injepro in the center and the Injepro wideband on the right. Each display has its own rear bracket."
     ],
     "specs": [
       [
         [
-          "Equipo",
-          "Equipamento",
-          "Device"
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
         ],
-        "Injepro T3K / T4K / T5K / T3000 / T4000 / T5000 + Wideband Injepro"
+        "Chevrolet Chevette 1991–1994"
       ],
       [
-        [
-          "Ubicación",
-          "Local",
-          "Location"
-        ],
-        [
-          "Tablero Chevrolet Chevette 1991–1994",
-          "Painel Chevrolet Chevette 1991–1994",
-          "Chevrolet Chevette dashboard, 1991–1994"
-        ]
+        "Injepro",
+        "T3K / T4K / T5K / T3000 / T4000 / T5000"
+      ],
+      [
+        "Wideband",
+        "Injepro"
       ]
     ],
     "contents": [
-      "Panel entero, dos mitades y soportes traseros separados para la ECU y la wideband.",
-      "Painel inteiro, duas metades e suportes traseiros separados para a ECU e a wideband.",
-      "Full panel, two panel halves, and separate rear brackets for the ECU and wideband."
+      "5 STL. Panel completo, mitad 1, mitad 2, soporte trasero de la Injepro y soporte trasero de la wideband. Elegí el panel entero o las dos mitades.",
+      "5 arquivos STL. Painel inteiro, metade 1, metade 2, suporte traseiro da Injepro e suporte traseiro da wideband. Escolha o painel inteiro ou as duas metades.",
+      "5 STL files include the complete panel, two separate halves, the Injepro rear bracket and the wideband rear bracket. Print either the whole panel or both halves."
     ],
     "printing": [
-      "PETG, ABS, ASA o PA6-CF. Relleno del 50 al 70 %. Imprimí con soportes.",
-      "PETG, ABS, ASA ou PA6-CF. Preenchimento de 50 a 70%. Imprima com suportes.",
-      "PETG, ABS, ASA or PA6-CF. Use 50–70% infill and print with supports."
+      "PETG, ABS, ASA o PA6-CF. Relleno del 50 al 70 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS, ASA ou PA6-CF. Preenchimento de 50 a 70%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS, ASA or PA6-CF. Use 50–70% infill and print with supports. Avoid PLA because it can warp in a hot car."
     ],
     "assembly": [
-      "El panel se puede imprimir entero si disponés de unos 330 mm de largo útil, o imprimir en dos mitades y unirlas. Montá los soportes traseros por separado.",
-      "O painel pode ser impresso inteiro com uma área útil de cerca de 330 mm, ou em duas metades para unir depois. Instale os suportes traseiros separadamente.",
-      "Print the panel in one piece if your build area has about 330 mm available, or print and join the two halves. Fit the rear brackets separately."
+      "Para imprimir el panel entero necesitás unos 330 mm de largo útil de cama. Si lo imprimís en dos partes, uní las mitades con adhesivo instantáneo de cianoacrilato. Pegá los dos soportes por detrás del panel con cianoacrilato, uno para cada pantalla.",
+      "Para imprimir o painel inteiro, a mesa precisa de cerca de 330 mm de comprimento útil. Se imprimir em duas partes, una as metades com cola instantânea de cianoacrilato. Cole os dois suportes na parte traseira do painel com cianoacrilato, um para cada tela.",
+      "Printing the whole panel requires about 330 mm of usable bed length. For the split version, join the halves with cyanoacrylate glue. Glue both brackets to the back of the panel with cyanoacrylate, one per display."
     ],
     "related": [
       "chevette-injepro-ecu",
@@ -3174,24 +3176,24 @@
     "price": 40,
     "images": {
       "23-01-painel-injepro-chevette-turbo-impressao-3d-jg3d-works": [
-        "Panel Injepro + Wideband para Chevette 1991–1994 · foto 1",
-        "Painel Injepro + wideband para Chevette 1991–1994 · foto 1",
-        "Injepro and wideband dashboard for Chevette 1991–1994 · photo 1"
+        "Panel del Chevette con la Injepro al centro y la wideband a la derecha.",
+        "Painel do Chevette com a Injepro no centro e a wideband à direita.",
+        "Chevette panel with the Injepro in the center and wideband on the right."
       ],
       "23-02-painel-chevette-injecao-programavel-injepro-jg3d-works": [
-        "Panel Injepro + Wideband para Chevette 1991–1994 · foto 2",
-        "Painel Injepro + wideband para Chevette 1991–1994 · foto 2",
-        "Injepro and wideband dashboard for Chevette 1991–1994 · photo 2"
+        "Vista en ángulo de las dos pantallas montadas en el panel.",
+        "Vista em ângulo das duas telas montadas no painel.",
+        "Angled view of both displays installed in the panel."
       ],
       "23-03-painel-injepro-dividido-em-duas-partes-chevette-jg3d-works": [
-        "Panel Injepro + Wideband para Chevette 1991–1994 · foto 3",
-        "Painel Injepro + wideband para Chevette 1991–1994 · foto 3",
-        "Injepro and wideband dashboard for Chevette 1991–1994 · photo 3"
+        "Parte 1, panel. Parte 2, soporte de la Injepro. Parte 3, soporte de la wideband.",
+        "Parte 1, painel. Parte 2, suporte da Injepro. Parte 3, suporte da wideband.",
+        "Part 1 is the panel, part 2 the Injepro bracket and part 3 the wideband bracket."
       ],
       "23-04-chevette-dashboard-injepro-wideband-motorsport-jg3d-works": [
-        "Panel Injepro + Wideband para Chevette 1991–1994 · foto 4",
-        "Painel Injepro + wideband para Chevette 1991–1994 · foto 4",
-        "Injepro and wideband dashboard for Chevette 1991–1994 · photo 4"
+        "Abertura central de la ECU y alojamiento más chico para la wideband.",
+        "Abertura central da ECU e encaixe menor para a wideband.",
+        "Central ECU opening and smaller cutout for the wideband."
       ]
     },
     "source": {
@@ -3208,7 +3210,8 @@
         "27e616be2e7f674f3c906285ff9b06ed712f2b112606f71873f9b5e268965afd",
         "f85fd44698f57a296793c6418c12af090b8edd186552ccb68416775bec59c98e"
       ]
-    }
+    },
+    "showCaption": true
   },
   {
     "slug": "w4-articulado",
@@ -3240,75 +3243,67 @@
       "Adjustable Octtane W4 mount with sun visor · STL | JG3D Works"
     ],
     "description": [
-      "Base universal ajustable para la W4, con visera solar independiente.",
-      "Base universal regulável para a W4, com visor solar separado.",
-      "An adjustable universal base for the W4, supplied with a separate sun visor."
+      "La base articulada permite inclinar la Octtane W4 hacia el conductor. La visera se imprime por separado y reduce los reflejos sobre la pantalla.",
+      "A base articulada permite inclinar a Octtane W4 em direção ao motorista. O quebra-sol é impresso separadamente e reduz os reflexos na tela.",
+      "The pivoting base lets you tilt the Octtane W4 toward the driver. A separately printed sun visor reduces glare on the display."
     ],
     "specs": [
       [
-        [
-          "Equipo",
-          "Equipamento",
-          "Device"
-        ],
-        "Octtane W4"
+        "Wideband",
+        "Octtane W4 O2"
       ],
       [
+        "Base",
         [
-          "Ubicación",
-          "Local",
-          "Location"
-        ],
-        [
-          "Tablero o superficie de montaje",
-          "Painel ou superfície de montagem",
-          "Dashboard or mounting surface"
+          "3 puntos de fijación M5",
+          "3 pontos de fixação M5",
+          "3 mounting holes for M5 screws"
         ]
       ]
     ],
     "contents": [
-      "Base universal, soporte para la W4 y visera solar.",
-      "Base universal, suporte da W4 e visor solar.",
-      "Universal base, W4 mount and sun visor."
+      "3 STL. Base universal, soporte para la wideband Octtane W4 y visera.",
+      "3 arquivos STL. Base universal, suporte para a wideband Octtane W4 e quebra-sol.",
+      "3 STL files include the universal base, Octtane W4 wideband bracket and sun visor."
     ],
     "printing": [
-      "PETG, ABS, ASA o PA6-CF. Relleno del 50 al 70 %. Imprimí con soportes.",
-      "PETG, ABS, ASA ou PA6-CF. Preenchimento de 50 a 70%. Imprima com suportes.",
-      "PETG, ABS, ASA or PA6-CF. Use 50–70% infill and print with supports."
+      "PETG, ABS, ASA o PA6-CF. Relleno del 50 al 70 %. Imprimí con soportes. Para PA6-CF, secá el filamento antes de imprimir y usá una boquilla resistente al desgaste.",
+      "PETG, ABS, ASA ou PA6-CF. Preenchimento de 50 a 70%. Imprima com suportes. Para PA6-CF, seque o filamento antes da impressão e use um bico resistente à abrasão.",
+      "PETG, ABS, ASA or PA6-CF. Use 50–70% infill and print with supports. Dry PA6-CF filament before printing and use a wear-resistant nozzle."
     ],
     "assembly": [
-      "La base lleva 3 tornillos M5. El ángulo se regula con 1 tornillo M5×60 y 1 tuerca M5.",
-      "A base usa 3 parafusos M5. O ângulo é ajustado com 1 parafuso M5×60 e 1 porca M5.",
-      "The base takes three M5 screws. Use one M5×60 screw and one M5 nut for the pivot."
+      "Fijá la base con 3 tornillos M5 del largo adecuado para la superficie. Para regular la inclinación usá 1 tornillo M5×60 y 1 tuerca M5. Para fijar la W4 al soporte usá tornillos adecuados para el equipo. Una vez elegido el ángulo, ajustá el tornillo y la tuerca del eje. La tornillería se compra por separado.",
+      "Fixe a base com 3 parafusos M5 de comprimento adequado à superfície. Para ajustar a inclinação, use 1 parafuso M5×60 e 1 porca M5. Use parafusos adequados à W4 para fixá-la ao suporte. Após escolher o ângulo, aperte o parafuso e a porca do eixo. Os parafusos e as porcas são vendidos separadamente.",
+      "Secure the base with 3 M5 screws sized for the mounting surface. Use 1 M5×60 bolt and 1 M5 nut to adjust the tilt. Use screws suitable for the W4 to attach it to the bracket. Tighten the pivot bolt and nut once you have set the angle. Mounting hardware is not included."
     ],
     "related": [
       "nano-articulado",
       "w4-columna"
     ],
     "batch": 3,
-    "keywords": "octtane w4 o2 suporte regulavel soporte ajustable adjustable mount viseira visor solar parasol sun visor",
+    "keywords": "octtane w4 o2 suporte regulavel soporte ajustable adjustable mount viseira visor solar parasol sun visor quebra sol visera",
     "catalog": "universal-adjustable-octtane-w4-wideband-mount-with-sun-visor",
     "price": 8,
     "images": {
       "24-01-universal-wideband-mount-octtane-w4-motorsport-jg3d-works": [
-        "Soporte articulado Octtane W4 con visera · foto 1",
-        "Suporte articulado Octtane W4 com visor solar · foto 1",
-        "Adjustable Octtane W4 mount with sun visor · photo 1"
+        "Octtane W4 instalada debajo de la visera, con la articulación en la base.",
+        "Octtane W4 instalada sob o quebra-sol, com a articulação na base.",
+        "Octtane W4 under the sun visor with the pivot at the base."
       ],
       "24-02-octtane-wideband-universal-dashboard-mount-jg3d-works": [
-        "Soporte articulado Octtane W4 con visera · foto 2",
-        "Suporte articulado Octtane W4 com visor solar · foto 2",
-        "Adjustable Octtane W4 mount with sun visor · photo 2"
+        "Soporte vacío de la W4 con la visera y el orificio del eje de giro.",
+        "Suporte vazio da W4 com o quebra-sol e o furo do eixo de articulação.",
+        "Empty W4 bracket with its visor and pivot hole."
       ],
       "24-03-adjustable-octtane-w4-afr-gauge-support-jg3d-works": [
-        "Soporte articulado Octtane W4 con visera · foto 3",
-        "Suporte articulado Octtane W4 com visor solar · foto 3",
-        "Adjustable Octtane W4 mount with sun visor · photo 3"
+        "Vista trasera del soporte y los tres orificios de fijación de la base.",
+        "Vista traseira do suporte e dos três furos de fixação da base.",
+        "Rear view of the bracket and the three holes in the mounting base."
       ],
       "24-04-universal-octtane-w4-wideband-adjustable-mount-jg3d-works": [
-        "Soporte articulado Octtane W4 con visera · foto 4",
-        "Suporte articulado Octtane W4 com visor solar · foto 4",
-        "Adjustable Octtane W4 mount with sun visor · photo 4"
+        "Vista lateral de la W4 para ver cuánto sobresale la visera.",
+        "Vista lateral da W4 mostrando a projeção do quebra-sol.",
+        "Side view showing how far the visor extends over the W4."
       ]
     },
     "source": {
@@ -3325,7 +3320,8 @@
         "11fd6864c0111e4bf49e237df84dbb313d0f905b726e4f992cdbd8bf93dfc23c",
         "3194710f68d26fb4ca5f5b0c1d1860dd74b3e30ed686fe49e51e8bb57e66eee5"
       ]
-    }
+    },
+    "showCaption": true
   },
   {
     "slug": "nano-articulado",
@@ -3335,16 +3331,16 @@
       "adjustable-fueltech-nano-pro-wb-o2-mount"
     ],
     "title": [
-      "Soporte articulado FuelTech Nano Pro y WB-O2",
-      "Suporte articulado FuelTech Nano Pro e WB-O2",
-      "Adjustable FuelTech Nano Pro and WB-O2 mount"
+      "Soporte articulado FuelTech Nano Pro, Nano V2 y WB-O2 clásica",
+      "Suporte articulado FuelTech Nano Pro, Nano V2 e WB-O2 antiga",
+      "Adjustable FuelTech Nano Pro, Nano V2 and original WB-O2 mount"
     ],
     "short": [
-      "Soporte articulado FuelTech Nano Pro y WB-O2",
-      "Suporte articulado FuelTech Nano Pro e WB-O2",
-      "Adjustable FuelTech Nano Pro and WB-O2 mount"
+      "Soporte articulado FuelTech Nano Pro, Nano V2 y WB-O2 clásica",
+      "Suporte articulado FuelTech Nano Pro, Nano V2 e WB-O2 antiga",
+      "Adjustable FuelTech Nano Pro, Nano V2 and original WB-O2 mount"
     ],
-    "tag": "FuelTech Nano Pro / WB-O2 Nano",
+    "tag": "FuelTech Nano Pro / WB-O2 Nano V2 / WB-O2 Nano",
     "category": [
       "Soportes articulados",
       "Suportes articulados",
@@ -3352,110 +3348,106 @@
     ],
     "files": 4,
     "seo": [
-      "Soporte articulado FuelTech Nano Pro y WB-O2 · STL | JG3D Works",
-      "Suporte articulado FuelTech Nano Pro e WB-O2 · STL | JG3D Works",
-      "Adjustable FuelTech Nano Pro and WB-O2 mount · STL | JG3D Works"
+      "Soporte articulado FuelTech Nano Pro, Nano V2 y WB-O2 clásica · STL | JG3D Works",
+      "Suporte articulado FuelTech Nano Pro, Nano V2 e WB-O2 antiga · STL | JG3D Works",
+      "Adjustable FuelTech Nano Pro, Nano V2 and original WB-O2 mount · STL | JG3D Works"
     ],
     "description": [
-      "Soporte de ángulo regulable para la Nano Pro o la Nano WB-O2 clásica, con viseras para cada versión.",
-      "Suporte com ângulo regulável para a Nano Pro ou Nano WB-O2 antiga, com visores para as duas versões.",
-      "Adjustable-angle bracket for the Nano Pro or original WB-O2 Nano, with visors for the two versions."
+      "La Nano Pro, la Nano V2 y la WB-O2 Nano clásica comparten base y soporte regulable. Elegí la visera según el formato de la pantalla.",
+      "A Nano Pro, a Nano V2 e a WB-O2 Nano antiga usam a mesma base e o mesmo suporte regulável. Escolha o quebra-sol conforme o formato da tela.",
+      "The Nano Pro, Nano V2 and original WB-O2 Nano share an adjustable bracket and base. Choose the sun visor that matches your display."
     ],
     "specs": [
       [
+        "Wideband",
         [
-          "Equipo",
-          "Equipamento",
-          "Device"
-        ],
-        "FuelTech Nano Pro / WB-O2 Nano"
+          "Nano Pro / WB-O2 Nano V2 / WB-O2 Nano clásica",
+          "Nano Pro / WB-O2 Nano V2 / WB-O2 Nano antiga",
+          "Nano Pro / WB-O2 Nano V2 / Original WB-O2 Nano"
+        ]
       ],
       [
+        "Base",
         [
-          "Ubicación",
-          "Local",
-          "Location"
-        ],
-        [
-          "Tablero o superficie de montaje",
-          "Painel ou superfície de montagem",
-          "Dashboard or mounting surface"
+          "3 puntos de fijación M5",
+          "3 pontos de fixação M5",
+          "3 mounting holes for M5 screws"
         ]
       ]
     ],
     "contents": [
-      "Cuatro STL para el montaje articulado y las viseras de ambas variantes.",
-      "Quatro STL para a montagem articulada e os visores das duas versões.",
-      "Four STL files for the adjustable mount and the visors for both versions."
+      "4 STL. Una base, un soporte común y dos viseras diferentes, una para el formato Nano Pro y otra para la WB-O2 Nano clásica.",
+      "4 arquivos STL. Uma base, um suporte comum e dois quebra-sóis, um para o formato Nano Pro e outro para a WB-O2 Nano antiga.",
+      "4 STL files include one base, a shared bracket and two visors, one for the Nano Pro shape and one for the original WB-O2 Nano."
     ],
     "printing": [
-      "PETG, ABS, ASA o PA6-CF. Relleno del 50 al 70 %. Imprimí con soportes.",
-      "PETG, ABS, ASA ou PA6-CF. Preenchimento de 50 a 70%. Imprima com suportes.",
-      "PETG, ABS, ASA or PA6-CF. Use 50–70% infill and print with supports."
+      "PETG, ABS, ASA o PA6-CF. Relleno del 50 al 70 %. Imprimí con soportes. Probamos el soporte con PA6-CF de SUNLU. Con PA6-CF, usá una boquilla resistente al desgaste.",
+      "PETG, ABS, ASA ou PA6-CF. Preenchimento de 50 a 70%. Imprima com suportes. Testamos o suporte com PA6-CF da SUNLU. Para PA6-CF, use um bico resistente à abrasão.",
+      "PETG, ABS, ASA or PA6-CF. Use 50–70% infill and print with supports. We tested this mount with SUNLU PA6-CF. Use a wear-resistant nozzle for PA6-CF."
     ],
     "assembly": [
-      "La base lleva 3 tornillos M5. El ángulo se regula con 1 tornillo M5×60 y 1 tuerca M5. Para la Nano Pro: 4 M4×14. Para la WB-O2 Nano clásica: 4 M3×14.",
-      "A base usa 3 parafusos M5. O ângulo é ajustado com 1 parafuso M5×60 e 1 porca M5. Para a Nano Pro: 4 M4×14. Para a WB-O2 Nano antiga: 4 M3×14.",
-      "The base takes three M5 screws. Use one M5×60 screw and one M5 nut for the pivot. Use four M4×14 screws for the Nano Pro and four M3×14 screws for the original WB-O2 Nano."
+      "Fijá la base con 3 tornillos M5 del largo adecuado para la superficie. Para regular la inclinación usá 1 tornillo M5×60 y 1 tuerca M5. La Nano Pro lleva 4 tornillos M4×14 y la WB-O2 Nano clásica, 4 tornillos M3×14. La tornillería se compra por separado.",
+      "Fixe a base com 3 parafusos M5 de comprimento adequado à superfície. Para ajustar a inclinação, use 1 parafuso M5×60 e 1 porca M5. A Nano Pro usa 4 parafusos M4×14 e a WB-O2 Nano antiga usa 4 parafusos M3×14. Os parafusos e as porcas são vendidos separadamente.",
+      "Secure the base with 3 M5 screws sized for the mounting surface. Use 1 M5×60 bolt and 1 M5 nut to adjust the tilt. The Nano Pro takes 4 M4×14 screws and the original WB-O2 Nano takes 4 M3×14 screws. Mounting hardware is not included."
     ],
     "related": [
       "ft600-universal",
       "w4-articulado"
     ],
     "batch": 3,
-    "keywords": "nano antigo nano viejo old nano wb02 suporte regulavel adjustable mount visor solar parasol",
+    "keywords": "nano antigo nano viejo old nano wb02 suporte regulavel adjustable mount visor solar parasol nano v2 visera quebra sol regulavel",
     "catalog": "universal-adjustable-fueltech-wideband-nano-pro-wb-o2-mount-with-sun-visor",
     "price": 8,
     "images": {
       "25-01-universal-fueltech-nano-pro-wbo2-adjustable-mount-jg3d-works": [
-        "Soporte articulado FuelTech Nano Pro y WB-O2 · foto 1",
-        "Suporte articulado FuelTech Nano Pro e WB-O2 · foto 1",
-        "Adjustable FuelTech Nano Pro and WB-O2 mount · photo 1"
+        "Nano Pro con la visera que cubre el borde superior de la pantalla.",
+        "Nano Pro com o quebra-sol sobre a borda superior da tela.",
+        "Nano Pro with the visor extending over the top of the screen."
       ],
       "25-02-jg3d-works-universal-mounts-jg3d-works": [
-        "Soporte articulado FuelTech Nano Pro y WB-O2 · foto 2",
-        "Suporte articulado FuelTech Nano Pro e WB-O2 · foto 2",
-        "Adjustable FuelTech Nano Pro and WB-O2 mount · photo 2"
+        "Nano Pro instalada en el soporte impreso, con la base de tres agujeros.",
+        "Nano Pro instalada no suporte impresso com a base de três furos.",
+        "Nano Pro fitted to the printed bracket with its three-hole base."
       ],
       "25-03-suporte-fueltech-nano-pro-universal-jg3d-works": [
-        "Soporte articulado FuelTech Nano Pro y WB-O2 · foto 3",
-        "Suporte articulado FuelTech Nano Pro e WB-O2 · foto 3",
-        "Adjustable FuelTech Nano Pro and WB-O2 mount · photo 3"
+        "Vista trasera de la Nano Pro con el conector y los cuatro tornillos.",
+        "Parte traseira da Nano Pro com o conector e os quatro parafusos.",
+        "Rear of the Nano Pro showing the connector and four mounting screws."
       ],
       "25-04-soporte-nano-pro-nano-wbo2-articulable-jg3d-works": [
-        "Soporte articulado FuelTech Nano Pro y WB-O2 · foto 4",
-        "Suporte articulado FuelTech Nano Pro e WB-O2 · foto 4",
-        "Adjustable FuelTech Nano Pro and WB-O2 mount · photo 4"
+        "Soporte impreso sobre la cama de la impresora, visto en ángulo.",
+        "Suporte impresso sobre a mesa da impressora, visto em ângulo.",
+        "Angled view of the printed bracket on the build plate."
       ],
       "25-05-fueltech-wideband-adjustable-bracket-3d-print-jg3d-works": [
-        "Soporte articulado FuelTech Nano Pro y WB-O2 · foto 5",
-        "Suporte articulado FuelTech Nano Pro e WB-O2 · foto 5",
-        "Adjustable FuelTech Nano Pro and WB-O2 mount · photo 5"
+        "Vista frontal de la pieza impresa, con la abertura para la pantalla.",
+        "Vista frontal da peça impressa com a abertura para a tela.",
+        "Front view of the printed part showing the display opening."
       ],
       "25-06-suporte-nano-pro-nano-wbo2-articulado-jg3d-works": [
-        "Soporte articulado FuelTech Nano Pro y WB-O2 · foto 6",
-        "Suporte articulado FuelTech Nano Pro e WB-O2 · foto 6",
-        "Adjustable FuelTech Nano Pro and WB-O2 mount · photo 6"
+        "Vista lateral de la pieza impresa y la profundidad de la visera.",
+        "Vista lateral da peça impressa mostrando a profundidade do quebra-sol.",
+        "Side view of the printed part showing the depth of the visor."
       ],
       "25-07-universal-wideband-mount-motorsport-dashboard-jg3d-works": [
-        "Soporte articulado FuelTech Nano Pro y WB-O2 · foto 7",
-        "Suporte articulado FuelTech Nano Pro e WB-O2 · foto 7",
-        "Adjustable FuelTech Nano Pro and WB-O2 mount · photo 7"
+        "Vista superior de la visera impresa y la cara trasera del soporte.",
+        "Vista de cima do quebra-sol impresso e da parte traseira do suporte.",
+        "Top view of the printed visor and the back of the bracket."
       ],
       "25-08-adjustable-afr-gauge-mount-fueltech-wideband-jg3d-works": [
-        "Soporte articulado FuelTech Nano Pro y WB-O2 · foto 8",
-        "Suporte articulado FuelTech Nano Pro e WB-O2 · foto 8",
-        "Adjustable FuelTech Nano Pro and WB-O2 mount · photo 8"
+        "WB-O2 Nano clásica con su visera específica y la base articulada.",
+        "WB-O2 Nano antiga com o quebra-sol próprio e a base articulada.",
+        "Original WB-O2 Nano with its dedicated visor and pivoting base."
       ],
       "25-09-nano-pro-adjustable-wideband-dashboard-mount-jg3d-works": [
-        "Soporte articulado FuelTech Nano Pro y WB-O2 · foto 9",
-        "Suporte articulado FuelTech Nano Pro e WB-O2 · foto 9",
-        "Adjustable FuelTech Nano Pro and WB-O2 mount · photo 9"
+        "Soporte sin pantalla, con la visera y el eje de regulación inferior.",
+        "Suporte sem a tela, com o quebra-sol e o eixo de ajuste inferior.",
+        "Empty bracket with the sun visor and lower tilt pivot."
       ],
       "25-10-fueltech-nano-wbo2-universal-racing-mount-jg3d-works": [
-        "Soporte articulado FuelTech Nano Pro y WB-O2 · foto 10",
-        "Suporte articulado FuelTech Nano Pro e WB-O2 · foto 10",
-        "Adjustable FuelTech Nano Pro and WB-O2 mount · photo 10"
+        "Perfil de la WB-O2 Nano clásica montada sobre la base regulable.",
+        "Perfil da WB-O2 Nano antiga montada na base regulável.",
+        "Side profile of the original WB-O2 Nano on the adjustable base."
       ]
     },
     "source": {
@@ -3484,7 +3476,8 @@
         "e906c91543fed77b6cede151049ba12ab8a33b88c45bd2395bcd2bac6906f7c9",
         "7d126be7a2e1f3eaf92fe51847243b74fffedfbd6b46989807506df81e1ced41"
       ]
-    }
+    },
+    "showCaption": true
   },
   {
     "slug": "e36-nano-clasica",
@@ -3516,18 +3509,30 @@
       "BMW E36 clock mount for original WB-O2 Nano · STL | JG3D Works"
     ],
     "description": [
-      "Soporte para la wideband en el lugar del reloj o portaobjetos original del BMW E36. Elegí la ficha según el modelo de tu Nano.",
-      "Suporte para a wideband no lugar do relógio ou porta-objetos original do BMW E36. Escolha a versão certa para sua Nano.",
-      "A wideband mount for the factory clock or storage slot of the BMW E36. Choose the version for your specific Nano model."
+      "Esta moldura coloca la WB-O2 Nano clásica de FuelTech en el hueco del reloj o del portaobjetos del BMW E36, debajo de los mandos de climatización.",
+      "Esta moldura coloca a WB-O2 Nano antiga da FuelTech no lugar do relógio ou do porta-objetos do BMW E36, abaixo dos comandos de climatização.",
+      "This trim panel fits the original FuelTech WB-O2 Nano in the BMW E36 clock or storage opening below the climate controls."
     ],
     "specs": [
       [
         [
-          "Equipo",
-          "Equipamento",
-          "Device"
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
         ],
-        "FuelTech WB-O2 Nano (original)"
+        [
+          "BMW Serie 3 E36",
+          "BMW Série 3 E36",
+          "BMW 3 Series E36"
+        ]
+      ],
+      [
+        "FuelTech",
+        [
+          "WB-O2 Nano clásica",
+          "WB-O2 Nano antiga",
+          "Original WB-O2 Nano"
+        ]
       ],
       [
         [
@@ -3536,55 +3541,55 @@
           "Location"
         ],
         [
-          "Hueco del reloj o portaobjetos original",
-          "Espaço do relógio ou porta-objetos original",
-          "Factory clock or storage slot"
+          "Reloj o portaobjetos de la consola",
+          "Relógio ou porta-objetos do console",
+          "Console clock or storage cubby"
         ]
       ]
     ],
     "contents": [
-      "Un STL del soporte de esta variante.",
-      "Um STL com o suporte desta versão.",
-      "One STL for the bracket in this version."
+      "1 STL de la moldura con la abertura central para la WB-O2 Nano de primera generación.",
+      "1 arquivo STL da moldura com abertura central para a WB-O2 Nano de primeira geração.",
+      "1 STL file for the trim panel with a center cutout for the first-generation WB-O2 Nano."
     ],
     "printing": [
-      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes.",
-      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes.",
-      "PETG, ABS or ASA. Use 40–60% infill and print with supports."
+      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 40–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
     ],
     "assembly": [
-      "Antes de imprimir, compará el módulo y la ubicación de montaje con las fotos de esta variante.",
-      "Antes de imprimir, compare o módulo e o local de instalação com as fotos desta versão.",
-      "Before printing, check your module and mounting location against the photos for this version."
+      "El alojamiento corresponde a la Nano clásica con dígitos rojos que se ve en las primeras dos fotos. Para la Nano Pro o la Nano V2 elegí la otra versión para E36.",
+      "O encaixe é para a Nano antiga de dígitos vermelhos mostrada nas duas primeiras fotos. Para a Nano Pro ou a Nano V2, escolha a outra versão para E36.",
+      "The opening fits the original Nano with red digits shown in the first two photos. For a Nano Pro or Nano V2, choose the other E36 version."
     ],
     "related": [
       "e36-nano-pro",
       "nano-columna"
     ],
     "batch": 3,
-    "keywords": "porta objetos reloj relogio clock storage wb02 nano antigo nano viejo original old",
+    "keywords": "porta objetos reloj relogio clock storage wb02 nano antigo nano viejo original old vieja antigua clasica antiga primeira geracao primera generacion first generation",
     "catalog": "fueltech-wideband-nano-wb-o2-mount-bmw-e36-clock-storage-compartment",
     "price": 8,
     "images": {
       "26-01-fueltech-wbo2-old-version-bmw-e36-clock-mount-jg3d-works": [
-        "Soporte BMW E36 para WB-O2 Nano clásica · foto 1",
-        "Suporte BMW E36 para WB-O2 Nano antiga · foto 1",
-        "BMW E36 clock mount for original WB-O2 Nano · photo 1"
+        "WB-O2 Nano clásica instalada debajo de los mandos de climatización del BMW E36.",
+        "WB-O2 Nano antiga instalada abaixo dos comandos de climatização do BMW E36.",
+        "Original WB-O2 Nano below the climate controls in a BMW E36."
       ],
       "26-02-bmw-e36-racing-wideband-old-model-3d-print-jg3d-works": [
-        "Soporte BMW E36 para WB-O2 Nano clásica · foto 2",
-        "Suporte BMW E36 para WB-O2 Nano antiga · foto 2",
-        "BMW E36 clock mount for original WB-O2 Nano · photo 2"
+        "La Nano clásica con dígitos rojos en el centro de la moldura.",
+        "Nano antiga com dígitos vermelhos no centro da moldura.",
+        "Original Nano with red digits in the center of the trim panel."
       ],
       "26-03-bmw-e36-clock-location-wideband-wbo2-mount-jg3d-works": [
-        "Soporte BMW E36 para WB-O2 Nano clásica · foto 3",
-        "Suporte BMW E36 para WB-O2 Nano antiga · foto 3",
-        "BMW E36 clock mount for original WB-O2 Nano · photo 3"
+        "Abertura frontal de la moldura para la WB-O2 Nano clásica.",
+        "Abertura frontal da moldura para a WB-O2 Nano antiga.",
+        "Front cutout for the original WB-O2 Nano."
       ],
       "26-04-fueltech-wbo2-e36-oem-style-mount-jg3d-works": [
-        "Soporte BMW E36 para WB-O2 Nano clásica · foto 4",
-        "Suporte BMW E36 para WB-O2 Nano antiga · foto 4",
-        "BMW E36 clock mount for original WB-O2 Nano · photo 4"
+        "Parte trasera de la moldura del E36 con las pestañas superior e inferior.",
+        "Parte traseira da moldura do E36 com as abas superior e inferior.",
+        "Back of the E36 trim panel showing the upper and lower tabs."
       ]
     },
     "source": {
@@ -3601,7 +3606,9 @@
         "19613d007c53f95b785b4e6fd021b308f370a44a08bd6e0bf935e0df096ea546",
         "1deaa0704fd63348dc02fda10d35756a108772c39db84e8b7b772faaec7c87eb"
       ]
-    }
+    },
+    "showCaption": true,
+    "fitting": true
   },
   {
     "slug": "e36-nano-pro",
@@ -3633,17 +3640,25 @@
       "BMW E36 clock mount for Nano Pro and Nano V2 · STL | JG3D Works"
     ],
     "description": [
-      "Soporte para la wideband en el lugar del reloj o portaobjetos original del BMW E36. Elegí la ficha según el modelo de tu Nano.",
-      "Suporte para a wideband no lugar do relógio ou porta-objetos original do BMW E36. Escolha a versão certa para sua Nano.",
-      "A wideband mount for the factory clock or storage slot of the BMW E36. Choose the version for your specific Nano model."
+      "Soporte para Nano Pro o WB-O2 Nano V2 en el lugar del reloj o portaobjetos del BMW E36. La pantalla queda centrada debajo de los mandos de climatización.",
+      "Suporte para Nano Pro ou WB-O2 Nano V2 no lugar do relógio ou porta-objetos do BMW E36. A tela fica centralizada abaixo dos comandos de climatização.",
+      "Mount a Nano Pro or WB-O2 Nano V2 in the BMW E36 clock or storage slot. The display sits in the center below the climate controls."
     ],
     "specs": [
       [
         [
-          "Equipo",
-          "Equipamento",
-          "Device"
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
         ],
+        [
+          "BMW Serie 3 E36",
+          "BMW Série 3 E36",
+          "BMW 3 Series E36"
+        ]
+      ],
+      [
+        "Wideband",
         "FuelTech Nano Pro / WB-O2 Nano V2"
       ],
       [
@@ -3653,26 +3668,26 @@
           "Location"
         ],
         [
-          "Hueco del reloj o portaobjetos original",
-          "Espaço do relógio ou porta-objetos original",
-          "Factory clock or storage slot"
+          "Reloj o portaobjetos de la consola",
+          "Relógio ou porta-objetos do console",
+          "Console clock or storage cubby"
         ]
       ]
     ],
     "contents": [
-      "Un STL del soporte de esta variante.",
-      "Um STL com o suporte desta versão.",
-      "One STL for the bracket in this version."
+      "1 STL de la moldura para BMW E36 con el alojamiento de la Nano Pro o WB-O2 Nano V2.",
+      "1 arquivo STL da moldura do BMW E36 com o encaixe da Nano Pro ou WB-O2 Nano V2.",
+      "1 STL file for the BMW E36 trim panel with the Nano Pro or WB-O2 Nano V2 opening."
     ],
     "printing": [
-      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes.",
-      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes.",
-      "PETG, ABS or ASA. Use 40–60% infill and print with supports."
+      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 40–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
     ],
     "assembly": [
-      "Antes de imprimir, compará el módulo y la ubicación de montaje con las fotos de esta variante.",
-      "Antes de imprimir, compare o módulo e o local de instalação com as fotos desta versão.",
-      "Before printing, check your module and mounting location against the photos for this version."
+      "Las dos últimas fotos muestran el rebaje delantero y las fijaciones traseras. Si tu equipo es la WB-O2 Nano clásica, elegí la ficha de primera generación para E36.",
+      "As duas últimas fotos mostram o rebaixo frontal e os pontos de fixação traseiros. Para a WB-O2 Nano antiga, escolha a versão de primeira geração para E36.",
+      "The last two photos show the front recess and rear mounting points. If you have the original WB-O2 Nano, choose the first-generation E36 version."
     ],
     "related": [
       "e36-nano-clasica",
@@ -3684,24 +3699,24 @@
     "price": 8,
     "images": {
       "27-01-fueltech-nano-pro-nano-v2-bmw-e36-clock-mount-jg3d-works": [
-        "Soporte BMW E36 para Nano Pro y Nano V2 · foto 1",
-        "Suporte BMW E36 para Nano Pro e Nano V2 · foto 1",
-        "BMW E36 clock mount for Nano Pro and Nano V2 · photo 1"
+        "Nano Pro instalada en la consola del E36, sobre el portaobjetos inferior.",
+        "Nano Pro instalada no console do E36, acima do porta-objetos inferior.",
+        "Nano Pro installed above the lower storage cubby in the E36."
       ],
       "27-02-bmw-3-series-e36-nano-pro-afr-gauge-mount-jg3d-works": [
-        "Soporte BMW E36 para Nano Pro y Nano V2 · foto 2",
-        "Suporte BMW E36 para Nano Pro e Nano V2 · foto 2",
-        "BMW E36 clock mount for Nano Pro and Nano V2 · photo 2"
+        "Vista frontal de la Nano Pro centrada en la moldura del reloj.",
+        "Vista frontal da Nano Pro centralizada na moldura do relógio.",
+        "Front view of the Nano Pro centered in the clock trim panel."
       ],
       "27-03-fueltech-wideband-e36-oem-style-mount-jg3d-works": [
-        "Soporte BMW E36 para Nano Pro y Nano V2 · foto 3",
-        "Suporte BMW E36 para Nano Pro e Nano V2 · foto 3",
-        "BMW E36 clock mount for Nano Pro and Nano V2 · photo 3"
+        "Rebaje frontal para alojar la Nano Pro o la WB-O2 Nano V2.",
+        "Rebaixo frontal para encaixar a Nano Pro ou a WB-O2 Nano V2.",
+        "Recess for the Nano Pro or WB-O2 Nano V2 in the front of the panel."
       ],
       "27-04-bmw-e36-wideband-nano-pro-dashboard-mount-jg3d-works": [
-        "Soporte BMW E36 para Nano Pro y Nano V2 · foto 4",
-        "Suporte BMW E36 para Nano Pro e Nano V2 · foto 4",
-        "BMW E36 clock mount for Nano Pro and Nano V2 · photo 4"
+        "Abertura trasera y orificios de fijación alrededor de la pantalla.",
+        "Abertura traseira e furos de fixação ao redor da tela.",
+        "Rear opening and mounting holes around the display cutout."
       ]
     },
     "source": {
@@ -3718,7 +3733,9 @@
         "36517c3402af184c1cf948cc776c214a2120d41a521db670cb533159283e7512",
         "7cc2a82a0a945d0b3d48fdb09026c9f596ef6189fc2e1b37d5afb2780151da98"
       ]
-    }
+    },
+    "showCaption": true,
+    "fitting": true
   },
   {
     "slug": "chevette-nano-air",
@@ -3750,17 +3767,21 @@
       "Chevette air-vent mount for FuelTech Nano Pro and V2 · STL | JG3D Works"
     ],
     "description": [
-      "Soporte para montar la wideband en la salida de aire compatible del Chevette. No es la versión para la Nano clásica.",
-      "Suporte para instalar a wideband na saída de ar compatível do Chevette. Não é a versão para a Nano antiga.",
-      "A wideband mount for the compatible Chevette air vent. This version is not for the original Nano."
+      "El soporte coloca la FuelTech Nano Pro o WB-O2 Nano V2 en la salida de aire del Chevrolet Chevette. El emblema Chevrolet queda sobre la pantalla.",
+      "O suporte encaixa a FuelTech Nano Pro ou WB-O2 Nano V2 no difusor de ar do Chevrolet Chevette. O emblema Chevrolet fica acima da tela.",
+      "This mount fits the FuelTech Nano Pro or WB-O2 Nano V2 into the Chevrolet Chevette dashboard vent, with the Chevrolet emblem above the display."
     ],
     "specs": [
       [
         [
-          "Equipo",
-          "Equipamento",
-          "Device"
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
         ],
+        "Chevrolet Chevette"
+      ],
+      [
+        "Wideband",
         "FuelTech Nano Pro / WB-O2 Nano V2"
       ],
       [
@@ -3770,26 +3791,26 @@
           "Location"
         ],
         [
-          "Salida de aire compatible del Chevette",
-          "Saída de ar compatível do Chevette",
-          "Compatible Chevette air vent"
+          "Rejilla de ventilación del tablero",
+          "Difusor de ar do painel",
+          "Dashboard air vent"
         ]
       ]
     ],
     "contents": [
-      "Un STL del soporte de rejilla.",
-      "Um STL com o suporte do difusor.",
-      "One STL for the air-vent mount."
+      "1 STL del adaptador de la salida de aire para Nano Pro o WB-O2 Nano V2.",
+      "1 arquivo STL do adaptador do difusor de ar para Nano Pro ou WB-O2 Nano V2.",
+      "1 STL file for the Chevette air vent adapter for the Nano Pro or WB-O2 Nano V2."
     ],
     "printing": [
-      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes.",
-      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes.",
-      "PETG, ABS or ASA. Use 40–60% infill and print with supports."
+      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 40–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
     ],
     "assembly": [
-      "Antes de imprimir, compará el módulo y la ubicación de montaje con las fotos de esta variante.",
-      "Antes de imprimir, compare o módulo e o local de instalação com as fotos desta versão.",
-      "Before printing, check your module and mounting location against the photos for this version."
+      "El encastre depende de la rejilla del tablero. Compará su forma con el perfil y la parte trasera de las últimas dos fotos. Esta versión corresponde al formato nuevo de la Nano.",
+      "O encaixe depende do difusor do painel. Compare o formato dele com o perfil e a parte traseira das duas últimas fotos. Esta versão é para o formato novo da Nano.",
+      "Fit depends on the vent in your dashboard. Compare its shape with the rear and side views in the last two photos. This version fits the newer Nano housing."
     ],
     "related": [
       "chevette-52",
@@ -3801,44 +3822,44 @@
     "price": 8,
     "images": {
       "28-01-fueltech-nano-pro-nano-v2-chevette-air-vent-mount-jg3d-works": [
-        "Rejilla Chevette para FuelTech Nano Pro y V2 · foto 1",
-        "Difusor Chevette para FuelTech Nano Pro e V2 · foto 1",
-        "Chevette air-vent mount for FuelTech Nano Pro and V2 · photo 1"
+        "Nano Pro instalada en la salida de aire del Chevette, encima del estéreo.",
+        "Nano Pro instalada no difusor de ar do Chevette, acima do rádio.",
+        "Nano Pro in the Chevette air vent above the stereo."
       ],
       "28-02-chevette-turbo-nano-pro-dashboard-air-vent-chevelle-jg3d-works": [
-        "Rejilla Chevette para FuelTech Nano Pro y V2 · foto 2",
-        "Difusor Chevette para FuelTech Nano Pro e V2 · foto 2",
-        "Chevette air-vent mount for FuelTech Nano Pro and V2 · photo 2"
+        "Pieza impresa en mano, con el emblema Chevrolet encima de la abertura.",
+        "Peça impressa na mão, com o emblema Chevrolet acima da abertura.",
+        "Handheld printed part with the Chevrolet emblem above the opening."
       ],
       "28-03-chevette-turbo-nano-pro-dashboard-air-vent-gol-power-jg3d-works": [
-        "Rejilla Chevette para FuelTech Nano Pro y V2 · foto 3",
-        "Difusor Chevette para FuelTech Nano Pro e V2 · foto 3",
-        "Chevette air-vent mount for FuelTech Nano Pro and V2 · photo 3"
+        "Frente de la pieza impresa con los cuatro orificios de fijación.",
+        "Frente da peça impressa com os quatro furos de fixação.",
+        "Front of the printed part showing the four mounting holes."
       ],
       "28-04-chevette-turbo-nano-pro-dashboard-air-vent-jg3d-jg3d-works": [
-        "Rejilla Chevette para FuelTech Nano Pro y V2 · foto 4",
-        "Difusor Chevette para FuelTech Nano Pro e V2 · foto 4",
-        "Chevette air-vent mount for FuelTech Nano Pro and V2 · photo 4"
+        "Perfil del soporte impreso con el logo JG3D en el lateral.",
+        "Perfil do suporte impresso com o logotipo JG3D na lateral.",
+        "Side view showing the JG3D logo on the printed mount."
       ],
       "28-05-chevrolet-chevette-wideband-fueltech-vent-pod-jg3d-works": [
-        "Rejilla Chevette para FuelTech Nano Pro y V2 · foto 5",
-        "Difusor Chevette para FuelTech Nano Pro e V2 · foto 5",
-        "Chevette air-vent mount for FuelTech Nano Pro and V2 · photo 5"
+        "Vista en ángulo de la Nano Pro en el soporte de la rejilla.",
+        "Vista em ângulo da Nano Pro no suporte do difusor.",
+        "Angled view of the Nano Pro in the vent mount."
       ],
       "28-06-chevette-racing-wideband-air-vent-3d-print-jg3d-works": [
-        "Rejilla Chevette para FuelTech Nano Pro y V2 · foto 6",
-        "Difusor Chevette para FuelTech Nano Pro e V2 · foto 6",
-        "Chevette air-vent mount for FuelTech Nano Pro and V2 · photo 6"
+        "Vista frontal de la Nano Pro y del emblema Chevrolet en la parte superior.",
+        "Vista frontal da Nano Pro com o emblema Chevrolet na parte superior.",
+        "Front view of the Nano Pro with the Chevrolet emblem above it."
       ],
       "28-07-chevette-turbo-nano-pro-dashboard-air-vent-jg3d-works": [
-        "Rejilla Chevette para FuelTech Nano Pro y V2 · foto 7",
-        "Difusor Chevette para FuelTech Nano Pro e V2 · foto 7",
-        "Chevette air-vent mount for FuelTech Nano Pro and V2 · photo 7"
+        "Vista trasera del soporte vacío con el paso para el conector.",
+        "Vista traseira do suporte vazio com passagem para o conector.",
+        "Rear view of the empty mount with the opening for the connector."
       ],
       "28-08-fueltech-nano-pro-chevrolet-chevette-dashboard-jg3d-works": [
-        "Rejilla Chevette para FuelTech Nano Pro y V2 · foto 8",
-        "Difusor Chevette para FuelTech Nano Pro e V2 · foto 8",
-        "Chevette air-vent mount for FuelTech Nano Pro and V2 · photo 8"
+        "Perfil de la parte que entra en el conducto de ventilación del Chevette.",
+        "Perfil da parte que entra no duto de ventilação do Chevette.",
+        "Side view of the section that fits inside the Chevette air duct."
       ]
     },
     "source": {
@@ -3863,7 +3884,9 @@
         "2df1ed8e9c850d4c26158ec6294154a96462e4516cfdae471e68777f5c4c9966",
         "8538d1cd67ebc31bc356bd42c8ef4117d2837c463b42dbe35f1fd6ef6b1b4580"
       ]
-    }
+    },
+    "showCaption": true,
+    "fitting": true
   },
   {
     "slug": "gol-g1-52-nano",
@@ -3873,16 +3896,16 @@
       "gol-g1-console-two-52mm-gauges-nano-pro-v2"
     ],
     "title": [
-      "Consola Gol G1 para 2 manómetros de 52 mm y Nano",
-      "Console Gol G1 para 2 manômetros de 52 mm e Nano",
-      "Gol G1 console mount for two 52 mm gauges and Nano"
+      "Soporte Gol G1 para 2 manómetros de 52 mm y Nano Pro o V2",
+      "Suporte Gol Quadrado para 2 manômetros de 52 mm e Nano Pro ou V2",
+      "Gol G1 console mount for two 52 mm gauges and Nano Pro or V2"
     ],
     "short": [
-      "Consola Gol G1 para 2 manómetros de 52 mm y Nano",
-      "Console Gol G1 para 2 manômetros de 52 mm e Nano",
-      "Gol G1 console mount for two 52 mm gauges and Nano"
+      "Soporte Gol G1 para 2 manómetros de 52 mm y Nano Pro o V2",
+      "Suporte Gol Quadrado para 2 manômetros de 52 mm e Nano Pro ou V2",
+      "Gol G1 console mount for two 52 mm gauges and Nano Pro or V2"
     ],
-    "tag": "Gol G1 · 2 × 52 mm · Nano Pro / Nano V2",
+    "tag": "VW G1 · 1988–1995 · 2 × 52 mm · Nano Pro / Nano V2",
     "category": [
       "Integración en consola",
       "Integração no console",
@@ -3890,95 +3913,99 @@
     ],
     "files": 1,
     "seo": [
-      "Consola Gol G1 para 2 manómetros de 52 mm y Nano · STL | JG3D Works",
-      "Console Gol G1 para 2 manômetros de 52 mm e Nano · STL | JG3D Works",
-      "Gol G1 console mount for two 52 mm gauges and Nano · STL | JG3D Works"
+      "Soporte Gol G1 para 2 manómetros de 52 mm y Nano Pro o V2 · STL | JG3D Works",
+      "Suporte Gol Quadrado para 2 manômetros de 52 mm e Nano Pro ou V2 · STL | JG3D Works",
+      "Gol G1 console mount for two 52 mm gauges and Nano Pro or V2 · STL | JG3D Works"
     ],
     "description": [
-      "Integra dos instrumentos de Ø52 mm y una FuelTech Nano Pro o Nano V2 en la consola central del Gol G1.",
-      "Integra dois manômetros de Ø52 mm e uma FuelTech Nano Pro ou Nano V2 no console central do Gol G1.",
-      "Fits two Ø52 mm gauges and a FuelTech Nano Pro or Nano V2 in the Gol G1 center console."
+      "Soporte de consola central para Gol, Parati, Voyage y Saveiro G1 de 1988 a 1995. La Nano Pro o Nano V2 queda entre dos manómetros de 52 mm.",
+      "Suporte de console central para Gol Quadrado, Parati, Voyage e Saveiro G1 de 1988 a 1995. A Nano Pro ou Nano V2 fica entre dois manômetros de 52 mm.",
+      "Center console insert for the 1988–1995 VW Gol, Parati, Voyage and Saveiro G1. A Nano Pro or Nano V2 sits between two 52 mm gauges."
     ],
     "specs": [
       [
-        [
-          "Equipo",
-          "Equipamento",
-          "Device"
-        ],
-        "2 × Ø52 mm + FuelTech Nano Pro / WB-O2 Nano V2"
+        "VW G1",
+        "Gol / Parati / Voyage / Saveiro"
       ],
       [
         [
-          "Ubicación",
-          "Local",
-          "Location"
+          "Años",
+          "Anos",
+          "Model years"
         ],
+        "1988–1995"
+      ],
+      [
         [
-          "Consola central del VW Gol G1",
-          "Console central do VW Gol G1",
-          "VW Gol G1 center console"
-        ]
+          "Instrumentos",
+          "Instrumentos",
+          "Gauges"
+        ],
+        "2 × Ø 52 mm"
+      ],
+      [
+        "Wideband",
+        "FuelTech Nano Pro / WB-O2 Nano V2"
       ]
     ],
     "contents": [
-      "Un STL de la consola con los tres alojamientos. Los instrumentos no están incluidos.",
-      "Um STL do console com os três alojamentos. Os instrumentos não estão incluídos.",
-      "One STL for the console mount with three openings. Gauges are not included."
+      "1 STL del soporte con dos aberturas de 52 mm y un alojamiento central para Nano Pro o WB-O2 Nano V2. Los instrumentos y la consola completa no están incluidos.",
+      "1 arquivo STL do suporte com dois furos de 52 mm e encaixe central para Nano Pro ou WB-O2 Nano V2. Os instrumentos e o console completo não estão incluídos.",
+      "1 STL file for the insert with two 52 mm gauge holes and a central Nano Pro or WB-O2 Nano V2 cutout. Gauges and the full console are not included."
     ],
     "printing": [
-      "PETG, ABS, ASA, PA6-CF o PA12-CF. Relleno del 40 al 60 %. Imprimí con soportes.",
-      "PETG, ABS, ASA, PA6-CF ou PA12-CF. Preenchimento de 40 a 60%. Imprima com suportes.",
-      "PETG, ABS, ASA, PA6-CF or PA12-CF. Use 40–60% infill and print with supports."
+      "PETG, ABS, ASA, PA6-CF o PA12-CF. Relleno del 40 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS, ASA, PA6-CF ou PA12-CF. Preenchimento de 40 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS, ASA, PA6-CF or PA12-CF. Use 40–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
     ],
     "assembly": [
-      "Antes de imprimir, compará el módulo y la ubicación de montaje con las fotos de esta variante.",
-      "Antes de imprimir, compare o módulo e o local de instalação com as fotos desta versão.",
-      "Before printing, check your module and mounting location against the photos for this version."
+      "Las fotos 2 y 3 muestran la ubicación debajo del estéreo. Para ver el formato de pantalla incluido, mirá las fotos 1, 4 y 6. El soporte para la WB-O2 Nano clásica se ofrece por separado.",
+      "As fotos 2 e 3 mostram a posição abaixo do rádio. As fotos 1, 4 e 6 mostram o formato de tela desta versão. O suporte para a WB-O2 Nano antiga é vendido separadamente.",
+      "Photos 2 and 3 illustrate the location below the stereo. Photos 1, 4 and 6 show the display shape for this file. The original WB-O2 Nano insert is available separately."
     ],
     "related": [
       "gol-g1-20",
       "nano-columna"
     ],
     "batch": 3,
-    "keywords": "console central consola central center console gol quadrado two gauges manometros 52mm",
+    "keywords": "console central consola central center console gol quadrado two gauges manometros 52mm parati voyage saveiro g1 1988 1989 1990 1991 1992 1993 1994 1995",
     "catalog": "suporte-2-manometros-52mm-wideband-nano-pro-nano-v2-fueltech-console-gol-g1-qu",
     "price": 13,
     "images": {
       "29-01-parati-saveiro-voyage-g1-wideband-manometro-52mm-jg3d-works": [
-        "Consola Gol G1 para 2 manómetros de 52 mm y Nano · foto 1",
-        "Console Gol G1 para 2 manômetros de 52 mm e Nano · foto 1",
-        "Gol G1 console mount for two 52 mm gauges and Nano · photo 1"
+        "Consola del Gol G1 con la Nano Pro entre dos manómetros de 52 mm.",
+        "Console do Gol Quadrado com a Nano Pro entre dois manômetros de 52 mm.",
+        "Gol G1 console with a Nano Pro between two 52 mm gauges."
       ],
       "29-02-suporte-2-manometros-52mm-wideband-nano-pro-nano-v2-fueltech-console-gol-g1-quadrado-jg3d-works": [
-        "Consola Gol G1 para 2 manómetros de 52 mm y Nano · foto 2",
-        "Console Gol G1 para 2 manômetros de 52 mm e Nano · foto 2",
-        "Gol G1 console mount for two 52 mm gauges and Nano · photo 2"
+        "Referencia de ubicación debajo del estéreo. El STL es para Nano Pro o Nano V2.",
+        "Referência de posição abaixo do rádio. O STL é para Nano Pro ou Nano V2.",
+        "Location below the stereo for reference. The STL fits the Nano Pro or Nano V2."
       ],
       "29-03-suporte-2-manometros-52mm-wideband-nano-pro-nano-v2-fueltech-console-gol-g1-quadrado-1-jg3d-works": [
-        "Consola Gol G1 para 2 manómetros de 52 mm y Nano · foto 3",
-        "Console Gol G1 para 2 manômetros de 52 mm e Nano · foto 3",
-        "Gol G1 console mount for two 52 mm gauges and Nano · photo 3"
+        "Vista de frente de la ubicación de los dos manómetros, por encima de la FT300.",
+        "Vista frontal da posição dos dois manômetros acima da FT300.",
+        "Front view showing the two gauge openings above the FT300."
       ],
       "29-04-fueltech-nano-pro-gol-g1-console-central-manometros-jg3d-works": [
-        "Consola Gol G1 para 2 manómetros de 52 mm y Nano · foto 4",
-        "Console Gol G1 para 2 manômetros de 52 mm e Nano · foto 4",
-        "Gol G1 console mount for two 52 mm gauges and Nano · photo 4"
+        "Nano Pro en el centro y aberturas de 52 mm a ambos lados.",
+        "Nano Pro no centro com aberturas de 52 mm nas duas laterais.",
+        "Nano Pro in the center with a 52 mm opening on either side."
       ],
       "29-05-gol-g1-ap-turbo-2-manometros-wideband-fueltech-jg3d-works": [
-        "Consola Gol G1 para 2 manómetros de 52 mm y Nano · foto 5",
-        "Console Gol G1 para 2 manômetros de 52 mm e Nano · foto 5",
-        "Gol G1 console mount for two 52 mm gauges and Nano · photo 5"
+        "Vista en ángulo del frente sin instrumentos y del rebaje central.",
+        "Vista em ângulo da frente sem instrumentos e do rebaixo central.",
+        "Angled view of the empty faceplate and recessed center opening."
       ],
       "29-06-gol-quadrado-wideband-nano-v2-manometros-console-jg3d-works": [
-        "Consola Gol G1 para 2 manómetros de 52 mm y Nano · foto 6",
-        "Console Gol G1 para 2 manômetros de 52 mm e Nano · foto 6",
-        "Gol G1 console mount for two 52 mm gauges and Nano · photo 6"
+        "Frente de la placa con la Nano Pro y los dos espacios para manómetros.",
+        "Frente da placa com a Nano Pro e os dois espaços para manômetros.",
+        "Front view of the panel with the Nano Pro and both gauge openings."
       ],
       "29-07-suporte-2-manometros-52mm-nano-pro-gol-g1-quadrado-jg3d-works": [
-        "Consola Gol G1 para 2 manómetros de 52 mm y Nano · foto 7",
-        "Console Gol G1 para 2 manômetros de 52 mm e Nano · foto 7",
-        "Gol G1 console mount for two 52 mm gauges and Nano · photo 7"
+        "Parte trasera con el alojamiento central y los bordes de los dos aros.",
+        "Parte traseira com o encaixe central e as bordas dos dois aros.",
+        "Rear view showing the central mount and the rims of both gauge openings."
       ]
     },
     "source": {
@@ -4001,7 +4028,9 @@
         "5d210a003431c95ab88d4e39996afbb5d761e1c1f55474a1d09d52f808e425e9",
         "58d55e37cb315e225c20c847c6628359cdbfc1793ebe4398d639889892026841"
       ]
-    }
+    },
+    "showCaption": true,
+    "fitting": true
   },
   {
     "slug": "golf-mk3-w4",
@@ -4033,46 +4062,46 @@
       "Octtane W4 air-vent mount for Golf MK3 and GTI · STL | JG3D Works"
     ],
     "description": [
-      "Soporte para la wideband Octtane W4 en la salida de aire del Volkswagen Golf MK3 y GTI de 1991 a 1999.",
-      "Suporte para a wideband Octtane W4 na saída de ar do Volkswagen Golf MK3 e GTI de 1991 a 1999.",
-      "A bracket for the Octtane W4 wideband in the air vent of the 1991–1999 Volkswagen Golf MK3 and GTI."
+      "Soporte de rejilla para Octtane W4 O2 en el VW Golf Mk3 y Mk3 GTI de 1991 a 1999. La pantalla queda al centro, con aletas a ambos lados.",
+      "Suporte de difusor para Octtane W4 O2 no VW Golf Mk3 e Mk3 GTI de 1991 a 1999. A tela fica no centro, com aletas nas duas laterais.",
+      "This vent pod centers the Octtane W4 O2 in the air vent of a 1991–1999 VW Golf Mk3 or Mk3 GTI, with vent slats on each side."
     ],
     "specs": [
       [
         [
-          "Equipo",
-          "Equipamento",
-          "Device"
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
         ],
-        "Octtane W4 O2"
+        "Volkswagen Golf Mk3 / Golf Mk3 GTI"
       ],
       [
         [
-          "Ubicación",
-          "Local",
-          "Location"
+          "Años",
+          "Anos",
+          "Model years"
         ],
-        [
-          "Salida de aire del Golf MK3 / GTI",
-          "Saída de ar do Golf MK3 / GTI",
-          "Golf MK3 / GTI air vent"
-        ]
+        "1991–1999"
+      ],
+      [
+        "Wideband",
+        "Octtane W4 O2"
       ]
     ],
     "contents": [
-      "Un STL del soporte para la W4.",
-      "Um STL do suporte para a W4.",
-      "One STL for the W4 vent mount."
+      "1 STL del marco de ventilación con el alojamiento para la wideband Octtane W4 O2.",
+      "1 arquivo STL da moldura do difusor com encaixe para a wideband Octtane W4 O2.",
+      "1 STL file for the vent frame with an integrated Octtane W4 O2 opening."
     ],
     "printing": [
-      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes.",
-      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes.",
-      "PETG, ABS or ASA. Use 40–60% infill and print with supports."
+      "PETG, ABS o ASA. Relleno del 40 al 60 %. Imprimí con soportes. Evitá el PLA porque el calor del habitáculo puede deformar la pieza.",
+      "PETG, ABS ou ASA. Preenchimento de 40 a 60%. Imprima com suportes. Evite o PLA, pois o calor no interior do carro pode deformar a peça.",
+      "PETG, ABS or ASA. Use 40–60% infill and print with supports. Avoid PLA because it can warp in a hot car."
     ],
     "assembly": [
-      "Antes de imprimir, compará el módulo y la ubicación de montaje con las fotos de esta variante.",
-      "Antes de imprimir, compare o módulo e o local de instalação com as fotos desta versão.",
-      "Before printing, check your module and mounting location against the photos for this version."
+      "El soporte ocupa el lugar del difusor de aire. La primera foto muestra la posición en el tablero y las dos últimas muestran el encastre sin la W4 instalada.",
+      "O suporte ocupa o lugar do difusor de ar. A primeira foto mostra a posição no painel e as duas últimas mostram o encaixe sem a W4 instalada.",
+      "The pod replaces the air vent insert. The first photo shows the dashboard location, and the last two show the mount without the W4 installed."
     ],
     "related": [
       "w4-articulado",
@@ -4084,29 +4113,29 @@
     "price": 8,
     "images": {
       "30-01-octtane-w4-o2-wideband-golf-mk3-gti-vent-pod-jg3d-works": [
-        "Rejilla Octtane W4 para Golf MK3 y GTI · foto 1",
-        "Difusor Octtane W4 para Golf MK3 e GTI · foto 1",
-        "Octtane W4 air-vent mount for Golf MK3 and GTI · photo 1"
+        "Octtane W4 encendida en la rejilla central del Golf Mk3, vista desde el volante.",
+        "Octtane W4 ligada no difusor central do Golf Mk3, vista do motorista.",
+        "Driver’s view of the Octtane W4 lit up in the Golf Mk3 center vent."
       ],
       "30-02-octtane-w4-o2-vent-pod-volkswagen-golf-1991-1999-jg3d-works": [
-        "Rejilla Octtane W4 para Golf MK3 y GTI · foto 2",
-        "Difusor Octtane W4 para Golf MK3 e GTI · foto 2",
-        "Octtane W4 air-vent mount for Golf MK3 and GTI · photo 2"
+        "Vista en ángulo de la W4 con las aletas de la rejilla a los lados.",
+        "Vista em ângulo da W4 com as aletas do difusor nas laterais.",
+        "Angled view of the W4 with vent slats on either side."
       ],
       "30-03-golf-mk3-turbo-octtane-w4-wideband-pod-jg3d-works": [
-        "Rejilla Octtane W4 para Golf MK3 y GTI · foto 3",
-        "Difusor Octtane W4 para Golf MK3 e GTI · foto 3",
-        "Octtane W4 air-vent mount for Golf MK3 and GTI · photo 3"
+        "Vista frontal de la W4 centrada en el marco de la rejilla.",
+        "Vista frontal da W4 centralizada na moldura do difusor.",
+        "Front view of the W4 centered in the vent frame."
       ],
       "30-04-vw-golf-mk3-air-vent-octtane-w4-mount-jg3d-works": [
-        "Rejilla Octtane W4 para Golf MK3 y GTI · foto 4",
-        "Difusor Octtane W4 para Golf MK3 e GTI · foto 4",
-        "Octtane W4 air-vent mount for Golf MK3 and GTI · photo 4"
+        "Parte trasera de la rejilla con los orificios de fijación de la W4.",
+        "Parte traseira do difusor com os furos de fixação da W4.",
+        "Back of the vent frame showing the W4 mounting holes."
       ],
       "30-05-golf-gti-mk3-octtane-wideband-air-diffuser-jg3d-works": [
-        "Rejilla Octtane W4 para Golf MK3 y GTI · foto 5",
-        "Difusor Octtane W4 para Golf MK3 e GTI · foto 5",
-        "Octtane W4 air-vent mount for Golf MK3 and GTI · photo 5"
+        "Marco sin pantalla con la abertura central y las aletas laterales.",
+        "Moldura sem tela com a abertura central e as aletas laterais.",
+        "Empty frame showing the center opening and side slats."
       ]
     },
     "source": {
@@ -4125,6 +4154,8 @@
         "f821a4fa2c0dc7cc28c70331df3b935c85962a63ce35f79d19f513046fead247",
         "0a32bebc15f97e658fe5280fe24a4a7c68ca091fbd21021fbbd3b9c8fea1ca64"
       ]
-    }
+    },
+    "showCaption": true,
+    "fitting": true
   }
 ]
