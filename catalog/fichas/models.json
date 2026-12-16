@@ -6724,5 +6724,1482 @@
         "1079ab0aa518e4c74afbef10cd4a3c1d050547a00aff8647f1e2526eac0380c9"
       ]
     }
+  },
+  {
+    "batch": 6,
+    "catalog": "canards-side-grill-abarth-500-595-front-bumper-prerestyling-restyling-air-vent-o",
+    "files": 2,
+    "title": [
+      "Canards para rejillas laterales Abarth 500 y 595 Serie 3",
+      "Canards para grades laterais Abarth 500 e 595 Série 3",
+      "Abarth 500 and 595 Series 3 front bumper canards"
+    ],
+    "description": [
+      "Las piezas siguen el contorno de las rejillas laterales del paragolpes delantero del Abarth 500 y 595 Serie 3, antes y después del rediseño.",
+      "As peças acompanham as grades laterais do para-choque dianteiro do Abarth 500 e 595 Série 3, antes e depois da reestilização.",
+      "These overlays follow the side grilles of the Abarth 500 and 595 Series 3 front bumper, both before and after the facelift."
+    ],
+    "contents": [
+      "2 STL independientes, uno izquierdo y otro derecho.",
+      "2 STL separados, um esquerdo e um direito.",
+      "2 separate STL files, one for each side."
+    ],
+    "assembly": [
+      "Ubicá cada pieza sobre la rejilla de su lado.",
+      "Posicione cada peça sobre a grade do lado correspondente.",
+      "Position each overlay on the matching side grille."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Usá un mínimo de 60 % de relleno. Imprimí con soportes. Para exterior se recomienda ASA por su resistencia a los rayos UV.",
+      "PETG, ABS ou ASA. Use pelo menos 60% de preenchimento. Imprima com suportes. Para uso externo, recomenda-se ASA pela resistência aos raios UV.",
+      "PETG, ABS or ASA. Use at least 60% infill. Print with supports. ASA is recommended outdoors for UV resistance."
+    ],
+    "slug": "abarth-canards",
+    "paths": [
+      "canards-para-rejillas-laterales-abarth-500-y-595-serie-3",
+      "canards-para-grades-laterais-abarth-500-e-595-serie-3",
+      "abarth-500-and-595-series-3-front-bumper-canards"
+    ],
+    "short": [
+      "Canards para rejillas laterales Abarth 500 y 595 Serie 3",
+      "Canards para grades laterais Abarth 500 e 595 Série 3",
+      "Abarth 500 and 595 Series 3 front bumper canards"
+    ],
+    "seo": [
+      "Canards para rejillas laterales Abarth 500 y 595 Serie 3 · STL | JG3D Works",
+      "Canards para grades laterais Abarth 500 e 595 Série 3 · STL | JG3D Works",
+      "Abarth 500 and 595 Series 3 front bumper canards · STL | JG3D Works"
+    ],
+    "category": [
+      "Paragolpes delantero",
+      "Para-choque dianteiro",
+      "Front bumper"
+    ],
+    "tag": "Abarth 500 / 595 · Serie 3 · Pre-restyling / Restyling",
+    "price": 13,
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Abarth 500 / 595"
+      ],
+      [
+        [
+          "Versión",
+          "Versão",
+          "Version"
+        ],
+        "Serie 3 · Pre-restyling / Restyling"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Paragolpes delantero",
+          "Para-choque dianteiro",
+          "Front bumper"
+        ]
+      ]
+    ],
+    "related": [
+      "civic-eg",
+      "subaru-gc8"
+    ],
+    "keywords": "Abarth 500 / 595 Serie 3 · Pre-restyling / Restyling Paragolpes delantero Para-choque dianteiro Front bumper",
+    "images": {
+      "51-02-abarth-500-595-canards": [
+        "Canard colocado sobre la rejilla lateral del paragolpes.",
+        "Canard instalado na grade lateral do para-choque.",
+        "Canard fitted over the side grille of the front bumper."
+      ],
+      "51-01-abarth-500-595-canards": [
+        "Vista en ángulo de las aletas y el marco exterior.",
+        "Vista em ângulo das aletas e da moldura externa.",
+        "Angled view of the fins and outer frame."
+      ],
+      "51-03-abarth-500-595-canards": [
+        "Comparación de las piezas izquierda y derecha.",
+        "Comparação das peças esquerda e direita.",
+        "Left and right overlays shown together."
+      ],
+      "51-04-abarth-500-595-canards": [
+        "Cara interior con los puntos de unión de las aletas.",
+        "Face interna com os pontos de união das aletas.",
+        "Inner face showing where the fins meet the frame."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/canards-side-grill-abarth-500-595-front-bumper-prerestyling-restyling-air-vent-o",
+      "gallerySha256": [
+        "93e0e486b7535a6e88f1453d435c80a376745b3caa2ec54a08652cfe7a4e71e8",
+        "526540404f0105a86450d27953b11c5f917bc523f6a9c9fd9dc72013b8d1e247",
+        "43a5c34a20886a67597244f12f75697fab744a3627efb2b48b2045139d683d40",
+        "744165a4cedf849929e5c0fa01b09c925f2e99a2a77f63c8cc6bc8fad9669ad5"
+      ],
+      "originalSha256": [
+        "71ef22e14fed8ffa6c5dd1c917bb270d371c24322bb6e8d83037f153b0eec546",
+        "161766869896e6754df2c3451d11f7e454169b741f8e58764c5f2da8cc2a2a08",
+        "493cb9ee9dcd705dd25109b47faab4f98db55af5fb94bad90cf69e7039f92f5f",
+        "92370797a1ad1faa8ad9d626478bc3e9ffc04f5f9c7c192bf7f96c693159d95f"
+      ]
+    }
+  },
+  {
+    "batch": 6,
+    "catalog": "injepro-support-rectangular-air-diffuser-chevette-t3k-t4k-t5k-t3000-t4000-t5000",
+    "files": 2,
+    "title": [
+      "Soporte Injepro T3000 T4000 T5000 para rejilla central Chevette 1982–1993",
+      "Suporte Injepro T3000 T4000 T5000 no difusor central Chevette 1982–1993",
+      "Chevette 1982–1993 Injepro T3000 T4000 T5000 center vent mount"
+    ],
+    "description": [
+      "El soporte se coloca en el difusor rectangular central del Chevrolet Chevette. Admite Injepro T3K, T4K y T5K, también identificadas como T3000, T4000 y T5000.",
+      "O suporte encaixa no difusor central retangular do Chevrolet Chevette. Serve para Injepro T3K, T4K e T5K, também chamadas de T3000, T4000 e T5000.",
+      "The mount fits the rectangular center air vent of the Chevrolet Chevette. It accepts Injepro T3K, T4K and T5K units, also known as T3000, T4000 and T5000."
+    ],
+    "contents": [
+      "2 STL, soporte principal y marco adaptador.",
+      "2 STL, suporte principal e moldura adaptadora.",
+      "2 STL files for the main mount and adapter frame."
+    ],
+    "assembly": [
+      "Uní el marco al soporte con 2 tornillos M5×20 mm y tuercas M5.",
+      "Fixe a moldura ao suporte com 2 parafusos M5×20 mm e porcas M5.",
+      "Attach the frame to the mount with 2 M5×20 mm screws and M5 nuts."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Usá un mínimo de 60 % de relleno. Imprimí con soportes. Evitá el PLA.",
+      "PETG, ABS ou ASA. Use pelo menos 60% de preenchimento. Imprima com suportes. Evite PLA.",
+      "PETG, ABS or ASA. Use at least 60% infill. Print with supports. Avoid PLA."
+    ],
+    "slug": "chev-inj-vent",
+    "paths": [
+      "soporte-injepro-t3000-t4000-t5000-para-rejilla-central-chevette-1982-1993",
+      "suporte-injepro-t3000-t4000-t5000-no-difusor-central-chevette-1982-1993",
+      "chevette-1982-1993-injepro-t3000-t4000-t5000-center-vent-mount"
+    ],
+    "short": [
+      "Soporte Injepro T3000 T4000 T5000 para rejilla central Chevette 1982–1993",
+      "Suporte Injepro T3000 T4000 T5000 no difusor central Chevette 1982–1993",
+      "Chevette 1982–1993 Injepro T3000 T4000 T5000 center vent mount"
+    ],
+    "seo": [
+      "Soporte Injepro T3000 T4000 T5000 para rejilla central Chevette 1982–1993 · STL | JG3D Works",
+      "Suporte Injepro T3000 T4000 T5000 no difusor central Chevette 1982–1993 · STL | JG3D Works",
+      "Chevette 1982–1993 Injepro T3000 T4000 T5000 center vent mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla central",
+      "Difusor central",
+      "Center vent"
+    ],
+    "tag": "Chevrolet Chevette 1982–1993 · Injepro T3000 / T4000 / T5000",
+    "price": 10,
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Chevrolet Chevette 1982–1993"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Injepro T3000 / T4000 / T5000"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla central",
+          "Difusor central",
+          "Center vent"
+        ]
+      ]
+    ],
+    "related": [
+      "chevette-injepro-ecu",
+      "chev82-nano"
+    ],
+    "keywords": "Chevrolet Chevette 1982–1993 Injepro T3000 / T4000 / T5000 Rejilla central Difusor central Center vent t3k t4k t5k",
+    "images": {
+      "52-08-chevette-injepro-vent": [
+        "Injepro instalada en el difusor central del Chevette.",
+        "Injepro instalada no difusor central do Chevette.",
+        "Injepro installed in the Chevette center vent."
+      ],
+      "52-01-chevette-injepro-vent": [
+        "Marco adaptador rojo con el soporte negro detrás.",
+        "Moldura adaptadora vermelha com o suporte preto atrás.",
+        "Red adapter frame with the black bracket behind it."
+      ],
+      "52-02-chevette-injepro-vent": [
+        "Injepro T5K sobre el marco adaptador.",
+        "Injepro T5K na moldura adaptadora.",
+        "Injepro T5K on the adapter frame."
+      ],
+      "52-03-chevette-injepro-vent": [
+        "Pantalla de la T5000 con el soporte detrás.",
+        "Tela da T5000 com o suporte atrás.",
+        "T5000 display with the bracket behind it."
+      ],
+      "52-04-chevette-injepro-vent": [
+        "Vista oblicua de la T5K y el borde del adaptador.",
+        "Vista oblíqua da T5K e da borda do adaptador.",
+        "Oblique view of the T5K and adapter edge."
+      ],
+      "52-05-chevette-injepro-vent": [
+        "Abertura del marco y orificios de fijación.",
+        "Abertura da moldura e furos de fixação.",
+        "Frame opening and mounting holes."
+      ],
+      "52-06-chevette-injepro-vent": [
+        "Perfil del conjunto y separación entre pantalla y soporte.",
+        "Perfil do conjunto e distância entre a tela e o suporte.",
+        "Side profile showing the spacing between display and bracket."
+      ],
+      "52-07-chevette-injepro-vent": [
+        "Abertura trasera para acceder a la ECU.",
+        "Abertura traseira para acesso à ECU.",
+        "Rear opening for ECU access."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/injepro-support-rectangular-air-diffuser-chevette-t3k-t4k-t5k-t3000-t4000-t5000",
+      "gallerySha256": [
+        "db06dc850a218e460c2ea30e74fc435c66927d427900733ee016da1f355df413",
+        "149e4c90c4790b62f1cc230c059f930d1a302b7a7c7081adc83eda7e33451301",
+        "a87b9292ffe747b79dbee02db91a36ac827756aadc649f8d6f4303ac40a2278f",
+        "4c18c407816c877ebfd6aaceb1f8d123b9875de3051b062bd36a19791b53aeae",
+        "91299f81fd91e7f552292e3c4487ca1becdd45d8ca1f66c26101ea013addd600",
+        "d60b44b01dea52f7a37cd80da64f649973f046dcaea2419aad8279dcf90a22f5",
+        "db36f38b9339fc187c67fd2b501788f5f0aee70319bb924cc12f161f79c6f344",
+        "493ac4327a04f055431af9d0f4c627505ad58a96ce389a66cad79727d40ad318"
+      ],
+      "originalSha256": [
+        "9fe6036918230cc03943345d369c638955e46784b756a7838f741708611d7807",
+        "bce3d35df99d1333d70fc203a25527bfc228b611d0cadde6962cfa5c5e556d44",
+        "8d327eba321c311bd76b30de4edfc42788aba6b329c0bb821d5637fce3b02a37",
+        "53447b2ef5f5cca71778eca49cc51133602e86a4f0dd49fbbaf09cb7170c3f5f",
+        "4a318710b5a946178c8a46126fed4941f9813191ae008cbeee3f5ca04732d7b5",
+        "adb20c6a08ba3335ce69a595a87e8d41fdc4b9fcd135c3914d66f998a9eaf611",
+        "de2ff2636e97a96303563571168b25a62737b35320cdb6feb8a777487dcc78d2",
+        "0fcfff6c87f2d5182f0f3ea1f09547987319ba6d9f37a082b8202b2247ddd950"
+      ]
+    }
+  },
+  {
+    "batch": 6,
+    "catalog": "soporte-articulable-racetec-r1000-r750-wideband-con-para-sol",
+    "files": 5,
+    "title": [
+      "Soporte articulado Racetec R1000 R750 con wideband y parasoles",
+      "Suporte articulado Racetec R1000 R750 com wideband e quebra-sóis",
+      "Racetec R1000 R750 adjustable mount with wideband and sun visors"
+    ],
+    "description": [
+      "La base universal reúne la Racetec y el medidor AFR en un soporte articulado. Cada pantalla tiene su propio parasol para reducir reflejos.",
+      "A base universal reúne a Racetec e o medidor AFR em um suporte articulado. Cada tela tem seu próprio quebra-sol para reduzir reflexos.",
+      "A universal base carries the Racetec and AFR gauge on an adjustable mount. Each display has its own visor to reduce glare."
+    ],
+    "contents": [
+      "5 STL, base, dos soportes y dos parasoles.",
+      "5 STL, base, dois suportes e dois quebra-sóis.",
+      "5 STL files for the base, two brackets and two visors."
+    ],
+    "assembly": [
+      "Para la articulación usá 1 M5×60 mm y tuerca M5. Para la wideband, 2 M3×15 mm y 2 tuercas M3. La base lleva 3 M5 del largo que requiera el montaje. Tornillería aparte.",
+      "Use 1 M5×60 mm com porca M5 na articulação e 2 M3×15 mm com 2 porcas M3 na wideband. Para a base, use 3 M5 de comprimento adequado à instalação. Ferragens à parte.",
+      "Use 1 M5×60 mm bolt and M5 nut for the pivot, 2 M3×15 mm screws and 2 M3 nuts for the wideband, and 3 M5 screws of suitable length for the base. Hardware sold separately."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Usá un mínimo de 60 % de relleno. Imprimí con soportes. Evitá el PLA.",
+      "PETG, ABS ou ASA. Use pelo menos 60% de preenchimento. Imprima com suportes. Evite PLA.",
+      "PETG, ABS or ASA. Use at least 60% infill. Print with supports. Avoid PLA."
+    ],
+    "slug": "race-visors",
+    "paths": [
+      "soporte-articulado-racetec-r1000-r750-con-wideband-y-parasoles",
+      "suporte-articulado-racetec-r1000-r750-com-wideband-e-quebra-sois",
+      "racetec-r1000-r750-adjustable-mount-with-wideband-and-sun-visors"
+    ],
+    "short": [
+      "Soporte articulado Racetec R1000 R750 con wideband y parasoles",
+      "Suporte articulado Racetec R1000 R750 com wideband e quebra-sóis",
+      "Racetec R1000 R750 adjustable mount with wideband and sun visors"
+    ],
+    "seo": [
+      "Soporte articulado Racetec R1000 R750 con wideband y parasoles · STL | JG3D Works",
+      "Suporte articulado Racetec R1000 R750 com wideband e quebra-sóis · STL | JG3D Works",
+      "Racetec R1000 R750 adjustable mount with wideband and sun visors · STL | JG3D Works"
+    ],
+    "category": [
+      "Soporte articulado",
+      "Suporte articulado",
+      "Adjustable mount"
+    ],
+    "tag": "Universal · Racetec R1000 / R750 + Wideband",
+    "price": 10,
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Universal"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Racetec R1000 / R750 + Wideband"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Soporte articulado",
+          "Suporte articulado",
+          "Adjustable mount"
+        ]
+      ]
+    ],
+    "related": [
+      "injepro-wide",
+      "ft-switch"
+    ],
+    "keywords": "Universal Racetec R1000 / R750 + Wideband Soporte articulado Suporte articulado Adjustable mount",
+    "images": {
+      "53-01-racetec-r1000-r750-wideband": [
+        "Racetec y wideband juntas en el banco de trabajo.",
+        "Racetec e wideband lado a lado na bancada.",
+        "Racetec and wideband side by side on the workbench."
+      ],
+      "53-02-racetec-r1000-r750-wideband": [
+        "Los dos marcos vacíos con sus parasoles.",
+        "As duas molduras vazias com os quebra-sóis.",
+        "Both empty frames with their sun visors."
+      ],
+      "53-03-racetec-r1000-r750-wideband": [
+        "Racetec a la izquierda y medidor AFR a la derecha.",
+        "Racetec à esquerda e medidor AFR à direita.",
+        "Racetec on the left and AFR gauge on the right."
+      ],
+      "53-04-racetec-r1000-r750-wideband": [
+        "Vista superior del alcance de cada parasol.",
+        "Vista superior da cobertura de cada quebra-sol.",
+        "Top view showing how far each visor extends."
+      ],
+      "53-05-racetec-r1000-r750-wideband": [
+        "Parte posterior con la articulación y la base de fijación.",
+        "Vista traseira com a articulação e a base de fixação.",
+        "Rear view of the pivot and mounting base."
+      ],
+      "53-06-racetec-r1000-r750-wideband": [
+        "Vista frontal de las pantallas bajo los parasoles.",
+        "Vista frontal das telas sob os quebra-sóis.",
+        "Front view of both displays under the visors."
+      ],
+      "53-07-racetec-r1000-r750-wideband": [
+        "Marcos vistos desde atrás con la base articulada debajo.",
+        "Molduras vistas por trás com a base articulada abaixo.",
+        "Rear of the frames with the hinged base underneath."
+      ],
+      "53-08-racetec-r1000-r750-wideband": [
+        "Apoyo central en V del marco de la Racetec.",
+        "Apoio central em V da moldura Racetec.",
+        "Central V-shaped brace on the Racetec frame."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/soporte-articulable-racetec-r1000-r750-wideband-con-para-sol",
+      "gallerySha256": [
+        "f384a51a5a61ff5cacbcc8f6967bc3f398f7467f5eb5e7a3df49964adea2f83c",
+        "b0d03bed534fcb2df71da469695d6a855192ab4558fe4d289803e04225870143",
+        "b571162e9d6aafc206a15c840fc71a8c88f81577505563d10a333de8ff42eea4",
+        "01e2e366f6a1017a75f96aa7bc623d7c02f3e44a51e2629ede9806de7a4183f8",
+        "87d55296c993c853d0f0a5d92d4bae566fd1124e0ee2a92fc5ac183de5fc02ce",
+        "2a6b06406f705d279dcdd4be6fb0d1a6f93bf2dc7b53caecb9a99b53309a81ff",
+        "eaecc24766b293e425b000df2bff0b9d809b71a5720bebe5494fe19909faaa76",
+        "1013c583bef9665dfd4e8da68b7e529899591576bb49ae4b7d5e10f21bdfab68"
+      ],
+      "originalSha256": [
+        "798b001029d343ae410587fdc0c31022abe6e8dae1fa612a80926770c80937a8",
+        "46b245894dc28f223337b0ba8eef0fedff7ba5d3c701e5276db9ac935535dd8a",
+        "40ea1c2f8aaee6f35620d17137430ad6f1892d09a7df67bd19aeafc7d543cf0d",
+        "3bbb5870b040d5d9feee3e49f28bf129e318339c08104c8e86645518aa805904",
+        "364b8ab737647a9c1d2ef1875163ca4553dfcc45be955a26f3efe5e49cde0392",
+        "e6e1b3be3749046fd73f60967ca537170a8ff59e5929544ece448e47a913b077",
+        "706b5a7af83b8bfb15f08c1c7d64904eac9cc8933e010c099519470ab17d2a77",
+        "bbe6beb7303397c9f337633ebb1bbcc30ec47c784af119aa1504f6bda0c06f93"
+      ]
+    }
+  },
+  {
+    "batch": 6,
+    "catalog": "suporte-injepro-t3000-t4000-t5000-ford-escort-mk5-ventilacao-central",
+    "files": 1,
+    "title": [
+      "Soporte Injepro T3000 T4000 T5000 para rejilla central Ford Escort MK5",
+      "Suporte Injepro T3000 T4000 T5000 no difusor central Ford Escort MK5",
+      "Ford Escort MK5 Injepro T3000 T4000 T5000 center vent mount"
+    ],
+    "description": [
+      "El soporte integra la ECU Injepro en la salida de aire central del tablero del Ford Escort MK5.",
+      "O suporte integra a ECU Injepro à saída de ar central do painel do Ford Escort MK5.",
+      "This bracket positions the Injepro ECU in the center air vent of the Ford Escort MK5 dashboard."
+    ],
+    "contents": [
+      "1 STL del soporte para la rejilla central.",
+      "1 STL do suporte para o difusor central.",
+      "1 STL file for the center vent bracket."
+    ],
+    "assembly": [
+      "El soporte encastra directamente en el difusor central.",
+      "O suporte encaixa diretamente no difusor central.",
+      "The bracket fits directly into the center vent."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Usá un mínimo de 60 % de relleno. Imprimí con soportes. Evitá el PLA.",
+      "PETG, ABS ou ASA. Use pelo menos 60% de preenchimento. Imprima com suportes. Evite PLA.",
+      "PETG, ABS or ASA. Use at least 60% infill. Print with supports. Avoid PLA."
+    ],
+    "slug": "escort-inj",
+    "paths": [
+      "soporte-injepro-t3000-t4000-t5000-para-rejilla-central-ford-escort-mk5",
+      "suporte-injepro-t3000-t4000-t5000-no-difusor-central-ford-escort-mk5",
+      "ford-escort-mk5-injepro-t3000-t4000-t5000-center-vent-mount"
+    ],
+    "short": [
+      "Soporte Injepro T3000 T4000 T5000 para rejilla central Ford Escort MK5",
+      "Suporte Injepro T3000 T4000 T5000 no difusor central Ford Escort MK5",
+      "Ford Escort MK5 Injepro T3000 T4000 T5000 center vent mount"
+    ],
+    "seo": [
+      "Soporte Injepro T3000 T4000 T5000 para rejilla central Ford Escort MK5 · STL | JG3D Works",
+      "Suporte Injepro T3000 T4000 T5000 no difusor central Ford Escort MK5 · STL | JG3D Works",
+      "Ford Escort MK5 Injepro T3000 T4000 T5000 center vent mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla central",
+      "Difusor central",
+      "Center vent"
+    ],
+    "tag": "Ford Escort MK5 · Injepro T3000 / T4000 / T5000",
+    "price": 12,
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Ford Escort MK5"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Injepro T3000 / T4000 / T5000"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla central",
+          "Difusor central",
+          "Center vent"
+        ]
+      ]
+    ],
+    "related": [
+      "chev-inj-vent",
+      "injepro-wide"
+    ],
+    "keywords": "Ford Escort MK5 Injepro T3000 / T4000 / T5000 Rejilla central Difusor central Center vent",
+    "images": {
+      "54-03-escort-mk5-injepro": [
+        "Injepro instalada en el tablero del Escort MK5.",
+        "Injepro instalada no painel do Escort MK5.",
+        "Injepro installed in the Escort MK5 dashboard."
+      ],
+      "54-01-escort-mk5-injepro": [
+        "Vista en ángulo de la T5000 y el lateral izquierdo del soporte.",
+        "Vista em ângulo da T5000 e da lateral esquerda do suporte.",
+        "Angled view of the T5000 and left side of the mount."
+      ],
+      "54-02-escort-mk5-injepro": [
+        "Pantalla de la T5000 centrada en la moldura.",
+        "Tela da T5000 centralizada na moldura.",
+        "T5000 display centered in the trim."
+      ],
+      "54-04-escort-mk5-injepro": [
+        "Parte trasera de la ECU y puntos de anclaje.",
+        "Parte traseira da ECU e pontos de fixação.",
+        "Rear of the ECU and mounting points."
+      ],
+      "54-05-escort-mk5-injepro": [
+        "Prueba de montaje en la moldura de la ventilación desmontada.",
+        "Teste de encaixe na moldura de ventilação removida.",
+        "Test fit in the detached vent trim."
+      ],
+      "54-06-escort-mk5-injepro": [
+        "Perfil del marco vacío y oreja de fijación.",
+        "Perfil da moldura vazia e aba de fixação.",
+        "Empty frame profile and mounting tab."
+      ],
+      "54-07-escort-mk5-injepro": [
+        "Vista desde el lado derecho de la T5000.",
+        "Vista pelo lado direito da T5000.",
+        "View from the right side of the T5000."
+      ],
+      "54-08-escort-mk5-injepro": [
+        "Abertura frontal del soporte sin la ECU.",
+        "Abertura frontal do suporte sem a ECU.",
+        "Front opening of the bracket without the ECU."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/suporte-injepro-t3000-t4000-t5000-ford-escort-mk5-ventilacao-central",
+      "gallerySha256": [
+        "281466b49fe7253739b11bee8dbe704d999ef27d1dd0eea7b5bd4d042678be88",
+        "ffb49a167128317925bedf4f28a8a34a8845f5ad0fd7d9e493855fb57475bdc4",
+        "08a0dd93231514c2bccde7e9e688f44b40848436763429a0d789a793e4507469",
+        "5cf4198b02fc0685f40f3743e6e73ed452a5ab48959fef3aeebac475740f6f4c",
+        "0a9065b6284629dfd2007c1607209e447d242452f640215770b9e1f8f8d06879",
+        "57abbc78f85d11ca1aacc1639faa36ec9209116753644fe74cdad2a6565c3df5",
+        "6eb044925e6b054ae7d5b18afbec57d49f5b7752062bc9959a66aa98a811b10b",
+        "412d615a3e2771db57de27f7c603f662333012e4cfb59d47ec34a7a5d1f80318"
+      ],
+      "originalSha256": [
+        "164340f046107276aa29aaeb3382c9664749b6bc044260e53e06e7c0a18c4cd4",
+        "feef048597c0de6a37d67e812807a1e8d364577d35348df7e516b75c8956005a",
+        "578a41991b53228cf1e5dbda47e4520e5e7410f5d082810215e399d87586c07a",
+        "6b3a5f88df63f738670cca7b60b29f85bd01a8df436d10e96f0c72fa721ad935",
+        "5e8cf40d1410472a5c3206032de1e808e9dd10f58b431a589ac47e19108b371f",
+        "56e6decbfe1b7d0f17b7f130791a8e15663a13e13eaa8a424999d122a8623681",
+        "3c8d6f77930cfeb7aef21df396db9b704a094e45dda87a306954ac4af478d9b0",
+        "310998105961ed99d00504fcfa0b9c484a54dd75cdbbe350d522ebfa4e5bf7f8"
+      ]
+    }
+  },
+  {
+    "batch": 6,
+    "catalog": "suporte-injepro-t3000-t4000-t5000-gol-g3-console-central-ecu-painel-racing",
+    "files": 1,
+    "title": [
+      "Soporte Injepro T3000 T4000 T5000 para consola central VW Gol G3",
+      "Suporte Injepro T3000 T4000 T5000 no console central do Gol G3",
+      "VW Gol G3 Injepro T3000 T4000 T5000 center console mount"
+    ],
+    "description": [
+      "La pieza adapta la consola central del Gol G3 a la ECU Injepro y aprovecha los puntos de fijación originales.",
+      "A peça adapta o console central do Gol G3 à ECU Injepro e aproveita os pontos de fixação originais.",
+      "This bracket integrates the Injepro ECU into the Gol G3 center console using the original mounting points."
+    ],
+    "contents": [
+      "1 STL del soporte de consola.",
+      "1 STL do suporte de console.",
+      "1 STL file for the console mount."
+    ],
+    "assembly": [
+      "Encastrá las trabas plásticas integradas y fijá el soporte con los tornillos originales del vehículo.",
+      "Encaixe as travas plásticas integradas e fixe o suporte com os parafusos originais do veículo.",
+      "Engage the built-in plastic clips and fasten the bracket with the original vehicle screws."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Usá un mínimo de 60 % de relleno. Imprimí con soportes. Evitá el PLA.",
+      "PETG, ABS ou ASA. Use pelo menos 60% de preenchimento. Imprima com suportes. Evite PLA.",
+      "PETG, ABS or ASA. Use at least 60% infill. Print with supports. Avoid PLA."
+    ],
+    "slug": "g3-inj",
+    "paths": [
+      "soporte-injepro-t3000-t4000-t5000-para-consola-central-vw-gol-g3",
+      "suporte-injepro-t3000-t4000-t5000-no-console-central-do-gol-g3",
+      "vw-gol-g3-injepro-t3000-t4000-t5000-center-console-mount"
+    ],
+    "short": [
+      "Soporte Injepro T3000 T4000 T5000 para consola central VW Gol G3",
+      "Suporte Injepro T3000 T4000 T5000 no console central do Gol G3",
+      "VW Gol G3 Injepro T3000 T4000 T5000 center console mount"
+    ],
+    "seo": [
+      "Soporte Injepro T3000 T4000 T5000 para consola central VW Gol G3 · STL | JG3D Works",
+      "Suporte Injepro T3000 T4000 T5000 no console central do Gol G3 · STL | JG3D Works",
+      "VW Gol G3 Injepro T3000 T4000 T5000 center console mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "tag": "VW Gol G3 · Injepro T3000 / T4000 / T5000",
+    "price": 15,
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G3"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Injepro T3000 / T4000 / T5000"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Consola central",
+          "Console central",
+          "Center console"
+        ]
+      ]
+    ],
+    "related": [
+      "gol-g3-octtane",
+      "g3-ft-clips"
+    ],
+    "keywords": "VW Gol G3 Injepro T3000 / T4000 / T5000 Consola central Console central Center console",
+    "images": {
+      "55-02-gol-g3-injepro": [
+        "Injepro montada entre las dos pestañas inferiores.",
+        "Injepro montada entre as duas abas inferiores.",
+        "Injepro mounted between the two lower tabs."
+      ],
+      "55-01-gol-g3-injepro": [
+        "Rebaje interior de la moldura visto en ángulo.",
+        "Rebaixo interno da moldura visto em ângulo.",
+        "Angled view of the recess inside the trim."
+      ],
+      "55-03-gol-g3-injepro": [
+        "Abertura frontal y orificios de la consola.",
+        "Abertura frontal e furos do console.",
+        "Front opening and console mounting holes."
+      ],
+      "55-04-gol-g3-injepro": [
+        "Profundidad de la pantalla respecto del marco.",
+        "Profundidade da tela em relação à moldura.",
+        "Display depth relative to the surround."
+      ],
+      "55-05-gol-g3-injepro": [
+        "Vista trasera de las trabas y los puntos de fijación.",
+        "Vista traseira das travas e dos pontos de fixação.",
+        "Rear view of the clips and mounting points."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/suporte-injepro-t3000-t4000-t5000-gol-g3-console-central-ecu-painel-racing",
+      "gallerySha256": [
+        "c1873a069112b05ed9658356526acc1ff678724c55c6022cf04d9edc39bafea3",
+        "7c3010a6f4e9be2e6b8d9e217f47417ebc69b5bc5f7808a91aaef0daee209d81",
+        "c2444e4fc29a3b560e25072d526fbd4d673ff71734e2e24298fe68cb6eb82af1",
+        "2614884a6266f26b87dd62f1db2bac7ac3ad5149f3abdfeca856a399481db858",
+        "4ff86c292c483daf8047f6f7f04f1268176061f471a196045cecf91c73b17a71"
+      ],
+      "originalSha256": [
+        "5c867186b852262d740b1a49ac31ceb0287e9f3c5a70445040fb66cb98a1ef1e",
+        "e9a9430c8c6a53714565717528498f2a1f155708ceed1ea0a26bcd7a4b4058c6",
+        "13d5048ba182273f2b231f74193d99abe60cf36a82f64bd08bd2167d75483624",
+        "939eafe68d0dde84c6da66d8142994c324bb22fce407e0fe1dbbb5a95a66ef23",
+        "4f7de2f0ae6dd5430d394964833839f7d6a62ac0cc2ffdaf230c2cacc672078c"
+      ]
+    }
+  },
+  {
+    "batch": 6,
+    "catalog": "fueltech-wideband-nano-button-mount-vw-gol-g3-1999-2005-dashboard-panel-suppor",
+    "files": 1,
+    "title": [
+      "Soporte FuelTech WB-O2 Nano V1 para botonera Gol G3 1999–2005",
+      "Suporte FuelTech WB-O2 Nano V1 na botoeira do Gol G3 1999–2005",
+      "VW Gol G3 1999–2005 FuelTech WB-O2 Nano V1 dash switch mount"
+    ],
+    "description": [
+      "La wideband Nano de primera generación ocupa el espacio de los botones originales del tablero del VW Gol G3.",
+      "A wideband Nano de primeira geração ocupa o espaço dos botões originais do painel do VW Gol G3.",
+      "The first-generation Nano wideband fits in the original dashboard switch area of the VW Gol G3."
+    ],
+    "contents": [
+      "1 STL del soporte de botonera.",
+      "1 STL do suporte para a botoeira.",
+      "1 STL file for the switch panel bracket."
+    ],
+    "assembly": [
+      "Fijá la wideband al soporte con 4 tornillos M3×10 mm.",
+      "Fixe a wideband ao suporte com 4 parafusos M3×10 mm.",
+      "Secure the wideband to the bracket with 4 M3×10 mm screws."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Usá un mínimo de 60 % de relleno. Imprimí con soportes. Evitá el PLA.",
+      "PETG, ABS ou ASA. Use pelo menos 60% de preenchimento. Imprima com suportes. Evite PLA.",
+      "PETG, ABS or ASA. Use at least 60% infill. Print with supports. Avoid PLA."
+    ],
+    "slug": "g3-nano-v1",
+    "paths": [
+      "soporte-fueltech-wb-o2-nano-v1-para-botonera-gol-g3-1999-2005",
+      "suporte-fueltech-wb-o2-nano-v1-na-botoeira-do-gol-g3-1999-2005",
+      "vw-gol-g3-1999-2005-fueltech-wb-o2-nano-v1-dash-switch-mount"
+    ],
+    "short": [
+      "Soporte FuelTech WB-O2 Nano V1 para botonera Gol G3 1999–2005",
+      "Suporte FuelTech WB-O2 Nano V1 na botoeira do Gol G3 1999–2005",
+      "VW Gol G3 1999–2005 FuelTech WB-O2 Nano V1 dash switch mount"
+    ],
+    "seo": [
+      "Soporte FuelTech WB-O2 Nano V1 para botonera Gol G3 1999–2005 · STL | JG3D Works",
+      "Suporte FuelTech WB-O2 Nano V1 na botoeira do Gol G3 1999–2005 · STL | JG3D Works",
+      "VW Gol G3 1999–2005 FuelTech WB-O2 Nano V1 dash switch mount · STL | JG3D Works"
+    ],
+    "category": [
+      "Botonera",
+      "Botoeira",
+      "Switch panel"
+    ],
+    "tag": "VW Gol G3 1999–2005 · FuelTech WB-O2 Nano V1",
+    "price": 8,
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G3 1999–2005"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech WB-O2 Nano V1"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Botonera",
+          "Botoeira",
+          "Switch panel"
+        ]
+      ]
+    ],
+    "related": [
+      "g3-usb",
+      "g3-ft-clips"
+    ],
+    "keywords": "VW Gol G3 1999–2005 FuelTech WB-O2 Nano V1 Botonera Botoeira Switch panel wb02 wbo2",
+    "images": {
+      "56-01-gol-g3-wb-o2-nano-v1": [
+        "Wideband instalada junto al botón de las balizas.",
+        "Wideband instalada ao lado do botão do pisca-alerta.",
+        "Wideband fitted beside the hazard light switch."
+      ],
+      "56-02-gol-g3-wb-o2-nano-v1": [
+        "Cara interior con los cuatro orificios de fijación.",
+        "Face interna com os quatro furos de fixação.",
+        "Inner face with four mounting holes."
+      ],
+      "56-03-gol-g3-wb-o2-nano-v1": [
+        "Parte posterior del conjunto y conector de la pantalla.",
+        "Parte traseira do conjunto e conector da tela.",
+        "Rear of the assembly and display connector."
+      ],
+      "56-04-gol-g3-wb-o2-nano-v1": [
+        "Marco frontal vacío con aberturas laterales.",
+        "Moldura frontal vazia com aberturas laterais.",
+        "Empty front frame with side openings."
+      ],
+      "56-05-gol-g3-wb-o2-nano-v1": [
+        "Perfil del soporte y profundidad de encastre.",
+        "Perfil do suporte e profundidade do encaixe.",
+        "Side profile showing how far the mount extends into the dash."
+      ],
+      "56-06-gol-g3-wb-o2-nano-v1": [
+        "WB-O2 Nano V1 con el marco de la botonera del Gol G3.",
+        "WB-O2 Nano V1 com a moldura da botoeira do Gol G3.",
+        "WB-O2 Nano V1 with the Gol G3 switch panel frame."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/fueltech-wideband-nano-button-mount-vw-gol-g3-1999-2005-dashboard-panel-suppor",
+      "gallerySha256": [
+        "8bbd9556460291d339c62b3d47465f6a2a5a4ef328c768ed18cffcdf29cbcf0f",
+        "84477bb78c1d394ccc3917bb472748dc3054887628686b34e315342f99d7d83e",
+        "d269287d8badd1c5ed8d3d039dcea4d486c3dcc403d649dc407287bc6cf86bb2",
+        "655204a010f50019970ca3f2594f0240203c855049c158da49c3e2c3f14bed59",
+        "b3d2ff95bb5b7ec8dc1387802bf20b80c350603e3f92e796b0f966f961bb4c0e",
+        "ea2417a3ec7a2d42518b4424fc3a40d5d4fd5cfcaee48695f3f1b08b3738557b"
+      ],
+      "originalSha256": [
+        "e4c5ac7b9a2422a2acc532dc1e80a4472e5cc882afac6fb964f09104573e5b5e",
+        "e311552c5293be2ff05df86c3adff70de9e0114612471881e354142bf0e218d5",
+        "133dcf98d8b89be9559693722b6ea4acdc39e4cd9f845d993f0a9f10199a3ea6",
+        "008b57c4f537ffcf192b15d09c2900831286efe79114d634a7e4250bf26f82c5",
+        "66a269ffd7b540d5fb0c7170bfbef01617de7099bf45c2c17ff6b41f9a1f8845",
+        "05edbaa16b8be8a6fd0d7bd4c7a80127d8e9c9de35d5313dedd6eb7c0d38d60a"
+      ]
+    }
+  },
+  {
+    "batch": 6,
+    "catalog": "fueltech-ft450-ft550-mount-vw-gol-g3-center-console-ecu-support-dashboard-racing",
+    "files": 1,
+    "title": [
+      "Soporte FuelTech FT450 FT550 con trabas para consola del Gol G3",
+      "Suporte FuelTech FT450 FT550 com travas no console do Gol G3",
+      "VW Gol G3 FuelTech FT450 FT550 center console mount with clips"
+    ],
+    "description": [
+      "El soporte de una pieza integra la FT450 o FT550 en la consola central del VW Gol G3. Las trabas plásticas mantienen la pieza en posición durante el montaje.",
+      "O suporte inteiriço integra a FT450 ou FT550 ao console central do VW Gol G3. As travas plásticas mantêm a peça na posição durante a montagem.",
+      "This one-piece mount fits the FT450 or FT550 in the VW Gol G3 center console. Integrated plastic clips hold the part in position during installation."
+    ],
+    "contents": [
+      "1 STL del soporte con trabas integradas.",
+      "1 STL do suporte com travas integradas.",
+      "1 STL file for the mount with built-in clips."
+    ],
+    "assembly": [
+      "Encastrá las trabas y usá los tornillos originales del Gol G3 para la fijación definitiva.",
+      "Encaixe as travas e use os parafusos originais do Gol G3 para a fixação final.",
+      "Engage the clips and secure the mount with the original Gol G3 screws."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Usá un mínimo de 60 % de relleno. Imprimí con soportes. Evitá el PLA.",
+      "PETG, ABS ou ASA. Use pelo menos 60% de preenchimento. Imprima com suportes. Evite PLA.",
+      "PETG, ABS or ASA. Use at least 60% infill. Print with supports. Avoid PLA."
+    ],
+    "slug": "g3-ft-clips",
+    "paths": [
+      "soporte-fueltech-ft450-ft550-con-trabas-para-consola-del-gol-g3",
+      "suporte-fueltech-ft450-ft550-com-travas-no-console-do-gol-g3",
+      "vw-gol-g3-fueltech-ft450-ft550-center-console-mount-with-clips"
+    ],
+    "short": [
+      "Soporte FuelTech FT450 FT550 con trabas para consola del Gol G3",
+      "Suporte FuelTech FT450 FT550 com travas no console do Gol G3",
+      "VW Gol G3 FuelTech FT450 FT550 center console mount with clips"
+    ],
+    "seo": [
+      "Soporte FuelTech FT450 FT550 con trabas para consola del Gol G3 · STL | JG3D Works",
+      "Suporte FuelTech FT450 FT550 com travas no console do Gol G3 · STL | JG3D Works",
+      "VW Gol G3 FuelTech FT450 FT550 center console mount with clips · STL | JG3D Works"
+    ],
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "tag": "VW Gol G3 · FuelTech FT450 / FT550",
+    "price": 15,
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol G3"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech FT450 / FT550"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Consola central",
+          "Console central",
+          "Center console"
+        ]
+      ]
+    ],
+    "related": [
+      "g3-450",
+      "gol-g3-ft470"
+    ],
+    "keywords": "VW Gol G3 FuelTech FT450 / FT550 Consola central Console central Center console",
+    "images": {
+      "57-08-gol-g3-ft450-ft550-clips": [
+        "FuelTech instalada en el centro de la moldura.",
+        "FuelTech instalada no centro da moldura.",
+        "FuelTech fitted in the center of the surround."
+      ],
+      "57-01-gol-g3-ft450-ft550-clips": [
+        "Vista lateral de la FuelTech y las trabas de la consola.",
+        "Vista lateral da FuelTech e das travas do console.",
+        "Side view of the FuelTech and console clips."
+      ],
+      "57-02-gol-g3-ft450-ft550-clips": [
+        "Abertura central con cuatro puntos para fijar la ECU.",
+        "Abertura central com quatro pontos de fixação da ECU.",
+        "Center opening with four ECU mounting points."
+      ],
+      "57-03-gol-g3-ft450-ft550-clips": [
+        "Frente de la moldura y pestañas inferiores.",
+        "Frente da moldura e abas inferiores.",
+        "Front of the trim and lower tabs."
+      ],
+      "57-04-gol-g3-ft450-ft550-clips": [
+        "Pieza impresa vista desde el lado de los anclajes superiores.",
+        "Peça impressa vista pelo lado das fixações superiores.",
+        "Printed part viewed from the upper mounting edge."
+      ],
+      "57-05-gol-g3-ft450-ft550-clips": [
+        "Vista en ángulo de la moldura impresa y el rebaje central.",
+        "Vista em ângulo da moldura impressa e do rebaixo central.",
+        "Angled view of the printed surround and center recess."
+      ],
+      "57-06-gol-g3-ft450-ft550-clips": [
+        "Acceso trasero a los conectores de la FuelTech.",
+        "Acesso traseiro aos conectores da FuelTech.",
+        "Rear access to the FuelTech connectors."
+      ],
+      "57-07-gol-g3-ft450-ft550-clips": [
+        "Detalle de la textura y el logo en el borde inferior.",
+        "Detalhe da textura e do logotipo na borda inferior.",
+        "Close-up of the texture and logo on the lower edge."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/fueltech-ft450-ft550-mount-vw-gol-g3-center-console-ecu-support-dashboard-racing",
+      "gallerySha256": [
+        "6eb541a3fb2df1ff4b29e9c754c95cd6b09c4d164c9fa1eae6c6ee3a88faee0a",
+        "4f0ce4cb65be7716331e799617a39287bd39dfc06531b00760d79dec9b61e112",
+        "dcd112f05dae5dee4e61be2d9ddc6314fcad333c08d28a6fb3192fd062541a7b",
+        "ef1fbdc77a068be3895ffcd9cdaec7c38238549d8cb213c406eab65b523c5b9e",
+        "b777c3601f3d8b581adc6bc4c8eab538a524dc1b8706a077982f4325239310f7",
+        "3dbfdecc2dfff583a45b6bb3a892a655ed8a5e011a1f0b3d4e33ab36aed16e6c",
+        "254eeee033277dd362db9c796cd8606c19f284e0d66d66623cbf43d6c04e4b87",
+        "fef258a030580bbcd80077ec4e3ed38f6c0dd792b291c4958abd8a83d74d2261"
+      ],
+      "originalSha256": [
+        "f57907c38bf27827f2971151be01fe8bfa62c2fa719ab1a7facdc1659ff5eae2",
+        "a7fb4f83b6e65dad6cf34ef88fdef44a4a420aa1c2645cdcc9de7a68dfdec88f",
+        "9b0802e8a2c238e5d1d10ad0cdae5f581b83bf7798e88d53cc55feff46045769",
+        "963d3ab5079e9c588f56ccd073ff03b47ea210a133e85ce9a1d3f5888a86f15d",
+        "079108f76b35f6bf0b2a3291b4939bb72e2ece5ff3663121982bcc48866c05e1",
+        "ff25528b9566c5a1e9c58bb30072990c814abb8a890eebc31902def6bf54baaf",
+        "af286b2bd821c4a161de1f60dcfba436bc616dd44029d977f877169999ccf7f7",
+        "33abcbd0fb958936ba03f4da625f7e50a75798f77c825480c46f0dc61447ead5"
+      ]
+    }
+  },
+  {
+    "batch": 6,
+    "catalog": "support-for-injepro-t3000-t4000-t5000-ashtray-for-gol-g1-gl-gts-gti-1988-t",
+    "files": 1,
+    "title": [
+      "Soporte Injepro T3000 T4000 T5000 para cenicero Gol G1 con tablero satélite 1988–1994",
+      "Suporte Injepro T3000 T4000 T5000 no cinzeiro Gol Quadrado painel satélite 1988–1994",
+      "VW Gol G1 satellite dashboard ashtray mount for Injepro T3000 T4000 T5000 1988–1994"
+    ],
+    "description": [
+      "El soporte reemplaza el cenicero del tablero satélite. Compatible con Gol GL, GTS y GTI, Saveiro GL y Summer, Voyage GL, GLS y Sport y Parati GL y GLS.",
+      "O suporte substitui o cinzeiro do painel satélite. Serve no Gol GL, GTS e GTI, Saveiro GL e Summer, Voyage GL, GLS e Sport e Parati GL e GLS.",
+      "This bracket replaces the satellite dashboard ashtray on the Gol GL, GTS and GTI, Saveiro GL and Summer, Voyage GL, GLS and Sport, and Parati GL and GLS."
+    ],
+    "contents": [
+      "1 STL del soporte completo para ECU.",
+      "1 STL do suporte completo para ECU.",
+      "1 STL file for the complete ECU bracket."
+    ],
+    "assembly": [
+      "Retirá el cenicero original y colocá el soporte en el mismo espacio, sin modificar el tablero.",
+      "Retire o cinzeiro original e encaixe o suporte no mesmo espaço, sem alterar o painel.",
+      "Remove the original ashtray and fit the mount in its place without modifying the dashboard."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Usá un mínimo de 60 % de relleno. Imprimí con soportes. Evitá el PLA.",
+      "PETG, ABS ou ASA. Use pelo menos 60% de preenchimento. Imprima com suportes. Evite PLA.",
+      "PETG, ABS or ASA. Use at least 60% infill. Print with supports. Avoid PLA."
+    ],
+    "slug": "ash-inj",
+    "paths": [
+      "soporte-injepro-t3000-t4000-t5000-para-cenicero-gol-g1-con-tablero-satelite-1988-1994",
+      "suporte-injepro-t3000-t4000-t5000-no-cinzeiro-gol-quadrado-painel-satelite-1988-1994",
+      "vw-gol-g1-satellite-dashboard-ashtray-mount-for-injepro-t3000-t4000-t5000-1988-1994"
+    ],
+    "short": [
+      "Soporte Injepro T3000 T4000 T5000 para cenicero Gol G1 con tablero satélite 1988–1994",
+      "Suporte Injepro T3000 T4000 T5000 no cinzeiro Gol Quadrado painel satélite 1988–1994",
+      "VW Gol G1 satellite dashboard ashtray mount for Injepro T3000 T4000 T5000 1988–1994"
+    ],
+    "seo": [
+      "Soporte Injepro T3000 T4000 T5000 para cenicero Gol G1 con tablero satélite 1988–1994 · STL | JG3D Works",
+      "Suporte Injepro T3000 T4000 T5000 no cinzeiro Gol Quadrado painel satélite 1988–1994 · STL | JG3D Works",
+      "VW Gol G1 satellite dashboard ashtray mount for Injepro T3000 T4000 T5000 1988–1994 · STL | JG3D Works"
+    ],
+    "category": [
+      "Cenicero",
+      "Cinzeiro",
+      "Ashtray"
+    ],
+    "tag": "VW Gol / Saveiro / Voyage / Parati · 1988–1994 · Injepro T3000 / T4000 / T5000",
+    "price": 10,
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Gol / Saveiro / Voyage / Parati · 1988–1994"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "Injepro T3000 / T4000 / T5000"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Cenicero",
+          "Cinzeiro",
+          "Ashtray"
+        ]
+      ]
+    ],
+    "related": [
+      "gol-ash-ft",
+      "gol-ash-oct"
+    ],
+    "keywords": "VW Gol / Saveiro / Voyage / Parati · 1988–1994 Injepro T3000 / T4000 / T5000 Cenicero Cinzeiro Ashtray gl gts gti gol quadrado summer gls sport",
+    "images": {
+      "58-06-gol-g1-injepro-ashtray": [
+        "Vista frontal de la Injepro instalada en lugar del cenicero.",
+        "Vista frontal da Injepro instalada no lugar do cinzeiro.",
+        "Front view of the Injepro in place of the ashtray."
+      ],
+      "58-01-gol-g1-injepro-ashtray": [
+        "Base con apoyos laterales inclinados y cuatro puntos de montaje.",
+        "Base com apoios laterais inclinados e quatro pontos de montagem.",
+        "Base with angled side supports and four mounting points."
+      ],
+      "58-02-gol-g1-injepro-ashtray": [
+        "Perfil de la ECU sobre la base del cenicero.",
+        "Perfil da ECU sobre a base do cinzeiro.",
+        "Side profile of the ECU on the ashtray base."
+      ],
+      "58-03-gol-g1-injepro-ashtray": [
+        "Prueba de montaje en la consola con el cableado a la vista.",
+        "Teste de montagem no console com a fiação aparente.",
+        "Test fit in the console with wiring visible."
+      ],
+      "58-04-gol-g1-injepro-ashtray": [
+        "Inclinación de la pantalla junto a los comandos de la consola.",
+        "Inclinação da tela junto aos comandos do console.",
+        "Display angle beside the console controls."
+      ],
+      "58-05-gol-g1-injepro-ashtray": [
+        "Detalle lateral del espacio debajo de la ECU.",
+        "Detalhe lateral do espaço sob a ECU.",
+        "Side detail of the clearance below the ECU."
+      ],
+      "58-07-gol-g1-injepro-ashtray": [
+        "Pantalla T5000 con el borde de la base a la vista.",
+        "Tela T5000 com a borda da base aparente.",
+        "T5000 display with the edge of the base visible."
+      ],
+      "58-08-gol-g1-injepro-ashtray": [
+        "Abertura rectangular del soporte vista desde arriba.",
+        "Abertura retangular do suporte vista de cima.",
+        "Top view of the rectangular opening in the bracket."
+      ],
+      "58-09-gol-g1-injepro-ashtray": [
+        "Vista oblicua de la T5000 y su apoyo lateral.",
+        "Vista oblíqua da T5000 e do apoio lateral.",
+        "Oblique view of the T5000 and side support."
+      ],
+      "58-10-gol-g1-injepro-ashtray": [
+        "Extremos elevados de la base vistos desde atrás.",
+        "Extremidades elevadas da base vistas por trás.",
+        "Rear view of the raised ends of the base."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/support-for-injepro-t3000-t4000-t5000-ashtray-for-gol-g1-gl-gts-gti-1988-t",
+      "gallerySha256": [
+        "478c8a127941ebb8fdfe2b86eb59763c5c4ed5b18cd48a3f2f4184b8422a219f",
+        "9dcbf24e04c0d189697f770baa5ab6ab01ceeed8c676a8e10e4f6dcc032ac9d4",
+        "2c5321836f955256a73ce3e54f488998f0d729ec59f1986a0120d70812d657be",
+        "e2be6e1672fe6f77e5672a36d4ecc34131804f52b83d46d24553beb292cb0d42",
+        "3ce3f229b2233bb3aff0961916d95f2d6a9f26e80021b88d2e8b3851345c923f",
+        "54d43e2d8c8675d2774b0fd00c966251a0e58c3197790f0f93afe3ff922cc8fa",
+        "f557d3ec4e857064907145402a67654df562371ca073e107533e6f8a651f3b2d",
+        "4558bf1f3c31cb9249411448905e80eead4e41cb9440c6ba56817ac4889ebcf0",
+        "1e7d1feb7dfbb248897b9dbbac87243b307da86265ba26a9f7eaa7491c96543d",
+        "ccf74750e3bf4b792f6f8527b766b5df5a9e674ecdfeb14bc9c64b3e49ae486c"
+      ],
+      "originalSha256": [
+        "a82c68c0a4ece121fe30e9d8bd920a7cba2a414037caca79cc3f8d30381585ef",
+        "8ad8951ca6400f8b7b4f8bd43fea12979d8eac36fe0827c7c9ca3deb361ee497",
+        "810f8ccd6979d2d4a782c631059b5f7f5180c9e1f53155c2df6929cf1711f946",
+        "c258f9f8c54ce4970cfaaec67c479be38b181902b3bdce9b4ba5bfac4c497521",
+        "fd880c7818b9db5bf72fcc53874787a1d495e38c969c919d5f2483841709cc20",
+        "17ae12559ef9fa0e321823a382a1fd678732628412f3bc40330e75e42ae30f3a",
+        "3722819cc891d6d05b07cb6a5e2020c0ca6b80aefccdd6fab97afda1dc5766a6",
+        "ca856b663f40c9c7a8a30b641d47794a8eb3181978d843cc97fc3ea00e5dbcb3",
+        "b0f85c4c63dda278f3cf54dcc971a3bd86d1f0f8a6d09e13fcde305fbf0a5935",
+        "1d802674eaf29e6c51a420bf2efde0c38cb2b1820d8f9217a8787a1ce5ee768c"
+      ]
+    }
+  },
+  {
+    "batch": 6,
+    "catalog": "ventilation-bracket-vw-up-amarok-for-fueltech-wb-o2-nano-v2-and-nano-pro-ven",
+    "files": 1,
+    "title": [
+      "Soporte de rejilla VW Up y Amarok para FuelTech Nano Pro y WB-O2 Nano V2",
+      "Suporte no difusor VW Up e Amarok para FuelTech Nano Pro e WB-O2 Nano V2",
+      "VW Up and Amarok FuelTech Nano Pro and WB-O2 Nano V2 vent pod"
+    ],
+    "description": [
+      "La pieza se coloca directamente en la salida de aire del VW Up o la Amarok para alojar el display de la wideband.",
+      "A peça encaixa diretamente no difusor de ar do VW Up ou da Amarok para acomodar o visor da wideband.",
+      "This pod fits directly into the VW Up or Amarok air vent to house the wideband display."
+    ],
+    "contents": [
+      "1 STL del soporte de ventilación.",
+      "1 STL do suporte de ventilação.",
+      "1 STL file for the vent pod."
+    ],
+    "assembly": [
+      "Se recomiendan 4 tornillos M4×10 mm para fijar la pantalla. Se compran aparte.",
+      "Recomenda-se usar 4 parafusos M4×10 mm para fixar o visor. Parafusos não inclusos.",
+      "Use 4 M4×10 mm screws to secure the display. Fasteners are not included."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Usá un mínimo de 60 % de relleno. Imprimí sin soportes. Evitá el PLA.",
+      "PETG, ABS ou ASA. Use pelo menos 60% de preenchimento. Imprima sem suportes. Evite PLA.",
+      "PETG, ABS or ASA. Use at least 60% infill. Print without supports. Avoid PLA."
+    ],
+    "slug": "up-amarok",
+    "paths": [
+      "soporte-de-rejilla-vw-up-y-amarok-para-fueltech-nano-pro-y-wb-o2-nano-v2",
+      "suporte-no-difusor-vw-up-e-amarok-para-fueltech-nano-pro-e-wb-o2-nano-v2",
+      "vw-up-and-amarok-fueltech-nano-pro-and-wb-o2-nano-v2-vent-pod"
+    ],
+    "short": [
+      "Soporte de rejilla VW Up y Amarok para FuelTech Nano Pro y WB-O2 Nano V2",
+      "Suporte no difusor VW Up e Amarok para FuelTech Nano Pro e WB-O2 Nano V2",
+      "VW Up and Amarok FuelTech Nano Pro and WB-O2 Nano V2 vent pod"
+    ],
+    "seo": [
+      "Soporte de rejilla VW Up y Amarok para FuelTech Nano Pro y WB-O2 Nano V2 · STL | JG3D Works",
+      "Suporte no difusor VW Up e Amarok para FuelTech Nano Pro e WB-O2 Nano V2 · STL | JG3D Works",
+      "VW Up and Amarok FuelTech Nano Pro and WB-O2 Nano V2 vent pod · STL | JG3D Works"
+    ],
+    "category": [
+      "Rejilla de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "tag": "VW Up / Amarok · FuelTech Nano Pro / WB-O2 Nano V2",
+    "price": 8,
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "VW Up / Amarok"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla de aire",
+          "Difusor de ar",
+          "Air vent"
+        ]
+      ]
+    ],
+    "related": [
+      "nano-columna",
+      "nano-articulado"
+    ],
+    "keywords": "VW Up / Amarok FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
+    "images": {
+      "59-09-vw-up-amarok-nano": [
+        "Nano Pro montada con el aro exterior de la rejilla.",
+        "Nano Pro montada com o aro externo do difusor.",
+        "Nano Pro installed with the outer vent ring."
+      ],
+      "59-01-vw-up-amarok-nano": [
+        "Soporte colocado en la rejilla circular del tablero.",
+        "Suporte encaixado no difusor circular do painel.",
+        "Pod fitted into the round dashboard vent."
+      ],
+      "59-02-vw-up-amarok-nano": [
+        "Ubicación de la rejilla a la izquierda del volante.",
+        "Posição do difusor à esquerda do volante.",
+        "Vent position to the left of the steering wheel."
+      ],
+      "59-03-vw-up-amarok-nano": [
+        "Marco de la pantalla dentro del aro de ventilación desmontado.",
+        "Moldura da tela dentro do aro de ventilação removido.",
+        "Display frame inside the detached vent ring."
+      ],
+      "59-04-vw-up-amarok-nano": [
+        "Detalle de los cuatro orificios de la pieza impresa.",
+        "Detalhe dos quatro furos da peça impressa.",
+        "Close-up of the four holes in the printed part."
+      ],
+      "59-05-vw-up-amarok-nano": [
+        "Nano WB-O2 con lectura roja y aberturas arriba y abajo.",
+        "Nano WB-O2 com leitura vermelha e aberturas acima e abaixo.",
+        "WB-O2 Nano with red readout and openings above and below."
+      ],
+      "59-06-vw-up-amarok-nano": [
+        "Cara trasera con los alojamientos para los tornillos.",
+        "Face traseira com os alojamentos dos parafusos.",
+        "Rear face with recessed screw holes."
+      ],
+      "59-07-vw-up-amarok-nano": [
+        "Nano Pro vista de frente en el soporte circular.",
+        "Nano Pro vista de frente no suporte circular.",
+        "Front view of the Nano Pro in the round pod."
+      ],
+      "59-08-vw-up-amarok-nano": [
+        "Vista en ángulo del alojamiento vacío y el recorte lateral.",
+        "Vista em ângulo do encaixe vazio e do recorte lateral.",
+        "Angled view of the empty recess and side cutout."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/ventilation-bracket-vw-up-amarok-for-fueltech-wb-o2-nano-v2-and-nano-pro-ven",
+      "gallerySha256": [
+        "c1966eccc9509d3ff19140862955286f7289c028370621dfeff16b42c3be1812",
+        "300c065aa94498cff2cab34daa8fb5677dfd11495cf8564312235d2864feb862",
+        "a5f32aefe5ff31599ae4578725aace9cb44b99447f593dc01856345799e940b2",
+        "2ae45560cb2e1b70629adb756652c00d47180584f532204ed50bf6477ee85fda",
+        "e83f1cf34caa6072a3d85237eadb7bba4909fd0ee57b99cfd6be0dc29a107e3f",
+        "417e6ca3654096be10da8346010c2f7297b02399d8026fae67bed6a9cfd9925a",
+        "cf5fd9ceefa35d7a306b40c3b32b1b1c8a270c3f089ba370b89ce5f32c9f62f2",
+        "41029b79b7f95eb6dde4f8dc806b2e0cabcf281f60058f66fc808a272873270f",
+        "4e6f8805dad07cf31c17a57cfb2171750d9e8e3a5990a564630da4d259385ae7"
+      ],
+      "originalSha256": [
+        "aff32fcd6c074e4bd28fe4a725a6e6b96860aca0177db3ff5e01a05296b1380e",
+        "666f8589146765c12845b2024a8d15c361b8eae55c541742cea5cf1499114459",
+        "3265c9d6cfd9bd9a69befb1a6c899965556dd3904770b967c20b09596cdf8fe6",
+        "2387ecdfcf6b9d6532b04e54a94d483de618edb841b31e75f17daac3ea80895f",
+        "5db796012875bb2e255376a758c2f46214c147961e98d8ed6c038be5030a5dc1",
+        "bdc2f14315d7ac866138e854497f55f80c4733de9bd62476fa83c015b6beddf3",
+        "6e16f8ed501d9914f7ca7ac1563e71f7621083633713847c5468bc7f90dc8da7",
+        "b31728c8dc0a9f0589e127b4c97b9782988239ae5e878062297016860931c672",
+        "e92ea7dcc1acbdef3de2da9d3e330be66a9bc60ee6e718f59009b9cc927ca52a"
+      ]
+    }
+  },
+  {
+    "batch": 6,
+    "catalog": "panel-de-instrumentos-chevette-1982-1993-fueltech-ft300-ft350-ft400-ft500-gear",
+    "files": 3,
+    "title": [
+      "Panel Chevette 1982–1993 para FuelTech FT300 FT350 FT400 FT500 y Gear Controller",
+      "Painel Chevette 1982–1993 FuelTech FT300 FT350 FT400 FT500 e Gear Controller",
+      "Chevette 1982–1993 FuelTech FT300 FT350 FT400 FT500 and Gear Controller dash panel"
+    ],
+    "description": [
+      "El panel reúne la ECU y el Gear Controller en el tablero del Chevette Serie III (1982–1987) y Serie IV (1987–1993). Se imprime en dos partes.",
+      "O painel reúne a ECU e o Gear Controller no Chevette Série III (1982–1987) e Série IV (1987–1993). A impressão é dividida em duas partes.",
+      "The panel houses the ECU and Gear Controller together in the Chevette Series III (1982–1987) and Series IV (1987–1993). It prints in two sections."
+    ],
+    "contents": [
+      "3 STL, dos partes del panel y un acople rápido para la FuelTech.",
+      "3 STL, duas partes do painel e um engate rápido para a FuelTech.",
+      "3 STL files for the two panel sections and the FuelTech quick release."
+    ],
+    "assembly": [
+      "Fijá el panel a la moldura original con 4 tornillos M5×15 mm y 4 tuercas M5.",
+      "Fixe o painel à moldura original com 4 parafusos M5×15 mm e 4 porcas M5.",
+      "Fasten the panel to the factory trim with 4 M5×15 mm screws and 4 M5 nuts."
+    ],
+    "printing": [
+      "PETG, ABS o ASA. Usá un mínimo de 60 % de relleno. Imprimí con soportes. Evitá el PLA.",
+      "PETG, ABS ou ASA. Use pelo menos 60% de preenchimento. Imprima com suportes. Evite PLA.",
+      "PETG, ABS or ASA. Use at least 60% infill. Print with supports. Avoid PLA."
+    ],
+    "slug": "chev-gear",
+    "paths": [
+      "panel-chevette-1982-1993-para-fueltech-ft300-ft350-ft400-ft500-y-gear-controller",
+      "painel-chevette-1982-1993-fueltech-ft300-ft350-ft400-ft500-e-gear-controller",
+      "chevette-1982-1993-fueltech-ft300-ft350-ft400-ft500-and-gear-controller-dash-panel"
+    ],
+    "short": [
+      "Panel Chevette 1982–1993 para FuelTech FT300 FT350 FT400 FT500 y Gear Controller",
+      "Painel Chevette 1982–1993 FuelTech FT300 FT350 FT400 FT500 e Gear Controller",
+      "Chevette 1982–1993 FuelTech FT300 FT350 FT400 FT500 and Gear Controller dash panel"
+    ],
+    "seo": [
+      "Panel Chevette 1982–1993 para FuelTech FT300 FT350 FT400 FT500 y Gear Controller · STL | JG3D Works",
+      "Painel Chevette 1982–1993 FuelTech FT300 FT350 FT400 FT500 e Gear Controller · STL | JG3D Works",
+      "Chevette 1982–1993 FuelTech FT300 FT350 FT400 FT500 and Gear Controller dash panel · STL | JG3D Works"
+    ],
+    "category": [
+      "Panel de instrumentos",
+      "Painel de instrumentos",
+      "Instrument panel"
+    ],
+    "tag": "Chevrolet Chevette 1982–1993 · FT300 / FT350 / FT400 / FT500 + Gear Controller",
+    "price": 25,
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Chevrolet Chevette 1982–1993"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FT300 / FT350 / FT400 / FT500 + Gear Controller"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Panel de instrumentos",
+          "Painel de instrumentos",
+          "Instrument panel"
+        ]
+      ]
+    ],
+    "related": [
+      "chev82-nano",
+      "chev91-ft"
+    ],
+    "keywords": "Chevrolet Chevette 1982–1993 FT300 / FT350 / FT400 / FT500 + Gear Controller Panel de instrumentos Painel de instrumentos Instrument panel",
+    "images": {
+      "60-03-chevette-fueltech-gear-controller": [
+        "FuelTech y Gear Controller instalados detrás del volante.",
+        "FuelTech e Gear Controller instalados atrás do volante.",
+        "FuelTech and Gear Controller installed behind the steering wheel."
+      ],
+      "60-01-chevette-fueltech-gear-controller": [
+        "Las dos mitades del panel con los acoples a la vista.",
+        "As duas metades do painel com os engates à vista.",
+        "Both panel halves with the mounting clips visible."
+      ],
+      "60-02-chevette-fueltech-gear-controller": [
+        "Vista frontal de una mitad y sus dos orificios inferiores.",
+        "Vista frontal de uma metade e seus dois furos inferiores.",
+        "Front view of one half with two lower holes."
+      ],
+      "60-04-chevette-fueltech-gear-controller": [
+        "Detalle del acople rápido sobre la base del panel.",
+        "Detalhe do engate rápido na base do painel.",
+        "Close-up of the quick release on the panel base."
+      ],
+      "60-05-chevette-fueltech-gear-controller": [
+        "Marco sin el acople y pestaña lateral de unión.",
+        "Moldura sem o engate e aba lateral de união.",
+        "Frame without the clip, showing the side joining tab."
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/panel-de-instrumentos-chevette-1982-1993-fueltech-ft300-ft350-ft400-ft500-gear",
+      "gallerySha256": [
+        "2912b359debf2a3054cda0a7e4c41451f9a6d925d7ce00aa0d6c98d6d8ce3310",
+        "5ef5ebfec537ccdb6b092300e33bb58b7a5388bfebeb4bb5d2837f8c6ab47078",
+        "0e7eb2390629fb639a33ab782f2c6e92bcc84fae0c79b7069b3c51dc89601ef2",
+        "23dde90ab412acecb367c80681962cd780ef266faefae5d98d926d58b19cc34b",
+        "cdaf2823384856e2063c2effaa4afea43b71ce7c5f6ccf56c3ef3285c3c4cce2"
+      ],
+      "originalSha256": [
+        "b73dffcd2a3401ffee2b6a353a1e0668c2e89863dd0278ff4002aced8d176427",
+        "a8ceb3af88e34f59e4b240e71c46fad0d76635fc57e24219b4a6004ed7d7b207",
+        "da0dc60e26ac781388d1d7cd9e0d7c2f29bd6a956bf6c0016e7f935384e164ca",
+        "8d7a418be0115bf8cf13f79585fa6bbce49ddb5b3b3b4e1f8f04493a1192dd29",
+        "9cd2d45189c7a326e8495d96eed9890c7f6c137fd21140c126be950c54b36143"
+      ]
+    }
   }
 ]

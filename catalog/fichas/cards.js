@@ -989,5 +989,205 @@ const FEATURED = {
       "title": "VW Gol G1 Octtane T1 T2 T3 ashtray ECU mount",
       "path": "products/vw-gol-g1-octtane-t1-t2-t3-ashtray-ecu-mount.html"
     }
+  },
+  "canards-side-grill-abarth-500-595-front-bumper-prerestyling-restyling-air-vent-o": {
+    "img": "catalog/fichas/img/51-02-abarth-500-595-canards.webp",
+    "batch": 6,
+    "price": 13,
+    "count": 4,
+    "tag": "Abarth 500 / 595 · Serie 3 · Pre-restyling / Restyling",
+    "keywords": "Abarth 500 / 595 Serie 3 · Pre-restyling / Restyling Paragolpes delantero Para-choque dianteiro Front bumper",
+    "es": {
+      "title": "Canards para rejillas laterales Abarth 500 y 595 Serie 3",
+      "path": "es/productos/canards-para-rejillas-laterales-abarth-500-y-595-serie-3.html"
+    },
+    "pt": {
+      "title": "Canards para grades laterais Abarth 500 e 595 Série 3",
+      "path": "pt/produtos/canards-para-grades-laterais-abarth-500-e-595-serie-3.html"
+    },
+    "en": {
+      "title": "Abarth 500 and 595 Series 3 front bumper canards",
+      "path": "products/abarth-500-and-595-series-3-front-bumper-canards.html"
+    }
+  },
+  "injepro-support-rectangular-air-diffuser-chevette-t3k-t4k-t5k-t3000-t4000-t5000": {
+    "img": "catalog/fichas/img/52-08-chevette-injepro-vent.webp",
+    "batch": 6,
+    "price": 10,
+    "count": 8,
+    "tag": "Chevrolet Chevette 1982–1993 · Injepro T3000 / T4000 / T5000",
+    "keywords": "Chevrolet Chevette 1982–1993 Injepro T3000 / T4000 / T5000 Rejilla central Difusor central Center vent t3k t4k t5k",
+    "es": {
+      "title": "Soporte Injepro T3000 T4000 T5000 para rejilla central Chevette 1982–1993",
+      "path": "es/productos/soporte-injepro-t3000-t4000-t5000-para-rejilla-central-chevette-1982-1993.html"
+    },
+    "pt": {
+      "title": "Suporte Injepro T3000 T4000 T5000 no difusor central Chevette 1982–1993",
+      "path": "pt/produtos/suporte-injepro-t3000-t4000-t5000-no-difusor-central-chevette-1982-1993.html"
+    },
+    "en": {
+      "title": "Chevette 1982–1993 Injepro T3000 T4000 T5000 center vent mount",
+      "path": "products/chevette-1982-1993-injepro-t3000-t4000-t5000-center-vent-mount.html"
+    }
+  },
+  "soporte-articulable-racetec-r1000-r750-wideband-con-para-sol": {
+    "img": "catalog/fichas/img/53-01-racetec-r1000-r750-wideband.webp",
+    "batch": 6,
+    "price": 10,
+    "count": 8,
+    "tag": "Universal · Racetec R1000 / R750 + Wideband",
+    "keywords": "Universal Racetec R1000 / R750 + Wideband Soporte articulado Suporte articulado Adjustable mount",
+    "es": {
+      "title": "Soporte articulado Racetec R1000 R750 con wideband y parasoles",
+      "path": "es/productos/soporte-articulado-racetec-r1000-r750-con-wideband-y-parasoles.html"
+    },
+    "pt": {
+      "title": "Suporte articulado Racetec R1000 R750 com wideband e quebra-sóis",
+      "path": "pt/produtos/suporte-articulado-racetec-r1000-r750-com-wideband-e-quebra-sois.html"
+    },
+    "en": {
+      "title": "Racetec R1000 R750 adjustable mount with wideband and sun visors",
+      "path": "products/racetec-r1000-r750-adjustable-mount-with-wideband-and-sun-visors.html"
+    }
+  },
+  "suporte-injepro-t3000-t4000-t5000-ford-escort-mk5-ventilacao-central": {
+    "img": "catalog/fichas/img/54-03-escort-mk5-injepro.webp",
+    "batch": 6,
+    "price": 12,
+    "count": 8,
+    "tag": "Ford Escort MK5 · Injepro T3000 / T4000 / T5000",
+    "keywords": "Ford Escort MK5 Injepro T3000 / T4000 / T5000 Rejilla central Difusor central Center vent",
+    "es": {
+      "title": "Soporte Injepro T3000 T4000 T5000 para rejilla central Ford Escort MK5",
+      "path": "es/productos/soporte-injepro-t3000-t4000-t5000-para-rejilla-central-ford-escort-mk5.html"
+    },
+    "pt": {
+      "title": "Suporte Injepro T3000 T4000 T5000 no difusor central Ford Escort MK5",
+      "path": "pt/produtos/suporte-injepro-t3000-t4000-t5000-no-difusor-central-ford-escort-mk5.html"
+    },
+    "en": {
+      "title": "Ford Escort MK5 Injepro T3000 T4000 T5000 center vent mount",
+      "path": "products/ford-escort-mk5-injepro-t3000-t4000-t5000-center-vent-mount.html"
+    }
+  },
+  "suporte-injepro-t3000-t4000-t5000-gol-g3-console-central-ecu-painel-racing": {
+    "img": "catalog/fichas/img/55-02-gol-g3-injepro.webp",
+    "batch": 6,
+    "price": 15,
+    "count": 5,
+    "tag": "VW Gol G3 · Injepro T3000 / T4000 / T5000",
+    "keywords": "VW Gol G3 Injepro T3000 / T4000 / T5000 Consola central Console central Center console",
+    "es": {
+      "title": "Soporte Injepro T3000 T4000 T5000 para consola central VW Gol G3",
+      "path": "es/productos/soporte-injepro-t3000-t4000-t5000-para-consola-central-vw-gol-g3.html"
+    },
+    "pt": {
+      "title": "Suporte Injepro T3000 T4000 T5000 no console central do Gol G3",
+      "path": "pt/produtos/suporte-injepro-t3000-t4000-t5000-no-console-central-do-gol-g3.html"
+    },
+    "en": {
+      "title": "VW Gol G3 Injepro T3000 T4000 T5000 center console mount",
+      "path": "products/vw-gol-g3-injepro-t3000-t4000-t5000-center-console-mount.html"
+    }
+  },
+  "fueltech-wideband-nano-button-mount-vw-gol-g3-1999-2005-dashboard-panel-suppor": {
+    "img": "catalog/fichas/img/56-01-gol-g3-wb-o2-nano-v1.webp",
+    "batch": 6,
+    "price": 8,
+    "count": 6,
+    "tag": "VW Gol G3 1999–2005 · FuelTech WB-O2 Nano V1",
+    "keywords": "VW Gol G3 1999–2005 FuelTech WB-O2 Nano V1 Botonera Botoeira Switch panel wb02 wbo2",
+    "es": {
+      "title": "Soporte FuelTech WB-O2 Nano V1 para botonera Gol G3 1999–2005",
+      "path": "es/productos/soporte-fueltech-wb-o2-nano-v1-para-botonera-gol-g3-1999-2005.html"
+    },
+    "pt": {
+      "title": "Suporte FuelTech WB-O2 Nano V1 na botoeira do Gol G3 1999–2005",
+      "path": "pt/produtos/suporte-fueltech-wb-o2-nano-v1-na-botoeira-do-gol-g3-1999-2005.html"
+    },
+    "en": {
+      "title": "VW Gol G3 1999–2005 FuelTech WB-O2 Nano V1 dash switch mount",
+      "path": "products/vw-gol-g3-1999-2005-fueltech-wb-o2-nano-v1-dash-switch-mount.html"
+    }
+  },
+  "fueltech-ft450-ft550-mount-vw-gol-g3-center-console-ecu-support-dashboard-racing": {
+    "img": "catalog/fichas/img/57-08-gol-g3-ft450-ft550-clips.webp",
+    "batch": 6,
+    "price": 15,
+    "count": 8,
+    "tag": "VW Gol G3 · FuelTech FT450 / FT550",
+    "keywords": "VW Gol G3 FuelTech FT450 / FT550 Consola central Console central Center console",
+    "es": {
+      "title": "Soporte FuelTech FT450 FT550 con trabas para consola del Gol G3",
+      "path": "es/productos/soporte-fueltech-ft450-ft550-con-trabas-para-consola-del-gol-g3.html"
+    },
+    "pt": {
+      "title": "Suporte FuelTech FT450 FT550 com travas no console do Gol G3",
+      "path": "pt/produtos/suporte-fueltech-ft450-ft550-com-travas-no-console-do-gol-g3.html"
+    },
+    "en": {
+      "title": "VW Gol G3 FuelTech FT450 FT550 center console mount with clips",
+      "path": "products/vw-gol-g3-fueltech-ft450-ft550-center-console-mount-with-clips.html"
+    }
+  },
+  "support-for-injepro-t3000-t4000-t5000-ashtray-for-gol-g1-gl-gts-gti-1988-t": {
+    "img": "catalog/fichas/img/58-06-gol-g1-injepro-ashtray.webp",
+    "batch": 6,
+    "price": 10,
+    "count": 10,
+    "tag": "VW Gol / Saveiro / Voyage / Parati · 1988–1994 · Injepro T3000 / T4000 / T5000",
+    "keywords": "VW Gol / Saveiro / Voyage / Parati · 1988–1994 Injepro T3000 / T4000 / T5000 Cenicero Cinzeiro Ashtray gl gts gti gol quadrado summer gls sport",
+    "es": {
+      "title": "Soporte Injepro T3000 T4000 T5000 para cenicero Gol G1 con tablero satélite 1988–1994",
+      "path": "es/productos/soporte-injepro-t3000-t4000-t5000-para-cenicero-gol-g1-con-tablero-satelite-1988-1994.html"
+    },
+    "pt": {
+      "title": "Suporte Injepro T3000 T4000 T5000 no cinzeiro Gol Quadrado painel satélite 1988–1994",
+      "path": "pt/produtos/suporte-injepro-t3000-t4000-t5000-no-cinzeiro-gol-quadrado-painel-satelite-1988-1994.html"
+    },
+    "en": {
+      "title": "VW Gol G1 satellite dashboard ashtray mount for Injepro T3000 T4000 T5000 1988–1994",
+      "path": "products/vw-gol-g1-satellite-dashboard-ashtray-mount-for-injepro-t3000-t4000-t5000-1988-1994.html"
+    }
+  },
+  "ventilation-bracket-vw-up-amarok-for-fueltech-wb-o2-nano-v2-and-nano-pro-ven": {
+    "img": "catalog/fichas/img/59-09-vw-up-amarok-nano.webp",
+    "batch": 6,
+    "price": 8,
+    "count": 9,
+    "tag": "VW Up / Amarok · FuelTech Nano Pro / WB-O2 Nano V2",
+    "keywords": "VW Up / Amarok FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
+    "es": {
+      "title": "Soporte de rejilla VW Up y Amarok para FuelTech Nano Pro y WB-O2 Nano V2",
+      "path": "es/productos/soporte-de-rejilla-vw-up-y-amarok-para-fueltech-nano-pro-y-wb-o2-nano-v2.html"
+    },
+    "pt": {
+      "title": "Suporte no difusor VW Up e Amarok para FuelTech Nano Pro e WB-O2 Nano V2",
+      "path": "pt/produtos/suporte-no-difusor-vw-up-e-amarok-para-fueltech-nano-pro-e-wb-o2-nano-v2.html"
+    },
+    "en": {
+      "title": "VW Up and Amarok FuelTech Nano Pro and WB-O2 Nano V2 vent pod",
+      "path": "products/vw-up-and-amarok-fueltech-nano-pro-and-wb-o2-nano-v2-vent-pod.html"
+    }
+  },
+  "panel-de-instrumentos-chevette-1982-1993-fueltech-ft300-ft350-ft400-ft500-gear": {
+    "img": "catalog/fichas/img/60-03-chevette-fueltech-gear-controller.webp",
+    "batch": 6,
+    "price": 25,
+    "count": 5,
+    "tag": "Chevrolet Chevette 1982–1993 · FT300 / FT350 / FT400 / FT500 + Gear Controller",
+    "keywords": "Chevrolet Chevette 1982–1993 FT300 / FT350 / FT400 / FT500 + Gear Controller Panel de instrumentos Painel de instrumentos Instrument panel",
+    "es": {
+      "title": "Panel Chevette 1982–1993 para FuelTech FT300 FT350 FT400 FT500 y Gear Controller",
+      "path": "es/productos/panel-chevette-1982-1993-para-fueltech-ft300-ft350-ft400-ft500-y-gear-controller.html"
+    },
+    "pt": {
+      "title": "Painel Chevette 1982–1993 FuelTech FT300 FT350 FT400 FT500 e Gear Controller",
+      "path": "pt/produtos/painel-chevette-1982-1993-fueltech-ft300-ft350-ft400-ft500-e-gear-controller.html"
+    },
+    "en": {
+      "title": "Chevette 1982–1993 FuelTech FT300 FT350 FT400 FT500 and Gear Controller dash panel",
+      "path": "products/chevette-1982-1993-fueltech-ft300-ft350-ft400-ft500-and-gear-controller-dash-panel.html"
+    }
   }
 };
