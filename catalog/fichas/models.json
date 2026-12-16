@@ -16902,29 +16902,29 @@
     "keywords": "Soporte articulado de cuatro puntos Suporte articulado de quatro pontos Four-point adjustable mount FuelTech FT450 / FT550",
     "images": {
       "121-03-jg3d": [
-        "Soporte articulado de cuatro puntos FuelTech FT450 / FT550 · Vista 1 / 5",
-        "Suporte articulado de quatro pontos FuelTech FT450 / FT550 · Vista 1 / 5",
-        "Four-point adjustable mount FuelTech FT450 / FT550 · View 1 / 5"
+        "Frente de la FuelTech con el soporte debajo de la pantalla",
+        "Frente da FuelTech com o suporte sob a tela",
+        "FuelTech display with the mount below the screen"
       ],
       "121-01-jg3d": [
-        "Soporte articulado de cuatro puntos FuelTech FT450 / FT550 · Vista 2 / 5",
-        "Suporte articulado de quatro pontos FuelTech FT450 / FT550 · Vista 2 / 5",
-        "Four-point adjustable mount FuelTech FT450 / FT550 · View 2 / 5"
+        "Fijación trasera de la FuelTech en el habitáculo",
+        "Fixação traseira da FuelTech no habitáculo",
+        "Rear of the FuelTech mount inside the car"
       ],
       "121-02-jg3d": [
-        "Soporte articulado de cuatro puntos FuelTech FT450 / FT550 · Vista 3 / 5",
-        "Suporte articulado de quatro pontos FuelTech FT450 / FT550 · Vista 3 / 5",
-        "Four-point adjustable mount FuelTech FT450 / FT550 · View 3 / 5"
+        "Placa de soporte con los cuatro puntos de fijación",
+        "Placa do suporte com os quatro pontos de fixação",
+        "Mounting plate with all four attachment points"
       ],
       "121-04-jg3d": [
-        "Soporte articulado de cuatro puntos FuelTech FT450 / FT550 · Vista 4 / 5",
-        "Suporte articulado de quatro pontos FuelTech FT450 / FT550 · Vista 4 / 5",
-        "Four-point adjustable mount FuelTech FT450 / FT550 · View 4 / 5"
+        "Vista trasera de la pantalla y la base ranurada",
+        "Vista traseira da tela e da base com rasgos",
+        "Rear view of the display and slotted base"
       ],
       "121-05-jg3d": [
-        "Soporte articulado de cuatro puntos FuelTech FT450 / FT550 · Vista 5 / 5",
-        "Suporte articulado de quatro pontos FuelTech FT450 / FT550 · Vista 5 / 5",
-        "Four-point adjustable mount FuelTech FT450 / FT550 · View 5 / 5"
+        "Pantalla orientada hacia el conductor sobre el tablero",
+        "Tela voltada para o motorista sobre o painel",
+        "Dash-mounted display angled towards the driver"
       ]
     },
     "source": {
@@ -16944,7 +16944,8 @@
       ],
       "jpegSizes": {},
       "webpOriginals": []
-    }
+    },
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -17028,19 +17029,19 @@
     "keywords": "Llave para engranaje del compresor Chave para engrenagem do compressor Supercharger gear wrench Sea-Doo 529036025",
     "images": {
       "122-03-jg3d": [
-        "Llave para engranaje del compresor Sea-Doo 529036025 · Vista 1 / 3",
-        "Chave para engrenagem do compressor Sea-Doo 529036025 · Vista 1 / 3",
-        "Supercharger gear wrench Sea-Doo 529036025 · View 1 / 3"
+        "Llaves Sea-Doo en azul y verde",
+        "Chaves Sea-Doo em azul e verde",
+        "Blue and green Sea-Doo wrenches"
       ],
       "122-01-jg3d": [
-        "Llave para engranaje del compresor Sea-Doo 529036025 · Vista 2 / 3",
-        "Chave para engrenagem do compressor Sea-Doo 529036025 · Vista 2 / 3",
-        "Supercharger gear wrench Sea-Doo 529036025 · View 2 / 3"
+        "Detalle del dentado interior de la llave",
+        "Detalhe dos dentes internos da chave",
+        "Close-up of the teeth inside the wrench"
       ],
       "122-02-jg3d": [
-        "Llave para engranaje del compresor Sea-Doo 529036025 · Vista 3 / 3",
-        "Chave para engrenagem do compressor Sea-Doo 529036025 · Vista 3 / 3",
-        "Supercharger gear wrench Sea-Doo 529036025 · View 3 / 3"
+        "Perfil del mango con orificio en el extremo",
+        "Perfil do cabo com furo na ponta",
+        "Handle profile with a hole at the tip"
       ]
     },
     "source": {
@@ -17070,7 +17071,8 @@
       },
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -17154,24 +17156,24 @@
     "keywords": "Impulsor de bomba de agua Rotor da bomba de água Water pump impeller Sea-Doo 420922801",
     "images": {
       "123-01-jg3d": [
-        "Impulsor de bomba de agua Sea-Doo 420922801 · Vista 1 / 4",
-        "Rotor da bomba de água Sea-Doo 420922801 · Vista 1 / 4",
-        "Water pump impeller Sea-Doo 420922801 · View 1 / 4"
+        "Paletas curvas del impulsor Sea-Doo",
+        "Pás curvas do rotor Sea-Doo",
+        "Curved vanes on the Sea-Doo impeller"
       ],
       "123-02-jg3d": [
-        "Impulsor de bomba de agua Sea-Doo 420922801 · Vista 2 / 4",
-        "Rotor da bomba de água Sea-Doo 420922801 · Vista 2 / 4",
-        "Water pump impeller Sea-Doo 420922801 · View 2 / 4"
+        "Distribución de las paletas alrededor del eje",
+        "Distribuição das pás ao redor do eixo",
+        "Vane layout around the shaft opening"
       ],
       "123-03-jg3d": [
-        "Impulsor de bomba de agua Sea-Doo 420922801 · Vista 3 / 4",
-        "Rotor da bomba de água Sea-Doo 420922801 · Vista 3 / 4",
-        "Water pump impeller Sea-Doo 420922801 · View 3 / 4"
+        "Altura de las paletas vista de perfil",
+        "Altura das pás vista de lado",
+        "Side view showing vane height"
       ],
       "123-04-jg3d": [
-        "Impulsor de bomba de agua Sea-Doo 420922801 · Vista 4 / 4",
-        "Rotor da bomba de água Sea-Doo 420922801 · Vista 4 / 4",
-        "Water pump impeller Sea-Doo 420922801 · View 4 / 4"
+        "Cara posterior del disco con orificios alrededor del centro",
+        "Face traseira do disco com furos ao redor do centro",
+        "Back of the disc with holes around the centre"
       ]
     },
     "source": {
@@ -17207,7 +17209,8 @@
       },
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -17291,24 +17294,24 @@
     "keywords": "Mango horqueta para accesorios de pileta Cabo em garfo para acessórios de piscina Pool accessory fork handle Vulcano",
     "images": {
       "124-01-jg3d": [
-        "Mango horqueta para accesorios de pileta Vulcano · Vista 1 / 4",
-        "Cabo em garfo para acessórios de piscina Vulcano · Vista 1 / 4",
-        "Pool accessory fork handle Vulcano · View 1 / 4"
+        "Horqueta Vulcano con el alojamiento del mango a la derecha",
+        "Garfo Vulcano com encaixe do cabo à direita",
+        "Vulcano fork with the pole socket on the right"
       ],
       "124-02-jg3d": [
-        "Mango horqueta para accesorios de pileta Vulcano · Vista 2 / 4",
-        "Cabo em garfo para acessórios de piscina Vulcano · Vista 2 / 4",
-        "Pool accessory fork handle Vulcano · View 2 / 4"
+        "Plano con la cota del diámetro del mango",
+        "Desenho com a medida do diâmetro do cabo",
+        "Drawing showing the pole diameter"
       ],
       "124-03-jg3d": [
-        "Mango horqueta para accesorios de pileta Vulcano · Vista 3 / 4",
-        "Cabo em garfo para acessórios de piscina Vulcano · Vista 3 / 4",
-        "Pool accessory fork handle Vulcano · View 3 / 4"
+        "Extremos de la horqueta y orificios laterales",
+        "Pontas do garfo e furos laterais",
+        "Fork tips and side holes"
       ],
       "124-04-jg3d": [
-        "Mango horqueta para accesorios de pileta Vulcano · Vista 4 / 4",
-        "Cabo em garfo para acessórios de piscina Vulcano · Vista 4 / 4",
-        "Pool accessory fork handle Vulcano · View 4 / 4"
+        "Dos piezas blancas con extremos redondeados",
+        "Duas peças brancas com pontas arredondadas",
+        "Two white pieces with rounded ends"
       ]
     },
     "source": {
@@ -17344,7 +17347,8 @@
       },
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -17428,29 +17432,29 @@
     "keywords": "Codo de salida para hidrolavadora Cotovelo de saída para lavadora de alta pressão Pressure washer outlet elbow Kärcher K2 · 4.063-914.0",
     "images": {
       "125-01-jg3d": [
-        "Codo de salida para hidrolavadora Kärcher K2 · 4.063-914.0 · Vista 1 / 5",
-        "Cotovelo de saída para lavadora de alta pressão Kärcher K2 · 4.063-914.0 · Vista 1 / 5",
-        "Pressure washer outlet elbow Kärcher K2 · 4.063-914.0 · View 1 / 5"
+        "Codo de salida Kärcher K2 con la rosca a la derecha",
+        "Cotovelo de saída Kärcher K2 com a rosca à direita",
+        "Kärcher K2 outlet elbow with the thread on the right"
       ],
       "125-02-jg3d": [
-        "Codo de salida para hidrolavadora Kärcher K2 · 4.063-914.0 · Vista 2 / 5",
-        "Cotovelo de saída para lavadora de alta pressão Kärcher K2 · 4.063-914.0 · Vista 2 / 5",
-        "Pressure washer outlet elbow Kärcher K2 · 4.063-914.0 · View 2 / 5"
+        "Cara opuesta del conducto y unión acodada",
+        "Lado oposto do tubo e da conexão em ângulo",
+        "Opposite side of the tube and angled joint"
       ],
       "125-03-jg3d": [
-        "Codo de salida para hidrolavadora Kärcher K2 · 4.063-914.0 · Vista 3 / 5",
-        "Cotovelo de saída para lavadora de alta pressão Kärcher K2 · 4.063-914.0 · Vista 3 / 5",
-        "Pressure washer outlet elbow Kärcher K2 · 4.063-914.0 · View 3 / 5"
+        "Vista superior del conducto entre las dos conexiones",
+        "Vista superior do tubo entre as duas conexões",
+        "Top view of the tube between the two fittings"
       ],
       "125-04-jg3d": [
-        "Codo de salida para hidrolavadora Kärcher K2 · 4.063-914.0 · Vista 4 / 5",
-        "Cotovelo de saída para lavadora de alta pressão Kärcher K2 · 4.063-914.0 · Vista 4 / 5",
-        "Pressure washer outlet elbow Kärcher K2 · 4.063-914.0 · View 4 / 5"
+        "Detalle del alojamiento del lado de la bomba",
+        "Detalhe do encaixe do lado da bomba",
+        "Close-up of the pump-side socket"
       ],
       "125-05-jg3d": [
-        "Codo de salida para hidrolavadora Kärcher K2 · 4.063-914.0 · Vista 5 / 5",
-        "Cotovelo de saída para lavadora de alta pressão Kärcher K2 · 4.063-914.0 · Vista 5 / 5",
-        "Pressure washer outlet elbow Kärcher K2 · 4.063-914.0 · View 5 / 5"
+        "Rosca exterior y nervios de refuerzo de la salida",
+        "Rosca externa e nervuras de reforço da saída",
+        "External thread and reinforcing ribs at the outlet"
       ]
     },
     "source": {
@@ -17471,7 +17475,8 @@
       "jpegSizes": {},
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -17555,14 +17560,14 @@
     "keywords": "Caja robusta de almacenamiento con junta Caixa resistente para armazenamento com vedação Rugged storage box with gasket JG3D",
     "images": {
       "126-01-jg3d": [
-        "Caja robusta de almacenamiento con junta JG3D · Vista 1 / 2",
-        "Caixa resistente para armazenamento com vedação JG3D · Vista 1 / 2",
-        "Rugged storage box with gasket JG3D · View 1 / 2"
+        "Caja cerrada con traba roja en el extremo",
+        "Caixa fechada com trava vermelha na ponta",
+        "Closed case with a red latch at the end"
       ],
       "126-02-jg3d": [
-        "Caja robusta de almacenamiento con junta JG3D · Vista 2 / 2",
-        "Caixa resistente para armazenamento com vedação JG3D · Vista 2 / 2",
-        "Rugged storage box with gasket JG3D · View 2 / 2"
+        "Interior del cuerpo y de la tapa con la caja abierta",
+        "Interior da caixa e da tampa com a caixa aberta",
+        "Open case showing the inside of the body and lid"
       ]
     },
     "source": {
@@ -17590,7 +17595,8 @@
       "6 archivos",
       "6 arquivos",
       "6 files"
-    ]
+    ],
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -17674,24 +17680,24 @@
     "keywords": "Bisagras universales para caja de herramientas Dobradiças universais para caixa de ferramentas Universal toolbox repair hinges JG3D",
     "images": {
       "127-02-jg3d": [
-        "Bisagras universales para caja de herramientas JG3D · Vista 1 / 4",
-        "Dobradiças universais para caixa de ferramentas JG3D · Vista 1 / 4",
-        "Universal toolbox repair hinges JG3D · View 1 / 4"
+        "Bisagra armada con las dos hojas desplegadas",
+        "Dobradiça montada com as duas abas abertas",
+        "Assembled hinge with both leaves open"
       ],
       "127-01-jg3d": [
-        "Bisagras universales para caja de herramientas JG3D · Vista 2 / 4",
-        "Dobradiças universais para caixa de ferramentas JG3D · Vista 2 / 4",
-        "Universal toolbox repair hinges JG3D · View 2 / 4"
+        "Plano de la bisagra con las medidas de fijación",
+        "Desenho da dobradiça com as medidas de fixação",
+        "Dimensioned drawing of the hinge mounting points"
       ],
       "127-03-jg3d": [
-        "Bisagras universales para caja de herramientas JG3D · Vista 3 / 4",
-        "Dobradiças universais para caixa de ferramentas JG3D · Vista 3 / 4",
-        "Universal toolbox repair hinges JG3D · View 3 / 4"
+        "Distribución de los orificios a ambos lados del eje",
+        "Posição dos furos nos dois lados do eixo",
+        "Hole layout on either side of the hinge pin"
       ],
       "127-04-jg3d": [
-        "Bisagras universales para caja de herramientas JG3D · Vista 4 / 4",
-        "Dobradiças universais para caixa de ferramentas JG3D · Vista 4 / 4",
-        "Universal toolbox repair hinges JG3D · View 4 / 4"
+        "Detalle de la bisagra rota en la caja de herramientas",
+        "Detalhe da dobradiça quebrada na caixa de ferramentas",
+        "Broken hinge on the original toolbox"
       ]
     },
     "source": {
@@ -17723,7 +17729,8 @@
       },
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -17807,19 +17814,19 @@
     "keywords": "Soporte para batería Suporte para bateria Battery holder Milwaukee M12",
     "images": {
       "128-01-jg3d": [
-        "Soporte para batería Milwaukee M12 · Vista 1 / 3",
-        "Suporte para bateria Milwaukee M12 · Vista 1 / 3",
-        "Battery holder Milwaukee M12 · View 1 / 3"
+        "Soporte rojo junto a la batería Milwaukee M12",
+        "Suporte vermelho ao lado da bateria Milwaukee M12",
+        "Red holder next to the Milwaukee M12 battery"
       ],
       "128-02-jg3d": [
-        "Soporte para batería Milwaukee M12 · Vista 2 / 3",
-        "Suporte para bateria Milwaukee M12 · Vista 2 / 3",
-        "Battery holder Milwaukee M12 · View 2 / 3"
+        "Alojamiento cilíndrico y pestañas laterales de fijación",
+        "Encaixe cilíndrico e abas laterais de fixação",
+        "Cylindrical socket and side mounting tabs"
       ],
       "128-03-jg3d": [
-        "Soporte para batería Milwaukee M12 · Vista 3 / 3",
-        "Suporte para bateria Milwaukee M12 · Vista 3 / 3",
-        "Battery holder Milwaukee M12 · View 3 / 3"
+        "Perfil del soporte con el respaldo elevado",
+        "Perfil do suporte com a parte traseira elevada",
+        "Side profile showing the raised back"
       ]
     },
     "source": {
@@ -17849,7 +17856,8 @@
       },
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -17933,19 +17941,19 @@
     "keywords": "Caja de almacenamiento sin tornillos Caixa de armazenamento sem parafusos Screwless storage box JG3D",
     "images": {
       "129-01-jg3d": [
-        "Caja de almacenamiento sin tornillos JG3D · Vista 1 / 3",
-        "Caixa de armazenamento sem parafusos JG3D · Vista 1 / 3",
-        "Screwless storage box JG3D · View 1 / 3"
+        "Caja roja abierta con el cierre hacia adelante",
+        "Caixa vermelha aberta com o fecho à frente",
+        "Open red case with the latch facing forward"
       ],
       "129-02-jg3d": [
-        "Caja de almacenamiento sin tornillos JG3D · Vista 2 / 3",
-        "Caixa de armazenamento sem parafusos JG3D · Vista 2 / 3",
-        "Screwless storage box JG3D · View 2 / 3"
+        "Interior de las dos mitades y unión de la tapa",
+        "Interior das duas metades e articulação da tampa",
+        "Inside both halves and the lid hinge"
       ],
       "129-03-jg3d": [
-        "Caja de almacenamiento sin tornillos JG3D · Vista 3 / 3",
-        "Caixa de armazenamento sem parafusos JG3D · Vista 3 / 3",
-        "Screwless storage box JG3D · View 3 / 3"
+        "Caja sin tornillos con el cierre negro trabado",
+        "Caixa sem parafusos com o fecho preto travado",
+        "Screwless case with the black latch fastened"
       ]
     },
     "source": {
@@ -17979,7 +17987,8 @@
       "4 archivos",
       "4 arquivos",
       "4 files"
-    ]
+    ],
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -18063,19 +18072,19 @@
     "keywords": "Clip en C para gatillo de hidrolavadora Presilha em C para gatilho da lavadora Pressure washer trigger C-clip Kärcher 50371850",
     "images": {
       "130-03-jg3d": [
-        "Clip en C para gatillo de hidrolavadora Kärcher 50371850 · Vista 1 / 3",
-        "Presilha em C para gatilho da lavadora Kärcher 50371850 · Vista 1 / 3",
-        "Pressure washer trigger C-clip Kärcher 50371850 · View 1 / 3"
+        "Clip en C con las dos puntas de retención",
+        "Presilha em C com as duas pontas de retenção",
+        "C-clip with both retaining tips visible"
       ],
       "130-01-jg3d": [
-        "Clip en C para gatillo de hidrolavadora Kärcher 50371850 · Vista 2 / 3",
-        "Presilha em C para gatilho da lavadora Kärcher 50371850 · Vista 2 / 3",
-        "Pressure washer trigger C-clip Kärcher 50371850 · View 2 / 3"
+        "Posición del clip junto a la conexión de la manguera",
+        "Posição da presilha junto à conexão da mangueira",
+        "Clip position next to the hose fitting"
       ],
       "130-02-jg3d": [
-        "Clip en C para gatillo de hidrolavadora Kärcher 50371850 · Vista 3 / 3",
-        "Presilha em C para gatilho da lavadora Kärcher 50371850 · Vista 3 / 3",
-        "Pressure washer trigger C-clip Kärcher 50371850 · View 3 / 3"
+        "Cara plana de la presilla con ranura rectangular",
+        "Face plana da presilha com rasgo retangular",
+        "Flat face of the clip with its rectangular slot"
       ]
     },
     "source": {
@@ -18103,7 +18112,8 @@
         "130-01-jg3d"
       ]
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -18187,19 +18197,19 @@
     "keywords": "Soporte para accesorios de hidrolavadora Suporte para acessórios de lavadora Pressure washer accessory holder Kärcher K2 / K3 / K5",
     "images": {
       "131-01-jg3d": [
-        "Soporte para accesorios de hidrolavadora Kärcher K2 / K3 / K5 · Vista 1 / 3",
-        "Suporte para acessórios de lavadora Kärcher K2 / K3 / K5 · Vista 1 / 3",
-        "Pressure washer accessory holder Kärcher K2 / K3 / K5 · View 1 / 3"
+        "Horquilla abierta para accesorios Kärcher",
+        "Garfo aberto para acessórios Kärcher",
+        "Open fork for Kärcher accessories"
       ],
       "131-02-jg3d": [
-        "Soporte para accesorios de hidrolavadora Kärcher K2 / K3 / K5 · Vista 2 / 3",
-        "Suporte para acessórios de lavadora Kärcher K2 / K3 / K5 · Vista 2 / 3",
-        "Pressure washer accessory holder Kärcher K2 / K3 / K5 · View 2 / 3"
+        "Perfil del brazo y la placa de montaje",
+        "Perfil do braço e da placa de montagem",
+        "Side view of the arm and mounting plate"
       ],
       "131-03-jg3d": [
-        "Soporte para accesorios de hidrolavadora Kärcher K2 / K3 / K5 · Vista 3 / 3",
-        "Suporte para acessórios de lavadora Kärcher K2 / K3 / K5 · Vista 3 / 3",
-        "Pressure washer accessory holder Kärcher K2 / K3 / K5 · View 3 / 3"
+        "Frente del soporte con los dos orificios de fijación",
+        "Frente do suporte com os dois furos de fixação",
+        "Front of the holder showing both mounting holes"
       ]
     },
     "source": {
@@ -18229,7 +18239,8 @@
       },
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -18313,34 +18324,34 @@
     "keywords": "Caja para fuente de laboratorio Gabinete para fonte de bancada Bench power supply enclosure DPS3003 / DPS3005 · USB-C",
     "images": {
       "132-04-jg3d": [
-        "Caja para fuente de laboratorio DPS3003 / DPS3005 · USB-C · Vista 1 / 6",
-        "Gabinete para fonte de bancada DPS3003 / DPS3005 · USB-C · Vista 1 / 6",
-        "Bench power supply enclosure DPS3003 / DPS3005 · USB-C · View 1 / 6"
+        "Fuente de laboratorio armada con pantalla y bornes frontales",
+        "Fonte de bancada montada com tela e bornes frontais",
+        "Assembled bench supply with display and front terminals"
       ],
       "132-01-jg3d": [
-        "Caja para fuente de laboratorio DPS3003 / DPS3005 · USB-C · Vista 2 / 6",
-        "Gabinete para fonte de bancada DPS3003 / DPS3005 · USB-C · Vista 2 / 6",
-        "Bench power supply enclosure DPS3003 / DPS3005 · USB-C · View 2 / 6"
+        "Rejilla de ventilación y conexiones traseras del gabinete",
+        "Grade de ventilação e conexões traseiras do gabinete",
+        "Vent slots and connectors on the back of the enclosure"
       ],
       "132-02-jg3d": [
-        "Caja para fuente de laboratorio DPS3003 / DPS3005 · USB-C · Vista 3 / 6",
-        "Gabinete para fonte de bancada DPS3003 / DPS3005 · USB-C · Vista 3 / 6",
-        "Bench power supply enclosure DPS3003 / DPS3005 · USB-C · View 3 / 6"
+        "Panel trasero con los recortes para los conectores",
+        "Painel traseiro com os recortes para os conectores",
+        "Rear panel showing the connector cutouts"
       ],
       "132-03-jg3d": [
-        "Caja para fuente de laboratorio DPS3003 / DPS3005 · USB-C · Vista 4 / 6",
-        "Gabinete para fonte de bancada DPS3003 / DPS3005 · USB-C · Vista 4 / 6",
-        "Bench power supply enclosure DPS3003 / DPS3005 · USB-C · View 4 / 6"
+        "Módulo de la fuente fuera del gabinete",
+        "Módulo da fonte fora do gabinete",
+        "Power supply module outside the enclosure"
       ],
       "132-05-jg3d": [
-        "Caja para fuente de laboratorio DPS3003 / DPS3005 · USB-C · Vista 5 / 6",
-        "Gabinete para fonte de bancada DPS3003 / DPS3005 · USB-C · Vista 5 / 6",
-        "Bench power supply enclosure DPS3003 / DPS3005 · USB-C · View 5 / 6"
+        "Detalle del mando y los bornes debajo de la pantalla",
+        "Detalhe do botão de ajuste e dos bornes abaixo da tela",
+        "Adjustment knob and terminals below the display"
       ],
       "132-06-jg3d": [
-        "Caja para fuente de laboratorio DPS3003 / DPS3005 · USB-C · Vista 6 / 6",
-        "Gabinete para fonte de bancada DPS3003 / DPS3005 · USB-C · Vista 6 / 6",
-        "Bench power supply enclosure DPS3003 / DPS3005 · USB-C · View 6 / 6"
+        "Esquema de conexión de la fuente con entrada USB-C",
+        "Diagrama de ligação da fonte com entrada USB-C",
+        "Wiring diagram for the USB-C power supply"
       ]
     },
     "source": {
@@ -18384,7 +18395,8 @@
       },
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -18468,24 +18480,24 @@
     "keywords": "Soporte deslizante para batería Suporte de encaixe para bateria Slide-on battery holder Milwaukee M18",
     "images": {
       "133-01-jg3d": [
-        "Soporte deslizante para batería Milwaukee M18 · Vista 1 / 4",
-        "Suporte de encaixe para bateria Milwaukee M18 · Vista 1 / 4",
-        "Slide-on battery holder Milwaukee M18 · View 1 / 4"
+        "Soporte rojo acoplado a la batería Milwaukee M18",
+        "Suporte vermelho encaixado na bateria Milwaukee M18",
+        "Red holder fitted to a Milwaukee M18 battery"
       ],
       "133-02-jg3d": [
-        "Soporte deslizante para batería Milwaukee M18 · Vista 2 / 4",
-        "Suporte de encaixe para bateria Milwaukee M18 · Vista 2 / 4",
-        "Slide-on battery holder Milwaukee M18 · View 2 / 4"
+        "Detalle de las guías y los orificios de la base",
+        "Detalhe das guias e dos furos da base",
+        "Close-up of the rails and base holes"
       ],
       "133-03-jg3d": [
-        "Soporte deslizante para batería Milwaukee M18 · Vista 3 / 4",
-        "Suporte de encaixe para bateria Milwaukee M18 · Vista 3 / 4",
-        "Slide-on battery holder Milwaukee M18 · View 3 / 4"
+        "Vista frontal del encastre deslizante M18",
+        "Vista frontal do encaixe deslizante M18",
+        "Front view of the M18 slide-in slot"
       ],
       "133-04-jg3d": [
-        "Soporte deslizante para batería Milwaukee M18 · Vista 4 / 4",
-        "Suporte de encaixe para bateria Milwaukee M18 · Vista 4 / 4",
-        "Slide-on battery holder Milwaukee M18 · View 4 / 4"
+        "Soporte instalado en un panel de madera",
+        "Suporte instalado em um painel de madeira",
+        "Holder mounted on a wooden panel"
       ]
     },
     "source": {
@@ -18521,7 +18533,8 @@
       },
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -18605,24 +18618,24 @@
     "keywords": "Engranaje para hidrolavadora Engrenagem para lavadora de alta pressão Pressure washer gear Kärcher K2 · 5.352-093",
     "images": {
       "134-02-jg3d": [
-        "Engranaje para hidrolavadora Kärcher K2 · 5.352-093 · Vista 1 / 4",
-        "Engrenagem para lavadora de alta pressão Kärcher K2 · 5.352-093 · Vista 1 / 4",
-        "Pressure washer gear Kärcher K2 · 5.352-093 · View 1 / 4"
+        "Engranajes blancos superpuestos para comparar el dentado",
+        "Engrenagens brancas sobrepostas para comparar os dentes",
+        "White gears stacked to compare tooth profiles"
       ],
       "134-01-jg3d": [
-        "Engranaje para hidrolavadora Kärcher K2 · 5.352-093 · Vista 2 / 4",
-        "Engrenagem para lavadora de alta pressão Kärcher K2 · 5.352-093 · Vista 2 / 4",
-        "Pressure washer gear Kärcher K2 · 5.352-093 · View 2 / 4"
+        "Dos engranajes Kärcher K2 sobre la mesa de trabajo",
+        "Duas engrenagens Kärcher K2 na bancada",
+        "Two Kärcher K2 gears on the workbench"
       ],
       "134-03-jg3d": [
-        "Engranaje para hidrolavadora Kärcher K2 · 5.352-093 · Vista 3 / 4",
-        "Engrenagem para lavadora de alta pressão Kärcher K2 · 5.352-093 · Vista 3 / 4",
-        "Pressure washer gear Kärcher K2 · 5.352-093 · View 3 / 4"
+        "Detalle de los dientes rectos y el orificio central",
+        "Detalhe dos dentes retos e do furo central",
+        "Straight gear teeth and central bore"
       ],
       "134-04-jg3d": [
-        "Engranaje para hidrolavadora Kärcher K2 · 5.352-093 · Vista 4 / 4",
-        "Engrenagem para lavadora de alta pressão Kärcher K2 · 5.352-093 · Vista 4 / 4",
-        "Pressure washer gear Kärcher K2 · 5.352-093 · View 4 / 4"
+        "Contorno de la corona dentada visto de frente",
+        "Contorno da coroa dentada visto de frente",
+        "Front view of the toothed ring"
       ]
     },
     "source": {
@@ -18641,7 +18654,8 @@
       "jpegSizes": {},
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -18725,29 +18739,29 @@
     "keywords": "Protector de base para termo Protetor de base para garrafa térmica Vacuum flask base protector Stanley 1.4 L",
     "images": {
       "135-04-jg3d": [
-        "Protector de base para termo Stanley 1.4 L · Vista 1 / 5",
-        "Protetor de base para garrafa térmica Stanley 1.4 L · Vista 1 / 5",
-        "Vacuum flask base protector Stanley 1.4 L · View 1 / 5"
+        "Termo Stanley de 1,4 L con el protector colocado",
+        "Garrafa Stanley de 1,4 L com o protetor instalado",
+        "Stanley 1.4 L flask with the protector fitted"
       ],
       "135-01-jg3d": [
-        "Protector de base para termo Stanley 1.4 L · Vista 2 / 5",
-        "Protetor de base para garrafa térmica Stanley 1.4 L · Vista 2 / 5",
-        "Vacuum flask base protector Stanley 1.4 L · View 2 / 5"
+        "Interior del protector con abertura circular",
+        "Interior do protetor com abertura circular",
+        "Inside the protector showing the circular opening"
       ],
       "135-02-jg3d": [
-        "Protector de base para termo Stanley 1.4 L · Vista 3 / 5",
-        "Protetor de base para garrafa térmica Stanley 1.4 L · Vista 3 / 5",
-        "Vacuum flask base protector Stanley 1.4 L · View 3 / 5"
+        "Altura del borde exterior del protector",
+        "Altura da borda externa do protetor",
+        "Height of the outer rim"
       ],
       "135-03-jg3d": [
-        "Protector de base para termo Stanley 1.4 L · Vista 4 / 5",
-        "Protetor de base para garrafa térmica Stanley 1.4 L · Vista 4 / 5",
-        "Vacuum flask base protector Stanley 1.4 L · View 4 / 5"
+        "Base metálica del termo visible a través del aro",
+        "Base metálica da garrafa visível pelo anel",
+        "Metal base of the flask visible through the ring"
       ],
       "135-05-jg3d": [
-        "Protector de base para termo Stanley 1.4 L · Vista 5 / 5",
-        "Protetor de base para garrafa térmica Stanley 1.4 L · Vista 5 / 5",
-        "Vacuum flask base protector Stanley 1.4 L · View 5 / 5"
+        "Detalle del ajuste del aro negro al cuerpo del termo",
+        "Detalhe do encaixe do anel preto na garrafa",
+        "Close-up of the black ring fitted around the flask"
       ]
     },
     "source": {
@@ -18768,7 +18782,8 @@
       "jpegSizes": {},
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -18852,34 +18867,34 @@
     "keywords": "Soporte para herramienta inalámbrica Suporte para ferramenta sem fio Cordless tool holder Makita 12V CXT",
     "images": {
       "136-05-jg3d": [
-        "Soporte para herramienta inalámbrica Makita 12V CXT · Vista 1 / 6",
-        "Suporte para ferramenta sem fio Makita 12V CXT · Vista 1 / 6",
-        "Cordless tool holder Makita 12V CXT · View 1 / 6"
+        "Frente del soporte Makita CXT con dos guías paralelas",
+        "Frente do suporte Makita CXT com duas guias paralelas",
+        "Front of the Makita CXT holder with two parallel rails"
       ],
       "136-01-jg3d": [
-        "Soporte para herramienta inalámbrica Makita 12V CXT · Vista 2 / 6",
-        "Suporte para ferramenta sem fio Makita 12V CXT · Vista 2 / 6",
-        "Cordless tool holder Makita 12V CXT · View 2 / 6"
+        "Placa trasera con dos orificios para tornillos",
+        "Placa traseira com dois furos para parafusos",
+        "Rear mounting plate with two screw holes"
       ],
       "136-02-jg3d": [
-        "Soporte para herramienta inalámbrica Makita 12V CXT · Vista 3 / 6",
-        "Suporte para ferramenta sem fio Makita 12V CXT · Vista 3 / 6",
-        "Cordless tool holder Makita 12V CXT · View 3 / 6"
+        "Encuentro de las guías con la base del soporte",
+        "Junção das guias com a base do suporte",
+        "Junction between the rails and the holder base"
       ],
       "136-03-jg3d": [
-        "Soporte para herramienta inalámbrica Makita 12V CXT · Vista 4 / 6",
-        "Suporte para ferramenta sem fio Makita 12V CXT · Vista 4 / 6",
-        "Cordless tool holder Makita 12V CXT · View 4 / 6"
+        "Perfil de las guías y refuerzo lateral de la placa",
+        "Perfil das guias e reforço lateral da placa",
+        "Rail profile and side brace on the mounting plate"
       ],
       "136-04-jg3d": [
-        "Soporte para herramienta inalámbrica Makita 12V CXT · Vista 5 / 6",
-        "Suporte para ferramenta sem fio Makita 12V CXT · Vista 5 / 6",
-        "Cordless tool holder Makita 12V CXT · View 5 / 6"
+        "Abertura entre los brazos desde el lateral",
+        "Abertura entre os braços vista de lado",
+        "Side view of the gap between the arms"
       ],
       "136-06-jg3d": [
-        "Soporte para herramienta inalámbrica Makita 12V CXT · Vista 6 / 6",
-        "Suporte para ferramenta sem fio Makita 12V CXT · Vista 6 / 6",
-        "Cordless tool holder Makita 12V CXT · View 6 / 6"
+        "Soporte Makita instalado sobre madera con la batería colocada",
+        "Suporte Makita instalado na madeira com a bateria encaixada",
+        "Makita holder mounted on wood with a battery fitted"
       ]
     },
     "source": {
@@ -18927,7 +18942,8 @@
       },
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -19011,39 +19027,39 @@
     "keywords": "Engranaje doble del actuador de ventilación Engrenagem dupla do atuador de ventilação HVAC actuator compound gear Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200",
     "images": {
       "137-07-jg3d": [
-        "Engranaje doble del actuador de ventilación Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · Vista 1 / 7",
-        "Engrenagem dupla do atuador de ventilação Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · Vista 1 / 7",
-        "HVAC actuator compound gear Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · View 1 / 7"
+        "Piñón de 12 dientes sobre la corona de 32 dientes",
+        "Pinhão de 12 dentes sobre a coroa de 32 dentes",
+        "12-tooth pinion above the 32-tooth gear"
       ],
       "137-01-jg3d": [
-        "Engranaje doble del actuador de ventilación Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · Vista 2 / 7",
-        "Engrenagem dupla do atuador de ventilação Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · Vista 2 / 7",
-        "HVAC actuator compound gear Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · View 2 / 7"
+        "Medición del diámetro exterior con calibre",
+        "Medição do diâmetro externo com paquímetro",
+        "Measuring the outside diameter with calipers"
       ],
       "137-02-jg3d": [
-        "Engranaje doble del actuador de ventilación Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · Vista 3 / 7",
-        "Engrenagem dupla do atuador de ventilação Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · Vista 3 / 7",
-        "HVAC actuator compound gear Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · View 3 / 7"
+        "Detalle de la corona original entre las mordazas del calibre",
+        "Detalhe da coroa original entre as pontas do paquímetro",
+        "Original gear between the caliper jaws"
       ],
       "137-03-jg3d": [
-        "Engranaje doble del actuador de ventilación Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · Vista 4 / 7",
-        "Engrenagem dupla do atuador de ventilação Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · Vista 4 / 7",
-        "HVAC actuator compound gear Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · View 4 / 7"
+        "Vista axial del dentado y del orificio central",
+        "Vista axial dos dentes e do furo central",
+        "Axial view of the gear teeth and centre bore"
       ],
       "137-04-jg3d": [
-        "Engranaje doble del actuador de ventilación Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · Vista 5 / 7",
-        "Engrenagem dupla do atuador de ventilação Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · Vista 5 / 7",
-        "HVAC actuator compound gear Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · View 5 / 7"
+        "Engranaje doble de Kia y Hyundai junto a la escala del calibre",
+        "Engrenagem dupla Kia e Hyundai junto à escala do paquímetro",
+        "Kia and Hyundai compound gear alongside the caliper scale"
       ],
       "137-05-jg3d": [
-        "Engranaje doble del actuador de ventilación Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · Vista 6 / 7",
-        "Engrenagem dupla do atuador de ventilação Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · Vista 6 / 7",
-        "HVAC actuator compound gear Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · View 6 / 7"
+        "Actuador de ventilación con la referencia 971542E200 señalada",
+        "Atuador de ventilação com a referência 971542E200 indicada",
+        "HVAC actuator with part number 971542E200 marked"
       ],
       "137-06-jg3d": [
-        "Engranaje doble del actuador de ventilación Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · Vista 7 / 7",
-        "Engrenagem dupla do atuador de ventilação Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · Vista 7 / 7",
-        "HVAC actuator compound gear Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200 · View 7 / 7"
+        "Vista superior del escalón entre el piñón y la corona",
+        "Vista superior do desnível entre o pinhão e a coroa",
+        "Top view of the step between the pinion and gear"
       ]
     },
     "source": {
@@ -19077,7 +19093,8 @@
       },
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -19161,29 +19178,29 @@
     "keywords": "Engranaje del actuador de aire acondicionado Engrenagem do atuador do ar-condicionado HVAC actuator gear Ford Fiesta Kinetic · AE8H-19E616-FA",
     "images": {
       "138-01-jg3d": [
-        "Engranaje del actuador de aire acondicionado Ford Fiesta Kinetic · AE8H-19E616-FA · Vista 1 / 5",
-        "Engrenagem do atuador do ar-condicionado Ford Fiesta Kinetic · AE8H-19E616-FA · Vista 1 / 5",
-        "HVAC actuator gear Ford Fiesta Kinetic · AE8H-19E616-FA · View 1 / 5"
+        "Cara posterior de la corona del Ford Fiesta Kinetic",
+        "Face traseira da coroa do Ford Fiesta Kinetic",
+        "Rear face of the Ford Fiesta Kinetic gear"
       ],
       "138-02-jg3d": [
-        "Engranaje del actuador de aire acondicionado Ford Fiesta Kinetic · AE8H-19E616-FA · Vista 2 / 5",
-        "Engrenagem do atuador do ar-condicionado Ford Fiesta Kinetic · AE8H-19E616-FA · Vista 2 / 5",
-        "HVAC actuator gear Ford Fiesta Kinetic · AE8H-19E616-FA · View 2 / 5"
+        "Piñón visto desde el extremo del eje",
+        "Pinhão visto pela ponta do eixo",
+        "Pinion viewed from the end of the shaft"
       ],
       "138-03-jg3d": [
-        "Engranaje del actuador de aire acondicionado Ford Fiesta Kinetic · AE8H-19E616-FA · Vista 3 / 5",
-        "Engrenagem do atuador do ar-condicionado Ford Fiesta Kinetic · AE8H-19E616-FA · Vista 3 / 5",
-        "HVAC actuator gear Ford Fiesta Kinetic · AE8H-19E616-FA · View 3 / 5"
+        "Vista frontal de la corona y el alojamiento central",
+        "Vista frontal da coroa e do encaixe central",
+        "Front view of the gear and central socket"
       ],
       "138-04-jg3d": [
-        "Engranaje del actuador de aire acondicionado Ford Fiesta Kinetic · AE8H-19E616-FA · Vista 4 / 5",
-        "Engrenagem do atuador do ar-condicionado Ford Fiesta Kinetic · AE8H-19E616-FA · Vista 4 / 5",
-        "HVAC actuator gear Ford Fiesta Kinetic · AE8H-19E616-FA · View 4 / 5"
+        "Actuador Ford con el código AE8H-19E616-FA señalado",
+        "Atuador Ford com o código AE8H-19E616-FA indicado",
+        "Ford actuator with the AE8H-19E616-FA code marked"
       ],
       "138-05-jg3d": [
-        "Engranaje del actuador de aire acondicionado Ford Fiesta Kinetic · AE8H-19E616-FA · Vista 5 / 5",
-        "Engrenagem do atuador do ar-condicionado Ford Fiesta Kinetic · AE8H-19E616-FA · Vista 5 / 5",
-        "HVAC actuator gear Ford Fiesta Kinetic · AE8H-19E616-FA · View 5 / 5"
+        "Dentado longitudinal del piñón sobre la corona",
+        "Dentes longitudinais do pinhão sobre a coroa",
+        "Longitudinal pinion teeth above the gear"
       ]
     },
     "source": {
@@ -19204,7 +19221,8 @@
       "jpegSizes": {},
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -19288,19 +19306,19 @@
     "keywords": "Soporte para batería de herramientas Suporte para bateria de ferramentas Tool battery holder DeWalt 20V MAX",
     "images": {
       "139-02-jg3d": [
-        "Soporte para batería de herramientas DeWalt 20V MAX · Vista 1 / 3",
-        "Suporte para bateria de ferramentas DeWalt 20V MAX · Vista 1 / 3",
-        "Tool battery holder DeWalt 20V MAX · View 1 / 3"
+        "Dos baterías DeWalt colocadas junto a un soporte libre",
+        "Duas baterias DeWalt ao lado de um suporte livre",
+        "Two DeWalt packs next to an empty holder"
       ],
       "139-01-jg3d": [
-        "Soporte para batería de herramientas DeWalt 20V MAX · Vista 2 / 3",
-        "Suporte para bateria de ferramentas DeWalt 20V MAX · Vista 2 / 3",
-        "Tool battery holder DeWalt 20V MAX · View 2 / 3"
+        "Guías de encastre y frente con la inscripción DeWalt",
+        "Guias de encaixe e frente com a inscrição DeWalt",
+        "Slide rails and DeWalt lettering on the front"
       ],
       "139-03-jg3d": [
-        "Soporte para batería de herramientas DeWalt 20V MAX · Vista 3 / 3",
-        "Suporte para bateria de ferramentas DeWalt 20V MAX · Vista 3 / 3",
-        "Tool battery holder DeWalt 20V MAX · View 3 / 3"
+        "Tres soportes alineados sobre la mesa de trabajo",
+        "Três suportes alinhados sobre a bancada",
+        "Three holders lined up on the workbench"
       ]
     },
     "source": {
@@ -19330,7 +19348,8 @@
       },
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -19414,24 +19433,24 @@
     "keywords": "Pieza de recambio para caja de velocidades Peça de reposição para caixa de velocidades Gearbox replacement part Makita HP457D",
     "images": {
       "140-02-jg3d": [
-        "Pieza de recambio para caja de velocidades Makita HP457D · Vista 1 / 4",
-        "Peça de reposição para caixa de velocidades Makita HP457D · Vista 1 / 4",
-        "Gearbox replacement part Makita HP457D · View 1 / 4"
+        "Aro rojo de la caja de velocidades Makita HP457D",
+        "Anel vermelho da caixa de velocidades Makita HP457D",
+        "Red Makita HP457D gearbox ring"
       ],
       "140-01-jg3d": [
-        "Pieza de recambio para caja de velocidades Makita HP457D · Vista 2 / 4",
-        "Peça de reposição para caixa de velocidades Makita HP457D · Vista 2 / 4",
-        "Gearbox replacement part Makita HP457D · View 2 / 4"
+        "Ubicación del aro marcada en el despiece del taladro",
+        "Posição do anel indicada na vista explodida da furadeira",
+        "Ring location marked on the drill’s exploded view"
       ],
       "140-03-jg3d": [
-        "Pieza de recambio para caja de velocidades Makita HP457D · Vista 3 / 4",
-        "Peça de reposição para caixa de velocidades Makita HP457D · Vista 3 / 4",
-        "Gearbox replacement part Makita HP457D · View 3 / 4"
+        "Cara frontal del aro con cuatro orificios de fijación",
+        "Face frontal do anel com quatro furos de fixação",
+        "Front face of the ring with four mounting holes"
       ],
       "140-04-jg3d": [
-        "Pieza de recambio para caja de velocidades Makita HP457D · Vista 4 / 4",
-        "Peça de reposição para caixa de velocidades Makita HP457D · Vista 4 / 4",
-        "Gearbox replacement part Makita HP457D · View 4 / 4"
+        "Detalle del perfil interior y las pestañas del aro",
+        "Detalhe do perfil interno e das abas do anel",
+        "Inner profile and tabs on the ring"
       ]
     },
     "source": {
@@ -19467,7 +19486,8 @@
       },
       "webpOriginals": []
     },
-    "downloadLabel": "STL"
+    "downloadLabel": "STL",
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -19551,19 +19571,19 @@
     "keywords": "Soporte para batería de taller Suporte de oficina para bateria Workshop battery holder Makita 18V LXT BL1815N BL1830B BL1860B",
     "images": {
       "141-03-jg3d": [
-        "Soporte para batería de taller Makita 18V LXT · Vista 1 / 3",
-        "Suporte de oficina para bateria Makita 18V LXT · Vista 1 / 3",
-        "Workshop battery holder Makita 18V LXT · View 1 / 3"
+        "Guías de encastre del soporte Makita 18V LXT",
+        "Guias de encaixe do suporte Makita 18V LXT",
+        "Slide rails on the Makita 18V LXT holder"
       ],
       "141-01-jg3d": [
-        "Soporte para batería de taller Makita 18V LXT · Vista 2 / 3",
-        "Suporte de oficina para bateria Makita 18V LXT · Vista 2 / 3",
-        "Workshop battery holder Makita 18V LXT · View 2 / 3"
+        "Cara de montaje con abertura central y orificios de fijación",
+        "Face de montagem com abertura central e furos de fixação",
+        "Mounting face with a central opening and screw holes"
       ],
       "141-02-jg3d": [
-        "Soporte para batería de taller Makita 18V LXT · Vista 3 / 3",
-        "Suporte de oficina para bateria Makita 18V LXT · Vista 3 / 3",
-        "Workshop battery holder Makita 18V LXT · View 3 / 3"
+        "Batería Makita LXT de 5,0 Ah con las guías a la vista",
+        "Bateria Makita LXT de 5,0 Ah com as guias à mostra",
+        "Makita LXT 5.0 Ah battery with exposed rails"
       ]
     },
     "source": {
@@ -19579,7 +19599,8 @@
       ],
       "jpegSizes": {},
       "webpOriginals": []
-    }
+    },
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -19663,39 +19684,39 @@
     "keywords": "Soporte para batería compacta Suporte para bateria compacta Compact battery holder Makita 12V MAX CXT BL1016 BL1021B BL1041B",
     "images": {
       "142-04-jg3d": [
-        "Soporte para batería compacta Makita 12V MAX CXT · Vista 1 / 7",
-        "Suporte para bateria compacta Makita 12V MAX CXT · Vista 1 / 7",
-        "Compact battery holder Makita 12V MAX CXT · View 1 / 7"
+        "Vista inferior del soporte Makita 12V MAX CXT",
+        "Vista inferior do suporte Makita 12V MAX CXT",
+        "Underside of the Makita 12V MAX CXT holder"
       ],
       "142-01-jg3d": [
-        "Soporte para batería compacta Makita 12V MAX CXT · Vista 2 / 7",
-        "Suporte para bateria compacta Makita 12V MAX CXT · Vista 2 / 7",
-        "Compact battery holder Makita 12V MAX CXT · View 2 / 7"
+        "Batería Makita colocada debajo del estante",
+        "Bateria Makita encaixada sob a prateleira",
+        "Makita battery fitted under the shelf"
       ],
       "142-02-jg3d": [
-        "Soporte para batería compacta Makita 12V MAX CXT · Vista 3 / 7",
-        "Suporte para bateria compacta Makita 12V MAX CXT · Vista 3 / 7",
-        "Compact battery holder Makita 12V MAX CXT · View 3 / 7"
+        "Detalle de la guía lateral y del frente con el logo Makita",
+        "Detalhe da guia lateral e da frente com o logo Makita",
+        "Side rail and front face with the Makita logo"
       ],
       "142-03-jg3d": [
-        "Soporte para batería compacta Makita 12V MAX CXT · Vista 4 / 7",
-        "Suporte para bateria compacta Makita 12V MAX CXT · Vista 4 / 7",
-        "Compact battery holder Makita 12V MAX CXT · View 4 / 7"
+        "Perfil del alojamiento para la batería CXT",
+        "Perfil do encaixe da bateria CXT",
+        "Side profile of the CXT battery slot"
       ],
       "142-05-jg3d": [
-        "Soporte para batería compacta Makita 12V MAX CXT · Vista 5 / 7",
-        "Suporte para bateria compacta Makita 12V MAX CXT · Vista 5 / 7",
-        "Compact battery holder Makita 12V MAX CXT · View 5 / 7"
+        "Abertura frontal por donde se desliza la batería",
+        "Abertura frontal por onde a bateria desliza",
+        "Front opening for sliding the battery into place"
       ],
       "142-06-jg3d": [
-        "Soporte para batería compacta Makita 12V MAX CXT · Vista 6 / 7",
-        "Suporte para bateria compacta Makita 12V MAX CXT · Vista 6 / 7",
-        "Compact battery holder Makita 12V MAX CXT · View 6 / 7"
+        "Vista superior de la base con el recorte central",
+        "Vista superior da base com o recorte central",
+        "Top view of the base with its central cutout"
       ],
       "142-07-jg3d": [
-        "Soporte para batería compacta Makita 12V MAX CXT · Vista 7 / 7",
-        "Suporte para bateria compacta Makita 12V MAX CXT · Vista 7 / 7",
-        "Compact battery holder Makita 12V MAX CXT · View 7 / 7"
+        "Batería de 12 V y 1,5 Ah en el soporte amarillo",
+        "Bateria de 12 V e 1,5 Ah no suporte amarelo",
+        "12 V 1.5 Ah battery in the yellow holder"
       ]
     },
     "source": {
@@ -19719,7 +19740,8 @@
       ],
       "jpegSizes": {},
       "webpOriginals": []
-    }
+    },
+    "showCaption": true
   },
   {
     "batch": 10,
@@ -19811,34 +19833,34 @@
     "keywords": "Engranaje de actuador de climatización Engrenagem do atuador de climatização Climate control actuator gear Citroën C4 / Peugeot 307 / DS",
     "images": {
       "143-01-jg3d": [
-        "Engranaje de actuador de climatización Citroën C4 / Peugeot 307 / DS · Vista 1 / 6",
-        "Engrenagem do atuador de climatização Citroën C4 / Peugeot 307 / DS · Vista 1 / 6",
-        "Climate control actuator gear Citroën C4 / Peugeot 307 / DS · View 1 / 6"
+        "Brazo impreso con alojamiento hexagonal y sector dentado",
+        "Braço impresso com encaixe hexagonal e setor dentado",
+        "Printed arm with hexagonal socket and gear sector"
       ],
       "143-02-jg3d": [
-        "Engranaje de actuador de climatización Citroën C4 / Peugeot 307 / DS · Vista 2 / 6",
-        "Engrenagem do atuador de climatização Citroën C4 / Peugeot 307 / DS · Vista 2 / 6",
-        "Climate control actuator gear Citroën C4 / Peugeot 307 / DS · View 2 / 6"
+        "Vista frontal del brazo con el dentado a la izquierda",
+        "Vista frontal do braço com os dentes à esquerda",
+        "Front view of the arm with the teeth on the left"
       ],
       "143-03-jg3d": [
-        "Engranaje de actuador de climatización Citroën C4 / Peugeot 307 / DS · Vista 3 / 6",
-        "Engrenagem do atuador de climatização Citroën C4 / Peugeot 307 / DS · Vista 3 / 6",
-        "Climate control actuator gear Citroën C4 / Peugeot 307 / DS · View 3 / 6"
+        "Cara posterior del brazo y espesor de los dientes",
+        "Face traseira do braço e espessura dos dentes",
+        "Back of the arm showing tooth thickness"
       ],
       "143-04-jg3d": [
-        "Engranaje de actuador de climatización Citroën C4 / Peugeot 307 / DS · Vista 4 / 6",
-        "Engrenagem do atuador de climatização Citroën C4 / Peugeot 307 / DS · Vista 4 / 6",
-        "Climate control actuator gear Citroën C4 / Peugeot 307 / DS · View 4 / 6"
+        "Pieza impresa con el orificio de enlace a la izquierda",
+        "Peça impressa com o furo de ligação à esquerda",
+        "Printed part with the linkage hole on the left"
       ],
       "143-05-jg3d": [
-        "Engranaje de actuador de climatización Citroën C4 / Peugeot 307 / DS · Vista 5 / 6",
-        "Engrenagem do atuador de climatização Citroën C4 / Peugeot 307 / DS · Vista 5 / 6",
-        "Climate control actuator gear Citroën C4 / Peugeot 307 / DS · View 5 / 6"
+        "Perfil del brazo impreso y altura del buje central",
+        "Perfil do braço impresso e altura da bucha central",
+        "Side profile of the printed arm and central hub height"
       ],
       "143-06-jg3d": [
-        "Engranaje de actuador de climatización Citroën C4 / Peugeot 307 / DS · Vista 6 / 6",
-        "Engrenagem do atuador de climatização Citroën C4 / Peugeot 307 / DS · Vista 6 / 6",
-        "Climate control actuator gear Citroën C4 / Peugeot 307 / DS · View 6 / 6"
+        "Detalle de la ranura curva entre el buje y el sector dentado",
+        "Detalhe do rasgo curvo entre a bucha e o setor dentado",
+        "Curved slot between the hub and gear sector"
       ]
     },
     "source": {
@@ -19861,6 +19883,7 @@
       "jpegSizes": {},
       "webpOriginals": []
     },
-    "downloadLabel": "2 STL + 1 STP"
+    "downloadLabel": "2 STL + 1 STP",
+    "showCaption": true
   }
 ]
