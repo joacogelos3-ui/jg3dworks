@@ -73,9 +73,10 @@
   const batch = Number(new URLSearchParams(window.location.search).get("tanda"));
   const hasBatch = batch > 0 && Object.values(featured).some(p => p.batch === batch);
   const batchLabel = () => ({es:"Selección", pt:"Seleção", en:"Selection"})[state.lang] + " " + batch;
+  const hasFeatured = CATALOG.some(p => featured[p.s]) && CATALOG.some(p => !featured[p.s]);
   const CHIPS = [
     { id: "all", match: () => true },
-    ...(Object.keys(featured).length ? [{ id: "featured", match: p => !!featured[p.s] }] : []),
+    ...(hasFeatured ? [{ id: "featured", match: p => !!featured[p.s] }] : []),
     ...(hasBatch ? [{id: "batch", match: p => featured[p.s]?.batch === batch}] : []),
     { id: "FUELTECH", match: p => p.b === "FUELTECH" },
     { id: "INJEPRO", match: p => p.b === "INJEPRO" },
@@ -574,7 +575,7 @@
         else url.searchParams.delete("destacados");
         if (state.chip === "batch") url.searchParams.set("tanda", String(batch));
         else url.searchParams.delete("tanda");
-        history.replaceState(null, "", url);
+        history.replaceState(history.state, "", url);
       }
       render();
     }));
@@ -605,6 +606,11 @@
 
   function render() {
     const s = t();
+    // Keep each history entry independent, including when the browser rebuilds the page.
+    const { query, chip, sort } = state;
+    try {
+      history.replaceState({ ...history.state, catalog: { query, chip, sort } }, "");
+    } catch { /* Browsers may throttle history writes during rapid input. */ }
     const items = filtered();
     renderStatics();
     renderChips();
@@ -628,11 +634,16 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     const params = new URLSearchParams(window.location.search);
-    if (Object.keys(featured).length && params.get("destacados") === "1") state.chip = "featured";
+    if (hasFeatured && params.get("destacados") === "1") state.chip = "featured";
     if (hasBatch) state.chip = "batch";
     try { state.lang = ["en", "es", "pt"].includes(localStorage.getItem("jg3d-language")) ? localStorage.getItem("jg3d-language") : "en"; } catch { /* file:// */ }
     const search = $("#cat-search");
-    const query = new URLSearchParams(window.location.search).get("q") || "";
+    const saved = history.state?.catalog;
+    const sort = $("#cat-sort");
+    if (CHIPS.some(c => c.id === saved?.chip)) state.chip = saved.chip;
+    if ([...sort.options].some(o => o.value === saved?.sort)) state.sort = saved.sort;
+    sort.value = state.sort;
+    const query = saved?.query ?? params.get("q") ?? "";
     setSearchQuery(search, query);
     // i18n.js ya maneja nav/menú; acá solo reaccionamos para re-renderizar los textos del catálogo
     document.querySelectorAll("[data-language]").forEach(b => b.addEventListener("click", () => {
@@ -642,7 +653,7 @@
       render();
     }));
     search.addEventListener("input", () => { state.query = search.value; render(); });
-    $("#cat-sort").addEventListener("change", e => { state.sort = e.target.value; render(); });
+    sort.addEventListener("change", e => { state.sort = e.target.value; render(); });
     $("#cat-empty-clear").addEventListener("click", e => {
       e.preventDefault();
       if (!["batch", "featured"].includes(state.chip)) state.chip = "all";
