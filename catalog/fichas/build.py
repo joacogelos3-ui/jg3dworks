@@ -162,7 +162,7 @@ def render(m,lang):
     many = len(gallery) > 1
     if not many:
         arrows = ""
-    file_label = (f'{m["files"]} {t("file" if m["files"] == 1 else "files")}' if m.get("files") else t("format"))
+    file_label = value("downloadLabel") if m.get("downloadLabel") else (f'{m["files"]} {t("file" if m["files"] == 1 else "files")}' if m.get("files") else t("format"))
     specs = '\n        '.join(f'<div><dt>{tr(a)}</dt><dd>{tr(b)}</dd></div>' for a,b in m['specs'])
     printing = value("printing")
     facts = '\n        '.join(f'<details><summary>{t(k)}</summary><p>{v}</p></details>' for k,v in [('contents',value('contents')), ('fit' if m.get('fitting') else 'assembly',value('assembly')), ('options' if m.get('printOptions') else 'print',printing)])
