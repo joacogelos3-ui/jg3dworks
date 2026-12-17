@@ -19831,5 +19831,155 @@
     },
     "downloadLabel": "2 STL + 1 STP",
     "showCaption": true
+  },
+  {
+    "slug": "polo-6r-nano",
+    "catalog": "fueltech-wideband-nano-pro-nano-v2-air-vent-pod-vw-polo-6r-mk5-gti-2009-2014",
+    "price": 8,
+    "files": 1,
+    "batch": 0,
+    "paths": [
+      "soporte-rejilla-vw-polo-6r-fueltech-nano-pro-v2",
+      "suporte-difusor-vw-polo-6r-fueltech-nano-pro-v2",
+      "vw-polo-6r-fueltech-nano-pro-v2-air-vent-pod"
+    ],
+    "short": [
+      "Soporte de rejilla FuelTech Nano para VW Polo 6R",
+      "Suporte FuelTech Nano para o difusor do VW Polo 6R",
+      "VW Polo 6R FuelTech Nano air vent pod"
+    ],
+    "title": [
+      "FuelTech Nano Pro y Nano V2 en la rejilla del VW Polo 6R",
+      "FuelTech Nano Pro e Nano V2 no difusor do VW Polo 6R",
+      "VW Polo 6R air vent pod for FuelTech Nano Pro and Nano V2"
+    ],
+    "seo": [
+      "Soporte de rejilla VW Polo 6R para FuelTech Nano Pro y V2 · STL",
+      "Suporte de difusor VW Polo 6R para FuelTech Nano Pro e V2 · STL",
+      "VW Polo 6R FuelTech Nano Pro & Nano V2 Air Vent Pod · STL"
+    ],
+    "category": [
+      "Salida de aire",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "tag": "Mk5 · 2009–2014 · Nano Pro / Nano V2",
+    "description": [
+      "Soporte para FuelTech Nano Pro o WB-O2 Nano V2 en la rejilla lateral del Volkswagen Polo Mk5 Typ 6R (2009–2014), anterior al rediseño.",
+      "Suporte para FuelTech Nano Pro ou WB-O2 Nano V2 no difusor lateral do Volkswagen Polo Mk5 Typ 6R (2009–2014), antes da reestilização.",
+      "Fit a FuelTech Nano Pro or WB-O2 Nano V2 in the side vent of the 2009–2014 Volkswagen Polo Mk5 Typ 6R (pre-facelift)."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Volkswagen Polo Mk5 · Typ 6R"
+      ],
+      [
+        [
+          "Años",
+          "Anos",
+          "Years"
+        ],
+        "2009–2014"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "No compatible con",
+          "Incompatível com",
+          "Not compatible with"
+        ],
+        [
+          "Nano WB-O2 original",
+          "Nano WB-O2 original",
+          "Original Nano WB-O2"
+        ]
+      ]
+    ],
+    "contents": [
+      "Un archivo STL del soporte de una pieza con aletas laterales, alojamiento para la wideband y abertura trasera para el cableado.",
+      "Um arquivo STL do suporte em peça única com aletas laterais, encaixe para a wideband e abertura traseira para os cabos.",
+      "One STL file for the one-piece pod with side slats, a wideband gauge recess and a rear opening for the wiring."
+    ],
+    "fitting": true,
+    "assembly": [
+      "En las versiones GTI 1.4 TSI, BlueGT, R WRC 2.0 TSI, TSI, TDI, Trendline, Comfortline y Highline, verificá que la rejilla izquierda sobre el mando de luces coincida con la de las fotos del Polo 6R antes de imprimir. No sirve para la Nano WB-O2 original.",
+      "Nas versões GTI 1.4 TSI, BlueGT, R WRC 2.0 TSI, TSI, TDI, Trendline, Comfortline e Highline, confira antes de imprimir se o difusor esquerdo acima do comando dos faróis corresponde ao das fotos do Polo 6R. Não serve para a Nano WB-O2 original.",
+      "For GTI 1.4 TSI, BlueGT, R WRC 2.0 TSI, TSI, TDI, Trendline, Comfortline and Highline trims, check that the left vent above the headlight switch matches the Polo 6R vent pictured before printing. The original Nano WB-O2 does not fit."
+    ],
+    "printing": [
+      "Imprimí sin soportes y con un relleno mínimo del 30 %. Usá PETG, ABS, ASA o PA6-CF. Evitá el PLA común por el calor del habitáculo.",
+      "Imprima sem suportes, com pelo menos 30% de preenchimento. Use PETG, ABS, ASA ou PA6-CF. Evite o PLA comum devido ao calor no interior do carro.",
+      "Print without supports and use at least 30% infill. Recommended materials include PETG, ABS, ASA and PA6-CF. Avoid standard PLA due to high cabin temperatures."
+    ],
+    "printOptions": false,
+    "related": [
+      "mk45-nano",
+      "golf"
+    ],
+    "keywords": "Volkswagen VW Polo 6R Mk5 GTI 2009 2010 2011 2012 2013 2014 Wideband Nano Pro WB-O2 Nano V2 AFR rejilla de ventilación difusor de ar air vent pod GTI 1.4 TSI, BlueGT, R WRC 2.0 TSI, TSI, TDI, Trendline, Comfortline Highline",
+    "images": {
+      "145-01-vw-polo-6r-fueltech-nano": [
+        "Soporte de rejilla FuelTech Nano para VW Polo 6R · Nano Pro en la rejilla lateral, junto al instrumental",
+        "Suporte FuelTech Nano para o difusor do VW Polo 6R · Nano Pro no difusor lateral, ao lado do painel de instrumentos",
+        "VW Polo 6R FuelTech Nano air vent pod · Nano Pro in the side vent beside the instrument cluster"
+      ],
+      "145-04-vw-polo-6r-fueltech-nano": [
+        "Soporte de rejilla FuelTech Nano para VW Polo 6R · Vista en ángulo del marco con la Nano Pro",
+        "Suporte FuelTech Nano para o difusor do VW Polo 6R · Vista em ângulo da moldura com a Nano Pro",
+        "VW Polo 6R FuelTech Nano air vent pod · Angled view of the bezel with the Nano Pro fitted"
+      ],
+      "145-03-vw-polo-6r-fueltech-nano": [
+        "Soporte de rejilla FuelTech Nano para VW Polo 6R · Vista frontal de la Nano Pro entre las aletas",
+        "Suporte FuelTech Nano para o difusor do VW Polo 6R · Vista frontal da Nano Pro entre as aletas",
+        "VW Polo 6R FuelTech Nano air vent pod · Front view of the Nano Pro between the vent slats"
+      ],
+      "145-02-vw-polo-6r-fueltech-nano": [
+        "Soporte de rejilla FuelTech Nano para VW Polo 6R · Alojamiento vacío y pivotes laterales",
+        "Suporte FuelTech Nano para o difusor do VW Polo 6R · Encaixe vazio e pivôs laterais",
+        "VW Polo 6R FuelTech Nano air vent pod · Empty housing and side pivots"
+      ],
+      "145-05-vw-polo-6r-fueltech-nano": [
+        "Soporte de rejilla FuelTech Nano para VW Polo 6R · Vista trasera con abertura para el cableado y cuatro orificios",
+        "Suporte FuelTech Nano para o difusor do VW Polo 6R · Vista traseira com passagem para os cabos e quatro furos",
+        "VW Polo 6R FuelTech Nano air vent pod · Rear view showing the wiring opening and four holes"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "url": "https://cults3d.com/en/3d-model/tool/fueltech-wideband-nano-pro-nano-v2-air-vent-pod-vw-polo-6r-mk5-gti-2009-2014",
+      "gallerySha256": [
+        "01f3c3f560b7d3e6157f93e7fce476b1f224299a81cd2ab0f5b3bf62385e9b2d",
+        "f79598d97c6a59e146801fc98d7e5864f37b1662e4c856e71396ce1c994c2530",
+        "4731099bb1214a10619b138a51d1b9dce65b77f5acd722b0481a3090cfe37b43",
+        "e03f9bcb7c2e8dff377efa893ac87b7786515dc1cb8a7b58c3c6107b52ac81cb",
+        "bd03b4312f36c944f1be0b6ad1b5748def8397aba66658cfbd1986e4fabeea80"
+      ],
+      "originalSha256": [
+        "01f3c3f560b7d3e6157f93e7fce476b1f224299a81cd2ab0f5b3bf62385e9b2d",
+        "f79598d97c6a59e146801fc98d7e5864f37b1662e4c856e71396ce1c994c2530",
+        "4731099bb1214a10619b138a51d1b9dce65b77f5acd722b0481a3090cfe37b43",
+        "e03f9bcb7c2e8dff377efa893ac87b7786515dc1cb8a7b58c3c6107b52ac81cb",
+        "bd03b4312f36c944f1be0b6ad1b5748def8397aba66658cfbd1986e4fabeea80"
+      ],
+      "webpOriginals": [
+        "145-01-vw-polo-6r-fueltech-nano",
+        "145-02-vw-polo-6r-fueltech-nano",
+        "145-03-vw-polo-6r-fueltech-nano",
+        "145-04-vw-polo-6r-fueltech-nano",
+        "145-05-vw-polo-6r-fueltech-nano"
+      ]
+    }
   }
 ]

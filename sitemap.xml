@@ -6,6 +6,7 @@
   </url>
   <url>
     <loc>https://jg3dworks.com/catalogo.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/145-01-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
     <image:image>
       <image:loc>https://jg3dworks.com/catalog/img/octtane-w4-wideband-universal-steering-column-mount.webp</image:loc>
     </image:image>
@@ -4237,6 +4238,30 @@
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/143-04-jg3d.png</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/143-05-jg3d.png</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/143-06-jg3d.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/es/productos/soporte-rejilla-vw-polo-6r-fueltech-nano-pro-v2.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-01-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-04-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-03-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-02-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-05-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/pt/produtos/suporte-difusor-vw-polo-6r-fueltech-nano-pro-v2.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-01-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-04-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-03-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-02-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-05-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/products/vw-polo-6r-fueltech-nano-pro-v2-air-vent-pod.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-01-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-04-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-03-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-02-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-05-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
   </url>
   <!-- /JG3D product pages -->
 </urlset>

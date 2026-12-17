@@ -2869,5 +2869,25 @@ const FEATURED = {
       "title": "Climate control actuator gear Citroën C4 / Peugeot 307 / DS",
       "path": "products/climate-control-actuator-gear-citroen-c4-peugeot-307-ds.html"
     }
+  },
+  "fueltech-wideband-nano-pro-nano-v2-air-vent-pod-vw-polo-6r-mk5-gti-2009-2014": {
+    "img": "catalog/fichas/img/145-01-vw-polo-6r-fueltech-nano.webp",
+    "batch": 0,
+    "price": 8,
+    "count": 5,
+    "tag": "Mk5 · 2009–2014 · Nano Pro / Nano V2",
+    "keywords": "Volkswagen VW Polo 6R Mk5 GTI 2009 2010 2011 2012 2013 2014 Wideband Nano Pro WB-O2 Nano V2 AFR rejilla de ventilación difusor de ar air vent pod GTI 1.4 TSI, BlueGT, R WRC 2.0 TSI, TSI, TDI, Trendline, Comfortline Highline",
+    "es": {
+      "title": "Soporte de rejilla FuelTech Nano para VW Polo 6R",
+      "path": "es/productos/soporte-rejilla-vw-polo-6r-fueltech-nano-pro-v2.html"
+    },
+    "pt": {
+      "title": "Suporte FuelTech Nano para o difusor do VW Polo 6R",
+      "path": "pt/produtos/suporte-difusor-vw-polo-6r-fueltech-nano-pro-v2.html"
+    },
+    "en": {
+      "title": "VW Polo 6R FuelTech Nano air vent pod",
+      "path": "products/vw-polo-6r-fueltech-nano-pro-v2-air-vent-pod.html"
+    }
   }
 };
