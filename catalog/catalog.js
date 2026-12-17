@@ -1,7 +1,8 @@
 (() => {
   const STRINGS = {
     en: {
-      title: "JG3D Works | Catalog",
+      title: "Automotive STL Files for ECU Mounts & Dash Panels | JG3D Works",
+      description: "Find ECU mounts, dash panels and accessories for FuelTech, Injepro and other brands. Search by vehicle or device and download STL files on Cults3D.",
       eyebrow: "FULL CATALOG",
       heading: ["designs.", "Ready to print."],
       intro: "Every model we publish on Cults3D. Buy there and download the file instantly.",
@@ -21,7 +22,8 @@
       types: { "SOPORTES": "MOUNTS", "PANELES · CONSOLAS": "PANELS · CONSOLES", "CONECTORES": "CONNECTORS", "REPUESTOS": "SPARE PARTS", "TALLER · HOGAR": "SHOP · HOME", "HERRAMIENTAS": "TOOLS", "EXTERIOR": "EXTERIOR" }
     },
     es: {
-      title: "JG3D Works | Catálogo",
+      title: "Catálogo STL de soportes y paneles para autos | JG3D Works",
+      description: "Buscá por vehículo o equipo y descargá en Cults3D archivos STL para imprimir soportes de ECU, paneles y accesorios para FuelTech, Injepro y otras marcas.",
       eyebrow: "CATÁLOGO COMPLETO",
       heading: ["diseños.", "Listos para imprimir."],
       intro: "Todos los modelos publicados en Cults3D. Compralos ahí y descargá el archivo al instante.",
@@ -41,7 +43,8 @@
       types: { "SOPORTES": "SOPORTES", "PANELES · CONSOLAS": "PANELES · CONSOLAS", "CONECTORES": "CONECTORES", "REPUESTOS": "REPUESTOS", "TALLER · HOGAR": "TALLER · HOGAR", "HERRAMIENTAS": "HERRAMIENTAS", "EXTERIOR": "EXTERIOR" }
     },
     pt: {
-      title: "JG3D Works | Catálogo",
+      title: "Catálogo STL de suportes e painéis automotivos | JG3D Works",
+      description: "Busque por veículo ou equipamento e baixe no Cults3D arquivos STL para imprimir suportes de ECU, painéis e acessórios para FuelTech, Injepro e outras marcas.",
       eyebrow: "CATÁLOGO COMPLETO",
       heading: ["projetos.", "Prontos para imprimir."],
       intro: "Todos os modelos publicados no Cults3D. Compre lá e baixe o arquivo na hora.",
@@ -596,6 +599,7 @@
   function renderStatics() {
     const s = t();
     document.title = s.title;
+    $('meta[name="description"]').content = s.description;
     $("#cat-eyebrow-text").textContent = s.eyebrow;
     $("#cat-title").innerHTML = `${CATALOG.length} ${s.heading[0]}<br>${s.heading[1]}`;
     $("#cat-intro").textContent = s.intro;
