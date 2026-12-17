@@ -12,7 +12,7 @@ Produce (dentro del repo, relativo a este archivo):
     catalog/img/<slug>.webp   portadas 640px q80 con fondo #151719 pre-compuesto
     catalog/data.js           const CATALOG = [...] con facetas derivadas (marca/vehículo/tipo)
 
-Correr cada vez que Joaco publica modelos nuevos; commitear img/ + data.js.
+Correr cada vez que Joaco publica modelos nuevos; incluir img/, data.js y catalogo.html en el commit.
 """
 import json, os, sys, unicodedata
 from collections import Counter
@@ -153,6 +153,8 @@ def main():
     out.sort(key=lambda x: x['d'], reverse=True)
     js = '// Generado por catalog/build.py — NO editar a mano. Fuente: catalog.json del scrape de Cults3D.\nconst CATALOG = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n'
     open(OUT_JS, 'w').write(js)
+    from static_catalog import generate
+    generate()
     print(f'{len(out)} productos → data.js · tipos: {Counter(x["t"] for x in out).most_common()}')
     if missing:
         print('SIN PORTADA (descargar media primero):', missing)

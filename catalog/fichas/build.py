@@ -2,6 +2,7 @@
 Run python3 catalog/fichas/build.py after updating the source or catalog navigation.
 """
 import json, hashlib, struct
+import runpy
 from html import escape
 from pathlib import Path
 import re
@@ -316,6 +317,8 @@ def build():
             entries.append('  </url>')
     entries.append('  <!-- /JG3D product pages -->')
     sitemap.write_text(content.replace('</urlset>', '\n'.join(entries) + '\n</urlset>'))
+
+    runpy.run_path(str(HERE.parent / "static_catalog.py"), run_name="__main__")
 
 if __name__ == '__main__':
     build()
