@@ -2131,10 +2131,10 @@ const FEATURED = {
     }
   },
   "fueltech-ft450-550-600-bracket-bracket-wideband-wb-o2-nano-dash-bracket-joacogelos": {
-    "img": "catalog/fichas/img/108-01-ft600-wb02.webp",
+    "img": "catalog/fichas/img/108-r2-01-fueltech-wb-o2-nano-original-version-ecu-support.webp",
     "batch": 9,
     "price": 7.0,
-    "count": 8,
+    "count": 7,
     "tag": "FuelTech · FT450 / FT550 / FT600 + WB-O2 Nano",
     "keywords": "FuelTech FT450 / FT550 / FT600 + WB-O2 Nano Tablero Painel Dashboard",
     "es": {
@@ -2151,10 +2151,10 @@ const FEATURED = {
     }
   },
   "fueltech-ft450-550-600-bracket-bracket-wideband-nano-pro-dash-bracket": {
-    "img": "catalog/fichas/img/109-02-ft550-nano-pro.webp",
+    "img": "catalog/fichas/img/109-r2-01-fueltech-ft450-ft550-wideband-nano-pro-universal-mount.webp",
     "batch": 9,
     "price": 7.0,
-    "count": 7,
+    "count": 6,
     "tag": "FuelTech · FT450 / FT550 + Nano Pro",
     "keywords": "FuelTech FT450 / FT550 + Nano Pro Tablero Painel Dashboard",
     "es": {
@@ -2371,10 +2371,10 @@ const FEATURED = {
     }
   },
   "articulated-fueltech-450-550-600-support-dash-bracket-adjustable-bottom-moun": {
-    "img": "catalog/fichas/img/120-01-ft450-ft600-bottom.webp",
+    "img": "catalog/fichas/img/120-r2-01-fueltech-reinforced-bottom-mount-motorsport-bracket.webp",
     "batch": 9,
     "price": 5.0,
-    "count": 5,
+    "count": 4,
     "tag": "FuelTech · FT450 / FT550 / FT600",
     "keywords": "FuelTech FT450 / FT550 / FT600 Tablero Painel Dashboard",
     "es": {
@@ -2551,12 +2551,12 @@ const FEATURED = {
     }
   },
   "milwaukee-m12-battery-holder-joacogelos": {
-    "img": "catalog/fichas/img/128-01-jg3d.webp",
+    "img": "catalog/fichas/img/128-r2-01-milwaukee-m12-12v-redlithium-battery-holder.webp",
     "batch": 10,
     "price": 2.0,
     "count": 3,
     "tag": "Milwaukee M12",
-    "keywords": "Soporte para batería Suporte para bateria Battery holder Milwaukee M12",
+    "keywords": "Soporte para batería Suporte para bateria Battery holder Milwaukee M12 REDLITHIUM CP1.5 CP2.0 XC4.0 1.5Ah 2.0Ah 4.0Ah",
     "es": {
       "title": "Soporte para batería Milwaukee M12",
       "path": "es/productos/soporte-para-bateria-milwaukee-m12.html"

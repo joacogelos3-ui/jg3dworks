@@ -14946,9 +14946,9 @@
       "FuelTech FT450 / FT550 / FT600 dashboard mount with WB-O2 Nano"
     ],
     "description": [
-      "El brazo articulado permite orientar la ECU y la wideband WB-O2 Nano desde una misma base.",
-      "O braço articulado permite orientar a ECU e a wideband WB-O2 Nano na mesma base.",
-      "The pivot arm lets you angle the ECU and WB-O2 Nano wideband on a shared base."
+      "Montá la FT450, FT550 o FT600 y la WB-O2 Nano de primera generación en una misma base articulada. La wideband queda al costado de la ECU.",
+      "Instale a FT450, FT550 ou FT600 e a WB-O2 Nano de primeira geração na mesma base articulada. A wideband fica ao lado da ECU.",
+      "Mount the FT450, FT550 or FT600 and the original WB-O2 Nano on one adjustable base, with the wideband beside the ECU."
     ],
     "assembly": [
       "FT600 usa 4 tornillos de ¼″×15. Para la wideband, 4 M3×25. Para su soporte, 2 M4×14 y 2 tuercas. Base con 2 M4×10 y brazo con 1 M4×30 y tuerca.",
@@ -15023,69 +15023,62 @@
     ],
     "keywords": "FuelTech FT450 / FT550 / FT600 + WB-O2 Nano Tablero Painel Dashboard",
     "images": {
-      "108-01-ft600-wb02": [
-        "FuelTech con Nano a la derecha",
-        "FuelTech com Nano à direita",
-        "FuelTech with Nano on the right"
+      "108-r2-01-fueltech-wb-o2-nano-original-version-ecu-support": [
+        "FuelTech con la WB-O2 Nano de primera generación a la derecha",
+        "FuelTech com a WB-O2 Nano de primeira geração à direita",
+        "FuelTech ECU with the original WB-O2 Nano on the right"
       ],
-      "108-02-ft600-wb02": [
-        "Marco rojo y soporte lateral vacío",
-        "Moldura vermelha e suporte lateral vazio",
-        "Red frame and empty side bracket"
+      "108-r2-02-fueltech-ft450-ft550-ft600-afr-dashboard-mount-3d-print": [
+        "Vista trasera del conjunto con el marco rojo y el soporte lateral blanco",
+        "Vista traseira do conjunto com a moldura vermelha e o suporte lateral branco",
+        "Rear view of the red ECU frame and white side bracket with both units installed"
       ],
-      "108-03-ft600-wb02": [
-        "Refuerzos traseros con la ECU instalada",
-        "Reforços traseiros com a ECU instalada",
-        "Rear braces with ECU installed"
+      "108-r2-03-fueltech-ft450-ft550-ft600-wideband-wb02-nano-mount": [
+        "Marco azul con refuerzos diagonales y alojamiento lateral para la Nano",
+        "Moldura azul com reforços diagonais e encaixe lateral para a Nano",
+        "Blue frame with diagonal braces and a side mount for the Nano"
       ],
-      "108-04-ft600-wb02": [
-        "Vista posterior del marco sin equipos",
-        "Vista traseira da moldura vazia",
-        "Rear view of the empty frame"
+      "108-r2-04-fueltech-ft450-nano-wb-o2-adjustable-dash-bracket": [
+        "Unión entre el marco azul de la ECU y el soporte de la wideband",
+        "União entre a moldura azul da ECU e o suporte da wideband",
+        "Joint between the blue ECU frame and the wideband bracket"
       ],
-      "108-05-ft600-wb02": [
-        "Unión del brazo lateral y la base",
-        "União do braço lateral e da base",
-        "Side arm and base joint"
+      "108-r2-05-fueltech-ft550-wideband-nano-racing-ecu-holder": [
+        "Articulación inferior del marco rojo con la base blanca",
+        "Articulação inferior da moldura vermelha com a base branca",
+        "Lower pivot on the red frame and white base"
       ],
-      "108-06-ft600-wb02": [
-        "Posición en el tablero señalada con una flecha",
-        "Posição no painel indicada pela seta",
-        "Arrow showing dashboard location"
+      "108-r2-06-fueltech-ft600-articulated-wideband-wb02-mount": [
+        "Fijación trasera de la WB-O2 Nano al soporte lateral",
+        "Fixação traseira da WB-O2 Nano no suporte lateral",
+        "Rear attachment of the WB-O2 Nano to the side bracket"
       ],
-      "108-07-ft600-wb02": [
-        "Soporte azul en perspectiva",
-        "Suporte azul em perspectiva",
-        "Angled view of the blue bracket"
-      ],
-      "108-08-ft600-wb02": [
-        "Detalle del marco lateral azul",
-        "Detalhe da moldura lateral azul",
-        "Detail of the blue side frame"
+      "108-r2-07-fueltech-wideband-wb02-nano-adjustable-mount-assembly": [
+        "Frente del marco rojo y del alojamiento blanco sin los equipos",
+        "Frente da moldura vermelha e do suporte branco sem os equipamentos",
+        "Front of the empty red frame and white side bracket"
       ]
     },
     "showCaption": true,
     "source": {
       "listing": "https://cults3d.com/es/modelo-3d/herramientas/fueltech-ft450-550-600-bracket-bracket-wideband-wb-o2-nano-dash-bracket-joacogelos",
       "gallerySha256": [
-        "9bff0694757c774fd9a2b6ac3df6f9dd4c1fa31d8d7103bc075f175bc64d8d23",
-        "d258436701729a5f1c1db0b285227e5970bd186a8c0af7b242849a405d9ab8e4",
-        "0c37f7baa71a7b369ffc256f5e1ce78074b6a24ad61780dacdba52877bb8310d",
-        "fef493be517be6a1287e16990f624e051d8bc1a56075a7dc44490d39d5fd9b28",
-        "7062525eec3aff1099cea43812e98f44868fd21ce07be59f9bbdc50919ba337c",
-        "3c40baa18e1d0e6591c73c28933dacbe34f1d506ab659eb0148d617bd4637e38",
-        "fe724760970fbbed859f84645be028291f97834a2d54e8490e7dd1eeb222d1ae",
-        "e24ecc85d6fd92aea7079c3063d8e94a2ec00bc9ddbe64976b9aa67a724c75e2"
+        "6ad5dc851b84782e418967c8c89f210da23a3e2c05e7aa78d95ef220ab0fe759",
+        "2b60aca9eb78c24c87c4af8ba175ebc4a50601d77fce3d88e5e85010e9d8631c",
+        "53f2fbd116cecfd441bfc3e35790ff02b1a298dd025c26b9c4acb3b78c1714fc",
+        "e3e462a6b97e286e4b2a4259e785f8da2935419a30c3f55c8bd679a3ef467cbe",
+        "873b4805de62696cb4580eefbf6c9ff6c16e4e5d7df890cea7dd08f603340582",
+        "59f2954ef2475700824181873692feebcdefc74e6706da16313786450bd710f0",
+        "5c63e8d55d7228848ddb48cc2ac41889f4556ba1bdde608e0ba99c57e0309f48"
       ],
       "originalSha256": [
-        "6b8428bf1aa92675aec38eabe03a39a91d178ff9091ed8c79a1d1b9eae7af7b3",
-        "9e5dfb2b21dc8cf408d99ffbda7aa87317fac06af310b648926f52a4047050a2",
-        "3cce0566f63d8ecfdf4333cfed841de468acb52038350e7e29835bf0f72f2104",
-        "f5cd868276133156803c749392c831bd0bfef8572ba23d804e2e7d737d0d525a",
-        "12ff3c3cef3469e78bf6bf0cf027762216f18970e8e4eaec78c6b2e3498216eb",
-        "75bcadc9666dd8be35274fab4c5a07f9a17a96716212c62a618b866e57986537",
-        "750fb04b6c9f7ca707d57922c3bd178d9bcdaa5158829840c4a802da9dd5c089",
-        "94567230a7894fbb48176f6e8fad589fba42c649399d46a8ce5438544a6be974"
+        "36f69f10f4ef809ad7c56bd1fac1bd7248aa78457abe3d26d5fe11faf35b76b9",
+        "9605bf3ff40c6681bdc4da371a9ff6d8d0656a6139fbcc467642913ad9089736",
+        "05687c4b9777402b97b93711b3af6987faedcc53cbafd2fe8c6c6b41417d4a94",
+        "3c74a5417903e65054ae990e5817ac353d9087482e4e28fae34482f4fc7e2ccd",
+        "0660798a51ed50b5a2d313bddd7d51328dfb17dbe9fcc58246a4841163806573",
+        "d308a575d2c7c74bf9c57693153808e320351178d91f92954474de2ad3c10e7f",
+        "91f21db21c664ded0868223a6df701da18971b630fc48005f644730444fe712e"
       ]
     }
   },
@@ -15100,9 +15093,9 @@
       "FuelTech FT450 / FT550 dashboard mount with Nano Pro"
     ],
     "description": [
-      "El brazo articulado permite orientar la ECU y la wideband Nano Pro desde una misma base.",
-      "O braço articulado permite orientar a ECU e a wideband Nano Pro na mesma base.",
-      "The pivot arm lets you angle the ECU and Nano Pro wideband on a shared base."
+      "El soporte articulado reúne la FT450 o FT550 y la Nano Pro en el tablero. Podés orientar las dos pantallas juntas hacia el conductor.",
+      "O suporte articulado reúne a FT450 ou FT550 e a Nano Pro no painel. As duas telas podem ser orientadas juntas para o motorista.",
+      "The adjustable dashboard mount holds the FT450 or FT550 alongside the Nano Pro so both displays tilt towards the driver together."
     ],
     "assembly": [
       "FT450 / FT550 usa 4 tornillos de ¼″×15. Para la wideband, 4 M4×30. Para su soporte, 2 M4×14 y 2 tuercas. Base con 2 M4×10 y brazo con 1 M4×30 y tuerca.",
@@ -15110,14 +15103,14 @@
       "FT450 / FT550 uses four ¼″×15 screws. Fit the wideband with four M4×30 screws and its bracket with two M4×14 screws and two nuts. Use two M4×10 screws for the base and one M4×30 screw with a nut for the arm."
     ],
     "contents": [
-      "4 archivos STL para imprimir el conjunto de tablero para FT450 o FT550 con Nano Pro. Incluye las piezas del marco principal, el soporte lateral de la wideband y la base articulada.",
-      "4 arquivos STL para imprimir o conjunto de painel para FT450 ou FT550 com Nano Pro. Inclui as peças da moldura principal, o suporte lateral da wideband e a base articulada.",
-      "4 STL files for the FT450 or FT550 dashboard mount with Nano Pro. The set includes the main frame components, side wideband bracket and pivoting base."
+      "4 archivos STL para el soporte de la ECU, el soporte lateral de la Nano Pro y dos opciones de base articulada. Imprimí la base estándar o la V2 según el montaje.",
+      "4 arquivos STL para o suporte da ECU, o suporte lateral da Nano Pro e duas opções de base articulada. Imprima a base padrão ou a V2 conforme a instalação.",
+      "4 STL files for the ECU bracket, Nano Pro side bracket and two adjustable base options. Print either the standard base or the V2 to suit your installation."
     ],
     "printing": [
-      "PETG / ABS / PLA. Relleno ≥ 60 %. Con soportes.",
-      "PETG / ABS / PLA. Preenchimento ≥ 60 %. Com suportes.",
-      "PETG / ABS / PLA. Infill ≥ 60 %. Use supports."
+      "PETG, ABS, ASA o PA6-CF. Relleno recomendado del 30 %. Imprimir con soportes.",
+      "PETG, ABS, ASA ou PA6-CF. Preenchimento recomendado de 30 %. Imprimir com suportes.",
+      "PETG, ABS, ASA or PA6-CF. Recommended infill of 30%. Print with supports."
     ],
     "slug": "ft550-pro",
     "paths": [
@@ -15177,62 +15170,55 @@
     ],
     "keywords": "FuelTech FT450 / FT550 + Nano Pro Tablero Painel Dashboard",
     "images": {
-      "109-02-ft550-nano-pro": [
-        "FT450/550 junto a la Nano Pro",
-        "FT450/550 ao lado da Nano Pro",
-        "FT450/550 beside the Nano Pro"
+      "109-r2-01-fueltech-ft450-ft550-wideband-nano-pro-universal-mount": [
+        "FuelTech FT450 o FT550 con la Nano Pro a la derecha de la pantalla",
+        "FuelTech FT450 ou FT550 com a Nano Pro à direita da tela",
+        "FuelTech FT450 or FT550 with the Nano Pro to the right of the display"
       ],
-      "109-01-ft550-nano-pro": [
-        "Articulación roja en la base del marco",
-        "Articulação vermelha na base da moldura",
-        "Red pivot at the frame base"
+      "109-r2-02-fueltech-ft450-ft550-adjustable-ecu-mount-turbo-racing": [
+        "Conjunto visto desde atrás con la base articulada roja",
+        "Conjunto visto por trás com a base articulada vermelha",
+        "Rear view of the assembly on the red adjustable base"
       ],
-      "109-03-ft550-nano-pro": [
-        "Parte trasera de la ECU y la wideband",
-        "Traseira da ECU e da wideband",
-        "Rear of ECU and wideband"
+      "109-r2-03-fueltech-ft450-nano-pro-adjustable-dashboard-bracket": [
+        "Detalle de los refuerzos del marco y del soporte de la Nano Pro",
+        "Detalhe dos reforços da moldura e do suporte da Nano Pro",
+        "Frame braces and Nano Pro bracket shown from the rear"
       ],
-      "109-04-ft550-nano-pro": [
-        "Marcos vacíos vistos de frente",
-        "Molduras vazias vistas de frente",
-        "Front of the empty frames"
+      "109-r2-04-fueltech-ft550-wideband-afr-racing-ecu-holder": [
+        "Nano Pro montada en el marco lateral con los cuatro tornillos a la vista",
+        "Nano Pro instalada na moldura lateral com os quatro parafusos à vista",
+        "Nano Pro in the side bracket with all four screws visible"
       ],
-      "109-05-ft550-nano-pro": [
-        "Vista trasera del conjunto con base roja",
-        "Vista traseira do conjunto com base vermelha",
-        "Rear assembly view with red base"
+      "109-r2-05-fueltech-nano-pro-articulated-wideband-mount": [
+        "Vista posterior de los dos marcos vacíos sobre la base roja",
+        "Vista traseira das duas molduras vazias sobre a base vermelha",
+        "Rear view of both empty frames on the red base"
       ],
-      "109-06-ft550-nano-pro": [
-        "Brazos del soporte lateral sin pantalla",
-        "Braços do suporte lateral sem tela",
-        "Side arms without the display"
-      ],
-      "109-07-ft550-nano-pro": [
-        "Detalle de la fijación de la Nano Pro",
-        "Detalhe da fixação da Nano Pro",
-        "Nano Pro fastening detail"
+      "109-r2-06-fueltech-powerft-universal-motorsport-dash-bracket": [
+        "Vista frontal del marco principal y los brazos laterales sin la Nano Pro",
+        "Vista frontal da moldura principal e dos braços laterais sem a Nano Pro",
+        "Front view of the main frame and side arms without the Nano Pro"
       ]
     },
     "showCaption": true,
     "source": {
       "listing": "https://cults3d.com/es/modelo-3d/herramientas/fueltech-ft450-550-600-bracket-bracket-wideband-nano-pro-dash-bracket",
       "gallerySha256": [
-        "84bd3d12e9b323d46421b73559be1566d8a5b5851c457854db85291c3145ecb9",
-        "37acaa05d3a4470b69dff2e5c188ec8282b83f995501153397a80f0b792e66d7",
-        "35dfa02c7e5228bbc794cda481c7d9ba6900fd093800f2076d70e9ecc8e54868",
-        "8863113cb9ba865bab8ebb8e8c2afe20d2c5cc5211f705efd5fc2d7b44bafcca",
-        "2d1858e29db8c7aa964596eed02083aa3a9523b9cf6e1ccec388f0de32ec91d2",
-        "f97553a95f190a5233d713f883fcb936e8b6f15493010be8bb470548accc2673",
-        "3945911f3cdfde97964514ed2d992ba5df04462174bc67152bb80b41c63deda6"
+        "a6622056403381b2a4d283500c090d86e136c2a45f83d252675dceb650de7199",
+        "c890be130ee9a844d1edc17b793f9d27efc5fc8bf556d343fa8dabd3492d4294",
+        "b7b47e1d49af052957a800ccce77ec669acddcee51edf8598e72083c4cd15fce",
+        "542fa08128d7220a5cb62dcbf7bc5574ad6e5e4673125aaf6ea63b97b38b18e6",
+        "e55cd000d67d130cf23021a1338cce4c2d7d1e90181e1ac29e67b97ef644292b",
+        "6b7b5fdb0a662de885e2915b37025b857c81e234833569b335b73ffb8134d9f0"
       ],
       "originalSha256": [
-        "f66cd83d72f7a42354cb1ffa8a10851fca9e124e2f09392bb2bc0bfdcae6e01c",
-        "38cce59dec5b4ae782b569a288a4cf99b4e9be4f664f1d8681b6ed7222fb48ad",
-        "bfd5c6418d31e95128c6a2bfa9eb5440d20fe2bf0c69dc736925ec4feb416585",
-        "ebc7f688525e992602843fb69f2c8e9503abca1f350bf9a2ca3cd05100e4f879",
-        "3adc601334a66c00069e906904755a7d4fac05b1e1715244f55f3052a739a38a",
-        "1ac13671b1041e2281b10bef0bed2028c2d7b08e8c2bb16932d8e509a191bb4a",
-        "3e590a858deffd34ed26230f95e120dbde6596f3a5320e531d6838b00f30b231"
+        "f5d8dedaebf4b8f11542854c7b7b0c0a3842fe28bf0df488eb48d08d39bb7e51",
+        "36d86d4bf126f21b38e6d3d66bf4466920a70157083f5a69af540732bea07a38",
+        "7544fe3b29030310547af538fdaa0162232d43932698861c07d87f40dfbc23a5",
+        "6f66112ae8d430171e9f97eee908f8112deba3421cd3da5ff76da4d40df481fe",
+        "08296a54a17208d6064a863f6b188c6e6eb553b90bd7a89ea6b46c15acade9ad",
+        "edbbff87a71eb20f98fd4436f6c44007f4efc81b3bd91896e1dec11a11ce1d7c"
       ]
     }
   },
@@ -16543,9 +16529,9 @@
       "FuelTech FT450, FT550 and FT600 adjustable bottom dash mount"
     ],
     "description": [
-      "La articulación inferior permite ajustar la inclinación de la ECU sobre el tablero.",
-      "A articulação inferior permite regular a inclinação da ECU no painel.",
-      "The lower pivot lets you adjust the ECU angle on the dashboard."
+      "Montá la FT450, FT550 o FT600 sobre el tablero y regulá la inclinación de la pantalla desde la articulación inferior. Podés elegir entre la base estándar y la reforzada.",
+      "Instale a FT450, FT550 ou FT600 no painel e ajuste a inclinação da tela pela articulação inferior. Escolha entre a base padrão e a reforçada.",
+      "Mount the FT450, FT550 or FT600 on the dashboard and tilt the display using the lower pivot. Choose between the standard and reinforced bases."
     ],
     "assembly": [
       "Elegí la fijación de dos tornillos o la reforzada de cuatro. Usá dos M4 para fijar la base al tablero.",
@@ -16558,9 +16544,9 @@
       "4 STL files for the adjustable bottom mount. The set includes frames for the FT450/FT550 and FT600, plus two base mounting options, a two-screw version and a reinforced four-screw version."
     ],
     "printing": [
-      "PETG / ABS / PLA. Relleno ≥ 20 %. Con soportes.",
-      "PETG / ABS / PLA. Preenchimento ≥ 20 %. Com suportes.",
-      "PETG / ABS / PLA. Infill ≥ 20 %. Use supports."
+      "Materiales recomendados para el tablero: PETG, ABS, ASA o PA6-CF. Relleno recomendado del 40–60 %. Imprimir con soportes.",
+      "Materiais recomendados para o painel: PETG, ABS, ASA ou PA6-CF. Preenchimento recomendado de 40–60%. Imprimir com suportes.",
+      "Recommended dashboard materials include PETG, ABS, ASA and PA6-CF. Use 40–60% infill and print with supports."
     ],
     "slug": "ft-bottom",
     "paths": [
@@ -16620,71 +16606,42 @@
     ],
     "keywords": "FuelTech FT450 / FT550 / FT600 Tablero Painel Dashboard",
     "images": {
-      "120-01-ft450-ft600-bottom": [
-        "Frente de la FuelTech sobre la base inferior",
-        "Frente da FuelTech sobre a base inferior",
-        "Front of the FuelTech on the bottom mount"
+      "120-r2-01-fueltech-reinforced-bottom-mount-motorsport-bracket": [
+        "Vista frontal de la ECU FuelTech con el soporte inferior instalado",
+        "Vista frontal da ECU FuelTech com o suporte inferior instalado",
+        "Front view of the FuelTech ECU on its lower mount"
       ],
-      "120-02-ft450-ft600-bottom": [
-        "Marco sin la ECU",
-        "Moldura sem a ECU",
-        "Frame without the ECU"
+      "120-r2-02-fueltech-ft450-ft550-adjustable-dashboard-bracket": [
+        "Marco sin la ECU con los cuatro puntos de fijación a la vista",
+        "Moldura sem a ECU com os quatro pontos de fixação visíveis",
+        "Empty ECU frame showing the four mounting points"
       ],
-      "120-03-ft450-ft600-bottom": [
-        "Fijaciones traseras del marco",
-        "Fixações traseiras da moldura",
-        "Rear frame fasteners"
+      "120-r2-03-fueltech-ft450-ft550-ft600-universal-ecu-mount": [
+        "Vista trasera de la ECU con el marco y la base articulada",
+        "Vista traseira da ECU com a moldura e a base articulada",
+        "Rear view of the ECU with the frame and pivot base"
       ],
-      "120-04-ft450-ft600-bottom": [
-        "Detalle de la articulación inferior roja",
-        "Detalhe da articulação inferior vermelha",
-        "Close-up of the red lower pivot"
-      ],
-      "120-05-ft450-ft600-bottom": [
-        "Perfil de la ECU y la base",
-        "Perfil da ECU e da base",
-        "Side view of the ECU and base"
+      "120-r2-04-fueltech-ft600-articulated-racing-ecu-holder": [
+        "Detalle del eje de inclinación y los dos tornillos de la base roja",
+        "Detalhe do eixo de inclinação e dos dois parafusos da base vermelha",
+        "Close-up of the pivot bolt and two screws on the red base"
       ]
     },
     "showCaption": true,
     "source": {
       "listing": "https://cults3d.com/es/modelo-3d/herramientas/articulated-fueltech-450-550-600-support-dash-bracket-adjustable-bottom-moun",
       "gallerySha256": [
-        "cf0fdeb542ce3585c5c1a0cf287c34e2136a7b10f492e1652a1627d1f9081a31",
-        "af301c1c0b4b86b0d6c4d1608116b2bd90d4ebe30041c63ad653583a28946832",
-        "7057edd9facf9bf1520d1b1c13a2f59e9ea665b35b31e06fdf7521e7b2ba1bd6",
-        "83943ee515292ee9a2363b5daec2d6610c7add758b10ea54b356139fff112275",
-        "f5ecc58b5c9441449e67684e46b3aa6668c8014a604ad012aa7763b1cdc655f8"
+        "2b7b172cf2c99f2bf58b6db287e92d3db8092f79d5c601b9ddafc56a80dfa249",
+        "2dc0271f872860e5cd690f945bbba48bf9542a1d8e47fffcbaee1c6047922434",
+        "8ae0276b19caa1d3c9e962eb4426339d8e528487faf9c184dffab6ee217b185b",
+        "7948b7bb68369a6ca26e0f857f9e96843ca6cdb41937b12730e189fc50740d25"
       ],
       "originalSha256": [
-        "42ae177966316b8b8c40b2a47832c506385dfe900df0e6fa1e4a75beaa660b05",
-        "6f01cfbe3007cd142b0e0401547781635717920ae138c539062e15ac5ae526e1",
-        "618efe6b7a200e83670a022040abdf146a1072e8269e6ddb049d37b805cfc05f",
-        "b24806a7e2e8dc250bba3f2fe6a7071c7df2a3a193eed092870c96fb08a14c80",
-        "be8136a95d35d4f6e7ce43768ad4974ab4bf6f02da55483d93d0bcc1b2b9f188"
-      ],
-      "jpegSizes": {
-        "120-01-ft450-ft600-bottom": [
-          1920,
-          1080
-        ],
-        "120-02-ft450-ft600-bottom": [
-          1920,
-          1080
-        ],
-        "120-03-ft450-ft600-bottom": [
-          1920,
-          1080
-        ],
-        "120-04-ft450-ft600-bottom": [
-          1920,
-          1080
-        ],
-        "120-05-ft450-ft600-bottom": [
-          1920,
-          1080
-        ]
-      }
+        "08db6515742b753af77c0d416c802938dc5b7543b037d7abf8158305e2f25ece",
+        "7f4359eb63a931b68f028c949d2170ede6eb0938ed39c9937c60d5050470a932",
+        "bb503b37e97b2402f3c50a71e8b5acb54154360ebaf9cd8f21303c2be20005e1",
+        "4493047eee21223ccc36ec23bfc3483c8c1ad68a354d7227137bd34e1e474713"
+      ]
     }
   },
   {
@@ -17736,7 +17693,7 @@
     "batch": 10,
     "catalog": "milwaukee-m12-battery-holder-joacogelos",
     "price": 2.0,
-    "files": null,
+    "files": 1,
     "title": [
       "Soporte para batería Milwaukee M12",
       "Suporte para bateria Milwaukee M12",
@@ -17748,25 +17705,25 @@
       "Battery holder Milwaukee M12"
     ],
     "description": [
-      "El alojamiento recibe el extremo angosto de la batería M12 y deja el cuerpo libre para retirarla.",
-      "O encaixe recebe a ponta estreita da bateria M12 e deixa o corpo livre para remoção.",
-      "The socket holds the narrow stem of the M12 battery and leaves the body exposed for easy removal."
+      "Organizá las baterías Milwaukee M12 en el taller. El soporte sujeta el extremo angosto de la batería y deja libre el cuerpo para retirarla con la mano.",
+      "Organize as baterias Milwaukee M12 na oficina. O suporte recebe a ponta estreita da bateria e deixa o corpo livre para a retirada manual.",
+      "Keep Milwaukee M12 batteries organised in the workshop. The holder takes the narrow end of the pack and leaves the body exposed for easy removal."
     ],
     "assembly": [
-      "Verificá el espacio de extracción y la posición de los orificios antes de fijar la base al soporte.",
-      "Confira a folga para remoção e a posição dos furos antes de fixar a base.",
-      "Check removal clearance and hole positions before fastening the base."
+      "Usá las pestañas con orificios de 5 mm para fijar el soporte. Dejá espacio para retirar la batería. Los tornillos se eligen según la superficie y se compran por separado.",
+      "Use as abas com furos de 5 mm para fixar o suporte. Deixe espaço para retirar a bateria. Escolha os parafusos conforme a superfície e compre-os separadamente.",
+      "Fasten the holder through the 5 mm holes in the tabs. Leave clearance to remove the battery. Choose screws to suit the mounting surface and source them separately."
     ],
     "printing": [
-      "Conservá la escala original y comprobá las tolerancias del encastre con una impresión de prueba.",
-      "Mantenha a escala original e confira as tolerâncias do encaixe com uma impressão de teste.",
-      "Keep the original scale and check mating tolerances with a test print."
+      "PLA, PLA+ o PETG. Capa de 0,20 mm, boquilla de 0,4 mm, 4 perímetros y 25–35 % de relleno. Escala 100 %, sin soportes.",
+      "PLA, PLA+ ou PETG. Camada de 0,20 mm, bico de 0,4 mm, 4 paredes e 25–35% de preenchimento. Escala de 100%, sem suportes.",
+      "PLA, PLA+ or PETG. Use a 0.20 mm layer height, 0.4 mm nozzle, 4 walls and 25–35% infill. Print at 100% scale without supports."
     ],
     "printOptions": true,
     "contents": [
-      "STL · Soporte para batería Milwaukee M12. El alojamiento recibe el extremo angosto de la batería M12 y deja el cuerpo libre para retirarla..",
-      "STL · Suporte para bateria Milwaukee M12. O encaixe recebe a ponta estreita da bateria M12 e deixa o corpo livre para remoção..",
-      "STL · Battery holder Milwaukee M12. The socket holds the narrow stem of the M12 battery and leaves the body exposed for easy removal.."
+      "Modelo STL del soporte individual para batería Milwaukee M12 con alojamiento cilíndrico y pestañas de fijación.",
+      "Modelo STL do suporte individual para bateria Milwaukee M12 com encaixe cilíndrico e abas de fixação.",
+      "STL model of the single Milwaukee M12 battery holder with a cylindrical socket and mounting tabs."
     ],
     "slug": "model-128",
     "paths": [
@@ -17788,75 +17745,64 @@
     "specs": [
       [
         [
-          "Marca o referencia",
-          "Marca ou referência",
-          "Brand or reference"
+          "Batería",
+          "Bateria",
+          "Battery"
         ],
-        "Milwaukee M12"
+        "Milwaukee M12 REDLITHIUM · 12 V"
       ],
       [
         [
-          "Pieza",
-          "Peça",
-          "Part"
+          "Modelos",
+          "Modelos",
+          "Models"
         ],
+        "CP1.5 / CP2.0 / XC4.0"
+      ],
+      [
         [
-          "Soporte para batería",
-          "Suporte para bateria",
-          "Battery holder"
-        ]
+          "Orificios de fijación",
+          "Furos de fixação",
+          "Mounting holes"
+        ],
+        "Ø 5 mm"
       ]
     ],
     "related": [
       "model-133",
       "model-142"
     ],
-    "keywords": "Soporte para batería Suporte para bateria Battery holder Milwaukee M12",
+    "keywords": "Soporte para batería Suporte para bateria Battery holder Milwaukee M12 REDLITHIUM CP1.5 CP2.0 XC4.0 1.5Ah 2.0Ah 4.0Ah",
     "images": {
-      "128-01-jg3d": [
-        "Soporte rojo junto a la batería Milwaukee M12",
-        "Suporte vermelho ao lado da bateria Milwaukee M12",
-        "Red holder next to the Milwaukee M12 battery"
+      "128-r2-01-milwaukee-m12-12v-redlithium-battery-holder": [
+        "Soporte individual junto a la batería Milwaukee M12 REDLITHIUM",
+        "Suporte individual ao lado da bateria Milwaukee M12 REDLITHIUM",
+        "Single holder alongside a Milwaukee M12 REDLITHIUM battery"
       ],
-      "128-02-jg3d": [
-        "Alojamiento cilíndrico y pestañas laterales de fijación",
-        "Encaixe cilíndrico e abas laterais de fixação",
-        "Cylindrical socket and side mounting tabs"
+      "128-r2-02-milwaukee-m12-cp1-5-cp2-0-battery-storage-mount": [
+        "Abertura del soporte M12 y pestaña lateral de fijación",
+        "Abertura do suporte M12 e aba lateral de fixação",
+        "M12 battery socket and side mounting tab"
       ],
-      "128-03-jg3d": [
-        "Perfil del soporte con el respaldo elevado",
-        "Perfil do suporte com a parte traseira elevada",
-        "Side profile showing the raised back"
+      "128-r2-03-milwaukee-m12-xc4-0-workshop-battery-organizer": [
+        "Vista posterior del soporte con las dos pestañas de fijación",
+        "Vista traseira do suporte com as duas abas de fixação",
+        "Rear view of the holder showing both mounting tabs"
       ]
     },
     "source": {
-      "originalSha256": [
-        "0671d1559f7bdb6bfc1c40709fc5b6119d010b09c8e31b357c8934edca984e90",
-        "bc10bb3b5cd65928d7c8f078a3e7bdafa2dd17aaa3d0a541be5ff41cd4c09805",
-        "e2557ee4756cfb628b8dd009a90ee52f1f4683a402f8f41305d0780dc9cd9f48"
-      ],
+      "listing": "https://cults3d.com/es/modelo-3d/herramientas/milwaukee-m12-battery-holder-joacogelos",
       "gallerySha256": [
-        "405c97cb5c02fbf164032066bb7ec1fb3518f59263310b14e4e145a4fc775f82",
-        "d2a3cc532689b13f42877f379eda4dbe581dacbe9fe838bf0dcf3b1f0477cd8e",
-        "4bfc145527e1db69bb45fe384600ecd886c338aa0c2860b0b2e3fa94383aee18"
+        "7b5f40094c8153c8ed1bb008adfd74134511e49fc5833b8aa4a3f7a85fd654b4",
+        "f92c62ef7cb2da2c30c41bb8f17cd56228f0bacdd3174af083735705fc44a09f",
+        "f06d2a905aee1169dc431dba9cc75d9f4bb1eab1ca8391b9ea016c73900448f9"
       ],
-      "jpegSizes": {
-        "128-01-jg3d": [
-          1920,
-          1081
-        ],
-        "128-02-jg3d": [
-          1920,
-          1081
-        ],
-        "128-03-jg3d": [
-          1920,
-          1081
-        ]
-      },
-      "webpOriginals": []
+      "originalSha256": [
+        "2a22dae06f5d21052dbb6d1e9c635b467c608fb7a7e73e754cc587487ca4e4c4",
+        "a91f9dba1c9abc4a84d5a22730196a07ed344c49594e8330856a8daba998c420",
+        "ab26ca265617b8c04167a6c949d84b284c7cd82906966f61cc56a321a2a36ef8"
+      ]
     },
-    "downloadLabel": "STL",
     "showCaption": true
   },
   {
