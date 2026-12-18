@@ -2909,5 +2909,25 @@ const FEATURED = {
       "title": "Civic EG FuelTech Nano 1 DIN radio mount",
       "path": "products/civic-eg-1-din-radio-mount-fueltech-nano-pro-v2.html"
     }
+  },
+  "bmw-e30-triple-52mm-gauge-pod-1-din-radio-mount-325is-325i-325ic-325ix-325e-m3": {
+    "img": "catalog/fichas/img/147-01-bmw-e30-1-din-tres-relojes-52mm-instalado.webp",
+    "batch": 0,
+    "price": 8,
+    "count": 5,
+    "tag": "BMW E30 · 1 DIN · 3 × Ø52 mm",
+    "keywords": "BMW E30 325is 325i 325ic 325ix 325e M3 AutoMeter gauge pod triple tres relojes tres manometros tres instrumentos manômetro rádio radio stereo estéreo single DIN painel consola console 52 mm 52mm boost turbo fuel oil pressure pressão oleo combustible óleo",
+    "es": {
+      "title": "BMW E30 · Soporte 1 DIN para 3 relojes de 52 mm",
+      "path": "es/productos/soporte-radio-1-din-bmw-e30-tres-relojes-52-mm.html"
+    },
+    "pt": {
+      "title": "BMW E30 · Suporte 1 DIN para 3 manômetros de 52 mm",
+      "path": "pt/produtos/suporte-radio-1-din-bmw-e30-tres-manometros-52-mm.html"
+    },
+    "en": {
+      "title": "BMW E30 · 1 DIN triple 52 mm gauge pod",
+      "path": "products/bmw-e30-1-din-triple-52mm-gauge-pod.html"
+    }
   }
 };
