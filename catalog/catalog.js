@@ -481,6 +481,9 @@
   // Normalize only known reference spellings; do not infer car generations
   // or treat every WB-O2 as the original Nano.
   const normalizeSearch = s => normalize(s)
+    .replace(/\b([12])[\s-]*din\b/g, "$1din")
+    .replace(/\b(?:(?:single|simples?)[\s-]+din|din[\s-]+simples?)\b/g, "1din")
+    .replace(/\b(?:(?:double|doble|duplo)[\s-]+din|din[\s-]+(?:double|doble|duplo))\b/g, "2din")
     .replace(/\bwb[\s-]*02\b/g, "wb02")
     .replace(/\bft[\s-]+(\d{3})\b/g, "ft$1")
     .replace(/\badu[\s-]+([57])\b/g, "adu$1")
