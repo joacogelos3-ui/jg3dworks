@@ -6447,6 +6447,11 @@
         "Perfil del soporte y profundidad del alojamiento.",
         "Perfil do suporte e profundidade do encaixe.",
         "Side profile showing the depth of the housing."
+      ],
+      "48-06-chevette-1982-1993-nano-pro-v2": [
+        "Vista de frente de la Nano Pro instalada en el tablero del Chevette, junto a la tapa redonda.",
+        "Vista frontal da Nano Pro instalada no painel do Chevette, ao lado da tampa redonda.",
+        "Front view of the Nano Pro installed in the Chevette dashboard, next to the round cap."
       ]
     },
     "showCaption": true,
@@ -6458,14 +6463,16 @@
         "13d5e055b3d138ef30ef22af9283737ef659c5f00ad5b0d563354dad3d7b8bee",
         "610f11e1fbc948ad7d4976fcdd642c68075243155450bcd8e6f5bb0cc4c36e47",
         "511bc1d45e2de0c81f567d0cb6570fd2024f11afaec4aca605bdd6660407cc06",
-        "236c6f6011e91da035161feed829f643b58c03c50610397471defa5348ba798c"
+        "236c6f6011e91da035161feed829f643b58c03c50610397471defa5348ba798c",
+        "6f3417ecf8d9298b50d2d31cc70dbf9c08516574a598d70fbe25f711a9a4fcc3"
       ],
       "originalSha256": [
         "73314e5dcd4023f819a48c1a1130c1142b739292eee2758fa4991bcdfade467f",
         "55db272707ca80cadfba01a358882f85429aa44e8800da54184ab93c26c0c32d",
         "a7bfafc41250d0f311b856b89e961df18b2eadb8cda1a588645a39923fb7e6b5",
         "a5e7ca5b63c5caf40916f9a356f37b29174108340fd8d386078d2485237e7f37",
-        "61fdb101e02c9f6f6874cf7b997abf9263282df781cdbb46a100abe9b5a56eed"
+        "61fdb101e02c9f6f6874cf7b997abf9263282df781cdbb46a100abe9b5a56eed",
+        "6ca6cbb51e2cadfe778b81d96f8e7af205c8b331af9e67220416e2ebe646d157"
       ]
     }
   },

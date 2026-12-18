@@ -934,7 +934,7 @@ const FEATURED = {
     "img": "catalog/fichas/img/48-01-chevette-1982-1993-nano-pro-v2.webp",
     "batch": 5,
     "price": 8,
-    "count": 5,
+    "count": 6,
     "tag": "Chevette III / IV · Nano Pro / V2",
     "keywords": "chevrolet wideband serie 3 4",
     "es": {
