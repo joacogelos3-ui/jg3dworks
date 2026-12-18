@@ -19981,5 +19981,147 @@
         "145-05-vw-polo-6r-fueltech-nano"
       ]
     }
+  },
+  {
+    "slug": "civic-eg-1-din",
+    "catalog": "fueltech-wideband-nano-pro-nano-v2-1-din-radio-mount-civic-eg-1992-1995",
+    "price": 8,
+    "files": 1,
+    "batch": 0,
+    "paths": [
+      "soporte-radio-1-din-civic-eg-fueltech-nano-pro-v2",
+      "suporte-radio-1-din-civic-eg-fueltech-nano-pro-v2",
+      "civic-eg-1-din-radio-mount-fueltech-nano-pro-v2"
+    ],
+    "short": [
+      "Soporte 1 DIN para FuelTech Nano en Civic EG",
+      "Suporte 1 DIN para FuelTech Nano no Civic EG",
+      "Civic EG FuelTech Nano 1 DIN radio mount"
+    ],
+    "title": [
+      "Soporte de radio 1 DIN para FuelTech Nano Pro y Nano V2 en Civic EG",
+      "Suporte 1 DIN para FuelTech Nano Pro e Nano V2 no Civic EG",
+      "Civic EG 1 DIN radio mount for FuelTech Nano Pro and Nano V2"
+    ],
+    "seo": [
+      "Civic EG 1992–1995 · Soporte 1 DIN FuelTech Nano Pro y V2 STL",
+      "Civic EG 1992–1995 · Suporte 1 DIN FuelTech Nano Pro e V2 STL",
+      "Civic EG 1992–1995 · FuelTech Nano Pro & V2 1 DIN Mount STL"
+    ],
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "tag": "1992–1995 · Nano Pro / Nano V2",
+    "description": [
+      "Instalá la FuelTech Nano Pro o WB-O2 Nano V2 en el hueco original de la radio 1 DIN del Civic EG (1992–1995). La pantalla queda centrada debajo de los controles del aire.",
+      "Instale a FuelTech Nano Pro ou WB-O2 Nano V2 no espaço original do rádio 1 DIN do Civic EG (1992–1995). O visor fica centralizado abaixo dos comandos de ventilação.",
+      "Mount a FuelTech Nano Pro or WB-O2 Nano V2 in the original 1 DIN radio opening of a 1992–1995 Civic EG. The display sits centered below the climate controls."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Civic EG · 1992–1995"
+      ],
+      [
+        [
+          "Equipo",
+          "Equipamento",
+          "Device"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "No compatible con",
+          "Incompatível com",
+          "Not compatible with"
+        ],
+        [
+          "Nano WB-O2 original",
+          "Nano WB-O2 original",
+          "Original Nano WB-O2"
+        ]
+      ]
+    ],
+    "contents": [
+      "Un archivo STL del panel 1 DIN con alojamiento central para la wideband y abertura trasera para el cableado.",
+      "Um arquivo STL do painel 1 DIN com encaixe central para a wideband e passagem traseira para os cabos.",
+      "One STL file for the 1 DIN panel with a central wideband display recess and a rear wiring opening."
+    ],
+    "fitting": true,
+    "assembly": [
+      "El panel reemplaza la radio en la consola central del Civic de quinta generación. Antes de imprimir, verificá que tu consola tenga la abertura original 1 DIN que se ve en la foto.",
+      "O painel ocupa o lugar do rádio no console central do Civic de quinta geração. Antes de imprimir, confira se o seu console tem a abertura original 1 DIN mostrada na foto.",
+      "The panel replaces the radio in the fifth-generation Civic center console. Before printing, check that your console has the original 1 DIN opening shown in the photo."
+    ],
+    "printing": [
+      "Imprimí boca abajo, con la cara visible sobre la cama para mejorar la textura. Usá soportes y al menos un 30 % de relleno. Se recomienda PETG, ABS, ASA o PA-CF. Evitá el PLA común por el calor del habitáculo.",
+      "Imprima com a face visível voltada para a mesa para melhorar a textura. Use suportes e pelo menos 30% de preenchimento. Recomenda-se PETG, ABS, ASA ou PA-CF. Evite PLA comum devido ao calor no interior do carro.",
+      "Print face down on the build plate for a better surface texture. Use supports and at least 30% infill. Recommended materials include PETG, ABS, ASA and PA-CF. Avoid standard PLA due to high cabin temperatures."
+    ],
+    "related": [
+      "civic-eg",
+      "polo-6r-nano"
+    ],
+    "keywords": "Civic EG EG5 EG6 1992 1993 1994 1995 radio rádio estéreo stereo 1DIN single DIN consola central console central painel panel wideband AFR WB-O2 Nano V2 Nano Pro",
+    "images": {
+      "146-01-civic-eg-1-din-fueltech-nano": [
+        "Soporte 1 DIN para FuelTech Nano en Civic EG · Nano Pro instalada debajo de los controles del aire",
+        "Suporte 1 DIN para FuelTech Nano no Civic EG · Nano Pro instalada abaixo dos comandos de ventilação",
+        "Civic EG FuelTech Nano 1 DIN radio mount · Nano Pro installed below the climate controls"
+      ],
+      "146-02-civic-eg-1-din-fueltech-nano": [
+        "Soporte 1 DIN para FuelTech Nano en Civic EG · Vista en ángulo con la Nano Pro centrada",
+        "Suporte 1 DIN para FuelTech Nano no Civic EG · Vista em ângulo com a Nano Pro centralizada",
+        "Civic EG FuelTech Nano 1 DIN radio mount · Angled view with the Nano Pro centered in the panel"
+      ],
+      "146-03-civic-eg-1-din-fueltech-nano": [
+        "Soporte 1 DIN para FuelTech Nano en Civic EG · WB-O2 Nano V2 con pantalla roja",
+        "Suporte 1 DIN para FuelTech Nano no Civic EG · WB-O2 Nano V2 com visor vermelho",
+        "Civic EG FuelTech Nano 1 DIN radio mount · WB-O2 Nano V2 with red display"
+      ],
+      "146-04-civic-eg-1-din-fueltech-nano": [
+        "Soporte 1 DIN para FuelTech Nano en Civic EG · Frente sin el instrumento y cuatro orificios de fijación",
+        "Suporte 1 DIN para FuelTech Nano no Civic EG · Vista frontal sem o instrumento, com quatro furos de fixação",
+        "Civic EG FuelTech Nano 1 DIN radio mount · Front view with the gauge removed and four mounting holes visible"
+      ],
+      "146-05-civic-eg-1-din-fueltech-nano": [
+        "Soporte 1 DIN para FuelTech Nano en Civic EG · Parte trasera del panel y abertura para el cableado",
+        "Suporte 1 DIN para FuelTech Nano no Civic EG · Parte traseira do painel e passagem para os cabos",
+        "Civic EG FuelTech Nano 1 DIN radio mount · Rear of the panel showing the wiring opening"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "5478965",
+      "url": "https://cults3d.com/en/3d-model/tool/fueltech-wideband-nano-pro-nano-v2-1-din-radio-mount-civic-eg-1992-1995",
+      "gallerySha256": [
+        "d53847834b8ce951b59b01322f27f183bcc4f56a3ea4ba2edd742c72831941a4",
+        "d53af062fb7f09e5d336bc46ad7a0c49a64dc437d3ce9b76b448e87b6f8b7419",
+        "30397a002709e2af639ea551ac367b550ad0b95dc7a122d16bf055569e61b5e8",
+        "ff43b6007811f748270650ead58dc4bdf533a9dca2d6d7953be82948a85236ed",
+        "66272b64e44e1fea0543c2d9ab8455a570a86a03629f1318145b52a25133ecaa"
+      ],
+      "originalSha256": [
+        "d53847834b8ce951b59b01322f27f183bcc4f56a3ea4ba2edd742c72831941a4",
+        "d53af062fb7f09e5d336bc46ad7a0c49a64dc437d3ce9b76b448e87b6f8b7419",
+        "30397a002709e2af639ea551ac367b550ad0b95dc7a122d16bf055569e61b5e8",
+        "ff43b6007811f748270650ead58dc4bdf533a9dca2d6d7953be82948a85236ed",
+        "66272b64e44e1fea0543c2d9ab8455a570a86a03629f1318145b52a25133ecaa"
+      ],
+      "webpOriginals": [
+        "146-01-civic-eg-1-din-fueltech-nano",
+        "146-02-civic-eg-1-din-fueltech-nano",
+        "146-03-civic-eg-1-din-fueltech-nano",
+        "146-04-civic-eg-1-din-fueltech-nano",
+        "146-05-civic-eg-1-din-fueltech-nano"
+      ]
+    }
   }
 ]

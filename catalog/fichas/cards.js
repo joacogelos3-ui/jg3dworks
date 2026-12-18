@@ -2889,5 +2889,25 @@ const FEATURED = {
       "title": "VW Polo 6R FuelTech Nano air vent pod",
       "path": "products/vw-polo-6r-fueltech-nano-pro-v2-air-vent-pod.html"
     }
+  },
+  "fueltech-wideband-nano-pro-nano-v2-1-din-radio-mount-civic-eg-1992-1995": {
+    "img": "catalog/fichas/img/146-01-civic-eg-1-din-fueltech-nano.webp",
+    "batch": 0,
+    "price": 8,
+    "count": 5,
+    "tag": "1992–1995 · Nano Pro / Nano V2",
+    "keywords": "Civic EG EG5 EG6 1992 1993 1994 1995 radio rádio estéreo stereo 1DIN single DIN consola central console central painel panel wideband AFR WB-O2 Nano V2 Nano Pro",
+    "es": {
+      "title": "Soporte 1 DIN para FuelTech Nano en Civic EG",
+      "path": "es/productos/soporte-radio-1-din-civic-eg-fueltech-nano-pro-v2.html"
+    },
+    "pt": {
+      "title": "Suporte 1 DIN para FuelTech Nano no Civic EG",
+      "path": "pt/produtos/suporte-radio-1-din-civic-eg-fueltech-nano-pro-v2.html"
+    },
+    "en": {
+      "title": "Civic EG FuelTech Nano 1 DIN radio mount",
+      "path": "products/civic-eg-1-din-radio-mount-fueltech-nano-pro-v2.html"
+    }
   }
 };

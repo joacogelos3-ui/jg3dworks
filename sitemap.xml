@@ -6,6 +6,7 @@
   </url>
   <url>
     <loc>https://jg3dworks.com/catalogo.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/146-01-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/145-01-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
     <image:image>
       <image:loc>https://jg3dworks.com/catalog/img/octtane-w4-wideband-universal-steering-column-mount.webp</image:loc>
@@ -4262,6 +4263,30 @@
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-03-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-02-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/145-05-vw-polo-6r-fueltech-nano.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/es/productos/soporte-radio-1-din-civic-eg-fueltech-nano-pro-v2.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-01-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-02-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-03-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-04-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-05-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/pt/produtos/suporte-radio-1-din-civic-eg-fueltech-nano-pro-v2.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-01-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-02-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-03-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-04-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-05-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/products/civic-eg-1-din-radio-mount-fueltech-nano-pro-v2.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-01-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-02-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-03-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-04-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/146-05-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
   </url>
   <!-- /JG3D product pages -->
 </urlset>
