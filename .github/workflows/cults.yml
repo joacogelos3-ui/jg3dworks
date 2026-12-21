@@ -1,0 +1,36 @@
+name: Consultar Cults3D
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Enlace público del diseño de JoacoGelos
+        required: true
+        type: string
+        default: https://cults3d.com/pt/modelo-3d/ferramentas/injepro-t3000-t4000-t5000-fiat-marea-center-left-air-vent-ecu-mount-dashboard-br
+  push:
+    branches: [main]
+    paths: ['.github/cults-request.txt']
+permissions:
+  contents: read
+jobs:
+  consultar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            .github
+      - name: Leer ficha publicada
+        env:
+          CULTS_API_KEY: ${{ secrets.CULTS_API_KEY }}
+          DESIGN_URL: ${{ inputs.url }}
+        run: python3 .github/cults.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cults-ficha
+          path: cults-ficha.json
+          retention-days: 3
+          if-no-files-found: error
