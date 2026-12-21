@@ -2929,5 +2929,25 @@ const FEATURED = {
       "title": "BMW E30 · 1 DIN triple 52 mm gauge pod",
       "path": "products/bmw-e30-1-din-triple-52mm-gauge-pod.html"
     }
+  },
+  "injepro-t3000-t4000-t5000-fiat-marea-center-left-air-vent-ecu-mount-dashboard-br": {
+    "img": "catalog/fichas/img/148-01-fiat-marea-injepro-t5000-instalada.webp",
+    "batch": 0,
+    "price": 10,
+    "count": 7,
+    "tag": "Fiat Marea · Injepro T3000 / T4000 / T5000",
+    "keywords": "Fiat Marea Injepro T3K T4K T5K T3000 T4000 T5000 difusor de ar central esquerdo salida de aire rejilla injeção programável ECU air vent dashboard Weekend 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 225085",
+    "es": {
+      "title": "Soporte de rejilla Injepro para Fiat Marea",
+      "path": "es/productos/soporte-rejilla-fiat-marea-injepro-t3000-t4000-t5000.html"
+    },
+    "pt": {
+      "title": "Suporte Injepro no difusor de ar do Fiat Marea",
+      "path": "pt/produtos/suporte-difusor-fiat-marea-injepro-t3000-t4000-t5000.html"
+    },
+    "en": {
+      "title": "Fiat Marea Injepro air vent mount",
+      "path": "products/fiat-marea-injepro-t3000-t4000-t5000-air-vent-mount.html"
+    }
   }
 };

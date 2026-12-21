@@ -20265,5 +20265,167 @@
         "e99b3760bca419ac1c2937c2ad7e89c37c1b4305619e257d9e7ad22f724a7c00"
       ]
     }
+  },
+  {
+    "slug": "marea-injepro",
+    "catalog": "injepro-t3000-t4000-t5000-fiat-marea-center-left-air-vent-ecu-mount-dashboard-br",
+    "price": 10,
+    "files": 2,
+    "batch": 0,
+    "paths": [
+      "soporte-rejilla-fiat-marea-injepro-t3000-t4000-t5000",
+      "suporte-difusor-fiat-marea-injepro-t3000-t4000-t5000",
+      "fiat-marea-injepro-t3000-t4000-t5000-air-vent-mount"
+    ],
+    "short": [
+      "Soporte de rejilla Injepro para Fiat Marea",
+      "Suporte Injepro no difusor de ar do Fiat Marea",
+      "Fiat Marea Injepro air vent mount"
+    ],
+    "title": [
+      "Soporte de rejilla para Injepro T3000, T4000 y T5000 en Fiat Marea",
+      "Suporte no difusor de ar do Fiat Marea para Injepro T3000, T4000 e T5000",
+      "Fiat Marea air vent mount for Injepro T3000, T4000 and T5000"
+    ],
+    "seo": [
+      "Fiat Marea · Soporte Injepro T3000, T4000 y T5000 · STL",
+      "Fiat Marea · Suporte Injepro T3000, T4000 e T5000 · STL",
+      "Fiat Marea Injepro T3000, T4000 & T5000 Vent Mount STL"
+    ],
+    "category": [
+      "Rejilla de ventilación",
+      "Difusor de ar",
+      "Air vent"
+    ],
+    "tag": "Fiat Marea · Injepro T3000 / T4000 / T5000",
+    "description": [
+      "Instalá la Injepro T3000, T4000 o T5000 en la rejilla central izquierda del Fiat Marea o Marea Weekend (1998–2007) con el tablero de las fotos.",
+      "Instale a Injepro T3000, T4000 ou T5000 no difusor central esquerdo do Fiat Marea ou Marea Weekend (1998–2007) com o painel das fotos.",
+      "Fit an Injepro T3000, T4000 or T5000 in the left center vent of a 1998–2007 Fiat Marea or Marea Weekend with the dashboard shown."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Fiat Marea / Marea Weekend · 1998–2007"
+      ],
+      [
+        "ECU",
+        "Injepro T3000 / T4000 / T5000"
+      ],
+      [
+        [
+          "Ubicación",
+          "Posição",
+          "Location"
+        ],
+        [
+          "Rejilla central izquierda",
+          "Difusor central esquerdo",
+          "Left center air vent"
+        ]
+      ],
+      [
+        [
+          "Referencia comercial de la rejilla",
+          "Referência comercial do difusor",
+          "Vent trade reference"
+        ],
+        "225085"
+      ]
+    ],
+    "contents": [
+      "Dos archivos STL para imprimir por separado. Uno contiene la base que reemplaza la rejilla central izquierda y el otro, el soporte de la ECU Injepro T3K, T4K o T5K.",
+      "Dois arquivos STL para imprimir separadamente. Um contém a base que substitui a grade central esquerda e o outro, o suporte da ECU Injepro T3K, T4K ou T5K.",
+      "Two STL files to print separately. One is the insert that replaces the left center vent grille. The other is the bracket for the Injepro T3K, T4K or T5K ECU."
+    ],
+    "assembly": [
+      "Retirá la rejilla central del lado del conductor. Colocá la base en el hueco original y fijala al plástico interior del conducto con cuatro tornillos autoperforantes T1 de 4,2 × 13 mm. Sujetá el soporte de la ECU a la base con dos tornillos de cabeza hexagonal M5 × 40 mm.",
+      "Retire a grade central do lado do motorista. Encaixe a base na abertura original e fixe-a ao plástico interno do duto com quatro parafusos autobrocantes T1 de 4,2 × 13 mm. Prenda o suporte da ECU à base com dois parafusos de cabeça sextavada M5 × 40 mm.",
+      "Remove the driver-side grille from the center vent assembly. Fit the insert in the original opening and fasten it to the plastic inside the duct with four T1 4.2 × 13 mm self-drilling screws. Attach the ECU bracket to the insert with two M5 × 40 mm hex-head bolts."
+    ],
+    "printing": [
+      "Imprimí ambas piezas por separado, con soportes y un mínimo de 40 % de relleno. Usá PETG, ABS, ASA o PA6-CF. No se recomienda PLA común por las altas temperaturas que puede alcanzar el interior del auto.",
+      "Imprima as duas peças separadamente, com suportes e pelo menos 40% de preenchimento. Use PETG, ABS, ASA ou PA6-CF. O PLA comum não é recomendado devido às altas temperaturas no interior do veículo.",
+      "Print the two parts separately with supports and at least 40% infill. Use PETG, ABS, ASA or PA6-CF. Standard PLA is not recommended due to high cabin temperatures."
+    ],
+    "matches": "v:marea d:inj",
+    "related": [
+      "inj-arm",
+      "inj-fixed"
+    ],
+    "keywords": "Fiat Marea Injepro T3K T4K T5K T3000 T4000 T5000 difusor de ar central esquerdo salida de aire rejilla injeção programável ECU air vent dashboard Weekend 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 225085",
+    "images": {
+      "148-01-fiat-marea-injepro-t5000-instalada": [
+        "Soporte de rejilla Injepro para Fiat Marea · T5000 instalada en la salida central izquierda",
+        "Suporte Injepro no difusor de ar do Fiat Marea · T5000 instalada no difusor central esquerdo",
+        "Fiat Marea Injepro air vent mount · T5000 installed in the left center vent"
+      ],
+      "148-02-fiat-marea-injepro-vista-conductor": [
+        "Soporte de rejilla Injepro para Fiat Marea · Vista desde el asiento del conductor",
+        "Suporte Injepro no difusor de ar do Fiat Marea · Vista do banco do motorista",
+        "Fiat Marea Injepro air vent mount · View from the driver’s seat"
+      ],
+      "148-03-fiat-marea-injepro-detalle-tablero": [
+        "Soporte de rejilla Injepro para Fiat Marea · Posición de la ECU junto a la rejilla derecha",
+        "Suporte Injepro no difusor de ar do Fiat Marea · Posição da ECU ao lado do difusor direito",
+        "Fiat Marea Injepro air vent mount · ECU position next to the right center vent"
+      ],
+      "148-04-fiat-marea-injepro-t5k-montada": [
+        "Soporte de rejilla Injepro para Fiat Marea · Vista en ángulo del conjunto con la T5K",
+        "Suporte Injepro no difusor de ar do Fiat Marea · Vista em perspectiva do conjunto com a T5K",
+        "Fiat Marea Injepro air vent mount · Angled view of the assembly with the T5K"
+      ],
+      "148-05-fiat-marea-injepro-base-difusor": [
+        "Soporte de rejilla Injepro para Fiat Marea · Base con orificios laterales de fijación",
+        "Suporte Injepro no difusor de ar do Fiat Marea · Base com furos laterais de fixação",
+        "Fiat Marea Injepro air vent mount · Vent insert with side mounting holes"
+      ],
+      "148-06-fiat-marea-injepro-despiece": [
+        "Soporte de rejilla Injepro para Fiat Marea · Vista trasera con la base separada del soporte de la ECU",
+        "Suporte Injepro no difusor de ar do Fiat Marea · Vista traseira com a base separada do suporte da ECU",
+        "Fiat Marea Injepro air vent mount · Rear view with the vent insert separated from the ECU bracket"
+      ],
+      "148-07-fiat-marea-injepro-tornillos-m5x40": [
+        "Soporte de rejilla Injepro para Fiat Marea · Alojamientos para los dos tornillos hexagonales M5 × 40 mm",
+        "Suporte Injepro no difusor de ar do Fiat Marea · Encaixes dos dois parafusos sextavados M5 × 40 mm",
+        "Fiat Marea Injepro air vent mount · Recesses for the two M5 × 40 mm hex-head bolts"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "url": "https://cults3d.com/pt/modelo-3d/ferramentas/injepro-t3000-t4000-t5000-fiat-marea-center-left-air-vent-ecu-mount-dashboard-br",
+      "gallerySha256": [
+        "f95b744287822ec5ad526a937377a12fc812480e65e6b0f9c01e2b2b34238af8",
+        "3654e76cf559a33e34365defc52316bd0b44d006de68d4b3e76d4f1ed9949b3a",
+        "4299d4f89e27b56872dbe368eb1df3bf87d4afe06fbe56f8ea1143cea3f9307a",
+        "207078767bae6146fe88cb3900aaf53f9df6a55c0ea126f9975dddd1e1729142",
+        "88c0dc96254188e4b957f8cde541256d48ac12599e1c6d4bc179e893f2f2e6a0",
+        "165fd987cce3c337711f6c49c0d46a3f71aef13a22adc55052e5b430e1324de6",
+        "4e61e978a9e6abcb42d04297b991ce992b7a4bfedaa17e119270591cee15677a"
+      ],
+      "originalSha256": [
+        "f95b744287822ec5ad526a937377a12fc812480e65e6b0f9c01e2b2b34238af8",
+        "3654e76cf559a33e34365defc52316bd0b44d006de68d4b3e76d4f1ed9949b3a",
+        "4299d4f89e27b56872dbe368eb1df3bf87d4afe06fbe56f8ea1143cea3f9307a",
+        "207078767bae6146fe88cb3900aaf53f9df6a55c0ea126f9975dddd1e1729142",
+        "88c0dc96254188e4b957f8cde541256d48ac12599e1c6d4bc179e893f2f2e6a0",
+        "165fd987cce3c337711f6c49c0d46a3f71aef13a22adc55052e5b430e1324de6",
+        "4e61e978a9e6abcb42d04297b991ce992b7a4bfedaa17e119270591cee15677a"
+      ],
+      "webpOriginals": [
+        "148-01-fiat-marea-injepro-t5000-instalada",
+        "148-02-fiat-marea-injepro-vista-conductor",
+        "148-03-fiat-marea-injepro-detalle-tablero",
+        "148-04-fiat-marea-injepro-t5k-montada",
+        "148-05-fiat-marea-injepro-base-difusor",
+        "148-06-fiat-marea-injepro-despiece",
+        "148-07-fiat-marea-injepro-tornillos-m5x40"
+      ],
+      "design": "5508642"
+    }
   }
 ]
