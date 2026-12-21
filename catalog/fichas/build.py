@@ -3,6 +3,10 @@ Run python3 catalog/fichas/build.py after updating the source or catalog navigat
 """
 import json, hashlib, struct
 import runpy
+if __package__:
+    from . import recommend
+else:
+    import recommend
 from html import escape
 from pathlib import Path
 import re
@@ -93,13 +97,24 @@ def dimensions(model, key):
     assert header.startswith(b"\x89PNG\r\n\x1a\n") and header[12:16] == b"IHDR"
     return struct.unpack(">II", header[16:24])
 
-def recommendations(model):
-    if "related" in model:
-        assert len(set(model["related"])) == 2 and model["slug"] not in model["related"]
-        return [BY_KEY[k] for k in model["related"]]
-    return [p for p in MODELS if p is not model and "related" not in p][:2]
-
 BY_KEY = {m["slug"]: m for m in MODELS}
+RELATED = recommend.plan(MODELS, BY_SLUG)
+
+def related_cards(model, lang):
+    prefix = '../' * FOLDERS[lang].count('/')
+    cards = []
+    for key, reason in RELATED[model['slug']]:
+        other = BY_KEY[key]
+        url = Path(path(other,lang)).name
+        cover = prefix + img_path(other, next(iter(other['images'])))
+        label = escape(loc(list(recommend.LABELS[reason]),lang))
+        name = escape(loc(other['short'],lang))
+        tag = escape(loc(other['tag'],lang))
+        cards.append(f"""<a class="p-other" href="{url}">
+          <div class="p-other-photo"><img src="{cover}" alt="" width="280" height="280" loading="lazy" decoding="async"></div>
+          <div class="p-other-text"><small>{label}</small><strong>{name}</strong><span>{tag}</span></div>
+          <div class="p-other-foot"><b>US$ {other['price']:g}</b>{icon('out')}</div></a>""")
+    return ''.join(cards)
 
 
 def render(m,lang):
@@ -169,9 +184,7 @@ def render(m,lang):
     specs = '\n        '.join(f'<div><dt>{tr(a)}</dt><dd>{tr(b)}</dd></div>' for a,b in m['specs'])
     printing = value("printing")
     facts = '\n        '.join(f'<details><summary>{t(k)}</summary><p>{v}</p></details>' for k,v in [('contents',value('contents')), ('fit' if m.get('fitting') else 'assembly',value('assembly')), ('options' if m.get('printOptions') else 'print',printing)])
-    related = ''.join(f"""<a class="p-other" href="{Path(path(p,lang)).name}">
-          <img src="{prefix}{img_path(p, next(iter(p['images'])))}" alt="" width="120" height="120" loading="lazy">
-          <div><strong>{tr(p['short'])}</strong><span>{tr(p['tag'])}</span><b>{price(p)}</b></div>{icon('out')}</a>""" for p in recommendations(m))
+    related = related_cards(m, lang)
     title = value("seo") if "seo" in m else f'{value("title")} · {value("tag")} STL | JG3D Works'
     canonical = SITE + path(m, lang)
     product = {
@@ -200,7 +213,7 @@ def render(m,lang):
   <script type="application/ld+json">{schema}</script>
   <link rel="icon" href="{prefix}favicon.png">
   <link rel="stylesheet" href="{prefix}styles.css">
-  <link rel="stylesheet" href="{prefix}catalog/fichas/detail.css?v={5 if caption else 4}">
+  <link rel="stylesheet" href="{prefix}catalog/fichas/detail.css?v=related-1">
   <script defer src="{prefix}script.js"></script>
   <script defer src="{prefix}catalog/fichas/detail.js?v={6 if caption else 5}"></script>
 </head>
@@ -278,7 +291,8 @@ def build():
                 assert hashlib.sha256(data).hexdigest() == expected
                 assert min(dimensions(m, key)) > 0
         assert (m["files"] or 0) > 0 or (m["files"] is None and m.get("downloadLabel"))
-        assert len(recommendations(m)) == 2
+        targets = [key for key, _ in RELATED[m['slug']]]
+        assert len(set(targets)) == len(targets) == 4 and m['slug'] not in targets
         for language in FOLDERS:
             url = path(m, language)
             assert url not in urls and re.fullmatch(r"[a-z0-9/-]+[.]html",url)
