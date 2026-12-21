@@ -2931,7 +2931,7 @@ const FEATURED = {
     }
   },
   "injepro-t3000-t4000-t5000-fiat-marea-center-left-air-vent-ecu-mount-dashboard-br": {
-    "img": "catalog/fichas/img/148-01-fiat-marea-injepro-t5000-tablero.webp",
+    "img": "catalog/fichas/img/148-01-fiat-marea-injepro-t5000-tablero-1080.webp",
     "batch": 0,
     "price": 10,
     "count": 7,
