@@ -20427,5 +20427,165 @@
       ],
       "design": "5508642"
     }
+  },
+  {
+    "slug": "ampseal35",
+    "catalog": "ampseal-35-pin-776164-1-split-connector-backshell-boot-kit-fueltech-ftspark-pro",
+    "price": 20,
+    "files": 10,
+    "batch": 0,
+    "paths": [
+      "cubreconector-ampseal-35-vias-776164-1-fueltech-ftspark-pro-hv-8",
+      "capa-conector-ampseal-35-vias-776164-1-fueltech-ftspark-pro-hv-8",
+      "ampseal-35-pin-776164-1-backshell-fueltech-ftspark-pro-hv-8"
+    ],
+    "short": [
+      "Cubreconector AMPSEAL de 35 vías para FuelTech",
+      "Capa AMPSEAL de 35 vias para FuelTech",
+      "FuelTech AMPSEAL 35-pin backshell"
+    ],
+    "title": [
+      "Cubreconector bipartido AMPSEAL de 35 vías para FuelTech FTSPARK y PRO HV-8",
+      "Capa bipartida AMPSEAL de 35 vias para FuelTech FTSPARK e PRO HV-8",
+      "AMPSEAL 35-pin split backshell for FuelTech FTSPARK and PRO HV-8"
+    ],
+    "seo": [
+      "Cubreconector AMPSEAL 35 vías 776164-1 · FuelTech FTSPARK STL",
+      "Capa AMPSEAL 35 vias 776164-1 · FuelTech FTSPARK STL",
+      "AMPSEAL 35-pin 776164-1 backshell · FuelTech FTSPARK STL"
+    ],
+    "category": [
+      "Ramales y conectores",
+      "Chicotes e conectores",
+      "Wiring and connectors"
+    ],
+    "tag": "AMPSEAL 35 · 776164-1 · Ø 25 mm",
+    "description": [
+      "Montá el cubreconector AMPSEAL 776164-1 sobre el ramal armado sin cortar cables ni retirar terminales. Elegí entre cinco salidas de 25 mm según el espacio disponible junto al módulo FuelTech.",
+      "Instale a capa AMPSEAL 776164-1 no chicote pronto sem cortar fios nem remover terminais. Escolha entre cinco saídas de 25 mm conforme o espaço disponível ao lado do módulo FuelTech.",
+      "Fit the AMPSEAL 776164-1 backshell around an assembled harness without cutting wires or removing terminals. Choose one of five 25 mm outlets to suit the space around your FuelTech module."
+    ],
+    "specs": [
+      [
+        [
+          "Conector",
+          "Conector",
+          "Connector"
+        ],
+        "AMPSEAL · 776164-1"
+      ],
+      [
+        [
+          "Vías",
+          "Vias",
+          "Pins"
+        ],
+        "35"
+      ],
+      [
+        "FuelTech",
+        "PRO HV-8 · FTSPARK-4 / 6 / 8"
+      ],
+      [
+        [
+          "Salida del ramal",
+          "Saída do chicote",
+          "Cable outlet"
+        ],
+        "Ø 25 mm"
+      ],
+      [
+        [
+          "Tornillos por unidad",
+          "Parafusos por unidade",
+          "Screws per backshell"
+        ],
+        "2 × M3 × 15 mm"
+      ]
+    ],
+    "contents": [
+      "10 archivos STL. Cada variante incluye dos mitades. Podés elegir salida recta, a 45° a izquierda o derecha, o a 90° a izquierda o derecha. Todas tienen una ranura para retener el tubo termocontraíble.",
+      "10 arquivos STL. Cada versão inclui duas metades. Escolha a saída reta, a 45° para a esquerda ou direita ou a 90° para a esquerda ou direita. Todas têm um canal para reter o tubo termorretrátil.",
+      "10 STL files, two halves per version. Choose straight, 45° left, 45° right, 90° left or 90° right. Each outlet has a groove to hold the heat-shrink tubing in place."
+    ],
+    "assembly": [
+      "Colocá las dos mitades alrededor del ramal y unilas con dos tornillos autorroscantes M3 × 15 mm. No necesitás tuercas ni insertos roscados.",
+      "Posicione as duas metades ao redor do chicote e una-as com dois parafusos autoatarraxantes M3 × 15 mm. Não são necessárias porcas nem insertos roscados.",
+      "Place both halves around the harness and join them with two M3 × 15 mm self-tapping screws. No nuts or threaded inserts are needed."
+    ],
+    "printOptions": true,
+    "printing": [
+      "Antes de imprimir, confirmá que el ramal use el AMPSEAL 776164-1 de 35 vías. Imprimí las partes 1 y 2 de la misma variante. Podés pedir otro diámetro, ángulo o largo de salida, o agregar un logo. El precio de la personalización depende del trabajo.",
+      "Antes de imprimir, confira se o chicote usa o AMPSEAL 776164-1 de 35 vias. Imprima as partes 1 e 2 da mesma versão. É possível personalizar o diâmetro, o ângulo, o comprimento da saída ou incluir um logotipo mediante orçamento.",
+      "Check that your harness uses the 35-pin AMPSEAL 776164-1 before printing. Print parts 1 and 2 of the same version. Custom outlet diameters, angles, lengths and logos are available on request. Pricing varies by modification."
+    ],
+    "matches": "connectors d:ampseal35",
+    "related": [
+      "ft470-44",
+      "amp-kit",
+      "ss-15",
+      "mx120"
+    ],
+    "keywords": "amp ampseal 776164-1 te connectivity 35 pin 35pin fueltech ftspark ftspark-4 ftspark-6 ftspark-8 pro hv-8 backshell split backshell connector boot connector cover wiring harness motorsport 25mm jg3d works FTSPARK-4 FTSPARK-6 FTSPARK-8 PRO HV-8 chicote ramal tapa cubreconector capa conector 45 90",
+    "images": {
+      "149-01-fueltech-ftspark-pro-hv8-ampseal-35pin-connector-cover": [
+        "Cubreconector AMPSEAL de 35 vías para FuelTech · Vista del ramal con el cubreconector instalado",
+        "Capa AMPSEAL de 35 vias para FuelTech · Vista do chicote com a capa instalada",
+        "FuelTech AMPSEAL 35-pin backshell · Installed backshell on the wiring harness"
+      ],
+      "149-02-ampseal-35-pin-776164-1-split-connector-backshell-kit": [
+        "Cubreconector AMPSEAL de 35 vías para FuelTech · Detalle de la unión del ramal con el módulo",
+        "Capa AMPSEAL de 35 vias para FuelTech · Detalhe da conexão do chicote ao módulo",
+        "FuelTech AMPSEAL 35-pin backshell · Close-up of the harness connection at the module"
+      ],
+      "149-03-fueltech-pro-hv8-90-degree-right-connector-shell": [
+        "Cubreconector AMPSEAL de 35 vías para FuelTech · Comparación de las cinco direcciones de salida",
+        "Capa AMPSEAL de 35 vias para FuelTech · Comparação das cinco direções de saída",
+        "FuelTech AMPSEAL 35-pin backshell · All five cable exit directions side by side"
+      ],
+      "149-04-ampseal-35pin-45-degree-right-wiring-harness-cover": [
+        "Cubreconector AMPSEAL de 35 vías para FuelTech · Salida a 45° hacia la derecha",
+        "Capa AMPSEAL de 35 vias para FuelTech · Saída a 45° para a direita",
+        "FuelTech AMPSEAL 35-pin backshell · 45° right cable exit"
+      ],
+      "149-05-ampseal-35-pin-straight-cable-exit-backshell": [
+        "Cubreconector AMPSEAL de 35 vías para FuelTech · Salida recta con ranura para el termocontraíble",
+        "Capa AMPSEAL de 35 vias para FuelTech · Saída reta com canal para o tubo termorretrátil",
+        "FuelTech AMPSEAL 35-pin backshell · Straight outlet with heat-shrink retention groove"
+      ],
+      "149-06-ampseal-776164-1-45-degree-left-connector-boot": [
+        "Cubreconector AMPSEAL de 35 vías para FuelTech · Salida a 45° hacia la izquierda",
+        "Capa AMPSEAL de 35 vias para FuelTech · Saída a 45° para a esquerda",
+        "FuelTech AMPSEAL 35-pin backshell · 45° left cable exit"
+      ],
+      "149-07-fueltech-ftspark-90-degree-left-ampseal-backshell": [
+        "Cubreconector AMPSEAL de 35 vías para FuelTech · Salida a 90° hacia la izquierda",
+        "Capa AMPSEAL de 35 vias para FuelTech · Saída a 90° para a esquerda",
+        "FuelTech AMPSEAL 35-pin backshell · 90° left cable exit"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "5516086",
+      "url": "https://cults3d.com/en/3d-model/tool/ampseal-35-pin-776164-1-split-connector-backshell-boot-kit-fueltech-ftspark-pro",
+      "gallerySha256": [
+        "fc8c54030aba22f3b5e2cdbefe531319929250d876a830f09cdc92f5c3ab864c",
+        "41d68953a9764622b97823dad5115d43549f8ab0a9cc8b961f1f982576ac5e4e",
+        "43e028c352b2e9fd70318c7045c41f0bcd159a0c1010b93133066c42254db148",
+        "1c27961e7f3cdc5e651c56a36f6d6f0828c4b0bd9de7c8bd5b53c3c51e80ca79",
+        "7751d659925d74a569a1a1140d48493df78966c5549a6fd6d6486ed975233630",
+        "1b28ce6df0945ba95c42a155648e94f34cc61a9abb223f6a448c8e74a389aca2",
+        "5db17234f601f32738a15bb679bab9008312e59a24a4b9e5833d9d9c78df55ef"
+      ],
+      "originalSha256": [
+        "48b86f5e7c06ef67ce3be29cb86a920fda6b10d6f28883e8d3014fb236aa638d",
+        "66081d29f42262caac3a574684b2ceeb4f0f722cdeed4854be02a1793a316e86",
+        "b38a5cb9e2d6f5b3605592fa84713d6839abed08dfd3ce29bcb8a2bb9b6096e9",
+        "44bf99a4bb253a29a439bd3a9714e07ee3080f526015401f4b4191a0700dd0c5",
+        "8f3bd0a79a8d342d864e96f6093e1a16921502da790e13bbf165c41970aee7f9",
+        "24eec0c529a521c61bb0423a9174dd5f444c13eed8f90882b734e12b176824ea",
+        "50ee2056f9f63dcba107b7f055e1c11a24a0df40d180d39cf2044903131e5d96"
+      ]
+    }
   }
 ]

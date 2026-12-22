@@ -2949,5 +2949,25 @@ const FEATURED = {
       "title": "Fiat Marea Injepro air vent mount",
       "path": "products/fiat-marea-injepro-t3000-t4000-t5000-air-vent-mount.html"
     }
+  },
+  "ampseal-35-pin-776164-1-split-connector-backshell-boot-kit-fueltech-ftspark-pro": {
+    "img": "catalog/fichas/img/149-01-fueltech-ftspark-pro-hv8-ampseal-35pin-connector-cover.webp",
+    "batch": 0,
+    "price": 20,
+    "count": 7,
+    "tag": "AMPSEAL 35 · 776164-1 · Ø 25 mm",
+    "keywords": "amp ampseal 776164-1 te connectivity 35 pin 35pin fueltech ftspark ftspark-4 ftspark-6 ftspark-8 pro hv-8 backshell split backshell connector boot connector cover wiring harness motorsport 25mm jg3d works FTSPARK-4 FTSPARK-6 FTSPARK-8 PRO HV-8 chicote ramal tapa cubreconector capa conector 45 90",
+    "es": {
+      "title": "Cubreconector AMPSEAL de 35 vías para FuelTech",
+      "path": "es/productos/cubreconector-ampseal-35-vias-776164-1-fueltech-ftspark-pro-hv-8.html"
+    },
+    "pt": {
+      "title": "Capa AMPSEAL de 35 vias para FuelTech",
+      "path": "pt/produtos/capa-conector-ampseal-35-vias-776164-1-fueltech-ftspark-pro-hv-8.html"
+    },
+    "en": {
+      "title": "FuelTech AMPSEAL 35-pin backshell",
+      "path": "products/ampseal-35-pin-776164-1-backshell-fueltech-ftspark-pro-hv-8.html"
+    }
   }
 };
