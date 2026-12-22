@@ -20513,11 +20513,11 @@
       "Posicione as duas metades ao redor do chicote e una-as com dois parafusos autoatarraxantes M3 × 15 mm. Não são necessárias porcas nem insertos roscados.",
       "Place both halves around the harness and join them with two M3 × 15 mm self-tapping screws. No nuts or threaded inserts are needed."
     ],
-    "printOptions": true,
+    "printOptions": false,
     "printing": [
-      "Antes de imprimir, confirmá que el ramal use el AMPSEAL 776164-1 de 35 vías. Imprimí las partes 1 y 2 de la misma variante. Podés pedir otro diámetro, ángulo o largo de salida, o agregar un logo. El precio de la personalización depende del trabajo.",
-      "Antes de imprimir, confira se o chicote usa o AMPSEAL 776164-1 de 35 vias. Imprima as partes 1 e 2 da mesma versão. É possível personalizar o diâmetro, o ângulo, o comprimento da saída ou incluir um logotipo mediante orçamento.",
-      "Check that your harness uses the 35-pin AMPSEAL 776164-1 before printing. Print parts 1 and 2 of the same version. Custom outlet diameters, angles, lengths and logos are available on request. Pricing varies by modification."
+      "Antes de imprimir, confirmá que el ramal use el AMPSEAL 776164-1 de 35 vías. Imprimí las partes 1 y 2 de la misma variante. Usá PETG, ABS o ASA, con un relleno del 40 al 60 % y soportes de impresión. No se recomienda el PLA común por las altas temperaturas que puede alcanzar el interior del vehículo. Podés pedir otro diámetro, ángulo o largo de salida, o agregar un logo. El precio de la personalización depende del trabajo.",
+      "Antes de imprimir, confira se o chicote usa o AMPSEAL 776164-1 de 35 vias. Imprima as partes 1 e 2 da mesma versão. Use PETG, ABS ou ASA, com preenchimento de 40% a 60% e suportes de impressão. O PLA comum não é recomendado devido às altas temperaturas no interior do veículo. É possível personalizar o diâmetro, o ângulo, o comprimento da saída ou incluir um logotipo mediante orçamento.",
+      "Check that your harness uses the 35-pin AMPSEAL 776164-1 before printing. Print parts 1 and 2 of the same version. Print with supports and 40–60% infill using PETG, ABS or ASA. Standard PLA is not recommended because of the high temperatures inside the vehicle. Custom outlet diameters, angles, lengths and logos are available on request. Pricing varies by modification."
     ],
     "matches": "connectors d:ampseal35",
     "related": [
