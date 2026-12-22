@@ -10759,30 +10759,19 @@
         "c4f7102df0d276fd193c9dc8ff3fcfcb9cc0af8744454434025751523ef90aee",
         "e3454a054bfb70c8476a5891126645cf1ba8cd60698b7af10bb144abe1a05f29",
         "9b0c6cefd20db24f806ea5706581cc4aa84ce9fbf408e38058e7d2753e914507",
-        "ea08af065224641e8c76ec30a69f8d739b407c365b1908205febbfc12ec0295c",
-        "98edb32461f9782c042eba4d13b69bd3600738657b63e21628573120aee56bd1",
-        "68e5b93fcf0e88f8006954fd0a28dfb72bb24becb87a25d1225a463cec360ec9"
+        "ddc7dd120d557e382b992b322cfba9b069bfecaa970268924bb97fecebeff78e",
+        "d0c57065e6b12a9ca7d2ebaa48c78fc423e03ab1577b46acd0be00695d50997e",
+        "f95a7d9f8f1511447554995f91b94863769e180b630c5c214a2a8a77f09ce5d0"
       ],
-      "jpegSizes": {
-        "73-06-bmw-e46-nano": [
-          1200,
-          1600
-        ],
-        "73-07-bmw-e46-nano": [
-          1200,
-          1600
-        ],
-        "73-08-bmw-e46-nano": [
-          1200,
-          1600
-        ]
-      },
       "webpOriginals": [
         "73-02-bmw-e46-nano",
         "73-01-bmw-e46-nano",
         "73-03-bmw-e46-nano",
         "73-04-bmw-e46-nano",
-        "73-05-bmw-e46-nano"
+        "73-05-bmw-e46-nano",
+        "73-06-bmw-e46-nano",
+        "73-07-bmw-e46-nano",
+        "73-08-bmw-e46-nano"
       ]
     }
   },
@@ -14577,42 +14566,22 @@
         "0d5a28f8dea5a87367bd681b06fb1fdeba914458b7fa2e21e029b22b8e35d376"
       ],
       "originalSha256": [
-        "073461486429c716096f0a3b687c940546ad0a172da8a6c829e915f696d55ef5",
+        "b8b48b73d676bdf7ffed5dba2877f812abe6b7c11cf3278799b9de8e69ee5e12",
         "9de44043641bb8e339c82bb612903f201145910e2b7f708c2dbe3d70bcc1bd59",
-        "b1afcb4784aa77f6786b36b6c74b481303377f46ac5a96d6af9cc37c8f777efb",
-        "02d8ef5393400887b5d3e499e3fa62a48efd3837f7fdf058676f9805aeb249d2",
-        "ffe6394907a9d072e98f5612deb9493d61fb4fffc84563f23b88034a001cb498",
-        "6205b25fb99abf164387c7780001f3824aa556976336c562b37b08b244664fff",
-        "2a81536e0225200e72a177926fcab09b9f7789a486e3e0de72a4d7a30c96f7df"
+        "4398ff6b5992222e6aefce75a91852dfed77d5cdf5699bb3b252e392634c5579",
+        "7faf3cf53d3785e818a360a3b3920257c83cd5891128ef6bfb3ed9938f0fe784",
+        "c87f1e7936c0357532aa2dc8a57b3aa7a9ad32f82415c91c886ce4c61447d2c5",
+        "4da9087051c92a65eda0d287ba118ea7f3eda6e5fe778e3a68221c8eff8c8bd5",
+        "b5894ae503d65155b548d32a56efeaabd9831a0ee25a00b47a72f3da22d21efe"
       ],
-      "jpegSizes": {
-        "99-06-johnson-evinrude-keychain": [
-          1920,
-          1080
-        ],
-        "99-02-johnson-evinrude-keychain": [
-          3024,
-          4032
-        ],
-        "99-03-johnson-evinrude-keychain": [
-          3024,
-          4032
-        ],
-        "99-04-johnson-evinrude-keychain": [
-          3024,
-          4032
-        ],
-        "99-05-johnson-evinrude-keychain": [
-          1920,
-          1080
-        ],
-        "99-07-johnson-evinrude-keychain": [
-          1920,
-          1080
-        ]
-      },
       "webpOriginals": [
-        "99-01-johnson-evinrude-keychain"
+        "99-06-johnson-evinrude-keychain",
+        "99-01-johnson-evinrude-keychain",
+        "99-02-johnson-evinrude-keychain",
+        "99-03-johnson-evinrude-keychain",
+        "99-04-johnson-evinrude-keychain",
+        "99-05-johnson-evinrude-keychain",
+        "99-07-johnson-evinrude-keychain"
       ]
     }
   },
@@ -14783,7 +14752,7 @@
         "3af36e00a364748b790a99a156260c3f2f3a4d314079b7a0a715616a84b27138"
       ],
       "originalSha256": [
-        "1fa46478f2210c9660c64731cabe3fd6ff4a220cdcd78e4cb056c005393ba154",
+        "53d290e00aacae4e3bd76a7f21ded1247d747184847c946bfb1bb504953af6e5",
         "8a896bef6b6864a44bc8d5aacf154add452222dc88e20e6ed37dae13c9edc018",
         "7823d6c8ebd49274e194100bc7c5762090eda73cc259c0a4acce5c60dc33244a",
         "715b4cfb7bda776f122064054b27eaff478b1e595b2058e333c8fd7def5837c9",
@@ -14793,24 +14762,11 @@
         "fb3f3cab66e3d41bb474b4f60e9e3f7a11dbbacf0acf74fdc7cc895db5dea28e",
         "07702d50089fc6d1053723b8549f81c35e3dcd17bcc438188a451564f854e86e",
         "df9c14b9d45fbca93044903fec5c556535db2e2d906543befacd21b8d8b3d176",
-        "3e16128067b955f2decb0989dd4d59cb701c49c982b01e2e2204c92096ef894f",
-        "0ec249295656fe82aee1eca13bfaea57aa7b9681f4fbbe319aae81d836d418f8"
+        "f671f3d447b4113bd1d6d3a7e103c4794bb954166ba319dab8b3506704455f67",
+        "396c1b4e228e57f175da1193a049d9a04f00a2a1462be9dc8aed9f1c7b24d484"
       ],
-      "jpegSizes": {
-        "100-10-johnson-evinrude-323797": [
-          3024,
-          4032
-        ],
-        "100-11-johnson-evinrude-323797": [
-          3024,
-          4032
-        ],
-        "100-12-johnson-evinrude-323797": [
-          3024,
-          4032
-        ]
-      },
       "webpOriginals": [
+        "100-10-johnson-evinrude-323797",
         "100-01-johnson-evinrude-323797",
         "100-02-johnson-evinrude-323797",
         "100-03-johnson-evinrude-323797",
@@ -14819,7 +14775,9 @@
         "100-06-johnson-evinrude-323797",
         "100-07-johnson-evinrude-323797",
         "100-08-johnson-evinrude-323797",
-        "100-09-johnson-evinrude-323797"
+        "100-09-johnson-evinrude-323797",
+        "100-11-johnson-evinrude-323797",
+        "100-12-johnson-evinrude-323797"
       ]
     }
   },
@@ -17034,20 +16992,15 @@
         "654c28892cc67fc98f30724f117a92e2c55e68aa6067141ecf59a5a389a213d4",
         "df3a8e4258793b6d4f6019f06e9636740ad8275d3200da0a20bf47b5a9f9bfdd",
         "e1ec51bb018c6314d7ccf8c7929a82334e773e4dd829d27ea7d32b2ad9a3bc8d",
-        "dac8435797549db62bf8fc30178ae22f30cbf191868fc9a4b397ba35154a4e5b",
+        "082b7bb8428b7602992c7729c869538721894b035273258dae5f4d4abeccc464",
         "12c3fe5b70697837900458509e4104f206bc22a19029877943d5e7b2f53b0db0",
         "816f5cf91097137a951c3a0f567e9b5190672176e3210a5c036d717064145925"
       ],
-      "jpegSizes": {
-        "116-04-golf-mk4-nano": [
-          1920,
-          1080
-        ]
-      },
       "webpOriginals": [
         "116-03-golf-mk4-nano",
         "116-01-golf-mk4-nano",
         "116-02-golf-mk4-nano",
+        "116-04-golf-mk4-nano",
         "116-05-golf-mk4-nano",
         "116-06-golf-mk4-nano"
       ]
@@ -17315,18 +17268,13 @@
         "0225384f07030b5f191a338d795a675e0f787b0e23fc03b89ec544846af313b4",
         "856966b597ced3ba60d3263010a22f13f4deabbf93239f9250b3c8a5fc0c07e6",
         "8940618a33bebdf1e47e61c0861d908883a9f67aec738d84c7be97e23101168b",
-        "5c1cf0ae299d857ed23c22bfb3ab365ea24155728b74889c5662ed2ba14d8a8f"
+        "5133a67e2a416468bf410d1fe7cac51bc61f9caf6a27e342584325c39264b2a0"
       ],
-      "jpegSizes": {
-        "118-03-acdelco-15-74122": [
-          1920,
-          1080
-        ]
-      },
       "webpOriginals": [
         "118-04-acdelco-15-74122",
         "118-01-acdelco-15-74122",
-        "118-02-acdelco-15-74122"
+        "118-02-acdelco-15-74122",
+        "118-03-acdelco-15-74122"
       ]
     }
   },
@@ -17966,30 +17914,20 @@
     },
     "source": {
       "originalSha256": [
-        "6772b085be0a343bdec897e7d9bab147d72229c33c1ecfd51638fa392467fd2a",
-        "7468256ca86c812334338642ac62998bd935064efb21bdae44e5722d0b3bb1b4",
-        "50cf2ce8bee717651bb36f731aea0d736d804ca010d033eeff847bc394dcfa3a"
+        "feed72b76332271c40ac5ffc4d866137cd51d4614c6c0dcf1cfbfbb6a61ca9ba",
+        "0e06efa7f687c1960ec9d0ecb37649f0e1e615592682d213bfb0a123d8fdfc19",
+        "a4cbeb46bd05029e1f07730d7080f96a4dd1981bb434ce8a579b27c1ce06c964"
       ],
       "gallerySha256": [
         "2ba3ac248b439ccd82e8c055b25e8fe68ae3aa4e09e8544c6336b6dd650c3088",
         "cf1b910f7da720aa6b3bac2afd2e53d026cd64c62cf3f2efcad7ec975e4aab08",
         "94c70aed99a0fb22cc3eea35b93931c2e4672b449e946a7593ab6984ebd50eed"
       ],
-      "jpegSizes": {
-        "122-01-jg3d": [
-          1920,
-          1553
-        ],
-        "122-02-jg3d": [
-          1920,
-          1553
-        ],
-        "122-03-jg3d": [
-          1920,
-          1152
-        ]
-      },
-      "webpOriginals": []
+      "webpOriginals": [
+        "122-03-jg3d",
+        "122-01-jg3d",
+        "122-02-jg3d"
+      ]
     },
     "downloadLabel": "STL",
     "showCaption": true
@@ -18098,10 +18036,10 @@
     },
     "source": {
       "originalSha256": [
-        "019dd451383223a35f84511fa2cb3538d7f4a656f25a344d6644de5c21c7242b",
-        "1662a2fd2028600e79065eeee3be2a1792bad5f03a9864dcf2f9e780d34d8dc8",
-        "63019ea149c82e1cb54b9f53cbbf1833ad7b05e2bb3e466fbcfeab1f0ef931b4",
-        "681d01531e8ee82f8871f592011bd7463e021b32ee4da1146d1cebd01076be51"
+        "162960a165542197e0e615db44c3cee6b94567d5a0c272191ccca3f2c02c2fc6",
+        "682f261e97d2384bf769637ded87384146cea459f6fb41463a44d79f5735f61d",
+        "274044e11bd924deb4043cd94959df63eb339463516cdbdb7af17183c33a650c",
+        "3f185fb30c8a1447d6d810ae97bb04223be6a817c6507b16824cc3ee87173a03"
       ],
       "gallerySha256": [
         "69e860e0ae912c649f16e5cacee5944466962e1dc11e31f0da681289bf856644",
@@ -18109,25 +18047,12 @@
         "7035d0ba7711113af88951f85933d322cf2bd179dad52553dae1c93048ef7df2",
         "a8afeb90d790640455de98fd3816237805611e86c08562f54a28ca1635393e69"
       ],
-      "jpegSizes": {
-        "123-01-jg3d": [
-          1920,
-          1152
-        ],
-        "123-02-jg3d": [
-          1920,
-          1152
-        ],
-        "123-03-jg3d": [
-          1920,
-          1152
-        ],
-        "123-04-jg3d": [
-          1920,
-          1152
-        ]
-      },
-      "webpOriginals": []
+      "webpOriginals": [
+        "123-01-jg3d",
+        "123-02-jg3d",
+        "123-03-jg3d",
+        "123-04-jg3d"
+      ]
     },
     "downloadLabel": "STL",
     "showCaption": true
@@ -18236,10 +18161,10 @@
     },
     "source": {
       "originalSha256": [
-        "513fc1666736ecc27da8d809858d9fcab123fce3e0f93983a673359d329d8e36",
-        "d16224cfc8c31832924e856b7154222d0cd009d68f43b64882115a64829eb00e",
-        "1b2b20e2e9450e89a296dce0bcb21e7d41fa7fe0f9a2019d7e22eee5749b22f2",
-        "a45859d2ef01cd37e3e74e794071858b6b3ad9f5c6960c647ede4d36b2d6c083"
+        "8e2176c3dbf8c7cf801ae1022e8eb25e53abef4311359b0969837e9b66b3c464",
+        "1c4cc5ba5ce25ff5275ff10e3202f6b60074573145503eea58482c752108ab3f",
+        "d35e8857ea1c2251535ba0bc4c7d14613d04c8addbe4f0b612c37829f72fa767",
+        "18cc9d8a968e8c5fa77d403a05305740d58d2bcb42687532e0688e3737378b1e"
       ],
       "gallerySha256": [
         "c06f85894a1314aa5d584b699ed94cb9258dc938da3039114e14199cf8436c29",
@@ -18247,25 +18172,12 @@
         "1cbb66cbf841219f2948d56ae0f06a342340c20551128f1ec2ae07bc40bfa7a7",
         "308458303657dcd780f1d6cf247a9471e29a8936d638595d8240ae0387518f0c"
       ],
-      "jpegSizes": {
-        "124-01-jg3d": [
-          1920,
-          1080
-        ],
-        "124-02-jg3d": [
-          1920,
-          1080
-        ],
-        "124-03-jg3d": [
-          1920,
-          1080
-        ],
-        "124-04-jg3d": [
-          1920,
-          1080
-        ]
-      },
-      "webpOriginals": []
+      "webpOriginals": [
+        "124-01-jg3d",
+        "124-02-jg3d",
+        "124-03-jg3d",
+        "124-04-jg3d"
+      ]
     },
     "downloadLabel": "STL",
     "showCaption": true
@@ -18498,24 +18410,17 @@
     },
     "source": {
       "originalSha256": [
-        "66ddfa6a1d5214fda9562eee14d9b9eb1c0e4724ef1d9e012c6dfe2bc11f4a66",
-        "69544858becabf1b4d941864978a1839b3cb137b5f24554694a6b536940dc361"
+        "4c3e16f9d5e154b0e4e3e6cd906e945db8afc7576b0c8cc0c9c0e8a951908172",
+        "51188d778e0343f594432cd0a9a3fa58191136243054f6acfa9c1c242a652f0e"
       ],
       "gallerySha256": [
         "f1e2523530c9cef9afb6961fe2a068516c9fcc6f8fd4238af5f7997af4fdf754",
         "7b0f7dae657ce7d348b182fe7793c22207bc6168508aa123a411388136c6c9c0"
       ],
-      "jpegSizes": {
-        "126-01-jg3d": [
-          1920,
-          1081
-        ],
-        "126-02-jg3d": [
-          1920,
-          1079
-        ]
-      },
-      "webpOriginals": []
+      "webpOriginals": [
+        "126-01-jg3d",
+        "126-02-jg3d"
+      ]
     },
     "downloadLabel": [
       "6 archivos",
@@ -18628,9 +18533,9 @@
     },
     "source": {
       "originalSha256": [
-        "329439d2fcb47487133b6389270e3493d81effb89e49acb637528e68172e0ffb",
-        "990ec63c4fc56d590855d87119531186989f3870adfffb2c78e4c44132f498ff",
-        "8b3f8258d6e39afd373bf56b780e65051d7b1139c52dd85c7f7c7a293f16d81d",
+        "660495afbeeba9e69730442e78ce848fdebf9d14ff21b39b1dee1b73c2aeb864",
+        "80b52c55716241df1e2d237d770ce26c504d1fb402abd8c8a5cf5d913a5a6203",
+        "3db0f8a8a8b6802d69b32d2652ed0e22ac50760fcb7ccdb97944142f4034b2bc",
         "58a888309d2694eb7c5957c66774d755656b3f4163d926bc732f9dd228b8c583"
       ],
       "gallerySha256": [
@@ -18639,21 +18544,10 @@
         "2cb0b13e45f5585bd608c0cd99fa828d7090654f264c377ba63e8bcc5ac2393c",
         "1e2636c64451125a8fb06abe33755f2dac180bf0ae3a2dd17a2cd36410085f2a"
       ],
-      "jpegSizes": {
-        "127-01-jg3d": [
-          1920,
-          1081
-        ],
-        "127-02-jg3d": [
-          1920,
-          1081
-        ],
-        "127-03-jg3d": [
-          1920,
-          1081
-        ]
-      },
       "webpOriginals": [
+        "127-02-jg3d",
+        "127-01-jg3d",
+        "127-03-jg3d",
         "127-04-jg3d"
       ]
     },
@@ -18880,30 +18774,20 @@
     },
     "source": {
       "originalSha256": [
-        "ec81ed19b4fe0dd62dab9cc840a7aa4a81a8527f729fa94887f33d8d530b7b06",
-        "4ea682ef5010bcafbc649a3a634239a1d3dbe9672022cb234fc0f90fa464e45a",
-        "b5c4e51427932ed1aafa34aa97bd380d4bb8d796330bba52a855a1ca11d48647"
+        "b2667c03d07873447fcc136e542ff979ebe66a30012ed4f66f0a11c23ab4d15a",
+        "e1f39c0f5a7f86d7ddbb7902f635df0e9958e9f1fea327eafb511ff880afd2b9",
+        "e3350c97e089beaae708384c88e500d9f068835f1dcc39ac06509873ecf0ecde"
       ],
       "gallerySha256": [
         "75c2ff36af7c7fb930c594a729b2103250b5568c67bd48ae91c62e7dd04ca9c2",
         "d6336f3d4a6532f037716395519eaa1e2ae8871a64ca70b42bfb3c976d7b76cc",
         "8f4edead3e5dd71240243a224abc29910517b052ede2d20c0cd5b6454036a1ac"
       ],
-      "jpegSizes": {
-        "129-01-jg3d": [
-          1920,
-          1558
-        ],
-        "129-02-jg3d": [
-          1920,
-          1558
-        ],
-        "129-03-jg3d": [
-          1920,
-          1558
-        ]
-      },
-      "webpOriginals": []
+      "webpOriginals": [
+        "129-01-jg3d",
+        "129-02-jg3d",
+        "129-03-jg3d"
+      ]
     },
     "downloadLabel": [
       "4 archivos",
@@ -19011,27 +18895,19 @@
     },
     "source": {
       "originalSha256": [
-        "a44a9524b964f5d8a6770a0d784572fd47722d63428e3128cc0298d7052c3b1e",
+        "9f33012cf0854c2baea86750ef2e3f5a3b2da5eac33f43b0761c3cfbf57e5d1d",
         "01cecae4a879e0276adef840c157ef02904a8261850187910dcfe0b2a249b120",
-        "5be5d3dc5c77c22c8abb53310b2654083d657503fb073429a03009759ce32195"
+        "e3933b35f75ae5fa57307873a773f89c733142cab283b8b18d466e9c4a521edf"
       ],
       "gallerySha256": [
         "f45177d9d1bacadcf7a031b5a2f5186e199ff3e020e0d83d3feca2f69e79941c",
         "7b44a5827ee7848ab52812022b00aaca1a8678e156b20daec8c4453bef351b2f",
         "5ce152e31d2144a5bcec36d2b5ab6c15ab218d4e1cb3ab50e81bfa8e16b5f22a"
       ],
-      "jpegSizes": {
-        "130-02-jg3d": [
-          1920,
-          1535
-        ],
-        "130-03-jg3d": [
-          1920,
-          1535
-        ]
-      },
       "webpOriginals": [
-        "130-01-jg3d"
+        "130-03-jg3d",
+        "130-01-jg3d",
+        "130-02-jg3d"
       ]
     },
     "downloadLabel": "STL",
@@ -19136,30 +19012,20 @@
     },
     "source": {
       "originalSha256": [
-        "7680fa7c71604c2cc22a1fccc3f473bd0cdf299a5cac303201b53fc820f06ccb",
-        "d4d080f7c348fff17223797b828296f3294db9bba78c350ab970acf5107a1bb9",
-        "36062aa537f44ee472a512910b1e238891b1142b2eaec45b6a7634093eeef949"
+        "06864486e973fde13fa0143d3b7aa89f489668723c297a3e99c628c8771b533a",
+        "7b0a9cc94d9a6dbe83dfb864b63849644dbdec044b998ad9af9a2278e589da34",
+        "51048ec8039b0a9e27262209f700ed7bd5c6f03cba1ce659dfdbf820fe3ba2fe"
       ],
       "gallerySha256": [
         "6728ff640e9ca867e4d3064b7dbdb9d61e3b5db47dc3132d92d1152e80a0aaa9",
         "0dde1e5d52a210ad0c83b0afc7575fe66bb3c7db10d9449219a89f63b7c4ad2b",
         "dea77aebe31c74c623bfd9f617c0bc7879b14609d45942e58457071040b26bb1"
       ],
-      "jpegSizes": {
-        "131-01-jg3d": [
-          1920,
-          1081
-        ],
-        "131-02-jg3d": [
-          1920,
-          1081
-        ],
-        "131-03-jg3d": [
-          1920,
-          1081
-        ]
-      },
-      "webpOriginals": []
+      "webpOriginals": [
+        "131-01-jg3d",
+        "131-02-jg3d",
+        "131-03-jg3d"
+      ]
     },
     "downloadLabel": "STL",
     "showCaption": true
@@ -19278,11 +19144,11 @@
     },
     "source": {
       "originalSha256": [
-        "d0363ff7cf86348cf2c09b7eb63dc51b8acbe688ff8698a65420f7f59bc099cb",
-        "f2b9f9262ed2b987e501d5a9b295fd5f9975b2126419cb24799541ff1be48180",
-        "b9062c552327f691e1edddb727d362357d9da2ca8a4a3b87877a3007715e0da9",
-        "734dbd94ca5875a9f17748a25bd485f8823cc1e478903e8071fdf4a115d3d49a",
-        "2ff7b6260d8f38d318581561cc32b563a38879eb9179ccebe2c7e7ba951159d4",
+        "4c357211272b20e73cce6f03e17a83f94c3d466fe848eaa26493ac97fa7feeae",
+        "17a8926c2cb164f6ac03b3f24606620883dcc319777b1a1b6653d1a64637ad6c",
+        "4685045f27f8c647aeb2c8f8acd05b1cf619c7762001a7df20b1208c09099346",
+        "216d03f68d0f45f4c85b11039900b21f24d734fa176c2ea441adde8e920643d9",
+        "d0587653e7034899547a15ea3b7cd5977c8cb000c982442381842286bf28e77b",
         "55db7e3239ea923596338a21479841a19ce1a2a0b0d1969721c13684b85bb5b9"
       ],
       "gallerySha256": [
@@ -19293,29 +19159,12 @@
         "9039faa0539b99999a066aab065e800e6bc5ad3a3bcb74ba41e2f56ef3725bab",
         "d442ffa07270b674079f93d02581867c6dad43d662661466ebf6a5dae5968706"
       ],
-      "jpegSizes": {
-        "132-01-jg3d": [
-          1920,
-          1081
-        ],
-        "132-02-jg3d": [
-          1920,
-          1081
-        ],
-        "132-03-jg3d": [
-          1920,
-          1080
-        ],
-        "132-04-jg3d": [
-          1920,
-          1081
-        ],
-        "132-05-jg3d": [
-          1920,
-          1081
-        ]
-      },
       "webpOriginals": [
+        "132-04-jg3d",
+        "132-01-jg3d",
+        "132-02-jg3d",
+        "132-03-jg3d",
+        "132-05-jg3d",
         "132-06-jg3d"
       ]
     },
@@ -19426,10 +19275,10 @@
     },
     "source": {
       "originalSha256": [
-        "a7ef6cd8e8b93a6215c6d361f446d1b8428d7fb5822088ecb9fef97af0c7c05f",
-        "b09947a562d4851dd39f8030a99dd90522b26b4a1767a80541b0d3925f3b40e5",
-        "5b8f8354e0f95e50f3dc2db738ffa70644eae4233785c1090f9815ddb0913098",
-        "92ca079e5752fc11e6f149807ae418abaeae0c4f049e8d0c971503c97319728b"
+        "4717fa589388c67ee0ec86918a8f563a078a8512ffb60390620daed151c9a5d5",
+        "70da72cc671d0dfff109e9f2a0992ed750c90ad2f50ee9c022a77f14fc48a4b2",
+        "0fdc554819ccd291261f286eb3e4f461abe8aaa12c3efb5c0261e2b68c4c4fee",
+        "27c85817ab16f7e751bb5bed58a587ddd2702feeccd67c9c6c9c9102ceb75d8b"
       ],
       "gallerySha256": [
         "6867fcd55332f10f4a45da919827a9143cc58eed12f6ef6aaa2beadedb30a246",
@@ -19437,25 +19286,12 @@
         "df997dc31f6c0f3bc8b569f03936ce76029937d7bef1ff36d01140571970c3ed",
         "1d5772b82c8312b55a842f5179c38271edccf94a4a70e00b4c1c59cfc741b940"
       ],
-      "jpegSizes": {
-        "133-01-jg3d": [
-          1920,
-          1081
-        ],
-        "133-02-jg3d": [
-          1920,
-          1081
-        ],
-        "133-03-jg3d": [
-          1920,
-          1081
-        ],
-        "133-04-jg3d": [
-          1920,
-          1081
-        ]
-      },
-      "webpOriginals": []
+      "webpOriginals": [
+        "133-01-jg3d",
+        "133-02-jg3d",
+        "133-03-jg3d",
+        "133-04-jg3d"
+      ]
     },
     "downloadLabel": "STL",
     "showCaption": true
@@ -19834,12 +19670,12 @@
     },
     "source": {
       "originalSha256": [
-        "4e3e5344c29a06cef8bf52fb305c1b79621ba1674bec5777e0801a79d6ac7f7f",
-        "5167d7fa7570d3381175c0c15fe8d525792f86aa61d497216540409e076315be",
-        "5167d7fa7570d3381175c0c15fe8d525792f86aa61d497216540409e076315be",
-        "022a971c4c7ac3f5958e1452e4078d819707926eaf7b59116923b4e617d29144",
-        "022a971c4c7ac3f5958e1452e4078d819707926eaf7b59116923b4e617d29144",
-        "a7479901303edb775ecba855ece8871bbb941ae9b2238d5e2a3b6f5385365ba3"
+        "067ce3ffacc627c7ee6daa72cff79fb2c1d4b4dca3abca318fb576a81ef1cffc",
+        "a365c05d52f03fbbef05e72ce7d3d57decc3398206e6c8390a5e7e65cc5513a4",
+        "a365c05d52f03fbbef05e72ce7d3d57decc3398206e6c8390a5e7e65cc5513a4",
+        "fedb8eff6148a5d091b8c1805714d172e730e9fb4e633b5754afa77b1ce27bd6",
+        "fedb8eff6148a5d091b8c1805714d172e730e9fb4e633b5754afa77b1ce27bd6",
+        "1a7741649fbc32cee43cfefbbf374f001e4877478cc471e5cd50b43e3f7e2af5"
       ],
       "gallerySha256": [
         "822ef769889dbcbe72dfdeda9ca4f7e47b7867fa2fe404d653dbf4f0a89caa49",
@@ -19849,33 +19685,14 @@
         "755165cdacb5c4fb65da81a5618dc45163a4ef15fcab59fa455eb77c086d85a0",
         "cb30589beebcf4f85efa9d948702e110c66818adc41f5f0c69c9db63296b31ec"
       ],
-      "jpegSizes": {
-        "136-01-jg3d": [
-          1920,
-          1081
-        ],
-        "136-02-jg3d": [
-          1920,
-          1081
-        ],
-        "136-03-jg3d": [
-          1920,
-          1081
-        ],
-        "136-04-jg3d": [
-          1920,
-          1081
-        ],
-        "136-05-jg3d": [
-          1920,
-          1081
-        ],
-        "136-06-jg3d": [
-          1920,
-          1592
-        ]
-      },
-      "webpOriginals": []
+      "webpOriginals": [
+        "136-05-jg3d",
+        "136-01-jg3d",
+        "136-02-jg3d",
+        "136-03-jg3d",
+        "136-04-jg3d",
+        "136-06-jg3d"
+      ]
     },
     "downloadLabel": "STL",
     "showCaption": true
@@ -20000,8 +19817,8 @@
     "source": {
       "originalSha256": [
         "b9782ae6cd0f5730588f85a115ec6540c6fcfdacf5472fdb05586ef729229eaa",
-        "490360021a3d88da7d4ed4b9606efc37f76418bc2b80a54d42d15be0030090a4",
-        "fedf506bc066d008ef54cd979f2912b9ea28dcf8708abf7d89eb6f97ad46640b",
+        "366b7e1e26a73c239698ba58af39b6c3dc31a2a1d474adb7fb9c0013b720302a",
+        "71f55cf46e8a320a8a956885b93024013e934131dbd52635a3adcbd7075a6e0d",
         "8dc543f2f3ebf94760a90622b17cb8befcb152b9fd78f9b06175ebc703943f9d",
         "32c023a01cbfbf0943b1326665ad5e4e266f89ab8c7c8df7b6b99d025bb88c46",
         "b00a3c36731944895f2b9bb6e46b1c575c288fc4eef9d22744714cbf9bac7fc4",
@@ -20016,18 +19833,10 @@
         "4039cfe0e2caa78e330996d617e0f29016f9f1d45d57a770a2610659a1ecc727",
         "612f232974176f971e0d9d4f42a44f41f695bf38add9a8671b16f50f80bc2df1"
       ],
-      "jpegSizes": {
-        "137-01-jg3d": [
-          3024,
-          3694
-        ],
-        "137-02-jg3d": [
-          3024,
-          4032
-        ]
-      },
       "webpOriginals": [
         "137-07-jg3d",
+        "137-01-jg3d",
+        "137-02-jg3d",
         "137-03-jg3d",
         "137-04-jg3d",
         "137-05-jg3d",
@@ -20270,30 +20079,20 @@
     },
     "source": {
       "originalSha256": [
-        "0ee5ca556b7fc1da800a622be6d6a98d24ae87a5187fe684053da18b05464863",
-        "16586fa211a9df294f49a5cde5ee9c691843eaf759e96758ad538e906d2af574",
-        "a2d5b8e8a799f029de071ac07ffff161a4b351f3d36163033bd2f7245cc676a2"
+        "1dd04ff7a1d7c0070bc112a37f38b2b6df156a8291843ec4f2e24417d6477347",
+        "9c6ddd347b299b0e17181b85b29143d95894590f1fb614dc38353306d7421034",
+        "3bf3b27ed2340e867b377fa0e5ec4a53648ae6e96fcf53390c01c16b408d5079"
       ],
       "gallerySha256": [
         "1cb9075d1e0146f1407156dd24be1043c30d3e5628e2e64738fce7eb7ae79481",
         "afc00cef0c393d3857c8c47518589641e3dda3359a9a1126e65cedafc66b9a63",
         "e04c1b57f059f439d5db3ac04ada810c0326d4eab5fa090f95d52f192ca5cb89"
       ],
-      "jpegSizes": {
-        "139-01-jg3d": [
-          1920,
-          1080
-        ],
-        "139-02-jg3d": [
-          2560,
-          1440
-        ],
-        "139-03-jg3d": [
-          1920,
-          1080
-        ]
-      },
-      "webpOriginals": []
+      "webpOriginals": [
+        "139-02-jg3d",
+        "139-01-jg3d",
+        "139-03-jg3d"
+      ]
     },
     "downloadLabel": "STL",
     "showCaption": true
@@ -20402,10 +20201,10 @@
     },
     "source": {
       "originalSha256": [
-        "54572fb0ebaf4f5986313d01fa1acb388dcf859a60510ebdc378d9e1fc3a6f85",
-        "4a59dd6b5930ec008defcb6905402a55a8e11644e272973004f041006725fe8e",
-        "a80b788b8a5d57b6178a12a36e01770718577ef5952ca3650c0cbdcc89a6470d",
-        "02078b03f9fdd1f2ae8750c0e4cc213359e46845bed92dd43a703633732a0ce5"
+        "7579165875f254e3f1d0d48633cc1d6f846d6556f9b0f5cdfccce190a6865d2d",
+        "3c7b3daa74079638c267a98fd43b5cb610d1cc70e9df8289465f44d9cd6968c0",
+        "00514ecdcc98a52a23e7e491ea643cb4fce6f2078ea9745acceefc4352569290",
+        "35c146347b2522ff88982be64d3dfaa409699af7bbcc998492be3f7fc791d159"
       ],
       "gallerySha256": [
         "6344cfdc9ae62ee6cdd703d808e60dacbf61fd21795c850fcf96dd20fc4521f2",
@@ -20413,25 +20212,12 @@
         "eac81a419417d948c712b2723de938602c74344aa9c643ad4c6a89d8cb9694c2",
         "ca9c1fadc3019063ea092d7600717492dfe9f8a8f3a8a2630de335073b7fd10b"
       ],
-      "jpegSizes": {
-        "140-01-jg3d": [
-          560,
-          560
-        ],
-        "140-02-jg3d": [
-          2560,
-          1440
-        ],
-        "140-03-jg3d": [
-          2560,
-          1440
-        ],
-        "140-04-jg3d": [
-          2560,
-          1440
-        ]
-      },
-      "webpOriginals": []
+      "webpOriginals": [
+        "140-02-jg3d",
+        "140-01-jg3d",
+        "140-03-jg3d",
+        "140-04-jg3d"
+      ]
     },
     "downloadLabel": "STL",
     "showCaption": true
