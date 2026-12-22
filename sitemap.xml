@@ -6,6 +6,7 @@
   </url>
   <url>
     <loc>https://jg3dworks.com/catalogo.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/150-01-civic-eg-fueltech-nano-pro-52mm-gauge-pod-1-din-jg3d-works.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/149-01-fueltech-ftspark-ampseal-35-pin-instalado-1080.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/148-01-fiat-marea-injepro-t5000-tablero-1080.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/146-01-civic-eg-1-din-fueltech-nano.webp</image:loc></image:image>
@@ -4376,6 +4377,30 @@
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/149-05-ampseal-776164-1-tornillos-1080.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/149-06-ampseal-35-pin-ranura-1080.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/149-07-ampseal-35-pin-salida-25mm-1080.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/es/productos/soporte-civic-eg-1-din-fueltech-nano-pro-v2-reloj-52mm.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-01-civic-eg-fueltech-nano-pro-52mm-gauge-pod-1-din-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-02-civic-eg6-nano-v2-wideband-boost-gauge-dashboard-mount-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-03-jdm-civic-eg-turbo-fueltech-nano-v2-boost-gauge-pod-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-04-civic-eg-hatchback-nano-pro-afr-52mm-gauge-holder-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-05-civic-eg-1992-1995-fueltech-wideband-52mm-radio-panel-jg3d-works.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/pt/produtos/suporte-civic-eg-1-din-fueltech-nano-pro-v2-manometro-52mm.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-01-civic-eg-fueltech-nano-pro-52mm-gauge-pod-1-din-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-02-civic-eg6-nano-v2-wideband-boost-gauge-dashboard-mount-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-03-jdm-civic-eg-turbo-fueltech-nano-v2-boost-gauge-pod-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-04-civic-eg-hatchback-nano-pro-afr-52mm-gauge-holder-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-05-civic-eg-1992-1995-fueltech-wideband-52mm-radio-panel-jg3d-works.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/products/civic-eg-1-din-fueltech-nano-pro-v2-52mm-gauge-pod.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-01-civic-eg-fueltech-nano-pro-52mm-gauge-pod-1-din-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-02-civic-eg6-nano-v2-wideband-boost-gauge-dashboard-mount-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-03-jdm-civic-eg-turbo-fueltech-nano-v2-boost-gauge-pod-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-04-civic-eg-hatchback-nano-pro-afr-52mm-gauge-holder-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/150-05-civic-eg-1992-1995-fueltech-wideband-52mm-radio-panel-jg3d-works.webp</image:loc></image:image>
   </url>
   <!-- /JG3D product pages -->
 </urlset>

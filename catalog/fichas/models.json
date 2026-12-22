@@ -20596,5 +20596,164 @@
         "149-07-ampseal-35-pin-salida-25mm-1080"
       ]
     }
+  },
+  {
+    "slug": "civic-eg-1-din-nano-52mm",
+    "catalog": "fueltech-wideband-nano-pro-nano-v2-52mm-gauge-pod-1-din-radio-mount-civic-eg-1",
+    "price": 8,
+    "files": 1,
+    "batch": 0,
+    "paths": [
+      "soporte-civic-eg-1-din-fueltech-nano-pro-v2-reloj-52mm",
+      "suporte-civic-eg-1-din-fueltech-nano-pro-v2-manometro-52mm",
+      "civic-eg-1-din-fueltech-nano-pro-v2-52mm-gauge-pod"
+    ],
+    "short": [
+      "Soporte Civic EG 1 DIN para FuelTech Nano y reloj de 52 mm",
+      "Suporte Civic EG 1 DIN para FuelTech Nano e manômetro de 52 mm",
+      "Civic EG 1 DIN FuelTech Nano & 52 mm gauge pod"
+    ],
+    "title": [
+      "Soporte 1 DIN para FuelTech Nano Pro / Nano V2 y reloj de 52 mm · Civic EG",
+      "Suporte 1 DIN para FuelTech Nano Pro / Nano V2 e manômetro de 52 mm · Civic EG",
+      "FuelTech Nano Pro / Nano V2 + 52 mm gauge pod 1 DIN radio mount · Civic EG"
+    ],
+    "seo": [
+      "Civic EG 1992–1995 · Soporte FuelTech Nano y reloj 52 mm STL",
+      "Civic EG 1992–1995 · Suporte FuelTech Nano e manômetro 52 mm STL",
+      "Civic EG 1992–1995 · FuelTech Nano Pro/V2 & 52 mm gauge pod STL"
+    ],
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "tag": "1992–1995 · Nano Pro / Nano V2 · Ø 52 mm",
+    "description": [
+      "Instalá una wideband FuelTech Nano Pro o WB-O2 Nano V2 junto con un reloj de 52 mm en el hueco original de la radio 1 DIN del Civic EG de quinta generación (1992–1995).",
+      "Instale uma wideband FuelTech Nano Pro ou WB-O2 Nano V2 junto com um manômetro de 52 mm no espaço original do rádio 1 DIN do Civic EG de quinta geração (1992–1995).",
+      "Mount a FuelTech Nano Pro or WB-O2 Nano V2 wideband display alongside a 52 mm aftermarket gauge in the original 1 DIN radio location of a fifth-generation Civic EG (1992–1995)."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Civic EG · 1992–1995"
+      ],
+      [
+        [
+          "Wideband",
+          "Wideband",
+          "Wideband"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "Reloj",
+          "Manômetro",
+          "Gauge"
+        ],
+        "Ø 52 mm (2-1/16\")"
+      ],
+      [
+        [
+          "Ubicación",
+          "Localização",
+          "Location"
+        ],
+        "1 DIN"
+      ],
+      [
+        [
+          "No compatible con",
+          "Incompatível com",
+          "Not compatible with"
+        ],
+        [
+          "Nano WB-O2 original",
+          "Nano WB-O2 original",
+          "Original Nano WB-O2"
+        ]
+      ]
+    ],
+    "contents": [
+      "1 archivo STL del panel 1 DIN con dos alojamientos: uno para la FuelTech Nano Pro / Nano V2 y otro para un reloj de 52 mm. Solo archivo digital.",
+      "1 arquivo STL do painel 1 DIN com dois encaixes: um para a FuelTech Nano Pro / Nano V2 e outro para um manômetro de 52 mm. Apenas arquivo digital.",
+      "1 STL file for the 1 DIN panel with two dedicated positions: one for the FuelTech Nano Pro / Nano V2 and one for a 52 mm gauge. Digital file only."
+    ],
+    "fitting": true,
+    "assembly": [
+      "El panel reemplaza la radio original. Comprobá la configuración de la consola central antes de imprimir. Se pueden solicitar variantes con otros instrumentos, diámetros, USB, interruptores, botones, logotipos o texto personalizado; el precio depende de la complejidad.",
+      "O painel substitui o rádio original. Confira a configuração do console central antes de imprimir. É possível solicitar versões com outros instrumentos, diâmetros, conexões USB, interruptores, botões, logotipos ou texto personalizado; o preço depende da complexidade.",
+      "The panel replaces the original radio. Verify the center console configuration before printing. Custom versions with other instruments, diameters, USB openings, switches, buttons, logos or personalized text are available; pricing depends on complexity."
+    ],
+    "printing": [
+      "Materiales recomendados: PETG, ABS, ASA o PA6-CF. Relleno: 30 % o superior. Imprimir con soportes. No se recomienda PLA común debido a las altas temperaturas del interior del vehículo.",
+      "Materiais recomendados: PETG, ABS, ASA ou PA6-CF. Preenchimento: 30% ou superior. Imprimir com suportes. Não se recomenda PLA comum devido às altas temperaturas no interior do veículo.",
+      "Recommended materials: PETG, ABS, ASA or PA6-CF. Infill: 30% or higher. Print with supports. Standard PLA is not recommended due to high temperatures inside the vehicle."
+    ],
+    "related": [
+      "civic-eg-1-din",
+      "civic-eg",
+      "polo-6r-nano"
+    ],
+    "keywords": "civic civic eg eg hatchback eg6 eg5 civic 92-95 jdm fueltech nano pro nano v2 wideband 52mm 1 din radio mount gauge pod boost gauge afr turbo racing jg3d works 1992 1993 1994 1995 EG5 EG6 hatchback reloj manômetro painel soporte suporte radio consola central console central",
+    "images": {
+      "150-01-civic-eg-fueltech-nano-pro-52mm-gauge-pod-1-din-jg3d-works": [
+        "Soporte Civic EG 1 DIN para FuelTech Nano y reloj de 52 mm · Panel instalado con Nano Pro y reloj de presión de turbo",
+        "Suporte Civic EG 1 DIN para FuelTech Nano e manômetro de 52 mm · Painel instalado com Nano Pro e manômetro de pressão do turbo",
+        "Civic EG 1 DIN FuelTech Nano & 52 mm gauge pod · Installed panel with Nano Pro and boost gauge"
+      ],
+      "150-02-civic-eg6-nano-v2-wideband-boost-gauge-dashboard-mount-jg3d-works": [
+        "Soporte Civic EG 1 DIN para FuelTech Nano y reloj de 52 mm · Vista del conjunto físico con alojamiento para wideband y reloj",
+        "Suporte Civic EG 1 DIN para FuelTech Nano e manômetro de 52 mm · Vista do conjunto físico com encaixe para wideband e manômetro",
+        "Civic EG 1 DIN FuelTech Nano & 52 mm gauge pod · Physical assembly showing both instrument positions"
+      ],
+      "150-03-jdm-civic-eg-turbo-fueltech-nano-v2-boost-gauge-pod-jg3d-works": [
+        "Soporte Civic EG 1 DIN para FuelTech Nano y reloj de 52 mm · Render del panel con Nano V2 y reloj de 52 mm",
+        "Suporte Civic EG 1 DIN para FuelTech Nano e manômetro de 52 mm · Render do painel com Nano V2 e manômetro de 52 mm",
+        "Civic EG 1 DIN FuelTech Nano & 52 mm gauge pod · Panel render with Nano V2 and 52 mm gauge"
+      ],
+      "150-04-civic-eg-hatchback-nano-pro-afr-52mm-gauge-holder-jg3d-works": [
+        "Soporte Civic EG 1 DIN para FuelTech Nano y reloj de 52 mm · Vista frontal del soporte con las dos aberturas",
+        "Suporte Civic EG 1 DIN para FuelTech Nano e manômetro de 52 mm · Vista frontal do suporte com as duas aberturas",
+        "Civic EG 1 DIN FuelTech Nano & 52 mm gauge pod · Front view of the panel with both cutouts"
+      ],
+      "150-05-civic-eg-1992-1995-fueltech-wideband-52mm-radio-panel-jg3d-works": [
+        "Soporte Civic EG 1 DIN para FuelTech Nano y reloj de 52 mm · Vista trasera del panel y alojamientos",
+        "Suporte Civic EG 1 DIN para FuelTech Nano e manômetro de 52 mm · Vista traseira do painel e encaixes",
+        "Civic EG 1 DIN FuelTech Nano & 52 mm gauge pod · Rear view of the panel and instrument recesses"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "5518746",
+      "url": "https://cults3d.com/en/3d-model/tool/fueltech-wideband-nano-pro-nano-v2-52mm-gauge-pod-1-din-radio-mount-civic-eg-1",
+      "gallerySha256": [
+        "9fb26612d81ca3e3e9bb4b7a6064e33f8deb27bb91d23f6de85f5f39875ffb6d",
+        "50ac63d7a960aa113f64da7231c9e3b868691e00c32df726cc3eff03d296a722",
+        "0f91a0c6ddf6f09886d15a0068393a95515f80e1f387a0f9e67b53a524189bf7",
+        "873b6b292c324bef6dcd3aa7c5427b52b4540cee0f170a5638535f0500b62b0c",
+        "0b5633c466b008b0ed6f5b3ba6fd959d70a91d660bb52eb61ad86c0337ff6e31"
+      ],
+      "originalSha256": [
+        "9fb26612d81ca3e3e9bb4b7a6064e33f8deb27bb91d23f6de85f5f39875ffb6d",
+        "50ac63d7a960aa113f64da7231c9e3b868691e00c32df726cc3eff03d296a722",
+        "0f91a0c6ddf6f09886d15a0068393a95515f80e1f387a0f9e67b53a524189bf7",
+        "873b6b292c324bef6dcd3aa7c5427b52b4540cee0f170a5638535f0500b62b0c",
+        "0b5633c466b008b0ed6f5b3ba6fd959d70a91d660bb52eb61ad86c0337ff6e31"
+      ],
+      "webpOriginals": [
+        "150-01-civic-eg-fueltech-nano-pro-52mm-gauge-pod-1-din-jg3d-works",
+        "150-02-civic-eg6-nano-v2-wideband-boost-gauge-dashboard-mount-jg3d-works",
+        "150-03-jdm-civic-eg-turbo-fueltech-nano-v2-boost-gauge-pod-jg3d-works",
+        "150-04-civic-eg-hatchback-nano-pro-afr-52mm-gauge-holder-jg3d-works",
+        "150-05-civic-eg-1992-1995-fueltech-wideband-52mm-radio-panel-jg3d-works"
+      ]
+    }
   }
 ]

@@ -1193,7 +1193,7 @@ const FEATURED = {
   "wideband-compact-w4-o2-support-ashtray-mount-gol-g1-satellite-panel": {
     "img": "catalog/fichas/img/61-05-gol-g1-octtane-w4.webp",
     "batch": 7,
-    "price": 8.0,
+    "price": 8,
     "count": 7,
     "tag": "VW Gol G1 / Gol Quadrado · Octtane Compact W4 O2",
     "keywords": "VW Gol G1 / Gol Quadrado Octtane Compact W4 O2 Cenicero Cinzeiro Ashtray",
@@ -1213,7 +1213,7 @@ const FEATURED = {
   "suporte-fueltech-difusor-de-ar-retangular-chevette-ft450-ft550-ft-600-wide": {
     "img": "catalog/fichas/img/62-07-chevette-ft450-550-600-nano.webp",
     "batch": 7,
-    "price": 10.0,
+    "price": 10,
     "count": 11,
     "tag": "Chevette 1982–1993 · FT450 / FT550 / FT600 + Nano Pro / V2",
     "keywords": "Chevette 1982–1993 FT450 / FT550 / FT600 + Nano Pro / V2 Rejilla central Difusor central Center vent",
@@ -1233,7 +1233,7 @@ const FEATURED = {
   "suporte-wideband-injepro-wb-mini-cinzeiro-chevette-tubarao-1973-a-1982": {
     "img": "catalog/fichas/img/63-01-chevette-injepro-wb-mini.webp",
     "batch": 7,
-    "price": 8.0,
+    "price": 8,
     "count": 6,
     "tag": "Chevette Tubarão 1973–1982 · Injepro WB Mini",
     "keywords": "Chevette Tubarão 1973–1982 Injepro WB Mini Cenicero Cinzeiro Ashtray",
@@ -1253,7 +1253,7 @@ const FEATURED = {
   "suporte-fueltech-wideband-wb-02-nano-chevette-1982-1993": {
     "img": "catalog/fichas/img/64-01-chevette-nano-wb02.webp",
     "batch": 7,
-    "price": 8.0,
+    "price": 8,
     "count": 6,
     "tag": "Chevette 1982–1993 · FuelTech Nano WB-02",
     "keywords": "Chevette 1982–1993 FuelTech Nano WB-02 Tablero Painel Dashboard",
@@ -1273,7 +1273,7 @@ const FEATURED = {
   "suporte-fueltech-ft450-ft550-ft600-cinzeiro-gol-quadrado-wideband-nano-pro-n": {
     "img": "catalog/fichas/img/65-01-gol-g1-ft450-550-600-nano.webp",
     "batch": 7,
-    "price": 10.0,
+    "price": 10,
     "count": 10,
     "tag": "VW Gol G1 / Gol Quadrado · FT450 / FT550 / FT600 + Nano Pro / V2",
     "keywords": "VW Gol G1 / Gol Quadrado FT450 / FT550 / FT600 + Nano Pro / V2 Cenicero Cinzeiro Ashtray",
@@ -1293,7 +1293,7 @@ const FEATURED = {
   "suporte-fueltech-wideband-nano-pro-wb-02-nano-v2-chevette-tubarao-1973-a-1982": {
     "img": "catalog/fichas/img/66-08-chevette-nano-v2-pro.webp",
     "batch": 7,
-    "price": 8.0,
+    "price": 8,
     "count": 8,
     "tag": "Chevette Tubarão 1973–1982 · FuelTech Nano Pro / WB-O2 Nano V2",
     "keywords": "Chevette Tubarão 1973–1982 FuelTech Nano Pro / WB-O2 Nano V2 Tablero Painel Dashboard",
@@ -1313,7 +1313,7 @@ const FEATURED = {
   "suporte-wideband-nano-wb-02-cinzeiro-gol-g1-painel-satelite": {
     "img": "catalog/fichas/img/67-01-gol-g1-nano-wb02.webp",
     "batch": 7,
-    "price": 8.0,
+    "price": 8,
     "count": 6,
     "tag": "VW Gol G1 / Gol Quadrado · FuelTech Nano WB-02",
     "keywords": "VW Gol G1 / Gol Quadrado FuelTech Nano WB-02 Cenicero Cinzeiro Ashtray",
@@ -1333,7 +1333,7 @@ const FEATURED = {
   "superseal-1-0-26-and-34-pin-connector-backshell-boot-wire-protection-cover": {
     "img": "catalog/fichas/img/68-05-superseal-26-34.webp",
     "batch": 7,
-    "price": 20.0,
+    "price": 20,
     "count": 6,
     "tag": "Superseal 1.0 · 26 / 34 pin · Ø 15 mm",
     "keywords": "Superseal 1.0 26 / 34 pin · Ø 15 mm Ramales Chicotes Wiring harnesses",
@@ -1353,7 +1353,7 @@ const FEATURED = {
   "suporte-wideband-nanopro-nano-wb02-cinzeiro-gol-g1-painel-satelite": {
     "img": "catalog/fichas/img/69-01-gol-g1-nano-pro.webp",
     "batch": 7,
-    "price": 8.0,
+    "price": 8,
     "count": 7,
     "tag": "VW Gol G1 / Gol Quadrado · FuelTech Nano Pro",
     "keywords": "VW Gol G1 / Gol Quadrado FuelTech Nano Pro Cenicero Cinzeiro Ashtray",
@@ -1373,7 +1373,7 @@ const FEATURED = {
   "suporte-injepro-t20k-wideband-mini-com-display": {
     "img": "catalog/fichas/img/70-04-injepro-t20k-wideband.webp",
     "batch": 7,
-    "price": 10.0,
+    "price": 10,
     "count": 7,
     "tag": "Universal · Injepro T20K + WB Mini Display",
     "keywords": "Universal Injepro T20K + WB Mini Display Soporte articulado Suporte articulado Adjustable mount",
@@ -1393,7 +1393,7 @@ const FEATURED = {
   "suporte-fueltech-difusor-de-ar-retangular-chevette-ft250-ft300-ft350-ft4": {
     "img": "catalog/fichas/img/71-05-chevette-ft250-ft550.webp",
     "batch": 7,
-    "price": 8.0,
+    "price": 8,
     "count": 11,
     "tag": "Chevette 1987–1994 · FT250 / FT300 / FT350 / FT400 / FT450 / FT500 / FT550",
     "keywords": "Chevette 1987–1994 FT250 / FT300 / FT350 / FT400 / FT450 / FT500 / FT550 Rejilla central Difusor central Center vent",
@@ -1433,7 +1433,7 @@ const FEATURED = {
   "vent-pod-mount-for-fueltech-wb-o2-nano-v2-nano-pro-bmw-e46-1997-2006": {
     "img": "catalog/fichas/img/73-02-bmw-e46-nano.webp",
     "batch": 7,
-    "price": 8.0,
+    "price": 8,
     "count": 8,
     "tag": "BMW E46 1997–2006 · FuelTech Nano Pro / WB-O2 Nano V2",
     "keywords": "BMW E46 1997–2006 FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
@@ -1453,7 +1453,7 @@ const FEATURED = {
   "vent-pod-wideband-octtane-w4-vw-golf-mk4-bora-volkswagen": {
     "img": "catalog/fichas/img/74-02-golf-mk4-bora-w4.webp",
     "batch": 7,
-    "price": 8.0,
+    "price": 8,
     "count": 4,
     "tag": "VW Golf MK4 / Bora · Octtane W4",
     "keywords": "VW Golf MK4 / Bora Octtane W4 Rejilla de aire Difusor de ar Air vent",
@@ -1473,7 +1473,7 @@ const FEATURED = {
   "soporte-de-ventilacion-para-wideband-octtane-w4-vw-gol-g4-volkswagen": {
     "img": "catalog/fichas/img/75-05-gol-g4-octtane-w4.webp",
     "batch": 7,
-    "price": 8.0,
+    "price": 8,
     "count": 5,
     "tag": "VW Gol G4 · Octtane W4",
     "keywords": "VW Gol G4 Octtane W4 Rejilla de aire Difusor de ar Air vent",
@@ -1493,7 +1493,7 @@ const FEATURED = {
   "suporte-para-wideband-w4-octtane-montagem-fixa-joacogelos": {
     "img": "catalog/fichas/img/76-02-octtane-w4-fixed.webp",
     "batch": 7,
-    "price": 6.0,
+    "price": 6,
     "count": 5,
     "tag": "Universal · Octtane W4",
     "keywords": "Universal Octtane W4 Base fija Base fixa Fixed mount",
@@ -1513,7 +1513,7 @@ const FEATURED = {
   "adjustable-mount-with-sunshade-for-fueltech-ft200-ft250-ft300-ft350": {
     "img": "catalog/fichas/img/77-02-fueltech-ft200-ft350.webp",
     "batch": 7,
-    "price": 8.0,
+    "price": 8,
     "count": 6,
     "tag": "Universal · FT200 / FT250 / FT300 / FT350",
     "keywords": "Universal FT200 / FT250 / FT300 / FT350 Soporte articulado Suporte articulado Adjustable mount",
@@ -1533,7 +1533,7 @@ const FEATURED = {
   "soporte-universal-para-injepro-t3000-t4000-t5000-wideband-mini": {
     "img": "catalog/fichas/img/78-03-injepro-t3000-wb-mini.webp",
     "batch": 7,
-    "price": 8.0,
+    "price": 8,
     "count": 4,
     "tag": "Universal · Injepro T3000 / T4000 / T5000 + WB Mini",
     "keywords": "Universal Injepro T3000 / T4000 / T5000 + WB Mini Base fija Base fixa Fixed mount",
@@ -1553,7 +1553,7 @@ const FEATURED = {
   "soporte-de-ventilacion-vw-gol-g4-para-fueltech-wb-o2-nano-v2-y-nano-pro": {
     "img": "catalog/fichas/img/79-04-gol-g4-nano-v2-pro.webp",
     "batch": 7,
-    "price": 8.0,
+    "price": 8,
     "count": 8,
     "tag": "VW Gol G4 · FuelTech Nano Pro / WB-O2 Nano V2",
     "keywords": "VW Gol G4 FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
@@ -1593,7 +1593,7 @@ const FEATURED = {
   "soporte-de-techo-para-la-antena-starlink-mini-mastil-integrado-uso-exterior": {
     "img": "catalog/fichas/img/81-06-starlink-mini-roof.webp",
     "batch": 8,
-    "price": 4.0,
+    "price": 4,
     "count": 6,
     "tag": "Starlink Mini",
     "keywords": "Starlink Mini Starlink Mini Techo Telhado Roof",
@@ -1613,7 +1613,7 @@ const FEATURED = {
   "vent-grille-pod-for-fueltech-wb-o2-nano-v2-nano-pro-volkswagen-golf-mk5-200": {
     "img": "catalog/fichas/img/82-03-golf-mk5-nano.webp",
     "batch": 8,
-    "price": 8.0,
+    "price": 8,
     "count": 6,
     "tag": "VW Golf MK5 2003–2009 · FuelTech WB-O2 Nano V2 / Nano Pro",
     "keywords": "VW Golf MK5 2003–2009 FuelTech WB-O2 Nano V2 / Nano Pro Rejilla del conductor Difusor do motorista Driver-side vent",
@@ -1633,7 +1633,7 @@ const FEATURED = {
   "center-vent-grille-mount-for-wb-o2-nano-v2-nano-pro-audi-a4-s4-b8-b8-5-2008": {
     "img": "catalog/fichas/img/83-03-audi-b8-nano.webp",
     "batch": 8,
-    "price": 9.0,
+    "price": 9,
     "count": 6,
     "tag": "Audi A4 / S4 B8 / B8.5 2008–2016 · FuelTech WB-O2 Nano V2 / Nano Pro",
     "keywords": "Audi A4 / S4 B8 / B8.5 2008–2016 FuelTech WB-O2 Nano V2 / Nano Pro Rejilla central Difusor central Center vent",
@@ -1653,7 +1653,7 @@ const FEATURED = {
   "soporte-de-ventilacion-vw-gol-g3-g4-para-fueltech-wb02-wideband-air-vent-mount-joacogelos": {
     "img": "catalog/fichas/img/84-01-gol-g3-g4-wb02.webp",
     "batch": 8,
-    "price": 8.0,
+    "price": 8,
     "count": 5,
     "tag": "VW Gol G3 / G4 · FuelTech WB02",
     "keywords": "VW Gol G3 / G4 FuelTech WB02 Difusor circular Difusor circular Round vent",
@@ -1673,7 +1673,7 @@ const FEATURED = {
   "bmw-e34-1988-1995-center-vent-pod-for-fueltech-wb-o2-nano-v2-nano-pro-wideba-joacogelos-2": {
     "img": "catalog/fichas/img/85-02-bmw-e34-nano.webp",
     "batch": 8,
-    "price": 9.0,
+    "price": 9,
     "count": 6,
     "tag": "BMW E34 1988–1995 · FuelTech WB-O2 Nano V2 / Nano Pro",
     "keywords": "BMW E34 1988–1995 FuelTech WB-O2 Nano V2 / Nano Pro Rejilla central Difusor central Center vent",
@@ -1693,7 +1693,7 @@ const FEATURED = {
   "bmw-e30-vent-pod-fueltech-wb-o2-nano-v2-nano-pro-wideband-mount": {
     "img": "catalog/fichas/img/86-06-bmw-e30-nano.webp",
     "batch": 8,
-    "price": 9.0,
+    "price": 9,
     "count": 7,
     "tag": "BMW E30 · FuelTech WB-O2 Nano V2 / Nano Pro",
     "keywords": "BMW E30 FuelTech WB-O2 Nano V2 / Nano Pro Rejilla central Difusor central Center vent",
@@ -1713,7 +1713,7 @@ const FEATURED = {
   "ecumaster-usb-to-can-module-holder-secure-mount-bracket": {
     "img": "catalog/fichas/img/87-02-ecumaster-usb-can.webp",
     "batch": 8,
-    "price": 4.0,
+    "price": 4,
     "count": 4,
     "tag": "ECUMaster · USB to CAN",
     "keywords": "ECUMaster USB to CAN Bandeja Bandeja Tray",
@@ -1733,7 +1733,7 @@ const FEATURED = {
   "bracket-fueltech-ft-250-350-400-500-bracket-wideband-wb-o2-nano": {
     "img": "catalog/fichas/img/88-02-ft250-ft500-nano.webp",
     "batch": 8,
-    "price": 7.0,
+    "price": 7,
     "count": 6,
     "tag": "FuelTech · FT250 / FT350 / FT400 / FT500 / FT500 Lite + WB-O2 Nano",
     "keywords": "FuelTech FT250 / FT350 / FT400 / FT500 / FT500 Lite + WB-O2 Nano Base articulada Base articulada Pivoting base",
@@ -1753,7 +1753,7 @@ const FEATURED = {
   "wideband-mini-injepro-mount-compact-racing-bracket-for-custom-installs-joacogelos": {
     "img": "catalog/fichas/img/89-01-injepro-wb-mini.webp",
     "batch": 8,
-    "price": 5.0,
+    "price": 5,
     "count": 5,
     "tag": "Injepro · Wideband Mini",
     "keywords": "Injepro Wideband Mini Soporte compacto Suporte compacto Compact mount",
@@ -1773,7 +1773,7 @@ const FEATURED = {
   "adjustable-mount-for-injepro-t3000-t4000-t5000-wideband-mini-race-car-ecu-ho": {
     "img": "catalog/fichas/img/90-01-injepro-t3000-t5000-adjustable.webp",
     "batch": 8,
-    "price": 8.0,
+    "price": 8,
     "count": 7,
     "tag": "Injepro · T3000 / T4000 / T5000 + Wideband Mini",
     "keywords": "Injepro T3000 / T4000 / T5000 + Wideband Mini Base articulada Base articulada Pivoting base",
@@ -1793,7 +1793,7 @@ const FEATURED = {
   "adaptador-starlink-mini-para-cano-directv-soporte-para-starlink-mini": {
     "img": "catalog/fichas/img/91-07-starlink-mini-directv.webp",
     "batch": 8,
-    "price": 4.0,
+    "price": 4,
     "count": 7,
     "tag": "DirecTV · Ø 41 / 42 / 43 mm · Starlink Mini",
     "keywords": "DirecTV · Ø 41 / 42 / 43 mm Starlink Mini Caño de antena Tubo de antena Antenna pole",
@@ -1813,7 +1813,7 @@ const FEATURED = {
   "articulated-gopro-mount-for-38mm-1-5-roll-cage-racing-track-use": {
     "img": "catalog/fichas/img/92-03-gopro-38mm.webp",
     "batch": 8,
-    "price": 5.0,
+    "price": 5,
     "count": 9,
     "tag": "Ø 38 mm · GoPro",
     "keywords": "Ø 38 mm GoPro Jaula antivuelco Santo Antônio Roll cage",
@@ -1833,7 +1833,7 @@ const FEATURED = {
   "steering-column-mount-for-motec-c125-5-inch-display": {
     "img": "catalog/fichas/img/93-05-motec-c125-c185-column.webp",
     "batch": 8,
-    "price": 7.0,
+    "price": 7,
     "count": 7,
     "tag": "Ø 44,5 mm · MoTeC C125 / C185",
     "keywords": "Ø 44,5 mm MoTeC C125 / C185 Columna de dirección Coluna de direção Steering column",
@@ -1853,7 +1853,7 @@ const FEATURED = {
   "articulated-mount-for-ecu-master-adu-7-7-inch-display-joacogelos": {
     "img": "catalog/fichas/img/94-03-ecumaster-adu7.webp",
     "batch": 8,
-    "price": 8.0,
+    "price": 8,
     "count": 5,
     "tag": "ECUMaster · ADU 7",
     "keywords": "ECUMaster ADU 7 Base articulada Base articulada Pivoting base",
@@ -1873,7 +1873,7 @@ const FEATURED = {
   "mount-for-ecu-master-emu-black-stl-file-for-3d-printing": {
     "img": "catalog/fichas/img/95-02-ecumaster-emu-black-old.webp",
     "batch": 8,
-    "price": 7.0,
+    "price": 7,
     "count": 6,
     "tag": "ECUMaster · EMU Black",
     "keywords": "ECUMaster EMU Black Soporte de ECU Suporte de ECU ECU bracket",
@@ -1893,7 +1893,7 @@ const FEATURED = {
   "soporte-doble-din-para-fueltech-volkswagen-gol-g3-ft450-ft550": {
     "img": "catalog/fichas/img/96-01-gol-g3-2din-ft450-ft550.webp",
     "batch": 8,
-    "price": 8.0,
+    "price": 8,
     "count": 5,
     "tag": "VW Gol G3 · FuelTech FT450 / FT550",
     "keywords": "VW Gol G3 FuelTech FT450 / FT550 Doble DIN Duplo DIN Double DIN",
@@ -1913,7 +1913,7 @@ const FEATURED = {
   "racing-car-mount-motec-c125-c127-c185-c187": {
     "img": "catalog/fichas/img/97-01-motec-c127-c187.webp",
     "batch": 8,
-    "price": 8.0,
+    "price": 8,
     "count": 5,
     "tag": "MoTeC · C127 / C187",
     "keywords": "MoTeC C127 / C187 Base articulada Base articulada Pivoting base",
@@ -1933,7 +1933,7 @@ const FEATURED = {
   "double-din-mount-for-fueltech-ft450-400-550-nissan-300zx": {
     "img": "catalog/fichas/img/98-02-nissan-300zx-fueltech.webp",
     "batch": 8,
-    "price": 9.0,
+    "price": 9,
     "count": 6,
     "tag": "Nissan 300ZX · FuelTech FT400 / FT450 / FT550",
     "keywords": "Nissan 300ZX FuelTech FT400 / FT450 / FT550 Doble DIN Duplo DIN Double DIN",
@@ -1973,7 +1973,7 @@ const FEATURED = {
   "johnson-evinrude-323797-0323797-control-box-shift-throttle-lever-cover-1979-81": {
     "img": "catalog/fichas/img/100-10-johnson-evinrude-323797.webp",
     "batch": 8,
-    "price": 14.0,
+    "price": 14,
     "count": 12,
     "tag": "Johnson / Evinrude 1979–1981 · 323797 / 0323797",
     "keywords": "Johnson / Evinrude 1979–1981 323797 / 0323797 Palanca de mando Alavanca de comando Control lever",
@@ -1993,7 +1993,7 @@ const FEATURED = {
   "fueltech-ft-250-350-400-500-bracket-bracket-wideband-wb-o2-nano": {
     "img": "catalog/fichas/img/101-02-ft250-ft500-column.webp",
     "batch": 9,
-    "price": 7.0,
+    "price": 7,
     "count": 8,
     "tag": "FuelTech · ECU + WB-O2 Nano",
     "keywords": "FuelTech ECU + WB-O2 Nano Columna de dirección Coluna de direção Steering column",
@@ -2033,7 +2033,7 @@ const FEATURED = {
   "soporte-fueltech-wideband-nano-compatible-con-volkswagen-bora-golf-saveiro": {
     "img": "catalog/fichas/img/103-08-vw-nano-wb02.webp",
     "batch": 9,
-    "price": 5.0,
+    "price": 5,
     "count": 8,
     "tag": "VW Bora / Golf / Saveiro / Gol · FuelTech WB02 Nano",
     "keywords": "VW Bora / Golf / Saveiro / Gol FuelTech WB02 Nano Tablero Painel Dashboard",
@@ -2053,7 +2053,7 @@ const FEATURED = {
   "soporte-wideband-fueltech-wb-02-nano-para-moldura-radio-volkswagen-gol-g2": {
     "img": "catalog/fichas/img/104-05-gol-g2-radio.webp",
     "batch": 9,
-    "price": 5.0,
+    "price": 5,
     "count": 5,
     "tag": "VW Gol G2 · FuelTech WB-02 Nano",
     "keywords": "VW Gol G2 FuelTech WB-02 Nano Moldura de radio Moldura do rádio Radio trim",
@@ -2073,7 +2073,7 @@ const FEATURED = {
   "yamaha-yz-150-cubre-pinon": {
     "img": "catalog/fichas/img/105-02-yz150.webp",
     "batch": 9,
-    "price": 6.0,
+    "price": 6,
     "count": 4,
     "tag": "Yamaha YZ 150",
     "keywords": "Yamaha YZ 150 Yamaha Piñón Pinhão Front sprocket",
@@ -2093,7 +2093,7 @@ const FEATURED = {
   "pod-for-fueltech-wideband-nano-vw-golf-gti-mk3-jetta": {
     "img": "catalog/fichas/img/106-04-golf-mk3-nano.webp",
     "batch": 9,
-    "price": 6.0,
+    "price": 6,
     "count": 5,
     "tag": "VW Golf MK3 GTI / Jetta MK3 · FuelTech Nano Pro / WB-O2 Nano V2",
     "keywords": "VW Golf MK3 GTI / Jetta MK3 FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
@@ -2133,7 +2133,7 @@ const FEATURED = {
   "fueltech-ft450-550-600-bracket-bracket-wideband-wb-o2-nano-dash-bracket-joacogelos": {
     "img": "catalog/fichas/img/108-r2-01-fueltech-wb-o2-nano-original-version-ecu-support.webp",
     "batch": 9,
-    "price": 7.0,
+    "price": 7,
     "count": 7,
     "tag": "FuelTech · FT450 / FT550 / FT600 + WB-O2 Nano",
     "keywords": "FuelTech FT450 / FT550 / FT600 + WB-O2 Nano Tablero Painel Dashboard",
@@ -2153,7 +2153,7 @@ const FEATURED = {
   "fueltech-ft450-550-600-bracket-bracket-wideband-nano-pro-dash-bracket": {
     "img": "catalog/fichas/img/109-r2-01-fueltech-ft450-ft550-wideband-nano-pro-universal-mount.webp",
     "batch": 9,
-    "price": 7.0,
+    "price": 7,
     "count": 6,
     "tag": "FuelTech · FT450 / FT550 + Nano Pro",
     "keywords": "FuelTech FT450 / FT550 + Nano Pro Tablero Painel Dashboard",
@@ -2173,7 +2173,7 @@ const FEATURED = {
   "citroen-c4-picasso-side-wing-mirror-inner-tube-bdp1010": {
     "img": "catalog/fichas/img/110-03-c4-bdp1010.webp",
     "batch": 9,
-    "price": 5.0,
+    "price": 5,
     "count": 4,
     "tag": "Citroën C4 Picasso · BDP1010 / BDP969",
     "keywords": "Citroën C4 Picasso BDP1010 / BDP969 Retrovisor Retrovisor Side mirror",
@@ -2193,7 +2193,7 @@ const FEATURED = {
   "grand-cherokee-blend-door-actuator-gear-68214880aa": {
     "img": "catalog/fichas/img/111-01-jeep-68214880aa.webp",
     "batch": 9,
-    "price": 5.0,
+    "price": 5,
     "count": 6,
     "tag": "Jeep Grand Cherokee / Dodge Durango 2011–2018 · 68214880AA / 926-133 / T6247",
     "keywords": "Jeep Grand Cherokee / Dodge Durango 2011–2018 68214880AA / 926-133 / T6247 Climatización Climatização HVAC",
@@ -2213,7 +2213,7 @@ const FEATURED = {
   "civic-ep3-vent-gauge-pod-ventilation-grill-air-vent-mount-civic-type-r": {
     "img": "catalog/fichas/img/112-03-civic-ep3-52.webp",
     "batch": 9,
-    "price": 5.0,
+    "price": 5,
     "count": 3,
     "tag": "Honda Civic EP3 Type R · Ø 52 mm",
     "keywords": "Honda Civic EP3 Type R Ø 52 mm Rejilla de aire Difusor de ar Air vent",
@@ -2233,7 +2233,7 @@ const FEATURED = {
   "gauge-pod-corsa-vent-52mm": {
     "img": "catalog/fichas/img/113-02-corsa-52.webp",
     "batch": 9,
-    "price": 6.0,
+    "price": 6,
     "count": 5,
     "tag": "Chevrolet Corsa · Ø 52 mm",
     "keywords": "Chevrolet Corsa Ø 52 mm Rejilla de aire Difusor de ar Air vent",
@@ -2253,7 +2253,7 @@ const FEATURED = {
   "support-for-wideband-fueltech-nano-pro": {
     "img": "catalog/fichas/img/114-01-nano-pro.webp",
     "batch": 9,
-    "price": 6.0,
+    "price": 6,
     "count": 3,
     "tag": "FuelTech · Nano Pro",
     "keywords": "FuelTech Nano Pro Universal Universal Universal",
@@ -2273,7 +2273,7 @@ const FEATURED = {
   "support-for-wideband-fueltech-nano-wb-02": {
     "img": "catalog/fichas/img/115-02-nano-wb02.webp",
     "batch": 9,
-    "price": 6.0,
+    "price": 6,
     "count": 3,
     "tag": "FuelTech · Nano WB-02",
     "keywords": "FuelTech Nano WB-02 Base articulada Base articulada Pivoting base",
@@ -2293,7 +2293,7 @@ const FEATURED = {
   "pod-for-fueltech-wideband-nano-vw-golf-gti-mk4-bora": {
     "img": "catalog/fichas/img/116-03-golf-mk4-nano.webp",
     "batch": 9,
-    "price": 5.0,
+    "price": 5,
     "count": 6,
     "tag": "VW Golf / GTI / Bora / Jetta MK4 · FuelTech Nano Pro / WB-O2 Nano V2",
     "keywords": "VW Golf / GTI / Bora / Jetta MK4 FuelTech Nano Pro / WB-O2 Nano V2 Rejilla de aire Difusor de ar Air vent",
@@ -2313,7 +2313,7 @@ const FEATURED = {
   "pod-gauge-central-vw-golf-mk4-bora-52mm-joacogelos": {
     "img": "catalog/fichas/img/117-01-golf-mk4-52.webp",
     "batch": 9,
-    "price": 5.0,
+    "price": 5,
     "count": 5,
     "tag": "VW Golf MK4 / Bora · Ø 52 mm · 0° / 10°",
     "keywords": "VW Golf MK4 / Bora Ø 52 mm · 0° / 10° Rejilla central Difusor central Center vent",
@@ -2333,7 +2333,7 @@ const FEATURED = {
   "gear-remplacement-for-heater-air-door-actuator-acdelco-15-74122": {
     "img": "catalog/fichas/img/118-04-acdelco-15-74122.webp",
     "batch": 9,
-    "price": 3.0,
+    "price": 3,
     "count": 4,
     "tag": "Buick / Cadillac / Chevrolet / Pontiac · ACDelco 15-74122",
     "keywords": "Buick / Cadillac / Chevrolet / Pontiac ACDelco 15-74122 Climatización Climatização HVAC",
@@ -2353,7 +2353,7 @@ const FEATURED = {
   "ford-mustang-fiesta-a-c-blend-door-actuator-gear-replacement-6r33-19e616-ba": {
     "img": "catalog/fichas/img/119-03-ford-6r33-19e616-ba.webp",
     "batch": 9,
-    "price": 5.0,
+    "price": 5,
     "count": 4,
     "tag": "Ford Mustang / Fiesta · 6R33-19E616-BA",
     "keywords": "Ford Mustang / Fiesta 6R33-19E616-BA Climatización Climatização HVAC",
@@ -2373,7 +2373,7 @@ const FEATURED = {
   "articulated-fueltech-450-550-600-support-dash-bracket-adjustable-bottom-moun": {
     "img": "catalog/fichas/img/120-r2-01-fueltech-reinforced-bottom-mount-motorsport-bracket.webp",
     "batch": 9,
-    "price": 5.0,
+    "price": 5,
     "count": 4,
     "tag": "FuelTech · FT450 / FT550 / FT600",
     "keywords": "FuelTech FT450 / FT550 / FT600 Tablero Painel Dashboard",
@@ -2433,7 +2433,7 @@ const FEATURED = {
   "seadoo-tooth-supercharger-gear-wrench-529036025": {
     "img": "catalog/fichas/img/122-03-jg3d.webp",
     "batch": 10,
-    "price": 2.0,
+    "price": 2,
     "count": 3,
     "tag": "Sea-Doo 529036025",
     "keywords": "Llave para engranaje del compresor Chave para engrenagem do compressor Supercharger gear wrench Sea-Doo 529036025",
@@ -2493,7 +2493,7 @@ const FEATURED = {
   "karcher-outlet-elbow-part-4-063-914-0": {
     "img": "catalog/fichas/img/125-01-jg3d.webp",
     "batch": 10,
-    "price": 7.0,
+    "price": 7,
     "count": 5,
     "tag": "Kärcher K2 · 4.063-914.0",
     "keywords": "Codo de salida para hidrolavadora Cotovelo de saída para lavadora de alta pressão Pressure washer outlet elbow Kärcher K2 · 4.063-914.0",
@@ -2513,7 +2513,7 @@ const FEATURED = {
   "rugged-box-storage": {
     "img": "catalog/fichas/img/126-01-jg3d.webp",
     "batch": 10,
-    "price": 2.0,
+    "price": 2,
     "count": 2,
     "tag": "JG3D",
     "keywords": "Caja robusta de almacenamiento con junta Caixa resistente para armazenamento com vedação Rugged storage box with gasket JG3D",
@@ -2533,7 +2533,7 @@ const FEATURED = {
   "universal-hinges-for-tool-boxes-repair-your-toolbox": {
     "img": "catalog/fichas/img/127-02-jg3d.webp",
     "batch": 10,
-    "price": 1.0,
+    "price": 1,
     "count": 4,
     "tag": "JG3D",
     "keywords": "Bisagras universales para caja de herramientas Dobradiças universais para caixa de ferramentas Universal toolbox repair hinges JG3D",
@@ -2553,7 +2553,7 @@ const FEATURED = {
   "milwaukee-m12-battery-holder-joacogelos": {
     "img": "catalog/fichas/img/128-r2-01-milwaukee-m12-12v-redlithium-battery-holder.webp",
     "batch": 10,
-    "price": 2.0,
+    "price": 2,
     "count": 3,
     "tag": "Milwaukee M12",
     "keywords": "Soporte para batería Suporte para bateria Battery holder Milwaukee M12 REDLITHIUM CP1.5 CP2.0 XC4.0 1.5Ah 2.0Ah 4.0Ah",
@@ -2653,7 +2653,7 @@ const FEATURED = {
   "soporte-baterias-milwaukee-m18": {
     "img": "catalog/fichas/img/133-01-jg3d.webp",
     "batch": 10,
-    "price": 2.0,
+    "price": 2,
     "count": 4,
     "tag": "Milwaukee M18",
     "keywords": "Soporte deslizante para batería Suporte de encaixe para bateria Slide-on battery holder Milwaukee M18",
@@ -2673,7 +2673,7 @@ const FEATURED = {
   "engranaje-para-hidrolavadora-karcher-k2-5-352-093": {
     "img": "catalog/fichas/img/134-02-jg3d.webp",
     "batch": 10,
-    "price": 3.0,
+    "price": 3,
     "count": 4,
     "tag": "Kärcher K2 · 5.352-093",
     "keywords": "Engranaje para hidrolavadora Engrenagem para lavadora de alta pressão Pressure washer gear Kärcher K2 · 5.352-093",
@@ -2693,7 +2693,7 @@ const FEATURED = {
   "protector-para-la-base-de-termo-stanley-1-4l": {
     "img": "catalog/fichas/img/135-04-jg3d.webp",
     "batch": 10,
-    "price": 0.0,
+    "price": 0,
     "count": 5,
     "tag": "Stanley 1.4 L",
     "keywords": "Protector de base para termo Protetor de base para garrafa térmica Vacuum flask base protector Stanley 1.4 L",
@@ -2733,7 +2733,7 @@ const FEATURED = {
   "engranaje-del-actuador-de-ventilacion-971542e200-para-kia-sportage-y-hyundai-tuc-joacogelos": {
     "img": "catalog/fichas/img/137-07-jg3d.webp",
     "batch": 10,
-    "price": 5.0,
+    "price": 5,
     "count": 7,
     "tag": "Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200",
     "keywords": "Engranaje doble del actuador de ventilación Engrenagem dupla do atuador de ventilação HVAC actuator compound gear Kia Sportage / Hyundai Tucson 2006–2010 · 971542E200",
@@ -2753,7 +2753,7 @@ const FEATURED = {
   "engranaje-actuador-aire-acondicionado-ford-fiesta-joacogelos": {
     "img": "catalog/fichas/img/138-01-jg3d.webp",
     "batch": 10,
-    "price": 5.0,
+    "price": 5,
     "count": 5,
     "tag": "Ford Fiesta Kinetic · AE8H-19E616-FA",
     "keywords": "Engranaje del actuador de aire acondicionado Engrenagem do atuador do ar-condicionado HVAC actuator gear Ford Fiesta Kinetic · AE8H-19E616-FA",
@@ -2773,7 +2773,7 @@ const FEATURED = {
   "dewalt-battery-holder-joacogelos": {
     "img": "catalog/fichas/img/139-02-jg3d.webp",
     "batch": 10,
-    "price": 1.0,
+    "price": 1,
     "count": 3,
     "tag": "DeWalt 20V MAX",
     "keywords": "Soporte para batería de herramientas Suporte para bateria de ferramentas Tool battery holder DeWalt 20V MAX",
@@ -2833,7 +2833,7 @@ const FEATURED = {
   "soporte-de-bateria-makita-12v": {
     "img": "catalog/fichas/img/142-04-jg3d.webp",
     "batch": 10,
-    "price": 2.0,
+    "price": 2,
     "count": 7,
     "tag": "Makita 12V MAX CXT",
     "keywords": "Soporte para batería compacta Suporte para bateria compacta Compact battery holder Makita 12V MAX CXT BL1016 BL1021B BL1041B",
@@ -2853,7 +2853,7 @@ const FEATURED = {
   "citroen-c4-peugeot-307-ds-actuador-climatizador5e2222700-5e2222300-5e2222400": {
     "img": "catalog/fichas/img/143-01-jg3d.webp",
     "batch": 10,
-    "price": 7.0,
+    "price": 7,
     "count": 6,
     "tag": "Citroën C4 / Peugeot 307 / DS",
     "keywords": "Engranaje de actuador de climatización Engrenagem do atuador de climatização Climate control actuator gear Citroën C4 / Peugeot 307 / DS",
@@ -2968,6 +2968,26 @@ const FEATURED = {
     "en": {
       "title": "FuelTech AMPSEAL 35-pin backshell",
       "path": "products/ampseal-35-pin-776164-1-backshell-fueltech-ftspark-pro-hv-8.html"
+    }
+  },
+  "fueltech-wideband-nano-pro-nano-v2-52mm-gauge-pod-1-din-radio-mount-civic-eg-1": {
+    "img": "catalog/fichas/img/150-01-civic-eg-fueltech-nano-pro-52mm-gauge-pod-1-din-jg3d-works.webp",
+    "batch": 0,
+    "price": 8,
+    "count": 5,
+    "tag": "1992–1995 · Nano Pro / Nano V2 · Ø 52 mm",
+    "keywords": "civic civic eg eg hatchback eg6 eg5 civic 92-95 jdm fueltech nano pro nano v2 wideband 52mm 1 din radio mount gauge pod boost gauge afr turbo racing jg3d works 1992 1993 1994 1995 EG5 EG6 hatchback reloj manômetro painel soporte suporte radio consola central console central",
+    "es": {
+      "title": "Soporte Civic EG 1 DIN para FuelTech Nano y reloj de 52 mm",
+      "path": "es/productos/soporte-civic-eg-1-din-fueltech-nano-pro-v2-reloj-52mm.html"
+    },
+    "pt": {
+      "title": "Suporte Civic EG 1 DIN para FuelTech Nano e manômetro de 52 mm",
+      "path": "pt/produtos/suporte-civic-eg-1-din-fueltech-nano-pro-v2-manometro-52mm.html"
+    },
+    "en": {
+      "title": "Civic EG 1 DIN FuelTech Nano & 52 mm gauge pod",
+      "path": "products/civic-eg-1-din-fueltech-nano-pro-v2-52mm-gauge-pod.html"
     }
   }
 };
