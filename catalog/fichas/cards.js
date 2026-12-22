@@ -2951,7 +2951,7 @@ const FEATURED = {
     }
   },
   "ampseal-35-pin-776164-1-split-connector-backshell-boot-kit-fueltech-ftspark-pro": {
-    "img": "catalog/fichas/img/149-01-fueltech-ftspark-pro-hv8-ampseal-35pin-connector-cover.webp",
+    "img": "catalog/fichas/img/149-01-fueltech-ftspark-ampseal-35-pin-instalado-1080.webp",
     "batch": 0,
     "price": 20,
     "count": 7,
