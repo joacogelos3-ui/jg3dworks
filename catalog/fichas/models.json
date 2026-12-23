@@ -21907,5 +21907,161 @@
         "152-05-volkswagen-gol-quadrado-injepro-racing-ecu-holder-jg3d-works"
       ]
     }
+  },
+  {
+    "slug": "e30-1din-nano",
+    "catalog": "fueltech-wideband-nano-pro-nano-v2-1-din-radio-mount-bmw-e30-325i-325is-m3",
+    "price": 8,
+    "files": 1,
+    "batch": 0,
+    "paths": [
+      "soporte-radio-1-din-bmw-e30-fueltech-nano-pro-v2",
+      "suporte-radio-1-din-bmw-e30-fueltech-nano-pro-v2",
+      "bmw-e30-1-din-radio-mount-fueltech-nano-pro-v2"
+    ],
+    "short": [
+      "BMW E30 · Soporte 1 DIN FuelTech Nano Pro y Nano V2",
+      "BMW E30 · Suporte 1 DIN FuelTech Nano Pro e Nano V2",
+      "BMW E30 1 DIN radio mount for FuelTech Nano Pro and Nano V2"
+    ],
+    "title": [
+      "Soporte de radio 1 DIN BMW E30 para FuelTech Nano Pro / Nano V2",
+      "Suporte de rádio 1 DIN BMW E30 para FuelTech Nano Pro / Nano V2",
+      "BMW E30 1 DIN radio mount for FuelTech Nano Pro / Nano V2"
+    ],
+    "seo": [
+      "BMW E30 · Soporte 1 DIN FuelTech Nano Pro y Nano V2 STL",
+      "BMW E30 · Suporte 1 DIN FuelTech Nano Pro e Nano V2 STL",
+      "BMW E30 · FuelTech Nano Pro & Nano V2 1 DIN radio mount STL"
+    ],
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "tag": "BMW E30 · 1 DIN · Nano Pro / Nano V2",
+    "description": [
+      "Panel para instalar la wideband FuelTech Nano Pro o WB-O2 Nano V2 en el hueco original de radio 1 DIN del BMW E30. El diseño incorpora seis trabas posteriores para encastrar en el soporte original de la radio, conservando la estética de fábrica.",
+      "Painel para instalar a wideband FuelTech Nano Pro ou WB-O2 Nano V2 no espaço original do rádio 1 DIN do BMW E30. O design incorpora seis travas traseiras para encaixe no suporte original do rádio, mantendo o visual de fábrica.",
+      "Mount a FuelTech Nano Pro or WB-O2 Nano V2 wideband display in the original BMW E30 1 DIN radio opening. Six rear locking tabs engage the original radio bracket for a factory-style installation."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "BMW E30"
+      ],
+      [
+        [
+          "Versiones",
+          "Versões",
+          "Models"
+        ],
+        "318i / 318is / 320i / 323i / 325i / 325is / 325ic / 325ix / 325e / M3"
+      ],
+      [
+        [
+          "Wideband",
+          "Wideband",
+          "Wideband"
+        ],
+        "FuelTech Nano Pro / WB-O2 Nano V2"
+      ],
+      [
+        [
+          "No compatible con",
+          "Incompatível com",
+          "Not compatible with"
+        ],
+        [
+          "WB-O2 Nano V1",
+          "WB-O2 Nano V1",
+          "WB-O2 Nano V1"
+        ]
+      ],
+      [
+        [
+          "Fijación",
+          "Fixação",
+          "Mounting"
+        ],
+        [
+          "6 trabas traseras",
+          "6 travas traseiras",
+          "6 rear locking tabs"
+        ]
+      ]
+    ],
+    "contents": [
+      "1 archivo STL del panel BMW E30 1 DIN con alojamiento para Nano Pro o Nano V2 y seis trabas de fijación.",
+      "1 arquivo STL do painel BMW E30 1 DIN com encaixe para Nano Pro ou Nano V2 e seis travas de fixação.",
+      "1 STL file for the BMW E30 1 DIN panel with Nano Pro or Nano V2 recess and six locking tabs."
+    ],
+    "fitting": true,
+    "assembly": [
+      "Verificá que el tablero y el soporte original de radio coincidan con las imágenes. Retirá la radio y encastrá el panel en la abertura 1 DIN mediante las seis trabas posteriores. Con el soporte correspondiente no se requieren cortes ni modificaciones permanentes del tablero. Se ofrecen variantes con logotipos, relojes de 52 mm u otras wideband bajo consulta.",
+      "Confira se o painel e o suporte original do rádio correspondem às imagens. Retire o rádio e encaixe o painel na abertura 1 DIN com as seis travas traseiras. Com o suporte correspondente, não são necessários cortes nem alterações permanentes no painel. Versões com logotipos, manômetros de 52 mm ou outras wideband sob consulta.",
+      "Verify the dashboard and original radio bracket match the images. Remove the radio and fit the panel into the 1 DIN opening using the six rear tabs. With the corresponding bracket, no cutting or permanent dashboard modifications are required. Custom versions with logos, 52 mm gauges or other wideband displays are available."
+    ],
+    "printing": [
+      "Materiales recomendados: PETG, ABS, ASA o PA6-CF. Relleno: 40 % o superior. Imprimir con soportes y con la cara visible hacia la cama, dejando las seis trabas hacia arriba. Esta orientación mejora el acabado frontal y reduce soportes innecesarios. No se recomienda PLA común por el calor del habitáculo.",
+      "Materiais recomendados: PETG, ABS, ASA ou PA6-CF. Preenchimento: 40% ou superior. Imprima com suportes e com a face visível voltada para a mesa, deixando as seis travas para cima. Essa orientação melhora o acabamento frontal e reduz suportes desnecessários. Não se recomenda PLA comum devido ao calor do interior do veículo.",
+      "Recommended materials: PETG, ABS, ASA or PA6-CF. Infill: 40% or higher. Print with supports, face down on the build plate, with all six rear tabs pointing upward. This improves front surface finish and reduces unnecessary support material. Standard PLA is not recommended due to high cabin temperatures."
+    ],
+    "matches": "v:e30 bmw din d:nano",
+    "related": [
+      "e30-nano",
+      "e30-1din-52mm",
+      "civic-eg-1-din"
+    ],
+    "keywords": "bmw bmw e30 e30 m3 325i 325is 325ix 318is fueltech nano pro nano v2 wb-o2 nano wideband afr 1 din radio delete gauge pod dashboard turbo drift jg3d works BMW E30 318i 318is 320i 323i 325ic 325e radio delete 1DIN suporte soporte rádio tablero painel dashboard",
+    "images": {
+      "153-01-bmw-e30-fueltech-nano-pro-wideband-1-din-radio-mount-jg3d-works": [
+        "BMW E30 · Soporte 1 DIN FuelTech Nano Pro y Nano V2 · Nano Pro integrada en la abertura de radio del tablero BMW E30",
+        "BMW E30 · Suporte 1 DIN FuelTech Nano Pro e Nano V2 · Nano Pro integrada na abertura do rádio do painel BMW E30",
+        "BMW E30 1 DIN radio mount for FuelTech Nano Pro and Nano V2 · Nano Pro integrated into the BMW E30 dashboard radio opening"
+      ],
+      "153-02-bmw-e30-325i-325is-fueltech-wideband-holder-jg3d-works": [
+        "BMW E30 · Soporte 1 DIN FuelTech Nano Pro y Nano V2 · Vista trasera del panel con seis trabas de encastre",
+        "BMW E30 · Suporte 1 DIN FuelTech Nano Pro e Nano V2 · Vista traseira do painel com seis travas de encaixe",
+        "BMW E30 1 DIN radio mount for FuelTech Nano Pro and Nano V2 · Rear view of the panel with six locking tabs"
+      ],
+      "153-03-bmw-e30-m3-nano-v2-wideband-dashboard-pod-jg3d-works": [
+        "BMW E30 · Soporte 1 DIN FuelTech Nano Pro y Nano V2 · Vista frontal del panel con alojamiento para wideband",
+        "BMW E30 · Suporte 1 DIN FuelTech Nano Pro e Nano V2 · Vista frontal do painel com encaixe para wideband",
+        "BMW E30 1 DIN radio mount for FuelTech Nano Pro and Nano V2 · Front view of the panel with wideband recess"
+      ],
+      "153-04-fueltech-nano-pro-bmw-e30-radio-delete-panel-jg3d-works": [
+        "BMW E30 · Soporte 1 DIN FuelTech Nano Pro y Nano V2 · Render del panel con wideband instalada",
+        "BMW E30 · Suporte 1 DIN FuelTech Nano Pro e Nano V2 · Render do painel com wideband instalada",
+        "BMW E30 1 DIN radio mount for FuelTech Nano Pro and Nano V2 · Render of the panel with the wideband display installed"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "5529696",
+      "url": "https://cults3d.com/en/3d-model/tool/fueltech-wideband-nano-pro-nano-v2-1-din-radio-mount-bmw-e30-325i-325is-m3",
+      "gallerySha256": [
+        "29fbc75e082baa9fb648e8424705437e242456ad3a2f16805b812bcab685104a",
+        "091179b1ef47f6605b045a6d8755665a32ea6185134fcaac2d59d2a22b8ac424",
+        "249481f1746ac56e3af9b848e7133b054a3cd73a0ab2e935c2686956c1dabf98",
+        "ef0cd8194b16a6d98426ba83192ef0b2ace2d47ac17e84cf0c0cab7ccfbc3b27"
+      ],
+      "originalSha256": [
+        "29fbc75e082baa9fb648e8424705437e242456ad3a2f16805b812bcab685104a",
+        "091179b1ef47f6605b045a6d8755665a32ea6185134fcaac2d59d2a22b8ac424",
+        "249481f1746ac56e3af9b848e7133b054a3cd73a0ab2e935c2686956c1dabf98",
+        "ef0cd8194b16a6d98426ba83192ef0b2ace2d47ac17e84cf0c0cab7ccfbc3b27"
+      ],
+      "webpOriginals": [
+        "153-01-bmw-e30-fueltech-nano-pro-wideband-1-din-radio-mount-jg3d-works",
+        "153-02-bmw-e30-325i-325is-fueltech-wideband-holder-jg3d-works",
+        "153-03-bmw-e30-m3-nano-v2-wideband-dashboard-pod-jg3d-works",
+        "153-04-fueltech-nano-pro-bmw-e30-radio-delete-panel-jg3d-works"
+      ]
+    }
   }
 ]

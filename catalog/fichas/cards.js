@@ -3029,5 +3029,25 @@ const FEATURED = {
       "title": "Injepro ashtray mount for VW Gol G1/G2, Saveiro, Parati and Voyage",
       "path": "products/vw-gol-g1-g2-saveiro-parati-voyage-injepro-t3k-t4k-t5k-ashtray-mount.html"
     }
+  },
+  "fueltech-wideband-nano-pro-nano-v2-1-din-radio-mount-bmw-e30-325i-325is-m3": {
+    "img": "catalog/fichas/img/153-01-bmw-e30-fueltech-nano-pro-wideband-1-din-radio-mount-jg3d-works.webp",
+    "batch": 0,
+    "price": 8,
+    "count": 4,
+    "tag": "BMW E30 · 1 DIN · Nano Pro / Nano V2",
+    "keywords": "bmw bmw e30 e30 m3 325i 325is 325ix 318is fueltech nano pro nano v2 wb-o2 nano wideband afr 1 din radio delete gauge pod dashboard turbo drift jg3d works BMW E30 318i 318is 320i 323i 325ic 325e radio delete 1DIN suporte soporte rádio tablero painel dashboard",
+    "es": {
+      "title": "BMW E30 · Soporte 1 DIN FuelTech Nano Pro y Nano V2",
+      "path": "es/productos/soporte-radio-1-din-bmw-e30-fueltech-nano-pro-v2.html"
+    },
+    "pt": {
+      "title": "BMW E30 · Suporte 1 DIN FuelTech Nano Pro e Nano V2",
+      "path": "pt/produtos/suporte-radio-1-din-bmw-e30-fueltech-nano-pro-v2.html"
+    },
+    "en": {
+      "title": "BMW E30 1 DIN radio mount for FuelTech Nano Pro and Nano V2",
+      "path": "products/bmw-e30-1-din-radio-mount-fueltech-nano-pro-v2.html"
+    }
   }
 };

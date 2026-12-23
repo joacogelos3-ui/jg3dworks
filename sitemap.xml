@@ -6,6 +6,7 @@
   </url>
   <url>
     <loc>https://jg3dworks.com/catalogo.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/153-01-bmw-e30-fueltech-nano-pro-wideband-1-din-radio-mount-jg3d-works.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/152-01-injepro-t3k-t4k-t5k-ashtray-mount-vw-gol-g1-g2-jg3d-works.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/151-01-fueltech-ft300-ft350-ft400-ft500-lite-gol-cl-console-mount-jg3d-works.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/150-01-civic-eg-fueltech-nano-pro-52mm-gauge-pod-1-din-jg3d-works.webp</image:loc></image:image>
@@ -4463,6 +4464,27 @@
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-03-injepro-t5k-console-central-gol-cl-console-simples-jg3d-works.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-04-suporte-injepro-t3000-t4000-t5000-cinzeiro-gol-quadrado-jg3d-works.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-05-volkswagen-gol-quadrado-injepro-racing-ecu-holder-jg3d-works.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/es/productos/soporte-radio-1-din-bmw-e30-fueltech-nano-pro-v2.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/153-01-bmw-e30-fueltech-nano-pro-wideband-1-din-radio-mount-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/153-02-bmw-e30-325i-325is-fueltech-wideband-holder-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/153-03-bmw-e30-m3-nano-v2-wideband-dashboard-pod-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/153-04-fueltech-nano-pro-bmw-e30-radio-delete-panel-jg3d-works.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/pt/produtos/suporte-radio-1-din-bmw-e30-fueltech-nano-pro-v2.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/153-01-bmw-e30-fueltech-nano-pro-wideband-1-din-radio-mount-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/153-02-bmw-e30-325i-325is-fueltech-wideband-holder-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/153-03-bmw-e30-m3-nano-v2-wideband-dashboard-pod-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/153-04-fueltech-nano-pro-bmw-e30-radio-delete-panel-jg3d-works.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/products/bmw-e30-1-din-radio-mount-fueltech-nano-pro-v2.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/153-01-bmw-e30-fueltech-nano-pro-wideband-1-din-radio-mount-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/153-02-bmw-e30-325i-325is-fueltech-wideband-holder-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/153-03-bmw-e30-m3-nano-v2-wideband-dashboard-pod-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/153-04-fueltech-nano-pro-bmw-e30-radio-delete-panel-jg3d-works.webp</image:loc></image:image>
   </url>
   <!-- /JG3D product pages -->
 </urlset>
