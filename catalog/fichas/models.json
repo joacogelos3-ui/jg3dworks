@@ -21746,5 +21746,166 @@
         "151-09-vw-gol-cl-g1-g2-fueltech-modular-racing-ecu-mount-stl"
       ]
     }
+  },
+  {
+    "slug": "gol-g1-g2-ashtray-injepro",
+    "catalog": "ashtray-mount-vw-gol-g1-g2-saveiro-parati-voyage-injepro-t3k-t4k-t5k-t3000-t4000",
+    "price": 10,
+    "files": 2,
+    "batch": 0,
+    "paths": [
+      "soporte-cenicero-vw-gol-g1-g2-saveiro-parati-voyage-injepro-t3k-t4k-t5k",
+      "suporte-cinzeiro-vw-gol-g1-g2-saveiro-parati-voyage-injepro-t3k-t4k-t5k",
+      "vw-gol-g1-g2-saveiro-parati-voyage-injepro-t3k-t4k-t5k-ashtray-mount"
+    ],
+    "short": [
+      "Soporte Injepro de cenicero Gol G1/G2, Saveiro, Parati y Voyage",
+      "Suporte Injepro de cinzeiro Gol G1/G2, Saveiro, Parati e Voyage",
+      "Injepro ashtray mount for VW Gol G1/G2, Saveiro, Parati and Voyage"
+    ],
+    "title": [
+      "Soporte de cenicero Injepro T3K / T4K / T5K · VW Gol G1 / G2, Saveiro, Parati y Voyage",
+      "Suporte de cinzeiro Injepro T3K / T4K / T5K · VW Gol G1 / G2, Saveiro, Parati e Voyage",
+      "VW Gol G1 / G2, Saveiro, Parati & Voyage Injepro T3K / T4K / T5K ashtray mount"
+    ],
+    "seo": [
+      "VW Gol G1 G2 · Soporte cenicero Injepro T3K T4K T5K STL",
+      "VW Gol G1 G2 · Suporte cinzeiro Injepro T3K T4K T5K STL",
+      "VW Gol G1 G2 · Injepro T3K T4K T5K ashtray mount STL"
+    ],
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "tag": "G1 1988–1994 · G2 1995–1999 · Injepro",
+    "description": [
+      "Soporte de dos piezas para instalar ECUs programables Injepro donde se encuentra el cenicero original de la consola central baja. Compatible con la consola simple de los VW Gol, Saveiro y Parati G1/G2 y Voyage G1. Esta versión no incluye soporte de wideband.",
+      "Suporte de duas peças para instalar ECUs programáveis Injepro no local do cinzeiro original do console central inferior. Compatível com o console simples de VW Gol, Saveiro e Parati G1/G2 e Voyage G1. Esta versão não inclui suporte wideband.",
+      "Two-piece mount for programmable Injepro ECUs in the original ashtray location of the lower center console. Fits the simple console of VW Gol, Saveiro and Parati G1/G2 and Voyage G1. This version is ECU-only, without a wideband holder."
+    ],
+    "specs": [
+      [
+        [
+          "G1 (1988–1994)",
+          "G1 (1988–1994)",
+          "G1 (1988–1994)"
+        ],
+        "Gol / Saveiro / Parati / Voyage"
+      ],
+      [
+        [
+          "G2 (1995–1999)",
+          "G2 (1995–1999)",
+          "G2 (1995–1999)"
+        ],
+        "Gol / Saveiro / Parati"
+      ],
+      [
+        [
+          "ECU actual",
+          "ECU atual",
+          "Current ECU"
+        ],
+        "Injepro T3K / T4K / T5K"
+      ],
+      [
+        [
+          "ECU anterior",
+          "ECU anterior",
+          "Previous ECU"
+        ],
+        "Injepro T3000 / T4000 / T5000"
+      ],
+      [
+        [
+          "Ubicación",
+          "Localização",
+          "Location"
+        ],
+        [
+          "Cenicero de consola baja simple",
+          "Cinzeiro do console inferior simples",
+          "Simple lower console ashtray"
+        ]
+      ]
+    ],
+    "contents": [
+      "2 STL: base principal que reemplaza el cenicero original y soporte de ECU Injepro. Ambas piezas se imprimen por separado.",
+      "2 STL: base principal que substitui o cinzeiro original e suporte da ECU Injepro. Ambas as peças são impressas separadamente.",
+      "2 STL files: main adapter replacing the original ashtray and Injepro ECU bracket. Both components are printed separately."
+    ],
+    "fitting": true,
+    "assembly": [
+      "Verificá que la consola simple coincida con las imágenes. Retirá el cenicero original, instalá la base impresa, fijá el soporte de ECU a la base con tornillos autorroscantes y colocá la Injepro en su soporte. No se requieren los tornillos de wideband de otras versiones. Se pueden solicitar variantes y logotipos personalizados.",
+      "Confira se o console simples corresponde às imagens. Retire o cinzeiro original, instale a base impressa, fixe o suporte da ECU à base com parafusos autoatarraxantes e instale a Injepro no suporte. Não são necessários os parafusos de wideband de outras versões. Versões e logotipos personalizados sob consulta.",
+      "Verify the simple console matches the images. Remove the original ashtray, install the printed base, attach the ECU bracket to the base with self-tapping screws, then install the Injepro ECU. No additional wideband hardware is required. Custom versions and logos are available."
+    ],
+    "printing": [
+      "Materiales recomendados: PETG, ABS, ASA o PA-CF. Relleno: 40 % o superior. Imprimir con soportes. No se recomienda PLA común debido a las altas temperaturas del habitáculo.",
+      "Materiais recomendados: PETG, ABS, ASA ou PA-CF. Preenchimento: 40% ou superior. Imprimir com suportes. Não se recomenda PLA comum devido às altas temperaturas no interior do veículo.",
+      "Recommended materials: PETG, ABS, ASA or PA-CF. Infill: 40% or higher. Print with supports. Standard PLA is not recommended due to high temperatures inside the vehicle."
+    ],
+    "matches": "v:gol1 v:gol2 d:inj injepro",
+    "related": [
+      "ash-inj",
+      "gol-g2-injepro",
+      "gol-cl-santana-ashtray-fueltech",
+      "g3-inj"
+    ],
+    "keywords": "injepro t3k t4k t5k t3000 t4000 t5000 gol cl gol g1 gol g2 gol quadrado gol bola saveiro parati voyage cinzeiro console central ecu mount volkswagen jg3d works 1988 1989 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 cenicero cinzeiro ashtray consola console simple Console Simples",
+    "images": {
+      "152-01-injepro-t3k-t4k-t5k-ashtray-mount-vw-gol-g1-g2-jg3d-works": [
+        "Soporte Injepro de cenicero Gol G1/G2, Saveiro, Parati y Voyage · Injepro T5K instalada en la consola baja",
+        "Suporte Injepro de cinzeiro Gol G1/G2, Saveiro, Parati e Voyage · Injepro T5K instalada no console inferior",
+        "Injepro ashtray mount for VW Gol G1/G2, Saveiro, Parati and Voyage · Injepro T5K installed in the lower console"
+      ],
+      "152-02-suporte-injepro-t3k-t4k-t5k-gol-g2-bola-jg3d-works": [
+        "Soporte Injepro de cenicero Gol G1/G2, Saveiro, Parati y Voyage · Render del conjunto con la ECU Injepro T5K",
+        "Suporte Injepro de cinzeiro Gol G1/G2, Saveiro, Parati e Voyage · Render do conjunto com a ECU Injepro T5K",
+        "Injepro ashtray mount for VW Gol G1/G2, Saveiro, Parati and Voyage · Render of the assembly with Injepro T5K ECU"
+      ],
+      "152-03-injepro-t5k-console-central-gol-cl-console-simples-jg3d-works": [
+        "Soporte Injepro de cenicero Gol G1/G2, Saveiro, Parati y Voyage · Soporte de la ECU y base del cenicero ensamblados",
+        "Suporte Injepro de cinzeiro Gol G1/G2, Saveiro, Parati e Voyage · Suporte da ECU e base do cinzeiro montados",
+        "Injepro ashtray mount for VW Gol G1/G2, Saveiro, Parati and Voyage · ECU bracket and ashtray base assembled"
+      ],
+      "152-04-suporte-injepro-t3000-t4000-t5000-cinzeiro-gol-quadrado-jg3d-works": [
+        "Soporte Injepro de cenicero Gol G1/G2, Saveiro, Parati y Voyage · Vista del adaptador principal del cenicero",
+        "Suporte Injepro de cinzeiro Gol G1/G2, Saveiro, Parati e Voyage · Vista do adaptador principal do cinzeiro",
+        "Injepro ashtray mount for VW Gol G1/G2, Saveiro, Parati and Voyage · View of the main ashtray adapter"
+      ],
+      "152-05-volkswagen-gol-quadrado-injepro-racing-ecu-holder-jg3d-works": [
+        "Soporte Injepro de cenicero Gol G1/G2, Saveiro, Parati y Voyage · Consolas simples compatibles de Gol G1 y G2",
+        "Suporte Injepro de cinzeiro Gol G1/G2, Saveiro, Parati e Voyage · Consoles simples compatíveis do Gol G1 e G2",
+        "Injepro ashtray mount for VW Gol G1/G2, Saveiro, Parati and Voyage · Compatible Gol G1 and G2 simple consoles"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "5528436",
+      "url": "https://cults3d.com/pt/modelo-3d/ferramentas/ashtray-mount-vw-gol-g1-g2-saveiro-parati-voyage-injepro-t3k-t4k-t5k-t3000-t4000",
+      "gallerySha256": [
+        "8010864dff9672bf86cd8d78981cb3f3326dd8700ac2fa61d1baea0b8b13ae8e",
+        "7b0fbdacb208dd80b101a3c1b92067e5ec4dab07155c63cf90a683135f510e9d",
+        "93b5b0b9ed3c9c2175ba3f024fa8e2c76c1df190c3c31ee87868993b5e723e35",
+        "01b2905441fc574e8e81e1b8ec7be8e23259d010fb25f60ec2925b16595961b8",
+        "90d7a5dabac35bf22e49b136e2460b6009402c50ce19095687c35878d8671c7a"
+      ],
+      "originalSha256": [
+        "8010864dff9672bf86cd8d78981cb3f3326dd8700ac2fa61d1baea0b8b13ae8e",
+        "7b0fbdacb208dd80b101a3c1b92067e5ec4dab07155c63cf90a683135f510e9d",
+        "93b5b0b9ed3c9c2175ba3f024fa8e2c76c1df190c3c31ee87868993b5e723e35",
+        "01b2905441fc574e8e81e1b8ec7be8e23259d010fb25f60ec2925b16595961b8",
+        "90d7a5dabac35bf22e49b136e2460b6009402c50ce19095687c35878d8671c7a"
+      ],
+      "webpOriginals": [
+        "152-01-injepro-t3k-t4k-t5k-ashtray-mount-vw-gol-g1-g2-jg3d-works",
+        "152-02-suporte-injepro-t3k-t4k-t5k-gol-g2-bola-jg3d-works",
+        "152-03-injepro-t5k-console-central-gol-cl-console-simples-jg3d-works",
+        "152-04-suporte-injepro-t3000-t4000-t5000-cinzeiro-gol-quadrado-jg3d-works",
+        "152-05-volkswagen-gol-quadrado-injepro-racing-ecu-holder-jg3d-works"
+      ]
+    }
   }
 ]

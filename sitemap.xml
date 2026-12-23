@@ -6,6 +6,7 @@
   </url>
   <url>
     <loc>https://jg3dworks.com/catalogo.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/152-01-injepro-t3k-t4k-t5k-ashtray-mount-vw-gol-g1-g2-jg3d-works.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/151-01-fueltech-ft300-ft350-ft400-ft500-lite-gol-cl-console-mount-jg3d-works.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/150-01-civic-eg-fueltech-nano-pro-52mm-gauge-pod-1-din-jg3d-works.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/img/149-01-fueltech-ftspark-ampseal-35-pin-instalado-1080.webp</image:loc></image:image>
@@ -4438,6 +4439,30 @@
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/151-07-suporte-fueltech-wideband-nano-pro-console-central-gol-cl-jg3d-works.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/151-08-fueltech-smart-clip-gear-controller-gol-quadrado-console-jg3d-works.webp</image:loc></image:image>
     <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/151-09-vw-gol-cl-g1-g2-fueltech-modular-racing-ecu-mount-stl.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/es/productos/soporte-cenicero-vw-gol-g1-g2-saveiro-parati-voyage-injepro-t3k-t4k-t5k.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-01-injepro-t3k-t4k-t5k-ashtray-mount-vw-gol-g1-g2-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-02-suporte-injepro-t3k-t4k-t5k-gol-g2-bola-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-03-injepro-t5k-console-central-gol-cl-console-simples-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-04-suporte-injepro-t3000-t4000-t5000-cinzeiro-gol-quadrado-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-05-volkswagen-gol-quadrado-injepro-racing-ecu-holder-jg3d-works.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/pt/produtos/suporte-cinzeiro-vw-gol-g1-g2-saveiro-parati-voyage-injepro-t3k-t4k-t5k.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-01-injepro-t3k-t4k-t5k-ashtray-mount-vw-gol-g1-g2-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-02-suporte-injepro-t3k-t4k-t5k-gol-g2-bola-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-03-injepro-t5k-console-central-gol-cl-console-simples-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-04-suporte-injepro-t3000-t4000-t5000-cinzeiro-gol-quadrado-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-05-volkswagen-gol-quadrado-injepro-racing-ecu-holder-jg3d-works.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jg3dworks.com/products/vw-gol-g1-g2-saveiro-parati-voyage-injepro-t3k-t4k-t5k-ashtray-mount.html</loc>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-01-injepro-t3k-t4k-t5k-ashtray-mount-vw-gol-g1-g2-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-02-suporte-injepro-t3k-t4k-t5k-gol-g2-bola-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-03-injepro-t5k-console-central-gol-cl-console-simples-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-04-suporte-injepro-t3000-t4000-t5000-cinzeiro-gol-quadrado-jg3d-works.webp</image:loc></image:image>
+    <image:image><image:loc>https://jg3dworks.com/catalog/fichas/originals/152-05-volkswagen-gol-quadrado-injepro-racing-ecu-holder-jg3d-works.webp</image:loc></image:image>
   </url>
   <!-- /JG3D product pages -->
 </urlset>

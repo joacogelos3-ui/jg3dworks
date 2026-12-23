@@ -3009,5 +3009,25 @@ const FEATURED = {
       "title": "VW Gol CL G1 G2 Santana G2 FuelTech modular ashtray mount",
       "path": "products/vw-gol-cl-g1-g2-santana-ashtray-mount-fueltech-wideband-nano.html"
     }
+  },
+  "ashtray-mount-vw-gol-g1-g2-saveiro-parati-voyage-injepro-t3k-t4k-t5k-t3000-t4000": {
+    "img": "catalog/fichas/img/152-01-injepro-t3k-t4k-t5k-ashtray-mount-vw-gol-g1-g2-jg3d-works.webp",
+    "batch": 0,
+    "price": 10,
+    "count": 5,
+    "tag": "G1 1988–1994 · G2 1995–1999 · Injepro",
+    "keywords": "injepro t3k t4k t5k t3000 t4000 t5000 gol cl gol g1 gol g2 gol quadrado gol bola saveiro parati voyage cinzeiro console central ecu mount volkswagen jg3d works 1988 1989 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 cenicero cinzeiro ashtray consola console simple Console Simples",
+    "es": {
+      "title": "Soporte Injepro de cenicero Gol G1/G2, Saveiro, Parati y Voyage",
+      "path": "es/productos/soporte-cenicero-vw-gol-g1-g2-saveiro-parati-voyage-injepro-t3k-t4k-t5k.html"
+    },
+    "pt": {
+      "title": "Suporte Injepro de cinzeiro Gol G1/G2, Saveiro, Parati e Voyage",
+      "path": "pt/produtos/suporte-cinzeiro-vw-gol-g1-g2-saveiro-parati-voyage-injepro-t3k-t4k-t5k.html"
+    },
+    "en": {
+      "title": "Injepro ashtray mount for VW Gol G1/G2, Saveiro, Parati and Voyage",
+      "path": "products/vw-gol-g1-g2-saveiro-parati-voyage-injepro-t3k-t4k-t5k-ashtray-mount.html"
+    }
   }
 };
