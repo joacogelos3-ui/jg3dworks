@@ -21561,5 +21561,190 @@
         "150-05-civic-eg-1992-1995-fueltech-wideband-52mm-radio-panel-jg3d-works"
       ]
     }
+  },
+  {
+    "slug": "gol-cl-santana-ashtray-fueltech",
+    "catalog": "vw-gol-cl-g1-g2-santana-ashtray-mount-fueltech-ft300-ft450-ft550-wideband-nano",
+    "price": 12,
+    "files": 5,
+    "batch": 0,
+    "paths": [
+      "soporte-cenicero-vw-gol-cl-g1-g2-santana-fueltech-wideband-nano",
+      "suporte-cinzeiro-vw-gol-cl-g1-g2-santana-fueltech-wideband-nano",
+      "vw-gol-cl-g1-g2-santana-ashtray-mount-fueltech-wideband-nano"
+    ],
+    "short": [
+      "Soporte modular FuelTech cenicero VW Gol CL G1 G2 y Santana G2",
+      "Suporte modular FuelTech cinzeiro VW Gol CL G1 G2 e Santana G2",
+      "VW Gol CL G1 G2 Santana G2 FuelTech modular ashtray mount"
+    ],
+    "title": [
+      "Soporte modular de cenicero para FuelTech y wideband Nano · Gol CL / G1 / G2 / Santana G2",
+      "Suporte modular de cinzeiro FuelTech e wideband Nano · Gol CL / G1 / G2 / Santana G2",
+      "VW Gol CL / G1 / G2 / Santana G2 modular FuelTech ECU & wideband ashtray mount"
+    ],
+    "seo": [
+      "VW Gol CL G1 G2 Santana · Soporte cenicero FuelTech y wideband Nano STL",
+      "VW Gol CL G1 G2 Santana · Suporte cinzeiro FuelTech e wideband Nano STL",
+      "VW Gol CL G1 G2 Santana · FuelTech ECU & Nano wideband ashtray mount STL"
+    ],
+    "category": [
+      "Consola central",
+      "Console central",
+      "Center console"
+    ],
+    "tag": "Gol CL / G1 / G2 · Santana G2 · FuelTech",
+    "description": [
+      "Sistema modular para instalar ECUs FuelTech, Gear Controller y pantallas wideband en la ubicación original del cenicero de la consola central baja. El soporte de wideband es opcional y permite utilizar Nano Pro, Nano V2 o WB-O2 Nano V1 según el adaptador elegido.",
+      "Sistema modular para instalar ECUs FuelTech, Gear Controller e visores wideband na posição original do cinzeiro do console central inferior. O suporte wideband é opcional e permite usar Nano Pro, Nano V2 ou WB-O2 Nano V1 conforme o adaptador escolhido.",
+      "Modular system for installing FuelTech ECUs, Gear Controllers and wideband displays in the original ashtray position of the lower center console. The optional wideband support accepts Nano Pro, Nano V2 or WB-O2 Nano V1 depending on the selected adapter."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículos",
+          "Veículos",
+          "Vehicles"
+        ],
+        "VW Gol CL / G1 / G2 · Santana G2"
+      ],
+      [
+        [
+          "ECU compatible",
+          "ECU compatível",
+          "Compatible ECU"
+        ],
+        "FT250 / FT300 / FT350 / FT400 / FT450 / FT500 / FT500 Lite / FT550 / Gear Controller"
+      ],
+      [
+        [
+          "Wideband opcional",
+          "Wideband opcional",
+          "Optional wideband"
+        ],
+        "Nano Pro / WB-O2 Nano V2 / WB-O2 Nano V1"
+      ],
+      [
+        [
+          "Ubicación",
+          "Localização",
+          "Location"
+        ],
+        [
+          "Cenicero de consola baja",
+          "Cinzeiro do console inferior",
+          "Lower console ashtray"
+        ]
+      ]
+    ],
+    "contents": [
+      "5 STL: base principal del cenicero; Smart Clip para FT300/350/400/500/500 Lite y Gear Controller; soporte FT450/FT550 con opción de wideband; adaptador Nano Pro/Nano V2; adaptador WB-O2 Nano V1. Imprimí únicamente las piezas necesarias para tu configuración.",
+      "5 STL: base principal do cinzeiro; Smart Clip para FT300/350/400/500/500 Lite e Gear Controller; suporte FT450/FT550 com opção de wideband; adaptador Nano Pro/Nano V2; adaptador WB-O2 Nano V1. Imprima somente as peças necessárias para sua configuração.",
+      "5 STL files: main ashtray mount; Smart Clip for FT300/350/400/500/500 Lite and Gear Controller; FT450/FT550 bracket with optional wideband support; Nano Pro/Nano V2 adapter; WB-O2 Nano V1 adapter. Print only the parts required for your configuration."
+    ],
+    "fitting": true,
+    "assembly": [
+      "Verificá que la consola baja y el encastre del cenicero coincidan con las fotos. Para FT300/350/400/500/500 Lite y Gear Controller, usá el Smart Clip original o el incluido. Para FT450/FT550 sin wideband podés usar el acople rápido original; ese acople no admite los adaptadores wideband. Para FT450/FT550 con wideband, usá el soporte incluido y fijá el adaptador con 2 tornillos M4 × 20 mm y 2 tuercas M4. Nano Pro/V2: 4 tornillos M4 × 40 mm; Nano V1: 4 tornillos M3 × 40 mm. Fijá el soporte de ECU o Smart Clip a la base con tornillos autorroscantes. Se pueden solicitar variantes y logotipos personalizados.",
+      "Confira se o console inferior e o encaixe do cinzeiro correspondem às fotos. Para FT300/350/400/500/500 Lite e Gear Controller, use o Smart Clip original ou o incluído. Para FT450/FT550 sem wideband, pode usar o engate rápido original, que não aceita os adaptadores wideband. Para FT450/FT550 com wideband, use o suporte incluído e fixe o adaptador com 2 parafusos M4 × 20 mm e 2 porcas M4. Nano Pro/V2: 4 parafusos M4 × 40 mm; Nano V1: 4 parafusos M3 × 40 mm. Fixe o suporte da ECU ou Smart Clip à base com parafusos autoatarraxantes. É possível solicitar versões e logotipos personalizados.",
+      "Verify the lower console and ashtray interface match the images. For FT300/350/400/500/500 Lite and Gear Controller, use the original Smart Clip or the supplied one. For FT450/FT550 without wideband, the original quick-release bracket can be used; it does not accept the additional wideband adapters. For FT450/FT550 with wideband, use the included bracket and attach the adapter with 2 M4 × 20 mm screws and 2 M4 nuts. Nano Pro/V2: 4 M4 × 40 mm screws; Nano V1: 4 M3 × 40 mm screws. Secure the ECU bracket or Smart Clip to the base using self-tapping screws. Custom configurations and logos are available."
+    ],
+    "printing": [
+      "Materiales recomendados: PETG, ABS, ASA o PA-CF. Relleno: 40 % o superior. Imprimir con soportes. No se recomienda PLA común por las altas temperaturas del habitáculo.",
+      "Materiais recomendados: PETG, ABS, ASA ou PA-CF. Preenchimento: 40% ou superior. Imprimir com suportes. Não se recomenda PLA comum devido às altas temperaturas no interior do veículo.",
+      "Recommended materials: PETG, ABS, ASA or PA-CF. Infill: 40% or higher. Print with supports. Standard PLA is not recommended due to high temperatures inside the vehicle."
+    ],
+    "matches": "v:gol1 v:gol2 d:ft300 d:ft500 d:ft450 d:nano d:classic",
+    "related": [
+      "gol-g1-20",
+      "gol-g2-ft450",
+      "gol-g3-ft300",
+      "gol-g1-52-nano"
+    ],
+    "keywords": "fueltech ft300 ft350 ft400 ft450 ft500 ft500 lite ft550 gear controller nano pro wb-o2 nano nano v2 gol cl gol quadrado gol g1 gol g2 santana g2 cinzeiro ecu mount jg3d works Santana Gol CL quadrado cenicero cinzeiro ashtray consola console central modular Smart Clip FT250 Nano V1 WB-O2",
+    "images": {
+      "151-01-fueltech-ft300-ft350-ft400-ft500-lite-gol-cl-console-mount-jg3d-works": [
+        "Soporte modular FuelTech cenicero VW Gol CL G1 G2 y Santana G2 · ECU FuelTech instalada en la consola baja",
+        "Suporte modular FuelTech cinzeiro VW Gol CL G1 G2 e Santana G2 · ECU FuelTech instalada no console inferior",
+        "VW Gol CL G1 G2 Santana G2 FuelTech modular ashtray mount · FuelTech ECU mounted in the lower console"
+      ],
+      "151-02-fueltech-ft450-ft550-wideband-nano-pro-gol-cl-ashtray-mount-jg3d-works": [
+        "Soporte modular FuelTech cenicero VW Gol CL G1 G2 y Santana G2 · Vista frontal del soporte instalado en la consola",
+        "Suporte modular FuelTech cinzeiro VW Gol CL G1 G2 e Santana G2 · Vista frontal do suporte instalado no console",
+        "VW Gol CL G1 G2 Santana G2 FuelTech modular ashtray mount · Front view of the installed console mount"
+      ],
+      "151-03-fueltech-wideband-wb-o2-nano-v1-v2-gol-g2-mount-jg3d-works": [
+        "Soporte modular FuelTech cenicero VW Gol CL G1 G2 y Santana G2 · Vista lateral del conjunto montado en el cenicero",
+        "Suporte modular FuelTech cinzeiro VW Gol CL G1 G2 e Santana G2 · Vista lateral do conjunto instalado no cinzeiro",
+        "VW Gol CL G1 G2 Santana G2 FuelTech modular ashtray mount · Side view of the installed ashtray assembly"
+      ],
+      "151-04-suporte-fueltech-gol-quadrado-g1-g2-cinzeiro-jg3d-works": [
+        "Soporte modular FuelTech cenicero VW Gol CL G1 G2 y Santana G2 · Vista del soporte integrado a la consola original",
+        "Suporte modular FuelTech cinzeiro VW Gol CL G1 G2 e Santana G2 · Vista do suporte integrado ao console original",
+        "VW Gol CL G1 G2 Santana G2 FuelTech modular ashtray mount · Mount integrated into the original console"
+      ],
+      "151-05-volkswagen-santana-g2-fueltech-ft450-ft550-ecu-holder-jg3d-works": [
+        "Soporte modular FuelTech cenicero VW Gol CL G1 G2 y Santana G2 · Render de FT550 con wideband Nano Pro",
+        "Suporte modular FuelTech cinzeiro VW Gol CL G1 G2 e Santana G2 · Render da FT550 com wideband Nano Pro",
+        "VW Gol CL G1 G2 Santana G2 FuelTech modular ashtray mount · FT550 with Nano Pro wideband render"
+      ],
+      "151-06-vw-gol-cl-g1-g2-fueltech-modular-racing-ecu-mount-stl-jg3d-works": [
+        "Soporte modular FuelTech cenicero VW Gol CL G1 G2 y Santana G2 · Render de FT550 con WB-O2 Nano V1",
+        "Suporte modular FuelTech cinzeiro VW Gol CL G1 G2 e Santana G2 · Render da FT550 com WB-O2 Nano V1",
+        "VW Gol CL G1 G2 Santana G2 FuelTech modular ashtray mount · FT550 with WB-O2 Nano V1 render"
+      ],
+      "151-07-suporte-fueltech-wideband-nano-pro-console-central-gol-cl-jg3d-works": [
+        "Soporte modular FuelTech cenicero VW Gol CL G1 G2 y Santana G2 · Soporte FT450/FT550 con adaptador de wideband",
+        "Suporte modular FuelTech cinzeiro VW Gol CL G1 G2 e Santana G2 · Suporte FT450/FT550 com adaptador de wideband",
+        "VW Gol CL G1 G2 Santana G2 FuelTech modular ashtray mount · FT450/FT550 bracket with wideband adapter"
+      ],
+      "151-08-fueltech-smart-clip-gear-controller-gol-quadrado-console-jg3d-works": [
+        "Soporte modular FuelTech cenicero VW Gol CL G1 G2 y Santana G2 · Smart Clip para FT300/350/400/500/500 Lite y Gear Controller",
+        "Suporte modular FuelTech cinzeiro VW Gol CL G1 G2 e Santana G2 · Smart Clip para FT300/350/400/500/500 Lite e Gear Controller",
+        "VW Gol CL G1 G2 Santana G2 FuelTech modular ashtray mount · Smart Clip for FT300/350/400/500/500 Lite and Gear Controller"
+      ],
+      "151-09-vw-gol-cl-g1-g2-fueltech-modular-racing-ecu-mount-stl": [
+        "Soporte modular FuelTech cenicero VW Gol CL G1 G2 y Santana G2 · Acople rápido original de FT450 y FT550 sin wideband",
+        "Suporte modular FuelTech cinzeiro VW Gol CL G1 G2 e Santana G2 · Engate rápido original FT450 e FT550 sem wideband",
+        "VW Gol CL G1 G2 Santana G2 FuelTech modular ashtray mount · FT450 and FT550 original quick-release without wideband"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "5526186",
+      "url": "https://cults3d.com/pt/modelo-3d/ferramentas/vw-gol-cl-g1-g2-santana-ashtray-mount-fueltech-ft300-ft450-ft550-wideband-nano",
+      "gallerySha256": [
+        "9be2bd0c61fa01489fda6f8fed49e5b48d79b5b922abbff2ebdf5e1118152f72",
+        "231c678a8afec78cf46687888ffff071b43e83d9013685466e12f608813b1d2a",
+        "1c9c2018b5bbb1960357a9e04f57afd690a4f8ca8f67673baf1d3cde0180cdab",
+        "d1f626c799b0653994dc953727add24b59320722347170e960347492a7e00d5a",
+        "6f033849ebad5d54f466c87df9d725a9a1838e109fc8a2b46e3427374360f9db",
+        "c33f86262824ce57c9b5602b4116d437941d900a54fa4738110fc446c756538a",
+        "280e78b121f75b32a3891de1f405b11299e691670b61c8176342e2fae039be53",
+        "09b8cca0403445b5080a81c07bf2e1a1e6ec8aa5b3fa2ad86e4d7ee372a17fa3",
+        "894d3f2f225092b4d10b4af4102401dabdbd84ceaf6ea2b3d7a154e2218bd552"
+      ],
+      "originalSha256": [
+        "9be2bd0c61fa01489fda6f8fed49e5b48d79b5b922abbff2ebdf5e1118152f72",
+        "231c678a8afec78cf46687888ffff071b43e83d9013685466e12f608813b1d2a",
+        "1c9c2018b5bbb1960357a9e04f57afd690a4f8ca8f67673baf1d3cde0180cdab",
+        "d1f626c799b0653994dc953727add24b59320722347170e960347492a7e00d5a",
+        "6f033849ebad5d54f466c87df9d725a9a1838e109fc8a2b46e3427374360f9db",
+        "c33f86262824ce57c9b5602b4116d437941d900a54fa4738110fc446c756538a",
+        "280e78b121f75b32a3891de1f405b11299e691670b61c8176342e2fae039be53",
+        "09b8cca0403445b5080a81c07bf2e1a1e6ec8aa5b3fa2ad86e4d7ee372a17fa3",
+        "894d3f2f225092b4d10b4af4102401dabdbd84ceaf6ea2b3d7a154e2218bd552"
+      ],
+      "webpOriginals": [
+        "151-01-fueltech-ft300-ft350-ft400-ft500-lite-gol-cl-console-mount-jg3d-works",
+        "151-02-fueltech-ft450-ft550-wideband-nano-pro-gol-cl-ashtray-mount-jg3d-works",
+        "151-03-fueltech-wideband-wb-o2-nano-v1-v2-gol-g2-mount-jg3d-works",
+        "151-04-suporte-fueltech-gol-quadrado-g1-g2-cinzeiro-jg3d-works",
+        "151-05-volkswagen-santana-g2-fueltech-ft450-ft550-ecu-holder-jg3d-works",
+        "151-06-vw-gol-cl-g1-g2-fueltech-modular-racing-ecu-mount-stl-jg3d-works",
+        "151-07-suporte-fueltech-wideband-nano-pro-console-central-gol-cl-jg3d-works",
+        "151-08-fueltech-smart-clip-gear-controller-gol-quadrado-console-jg3d-works",
+        "151-09-vw-gol-cl-g1-g2-fueltech-modular-racing-ecu-mount-stl"
+      ]
+    }
   }
 ]

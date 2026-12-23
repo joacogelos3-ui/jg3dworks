@@ -2989,5 +2989,25 @@ const FEATURED = {
       "title": "Civic EG 1 DIN FuelTech Nano & 52 mm gauge pod",
       "path": "products/civic-eg-1-din-fueltech-nano-pro-v2-52mm-gauge-pod.html"
     }
+  },
+  "vw-gol-cl-g1-g2-santana-ashtray-mount-fueltech-ft300-ft450-ft550-wideband-nano": {
+    "img": "catalog/fichas/img/151-01-fueltech-ft300-ft350-ft400-ft500-lite-gol-cl-console-mount-jg3d-works.webp",
+    "batch": 0,
+    "price": 12,
+    "count": 9,
+    "tag": "Gol CL / G1 / G2 · Santana G2 · FuelTech",
+    "keywords": "fueltech ft300 ft350 ft400 ft450 ft500 ft500 lite ft550 gear controller nano pro wb-o2 nano nano v2 gol cl gol quadrado gol g1 gol g2 santana g2 cinzeiro ecu mount jg3d works Santana Gol CL quadrado cenicero cinzeiro ashtray consola console central modular Smart Clip FT250 Nano V1 WB-O2",
+    "es": {
+      "title": "Soporte modular FuelTech cenicero VW Gol CL G1 G2 y Santana G2",
+      "path": "es/productos/soporte-cenicero-vw-gol-cl-g1-g2-santana-fueltech-wideband-nano.html"
+    },
+    "pt": {
+      "title": "Suporte modular FuelTech cinzeiro VW Gol CL G1 G2 e Santana G2",
+      "path": "pt/produtos/suporte-cinzeiro-vw-gol-cl-g1-g2-santana-fueltech-wideband-nano.html"
+    },
+    "en": {
+      "title": "VW Gol CL G1 G2 Santana G2 FuelTech modular ashtray mount",
+      "path": "products/vw-gol-cl-g1-g2-santana-ashtray-mount-fueltech-wideband-nano.html"
+    }
   }
 };
