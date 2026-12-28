@@ -3069,5 +3069,25 @@ const FEATURED = {
       "title": "VW Gol G2 Bola · FuelTech Nano Pro and Nano V2 air vent mount",
       "path": "products/vw-gol-g2-bola-fueltech-nano-pro-v2-air-vent-mount.html"
     }
+  },
+  "octtane-w4-o2-wideband-air-vent-mount-vw-gol-g2-bola-parati-saveiro-1995-1999": {
+    "img": "catalog/fichas/img/155-01-vw-gol-bola-turbo-octtane-w4-afr-gauge-holder-jg3d-works.webp",
+    "batch": 0,
+    "price": 8,
+    "count": 6,
+    "tag": "VW Gol G2 Bola · 1995–1999 · Octtane W4 O2",
+    "keywords": "octtane octtane w4 w4 o2 wideband sonda lambda gol g2 gol bola parati g2 saveiro g2 volkswagen vw gol vent pod air vent difusor de ar suporte octtane afr turbo motorsport dashboard jg3d works Volkswagen Gol Bola Parati Saveiro 1995 1996 1997 1998 1999 soporte rejilla difusor moldura",
+    "es": {
+      "title": "VW Gol G2 Bola · Soporte de rejilla Octtane W4 O2",
+      "path": "es/productos/soporte-rejilla-vw-gol-g2-bola-octtane-w4.html"
+    },
+    "pt": {
+      "title": "VW Gol G2 Bola · Suporte para difusor Octtane W4 O2",
+      "path": "pt/produtos/suporte-difusor-vw-gol-g2-bola-octtane-w4.html"
+    },
+    "en": {
+      "title": "VW Gol G2 Bola · Octtane W4 O2 air vent mount",
+      "path": "products/vw-gol-g2-bola-octtane-w4-air-vent-mount.html"
+    }
   }
 };
