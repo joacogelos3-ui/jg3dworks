@@ -3049,5 +3049,25 @@ const FEATURED = {
       "title": "BMW E30 1 DIN radio mount for FuelTech Nano Pro and Nano V2",
       "path": "products/bmw-e30-1-din-radio-mount-fueltech-nano-pro-v2.html"
     }
+  },
+  "fueltech-wideband-nano-pro-nano-v2-air-vent-mount-vw-gol-g2-bola-parati-saveiro": {
+    "img": "catalog/fichas/img/154-01-suporte-moldura-fueltech-nano-pro-gol-g2-1995-1999-jg3d-works.webp",
+    "batch": 0,
+    "price": 8,
+    "count": 5,
+    "tag": "VW Gol G2 Bola · 1995–1999 · Nano Pro / Nano V2",
+    "keywords": "fueltech nano pro nanopro nano v2 wb-o2 wideband gol g2 gol bola parati g2 saveiro g2 volkswagen vw gol vent pod air vent difusor de ar suporte fueltech afr turbo dashboard jg3d works Volkswagen Gol Bola Parati Saveiro 1995 1996 1997 1998 1999 soporte rejilla difusor moldura",
+    "es": {
+      "title": "VW Gol G2 Bola · Soporte de rejilla FuelTech Nano Pro y Nano V2",
+      "path": "es/productos/soporte-rejilla-vw-gol-g2-bola-fueltech-nano-pro-v2.html"
+    },
+    "pt": {
+      "title": "VW Gol G2 Bola · Suporte para difusor FuelTech Nano Pro e Nano V2",
+      "path": "pt/produtos/suporte-difusor-vw-gol-g2-bola-fueltech-nano-pro-v2.html"
+    },
+    "en": {
+      "title": "VW Gol G2 Bola · FuelTech Nano Pro and Nano V2 air vent mount",
+      "path": "products/vw-gol-g2-bola-fueltech-nano-pro-v2-air-vent-mount.html"
+    }
   }
 };
