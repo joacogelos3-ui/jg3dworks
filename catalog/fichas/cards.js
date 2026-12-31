@@ -2971,10 +2971,10 @@ const FEATURED = {
     }
   },
   "fueltech-wideband-nano-pro-nano-v2-52mm-gauge-pod-1-din-radio-mount-civic-eg-1": {
-    "img": "catalog/fichas/img/150-01-civic-eg-fueltech-nano-pro-52mm-gauge-pod-1-din-jg3d-works.webp",
+    "img": "catalog/fichas/img/150-00-civic-eg-fueltech-nano-pro-52mm-gauge-pod.webp",
     "batch": 0,
     "price": 8,
-    "count": 5,
+    "count": 6,
     "tag": "1992–1995 · Nano Pro / Nano V2 · Ø 52 mm",
     "keywords": "civic civic eg eg hatchback eg6 eg5 civic 92-95 jdm fueltech nano pro nano v2 wideband 52mm 1 din radio mount gauge pod boost gauge afr turbo racing jg3d works 1992 1993 1994 1995 EG5 EG6 hatchback reloj manômetro painel soporte suporte radio consola central console central",
     "es": {
