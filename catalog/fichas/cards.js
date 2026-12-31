@@ -3109,5 +3109,25 @@ const FEATURED = {
       "title": "VW Gol G2 Bola · FuelTech WB-O2 Nano V1 air vent mount",
       "path": "products/vw-gol-g2-bola-fueltech-nano-v1-air-vent-mount.html"
     }
+  },
+  "painel-chevrolet-opala-caravan-1981-a-1992-fueltech-ft450-ft550-wideband-nano-pr": {
+    "img": "catalog/fichas/img/157-01-painel-fueltech-ft450-ft550-nano-pro-opala-1981-1992-jg3d-works-2.webp",
+    "batch": 0,
+    "price": 28,
+    "count": 9,
+    "tag": "Opala / Caravan · 1981–1992 · FT450 / FT550 + Nano",
+    "keywords": "fueltech ft450 ft550 nano pro nano v2 wb02 nano wideband opala opala turbo opala ss caravan chevrolet painel opala painel fueltech diplomata comodoro injepro octtane arrancada jg3d works Chevrolet Opala Caravan 1981 1992 painel instrumentos dashboard panel tablero STL",
+    "es": {
+      "title": "Chevrolet Opala / Caravan · Panel FuelTech FT450/550 y Nano",
+      "path": "es/productos/panel-chevrolet-opala-caravan-1981-1992-fueltech-ft450-ft550-nano.html"
+    },
+    "pt": {
+      "title": "Chevrolet Opala / Caravan · Painel FuelTech FT450/550 e Nano",
+      "path": "pt/produtos/painel-chevrolet-opala-caravan-1981-1992-fueltech-ft450-ft550-nano.html"
+    },
+    "en": {
+      "title": "Chevrolet Opala / Caravan · FuelTech FT450/550 and Nano dashboard",
+      "path": "products/chevrolet-opala-caravan-1981-1992-fueltech-ft450-ft550-nano-dashboard.html"
+    }
   }
 };

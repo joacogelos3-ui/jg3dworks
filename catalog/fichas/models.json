@@ -22520,5 +22520,199 @@
         "156-06-fueltech-wb02-nano-vent-pod-volkswagen-parati-g2-jg3d-works"
       ]
     }
+  },
+  {
+    "slug": "opala-caravan-ft450-nano",
+    "catalog": "painel-chevrolet-opala-caravan-1981-a-1992-fueltech-ft450-ft550-wideband-nano-pr",
+    "price": 28,
+    "files": 6,
+    "batch": 0,
+    "paths": [
+      "panel-chevrolet-opala-caravan-1981-1992-fueltech-ft450-ft550-nano",
+      "painel-chevrolet-opala-caravan-1981-1992-fueltech-ft450-ft550-nano",
+      "chevrolet-opala-caravan-1981-1992-fueltech-ft450-ft550-nano-dashboard"
+    ],
+    "short": [
+      "Chevrolet Opala / Caravan · Panel FuelTech FT450/550 y Nano",
+      "Chevrolet Opala / Caravan · Painel FuelTech FT450/550 e Nano",
+      "Chevrolet Opala / Caravan · FuelTech FT450/550 and Nano dashboard"
+    ],
+    "title": [
+      "Panel de instrumentos Chevrolet Opala / Caravan 1981–1992 para FuelTech FT450 / FT550 + Nano",
+      "Painel de instrumentos Chevrolet Opala / Caravan 1981–1992 para FuelTech FT450 / FT550 + Nano",
+      "Chevrolet Opala / Caravan 1981–1992 FuelTech FT450 / FT550 + Nano instrument panel"
+    ],
+    "seo": [
+      "Chevrolet Opala / Caravan 1981–1992 · Panel FuelTech FT450/550 + Nano STL",
+      "Chevrolet Opala / Caravan 1981–1992 · Painel FuelTech FT450/550 + Nano STL",
+      "Chevrolet Opala / Caravan 1981–1992 · FuelTech FT450/550 + Nano dashboard STL"
+    ],
+    "category": [
+      "Panel de instrumentos",
+      "Painel de instrumentos",
+      "Instrument panel"
+    ],
+    "tag": "Opala / Caravan · 1981–1992 · FT450 / FT550 + Nano",
+    "description": [
+      "Panel de instrumentos modular desarrollado por JG3D WORKS mediante ingeniería inversa y escaneo 3D de un panel original, para instalar FuelTech FT450 o FT550 junto con una wideband FuelTech. El soporte trasero admite Nano Pro, WB-O2 Nano V2 y WB-O2 Nano V1; para la V1 se utiliza el marco adaptador incluido.",
+      "Painel de instrumentos modular desenvolvido pela JG3D WORKS por engenharia reversa e escaneamento 3D de um painel original, para a instalação das injeções programáveis FuelTech FT450 e FT550 em conjunto com os módulos Wideband FuelTech. O mesmo suporte traseiro permite instalar Nano Pro, WB-O2 Nano V2 e WB-O2 Nano V1, com a moldura adaptadora incluída para a V1.",
+      "Modular instrument panel developed by JG3D WORKS through reverse engineering and 3D scanning an original panel, for installing FuelTech FT450 or FT550 ECUs alongside a FuelTech wideband. The same rear mount accepts Nano Pro, WB-O2 Nano V2 and WB-O2 Nano V1; use the included adapter frame for the V1."
+    ],
+    "specs": [
+      [
+        [
+          "Vehículo",
+          "Veículo",
+          "Vehicle"
+        ],
+        "Chevrolet Opala / Caravan"
+      ],
+      [
+        [
+          "Años",
+          "Anos",
+          "Years"
+        ],
+        "1981–1992"
+      ],
+      [
+        [
+          "ECU",
+          "Injeção",
+          "ECU"
+        ],
+        "FuelTech FT450 / FT550"
+      ],
+      [
+        [
+          "Wideband",
+          "Wideband",
+          "Wideband"
+        ],
+        "Nano Pro / WB-O2 Nano V2 / WB-O2 Nano V1"
+      ],
+      [
+        [
+          "Adaptador Nano V1",
+          "Moldura Nano V1",
+          "Nano V1 adapter"
+        ],
+        [
+          "Incluido",
+          "Incluída",
+          "Included"
+        ]
+      ]
+    ],
+    "contents": [
+      "6 archivos STL: panel completo, panel dividido parte A, panel dividido parte B, soporte trasero FT450/FT550, soporte trasero Nano Pro/Nano V2/Nano V1 y marco adaptador WB-O2 Nano V1. Imprimí solo los componentes necesarios.",
+      "6 arquivos STL: painel completo, painel dividido parte A, painel dividido parte B, suporte traseiro FT450/FT550, suporte traseiro Nano Pro/Nano V2/Nano V1 e moldura adaptadora WB-O2 Nano V1. Imprima somente os componentes necessários.",
+      "6 STL files: full instrument panel, split panel part A, split panel part B, FT450/FT550 rear mount, Nano Pro/Nano V2/Nano V1 rear mount and WB-O2 Nano V1 adapter frame. Print only the components needed."
+    ],
+    "fitting": true,
+    "assembly": [
+      "Verificá que el panel original coincida con las imágenes. Encastrá los soportes traseros y fijalos con adhesivo instantáneo (cianoacrilato); uní las mitades del panel con el mismo adhesivo si imprimís la versión dividida. El sistema modular reduce soportes y mejora el acabado. Se pueden desarrollar variantes para otras ECUs (FuelTech, Injepro, Octtane, Pandoo, Haltech, ECUMaster, MoTeC y RaceTec), con logos, USB, instrumentos adicionales o textura, bajo consulta.",
+      "Verifique se o painel original corresponde às imagens. Encaixe os suportes traseiros e fixe com adesivo instantâneo (cianoacrilato); una as duas metades com o mesmo adesivo se imprimir a versão dividida. O sistema modular reduz suportes e melhora o acabamento. Outras configurações para FuelTech, Injepro, Octtane, Pandoo, Haltech, ECUMaster, MoTeC e RaceTec, com logos, USB, instrumentos adicionais ou textura, podem ser desenvolvidas sob consulta.",
+      "Verify your original panel matches the images. Fit the rear mounts and secure them with instant adhesive (cyanoacrylate); join the two panel halves with the same adhesive if printing the split version. The modular design reduces support material and improves surface finish. Custom versions for other FuelTech, Injepro, Octtane, Pandoo, Haltech, ECUMaster, MoTeC and RaceTec devices, logos, USB, gauges or texture are available on request."
+    ],
+    "printOptions": true,
+    "printing": [
+      "Panel completo para impresoras de gran volumen o dividido en dos partes para impresoras convencionales. Verificá las dimensiones en el laminador. Materiales recomendados: PETG, ABS o ASA. Relleno 40 % o superior. Imprimir con soportes; utilizar materiales resistentes al calor.",
+      "Painel completo para impressoras de grande volume ou dividido em duas partes para impressoras convencionais. Verifique as dimensões no fatiador. Materiais recomendados: PETG, ABS ou ASA. Preenchimento de 40% ou superior. Imprimir com suportes; utilize materiais com boa resistência térmica.",
+      "Full panel for large-format printers or two-part panel for conventional printers. Check dimensions in your slicer. Recommended materials: PETG, ABS or ASA. Infill 40% or higher. Print with supports; use heat-resistant materials."
+    ],
+    "matches": "v:opala d:ft450 d:nano d:classic painel",
+    "related": [
+      "chev-ft-pro",
+      "chev91-ft",
+      "jeep",
+      "gol-g2-ft450"
+    ],
+    "keywords": "fueltech ft450 ft550 nano pro nano v2 wb02 nano wideband opala opala turbo opala ss caravan chevrolet painel opala painel fueltech diplomata comodoro injepro octtane arrancada jg3d works Chevrolet Opala Caravan 1981 1992 painel instrumentos dashboard panel tablero STL",
+    "images": {
+      "157-01-painel-fueltech-ft450-ft550-nano-pro-opala-1981-1992-jg3d-works-2": [
+        "Chevrolet Opala / Caravan · Panel FuelTech FT450/550 y Nano · Panel impreso en 3D",
+        "Chevrolet Opala / Caravan · Painel FuelTech FT450/550 e Nano · Painel impresso em 3D",
+        "Chevrolet Opala / Caravan · FuelTech FT450/550 and Nano dashboard · 3D-printed panel"
+      ],
+      "157-02-painel-instrumentos-chevrolet-caravan-fueltech-wideband-jg3d-works": [
+        "Chevrolet Opala / Caravan · Panel FuelTech FT450/550 y Nano · Vista frontal con instrumentos instalados",
+        "Chevrolet Opala / Caravan · Painel FuelTech FT450/550 e Nano · Vista frontal com instrumentos instalados",
+        "Chevrolet Opala / Caravan · FuelTech FT450/550 and Nano dashboard · Front view with instruments installed"
+      ],
+      "157-03-painel-opala-diplomata-ft450-ft550-nano-pro-jg3d-works": [
+        "Chevrolet Opala / Caravan · Panel FuelTech FT450/550 y Nano · Vista en perspectiva del tablero",
+        "Chevrolet Opala / Caravan · Painel FuelTech FT450/550 e Nano · Vista em perspectiva do painel",
+        "Chevrolet Opala / Caravan · FuelTech FT450/550 and Nano dashboard · Angled dashboard view"
+      ],
+      "157-04-painel-digital-opala-restomod-ft450-ft550-jg3d-works": [
+        "Chevrolet Opala / Caravan · Panel FuelTech FT450/550 y Nano · Escaneo 3D del panel original",
+        "Chevrolet Opala / Caravan · Painel FuelTech FT450/550 e Nano · Escaneamento 3D do painel original",
+        "Chevrolet Opala / Caravan · FuelTech FT450/550 and Nano dashboard · 3D scan of the original panel"
+      ],
+      "157-05-chevrolet-opala-turbo-painel-fueltech-injecao-programavel-jg3d-works": [
+        "Chevrolet Opala / Caravan · Panel FuelTech FT450/550 y Nano · Alojamientos para FT450/550 y wideband",
+        "Chevrolet Opala / Caravan · Painel FuelTech FT450/550 e Nano · Encaixes para FT450/550 e wideband",
+        "Chevrolet Opala / Caravan · FuelTech FT450/550 and Nano dashboard · FT450/550 and wideband openings"
+      ],
+      "157-06-painel-opala-comodoro-fueltech-wideband-nano-wb02-jg3d-works": [
+        "Chevrolet Opala / Caravan · Panel FuelTech FT450/550 y Nano · Detalle de textura del panel",
+        "Chevrolet Opala / Caravan · Painel FuelTech FT450/550 e Nano · Detalhe da textura do painel",
+        "Chevrolet Opala / Caravan · FuelTech FT450/550 and Nano dashboard · Panel texture detail"
+      ],
+      "157-07-painel-opala-escaneamento-3d-engenharia-reversa-jg3d-works": [
+        "Chevrolet Opala / Caravan · Panel FuelTech FT450/550 y Nano · Marco adaptador para Nano V1",
+        "Chevrolet Opala / Caravan · Painel FuelTech FT450/550 e Nano · Moldura adaptadora para Nano V1",
+        "Chevrolet Opala / Caravan · FuelTech FT450/550 and Nano dashboard · Nano V1 adapter frame"
+      ],
+      "157-08-painel-caravan-turbo-ft550-wideband-nano-v2-jg3d-works": [
+        "Chevrolet Opala / Caravan · Panel FuelTech FT450/550 y Nano · Vista trasera con soportes modulares",
+        "Chevrolet Opala / Caravan · Painel FuelTech FT450/550 e Nano · Vista traseira com suportes modulares",
+        "Chevrolet Opala / Caravan · FuelTech FT450/550 and Nano dashboard · Rear view with modular mounts"
+      ],
+      "157-09-painel-opala-caravan-fueltech-impressao-3d-stl-jg3d-works": [
+        "Chevrolet Opala / Caravan · Panel FuelTech FT450/550 y Nano · Vista lateral del conjunto",
+        "Chevrolet Opala / Caravan · Painel FuelTech FT450/550 e Nano · Vista lateral do conjunto",
+        "Chevrolet Opala / Caravan · FuelTech FT450/550 and Nano dashboard · Side view of the assembly"
+      ]
+    },
+    "showCaption": true,
+    "source": {
+      "design": "5616192",
+      "url": "https://cults3d.com/pt/modelo-3d/ferramentas/painel-chevrolet-opala-caravan-1981-a-1992-fueltech-ft450-ft550-wideband-nano-pr",
+      "gallerySha256": [
+        "e530aff71dba4311fc95560e11a8b30b336c3e063eafb2a99524f1cc6eb749d5",
+        "7733983c55afd26c1b812edda21f95516d46e75416087751304e41a0c2c8d54b",
+        "5821992303ffe3a2b0e47c995f0a42fd2d99864d3c1c4886605249ca666de09d",
+        "65cd7671e20e185e1348571fc558dbb9f236608eb70518b21080ad3c6a367322",
+        "6f861abf266e1ac4fda841601f51049b8948564b2c80128228db5846f586df2a",
+        "126828fd6234aaef398194586ef4325e8b42a6c620f9496f5c89ab80a70fddfc",
+        "3ec49263e143f352730b071bb812c142c28cbee89c4a631c38190089305e3abb",
+        "3635b563c94d25d18e5b687c688637bf186c6b3dbe102b08b803236596f967c8",
+        "d75314e55607d534896eb5ed01d833c42d5d0fcef5aa1cf05d53d8c08eb8e200"
+      ],
+      "originalSha256": [
+        "e530aff71dba4311fc95560e11a8b30b336c3e063eafb2a99524f1cc6eb749d5",
+        "7733983c55afd26c1b812edda21f95516d46e75416087751304e41a0c2c8d54b",
+        "5821992303ffe3a2b0e47c995f0a42fd2d99864d3c1c4886605249ca666de09d",
+        "65cd7671e20e185e1348571fc558dbb9f236608eb70518b21080ad3c6a367322",
+        "6f861abf266e1ac4fda841601f51049b8948564b2c80128228db5846f586df2a",
+        "126828fd6234aaef398194586ef4325e8b42a6c620f9496f5c89ab80a70fddfc",
+        "3ec49263e143f352730b071bb812c142c28cbee89c4a631c38190089305e3abb",
+        "3635b563c94d25d18e5b687c688637bf186c6b3dbe102b08b803236596f967c8",
+        "d75314e55607d534896eb5ed01d833c42d5d0fcef5aa1cf05d53d8c08eb8e200"
+      ],
+      "webpOriginals": [
+        "157-01-painel-fueltech-ft450-ft550-nano-pro-opala-1981-1992-jg3d-works-2",
+        "157-02-painel-instrumentos-chevrolet-caravan-fueltech-wideband-jg3d-works",
+        "157-03-painel-opala-diplomata-ft450-ft550-nano-pro-jg3d-works",
+        "157-04-painel-digital-opala-restomod-ft450-ft550-jg3d-works",
+        "157-05-chevrolet-opala-turbo-painel-fueltech-injecao-programavel-jg3d-works",
+        "157-06-painel-opala-comodoro-fueltech-wideband-nano-wb02-jg3d-works",
+        "157-07-painel-opala-escaneamento-3d-engenharia-reversa-jg3d-works",
+        "157-08-painel-caravan-turbo-ft550-wideband-nano-v2-jg3d-works",
+        "157-09-painel-opala-caravan-fueltech-impressao-3d-stl-jg3d-works"
+      ]
+    }
   }
 ]
