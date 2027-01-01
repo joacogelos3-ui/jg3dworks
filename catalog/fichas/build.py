@@ -192,7 +192,7 @@ def render(m,lang):
         "url":canonical, "description":loc(m["description"],lang),
         "image":[SITE + photo_path(m,key) for key in gallery],
         "brand":{"@type":"Brand","name":"JG3D Works"},
-        "offers":{"@type":"Offer","price":str(m["price"]),"priceCurrency":"USD","url":item["u"]}
+        "offers":{"@type":"Offer","price":str(m["price"]),"priceCurrency":"USD","availability":"https://schema.org/OnlineOnly","url":item["u"]}
     }
     schema = json.dumps(product,ensure_ascii=False).replace("<", "\\u003c")
     return f"""<!doctype html>
